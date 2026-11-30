@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-11-30T05:30:40.500154+00:00",
-  "updatedAt": "2026-11-30T05:30:40.500154+00:00",
+  "generatedAt": "2026-11-30T05:45:48.003250+00:00",
+  "updatedAt": "2026-11-30T05:45:48.003250+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
   "directHealthySourceCount": 21,
-  "fallbackHealthySourceCount": 33,
+  "fallbackHealthySourceCount": 31,
   "directFailedSourceCount": 34,
-  "fallbackOnlySourceCount": 33,
-  "fallbackWithItemsSourceCount": 25,
+  "fallbackOnlySourceCount": 31,
+  "fallbackWithItemsSourceCount": 23,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "directError": "HTTP 404",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jugantor",
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 2,
+      "fallbackItems": 4,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -334,7 +334,7 @@
       "domain": "channel24bd.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
+      "directError": "The read operation timed out",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 26,
+      "fallbackItems": 27,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -362,17 +362,17 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 29,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Inqilab",
@@ -512,17 +512,17 @@
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Janakantha",
@@ -840,8 +840,70 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 52,
+  "candidateCount": 48,
   "alertItems": [
+    {
+      "title": "এনসিপির কার্যালয়ে পেট্রোল বোমা নিক্ষেপ",
+      "summary": "কুষ্টিয়ার মিরপুরে জাতীয় নাগরিক পার্টির (এনসিপি) একটি ওয়ার্ড কার্যালয় লক্ষ্য করে দুটি পেট্রোল বোমা নিক্ষেপ করেছে দুর্বৃত্তরা। এর মধ্যে একটি বিস্ফোরিত হলেও অপরটি অবিস্ফোরিত অবস্থায় উদ্ধার করা হয়েছে। তবে এ ঘটনায় কোনও হতাহত বা ক্ষয়ক্ষতির ঘটনা ঘটেনি। রবিবার (২৯ নভেম্বর) দিবাগত রাত সাড়ে তিনটার দিকে উপজেলার আমলা ইউনিয়নের খয়েরপুর বাজার এলাকায় এনসিপির ৩ নম্বর ওয়ার্ড কার্যালয়ে এ ঘটনা ঘটে। এ ঘটনায় এলাকায়... বিস্তারিত",
+      "link": "https://www.banglatribune.com/country/khulna/984188/%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA",
+      "publisherUrl": "https://www.banglatribune.com/country/khulna/984188/%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA",
+      "publishedAt": "2026-11-30T05:42:27+00:00",
+      "source": "Bangla Tribune",
+      "publisherName": "Bangla Tribune",
+      "sourceEvidence": [
+        "Bangla Tribune"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/country/khulna/984188/%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Bangla Tribune",
+          "title": "এনসিপির কার্যালয়ে পেট্রোল বোমা নিক্ষেপ",
+          "summary": "কুষ্টিয়ার মিরপুরে জাতীয় নাগরিক পার্টির (এনসিপি) একটি ওয়ার্ড কার্যালয় লক্ষ্য করে দুটি পেট্রোল বোমা নিক্ষেপ করেছে দুর্বৃত্তরা। এর মধ্যে একটি বিস্ফোরিত হলেও অপরটি অবিস্ফোরিত অবস্থায় উদ্ধার করা হয়েছে। তবে এ ঘটনায় কোনও হতাহত বা ক্ষয়ক্ষতির ঘটনা ঘটেনি। রবিবার (২৯ নভেম্বর) দিবাগত রাত সাড়ে তিনটার দিকে উপজেলার আমলা ইউনিয়নের খয়েরপুর বাজার এলাকায় এনসিপির ৩ নম্বর ওয়ার্ড কার্যালয়ে এ ঘটনা ঘটে। এ ঘটনায় এলাকায়... বিস্তারিত",
+          "url": "https://www.banglatribune.com/country/khulna/984188/%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "76908df865f14813ae97e18f3132d529"
+    },
+    {
+      "title": "ঝিনাইদহে পার্কিংয়ে রাখা বাসে আগুন",
+      "summary": "ঝিনাইদহ শহরের চুয়াডাঙ্গা বাসস্ট্যান্ড এলাকায় পার্কিংয়ে রাখা একটি বাসে অগ্নিকাণ্ডের ঘটনা ঘটেছে। এতে বাসের কয়েকটি আসন পুড়ে গেছে। তবে কেউ হতাহত হয়নি...",
+      "link": "https://www.jagonews24.com/country/news/1185246",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1185246",
+      "publishedAt": "2026-11-30T05:38:02+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1185246"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "ঝিনাইদহে পার্কিংয়ে রাখা বাসে আগুন",
+          "summary": "ঝিনাইদহ শহরের চুয়াডাঙ্গা বাসস্ট্যান্ড এলাকায় পার্কিংয়ে রাখা একটি বাসে অগ্নিকাণ্ডের ঘটনা ঘটেছে। এতে বাসের কয়েকটি আসন পুড়ে গেছে। তবে কেউ হতাহত হয়নি...",
+          "url": "https://www.jagonews24.com/country/news/1185246"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9661014632dc790b9fe91b390de83e2b"
+    },
     {
       "title": "গাইবান্ধায় থানার গেটে পেট্রোল বোমা নিক্ষেপ",
       "summary": "গাইবান্ধার পলাশবাড়ী থানার গেটের সামনে পেট্রোল বোমা বিস্ফোরণের ঘটনা ঘটেছে। এতে আশপাশের এলাকায় আতঙ্ক ছড়িয়ে পড়লেও কোনো অগ্নিকাণ্ড বা ক্ষয়ক্ষতির ঘটনা ঘটেনি...",
@@ -1198,81 +1260,6 @@
       "alertEventId": "4b4686fb53c05a254b47ae1b5b54622a"
     },
     {
-      "title": "জামালপুরের সরিষাবাড়িতে যমুনা ট্রেনে আগুন দিয়েছে আওয়ামী সন্ত্রাসীরা #Jamalpur #Sarishabari",
-      "summary": "জামালপুরে যমুনা এক্সপ্রেস ট্রেনে দুর্বৃত্তদের আগুন, পুড়ে গেছে বগি Jamuna Television",
-      "link": "https://www.youtube.com/shorts/73MSAP9jqwI",
-      "publisherUrl": "https://www.youtube.com/shorts/73MSAP9jqwI",
-      "publishedAt": "2026-11-30T03:37:14+00:00",
-      "source": "RTV News",
-      "publisherName": "RTV News",
-      "sourceEvidence": [
-        "RTV News",
-        "Channel 24",
-        "DBC News",
-        "Jamuna Television",
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "RTV News · YouTube",
-          "url": "https://www.youtube.com/shorts/73MSAP9jqwI"
-        },
-        {
-          "name": "Channel 24 ·",
-          "url": "https://www.youtube.com/watch?v=gioUXo88fRQ"
-        },
-        {
-          "name": "DBC News ·",
-          "url": "https://www.youtube.com/watch?v=cqTY-DHHSws"
-        },
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/668924"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1185175"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "RTV News",
-          "title": "জামালপুরের সরিষাবাড়িতে যমুনা ট্রেনে আগুন দিয়েছে আওয়ামী সন্ত্রাসীরা #Jamalpur #Sarishabari",
-          "summary": "",
-          "url": "https://www.youtube.com/shorts/73MSAP9jqwI"
-        },
-        {
-          "name": "Channel 24",
-          "title": "রাতে যমুনা এক্সপ্রেস ট্রেনে আগুন | Jamuna express | Jamalpur | Channel 24",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=gioUXo88fRQ"
-        },
-        {
-          "name": "DBC News",
-          "title": "জামালপুরে যমুনা এক্সপ্রেস ট্রেনে আগুন | DBC NEWS",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=cqTY-DHHSws"
-        },
-        {
-          "name": "Jamuna Television",
-          "title": "জামালপুরে যমুনা এক্সপ্রেস ট্রেনে দুর্বৃত্তদের আগুন, পুড়ে গেছে বগি - Jamuna Television",
-          "summary": "জামালপুরে যমুনা এক্সপ্রেস ট্রেনে দুর্বৃত্তদের আগুন, পুড়ে গেছে বগি Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/668924"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "জামালপুরে যমুনা এক্সপ্রেস ট্রেনে আগুন",
-          "summary": "জামালপুরে যমুনা এক্সপ্রেস ট্রেনে আগুন",
-          "url": "https://www.jagonews24.com/country/news/1185175"
-        }
-      ],
-      "corroborationCount": 5,
-      "alertEventId": "a6eb74d996b4f009a50319d01cf5f4f2"
-    },
-    {
       "title": "বিদ্যুৎ বিচ্ছিন্ন করে বাজার নিয়ন্ত্রণে নিয়েছে কার্যক্রম নিষিদ্ধ আ.লীগ নেতাকর্মীরা",
       "summary": "পটুয়াখালীর রাঙ্গাবালী উপজেলার চরমোন্তাজ ইউনিয়নের চরবেষ্টিন বাজারে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও বিএনপির নেতাকর্মীদের মধ্যে দফায় দফায় সংঘর্ষ ও ধাওয়া-পাল্টা ধাওয়ার ঘটনা ঘটেছে। রবিবার (২৯ নভেম্বর) রাত ১১টার দিকে এলাকায় উত্তেজনা বিরাজ করছিল। পরিস্থিতি নিয়ন্ত্রণে পুলিশ কাজ করছে বলে জানা গেছে। সবশেষ তথ্য অনুযায়ী, বিদ্যুৎ সংযোগ বিচ্ছিন্ন করে লাঠিসোঁটা নিয়ে কার্যক্রম আওয়ামী লীগের লোকজন বাজারটি... বিস্তারিত",
       "link": "https://www.banglatribune.com/country/barishal/984148/%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A7%8E-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87",
@@ -1366,20 +1353,30 @@
       "alertEventId": "3f9fdb30ce333eaeaed575fcf1a0c89d"
     },
     {
-      "title": "চট্টগ্রাম আন্তর্জাতিক বাণিজ্য মেলায় পেট্রোল বোমা নিক্ষেপ - dhakapost.com",
-      "summary": "চট্টগ্রাম আন্তর্জাতিক বাণিজ্য মেলায় পেট্রোল বোমা নিক্ষেপ dhakapost.com",
-      "link": "https://www.dhakapost.com/national/501869",
-      "publisherUrl": "https://www.dhakapost.com/national/501869",
-      "publishedAt": "2026-11-30T02:45:58+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
+      "title": "জামালপুরে যমুনা এক্সপ্রেস ট্রেনে আগুন | DBC NEWS",
+      "summary": "জামালপুরে যমুনা এক্সপ্রেস ট্রেনে দুর্বৃত্তদের আগুন, পুড়ে গেছে বগি Jamuna Television",
+      "link": "https://www.youtube.com/watch?v=cqTY-DHHSws",
+      "publisherUrl": "https://www.youtube.com/watch?v=cqTY-DHHSws",
+      "publishedAt": "2026-11-30T02:58:56+00:00",
+      "source": "DBC News",
+      "publisherName": "DBC News",
       "sourceEvidence": [
-        "dhakapost.com"
+        "DBC News",
+        "Jamuna Television",
+        "Jago News 24"
       ],
       "sourceLinks": [
         {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/national/501869"
+          "name": "DBC News · YouTube",
+          "url": "https://www.youtube.com/watch?v=cqTY-DHHSws"
+        },
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/668924"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1185175"
         }
       ],
       "category": "Bangladesh",
@@ -1387,14 +1384,26 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "dhakapost.com",
-          "title": "চট্টগ্রাম আন্তর্জাতিক বাণিজ্য মেলায় পেট্রোল বোমা নিক্ষেপ - dhakapost.com",
-          "summary": "চট্টগ্রাম আন্তর্জাতিক বাণিজ্য মেলায় পেট্রোল বোমা নিক্ষেপ dhakapost.com",
-          "url": "https://www.dhakapost.com/national/501869"
+          "name": "DBC News",
+          "title": "জামালপুরে যমুনা এক্সপ্রেস ট্রেনে আগুন | DBC NEWS",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=cqTY-DHHSws"
+        },
+        {
+          "name": "Jamuna Television",
+          "title": "জামালপুরে যমুনা এক্সপ্রেস ট্রেনে দুর্বৃত্তদের আগুন, পুড়ে গেছে বগি - Jamuna Television",
+          "summary": "জামালপুরে যমুনা এক্সপ্রেস ট্রেনে দুর্বৃত্তদের আগুন, পুড়ে গেছে বগি Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/668924"
+        },
+        {
+          "name": "Jago News 24",
+          "title": "জামালপুরে যমুনা এক্সপ্রেস ট্রেনে আগুন",
+          "summary": "জামালপুরে যমুনা এক্সপ্রেস ট্রেনে আগুন",
+          "url": "https://www.jagonews24.com/country/news/1185175"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "aaee13e3bf34eec313c08e6bb46385d0"
+      "corroborationCount": 3,
+      "alertEventId": "a6eb74d996b4f009a50319d01cf5f4f2"
     },
     {
       "title": "যমুনা এক্সপ্রেস ট্রেনে আগুন, পুড়ে গেছে ৬০ আসনের গোটা বগি",
@@ -1754,37 +1763,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "54405a99444e93a23f71fe04fcb83492"
-    },
-    {
-      "title": "পাবনার বেড়া মডেল থানায় নিষিদ্ধ আওয়ামী লীগের বল্লম হামলা ও ককটেল বিস্ফোরণ, এলাকায় আতঙ্ক - Daily Naya Diganta",
-      "summary": "পাবনার বেড়া মডেল থানায় নিষিদ্ধ আওয়ামী লীগের বল্লম হামলা ও ককটেল বিস্ফোরণ, এলাকায় আতঙ্ক Daily Naya Diganta",
-      "link": "https://dailynayadiganta.com/post/bangladesh/1073952",
-      "publisherUrl": "https://dailynayadiganta.com/post/bangladesh/1073952",
-      "publishedAt": "2026-11-29T14:06:00+00:00",
-      "source": "Daily Naya Diganta",
-      "publisherName": "Daily Naya Diganta",
-      "sourceEvidence": [
-        "Daily Naya Diganta"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/bangladesh/1073952"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Daily Naya Diganta",
-          "title": "পাবনার বেড়া মডেল থানায় নিষিদ্ধ আওয়ামী লীগের বল্লম হামলা ও ককটেল বিস্ফোরণ, এলাকায় আতঙ্ক - Daily Naya Diganta",
-          "summary": "পাবনার বেড়া মডেল থানায় নিষিদ্ধ আওয়ামী লীগের বল্লম হামলা ও ককটেল বিস্ফোরণ, এলাকায় আতঙ্ক Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/bangladesh/1073952"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "4a1a1a6cf5cc34302987da285ad7f19e"
     },
     {
       "title": "সাতক্ষীরার আদালতপাড়ায় ফের ককটেল বিস্ফোরণ - Risingbd.com",
@@ -2159,37 +2137,6 @@
       "alertEventId": "5ce8b25627729171e9118ff5283ffaf5"
     },
     {
-      "title": "নেত্রকোনায় যুবদল নেতাকে জখম, সাবেক এমপিসহ একাধিক বাড়িতে আগুন - একাত্তর",
-      "summary": "নেত্রকোনায় যুবদল নেতাকে জখম, সাবেক এমপিসহ একাধিক বাড়িতে আগুন একাত্তর",
-      "link": "https://ekattor.tv/country/mymensingh/98681/%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%9C%E0%A6%96%E0%A6%AE-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A7%E0%A6%BF%E0%A6%95",
-      "publisherUrl": "https://ekattor.tv/country/mymensingh/98681/%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%9C%E0%A6%96%E0%A6%AE-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A7%E0%A6%BF%E0%A6%95",
-      "publishedAt": "2026-11-29T06:53:05+00:00",
-      "source": "একাত্তর",
-      "publisherName": "একাত্তর",
-      "sourceEvidence": [
-        "একাত্তর"
-      ],
-      "sourceLinks": [
-        {
-          "name": "একাত্তর",
-          "url": "https://ekattor.tv/country/mymensingh/98681/%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%9C%E0%A6%96%E0%A6%AE-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A7%E0%A6%BF%E0%A6%95"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "একাত্তর",
-          "title": "নেত্রকোনায় যুবদল নেতাকে জখম, সাবেক এমপিসহ একাধিক বাড়িতে আগুন - একাত্তর",
-          "summary": "নেত্রকোনায় যুবদল নেতাকে জখম, সাবেক এমপিসহ একাধিক বাড়িতে আগুন একাত্তর",
-          "url": "https://ekattor.tv/country/mymensingh/98681/%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%9C%E0%A6%96%E0%A6%AE-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A7%E0%A6%BF%E0%A6%95"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ce8f7eb45bb30c58d31fe01ba3a43951"
-    },
-    {
       "title": "দিনাজপুরে পৃথক দুই স্থানে রাতে রেললাইনে আগুন - Dhaka Tribune Bangla",
       "summary": "দিনাজপুরে পৃথক দুই স্থানে রাতে রেললাইনে আগুন Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/amp/bangladesh/113983/%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A7%87%E0%A6%B2%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
@@ -2219,37 +2166,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "7ddbe28954ea82cc4bd4b9891e13f6b7"
-    },
-    {
-      "title": "Clash at Jajira End of Padma Bridge, Jubo League Worker Killed",
-      "summary": "In Jajira, Shariatpur, at the southern end of the Padma Bridge, a Jubo League activist named Ibrahim Sepahi was killed in a clash between BNP activists and those from a… The post Clash at Jajira End of Padma Bridge, Jubo League Worker Killed appeared first on Bangla Online News Portal .",
-      "link": "https://www.bd24live.com/clash-at-jajira-end-of-padma-bridge-jubo-league-worker-killed/",
-      "publisherUrl": "https://www.bd24live.com/clash-at-jajira-end-of-padma-bridge-jubo-league-worker-killed/",
-      "publishedAt": "2026-11-29T05:35:19+00:00",
-      "source": "BD24Live",
-      "publisherName": "BD24Live",
-      "sourceEvidence": [
-        "BD24Live"
-      ],
-      "sourceLinks": [
-        {
-          "name": "BD24Live",
-          "url": "https://www.bd24live.com/clash-at-jajira-end-of-padma-bridge-jubo-league-worker-killed/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "BD24Live",
-          "title": "Clash at Jajira End of Padma Bridge, Jubo League Worker Killed",
-          "summary": "In Jajira, Shariatpur, at the southern end of the Padma Bridge, a Jubo League activist named Ibrahim Sepahi was killed in a clash between BNP activists and those from a… The post Clash at Jajira End of Padma Bridge, Jubo League Worker Killed appeared first on Bangla Online News Portal .",
-          "url": "https://www.bd24live.com/clash-at-jajira-end-of-padma-bridge-jubo-league-worker-killed/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "62a3ca528b207264d329fe5ff6b4e6c1"
     }
   ]
 }
