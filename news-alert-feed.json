@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-01T07:00:41.617470+00:00",
-  "updatedAt": "2026-12-01T07:00:41.617470+00:00",
+  "generatedAt": "2026-12-01T07:15:42.761023+00:00",
+  "updatedAt": "2026-12-01T07:15:42.761023+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 19,
   "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
+  "directFailedSourceCount": 36,
   "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 9,
+  "fallbackWithItemsSourceCount": 27,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -317,17 +317,17 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24",
@@ -397,7 +397,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 13,
+      "fallbackItems": 16,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -543,16 +543,16 @@
       "name": "Dainik Azadi",
       "domain": "dainikazadi.net",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Sangbad",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 40,
+  "candidateCount": 36,
   "alertItems": [
+    {
+      "title": "সাংবাদিককে বেল্ট খুলে পেটালেন বিএনপি নেতা",
+      "summary": "জামালপুরের ইসলামপুরে বিদ্যালয়ের অনিয়মের তথ্য সংগ্রহ করতে গিয়ে সাংবাদিকের ওপর দুই দফা হামলার অভিযোগ উঠেছে। এ ঘটনায় ইসলামপুর পৌর...",
+      "link": "https://www.jagonews24.com/country/news/1185669",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1185669",
+      "publishedAt": "2026-12-01T07:07:33+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1185669"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "সাংবাদিককে বেল্ট খুলে পেটালেন বিএনপি নেতা",
+          "summary": "জামালপুরের ইসলামপুরে বিদ্যালয়ের অনিয়মের তথ্য সংগ্রহ করতে গিয়ে সাংবাদিকের ওপর দুই দফা হামলার অভিযোগ উঠেছে। এ ঘটনায় ইসলামপুর পৌর...",
+          "url": "https://www.jagonews24.com/country/news/1185669"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9afe80e2c1d0fd8032d3401578b8ff29"
+    },
     {
       "title": "খাগড়াছড়িতে সড়কে বাস-সিএনজি সংঘর্ষে নিহত ২",
       "summary": "চট্টগ্রামের ফটিকছড়ি উত্তর উপজেলায় যাত্রীবাহী বাস ও সিএনজিচালিত অটোরিকশার মুখোমুখি সংঘর্ষে দুই যাত্রী নিহত হয়েছেন। এ ঘটনায় অটোরিকশার চালক গুরুতর আহত হয়েছেন।",
@@ -913,7 +944,7 @@
         {
           "name": "Jago News 24",
           "title": "মেহেরপুরে এনসিপির কেন্দ্রীয় নেতার বাড়িতে আগুন",
-          "summary": "মেহেরপুরের গাংনীতে জাতীয় নাগরিক পার্টির (এনসিপি) কেন্দ্রীয় নেতা অ্যাডভোকেট শাকিল আহমেদের বাড়িতে আগুন দেওয়ার ঘটনা ঘটেছে....",
+          "summary": "মেহেরপুরে এনসিপির কেন্দ্রীয় নেতার বাড়িতে আগুন",
           "url": "https://www.jagonews24.com/country/news/1185650"
         },
         {
@@ -1350,68 +1381,6 @@
       "alertEventId": "e6e3de4989b70645397259f960c22daf"
     },
     {
-      "title": "জামালপুরে রেললাইনের কাঠের স্লিপারে আগুন, ট্রেন চলাচল স্বাভাবিক",
-      "summary": "জামালপুরে রেললাইনের কাঠের স্লিপারে আগুন, ট্রেন চলাচল স্বাভাবিক",
-      "link": "https://www.jagonews24.com/national/news/1185556",
-      "publisherUrl": "https://www.jagonews24.com/national/news/1185556",
-      "publishedAt": "2026-11-30T21:59:16+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1185556"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "জামালপুরে রেললাইনের কাঠের স্লিপারে আগুন, ট্রেন চলাচল স্বাভাবিক",
-          "summary": "জামালপুরে রেললাইনের কাঠের স্লিপারে আগুন, ট্রেন চলাচল স্বাভাবিক",
-          "url": "https://www.jagonews24.com/national/news/1185556"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "1d80e01b1f1990c34925c1f757b2b526"
-    },
-    {
-      "title": "মোটরসাইকেলে এসে ব্রাহ্মণবাড়িয়া রেলস্টেশন এলাকায় ককটেল নিক্ষেপ",
-      "summary": "মোটরসাইকেলে এসে ব্রাহ্মণবাড়িয়া রেলস্টেশন এলাকায় ককটেল নিক্ষেপ",
-      "link": "https://www.jagonews24.com/country/news/1185554",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1185554",
-      "publishedAt": "2026-11-30T21:15:10+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1185554"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "মোটরসাইকেলে এসে ব্রাহ্মণবাড়িয়া রেলস্টেশন এলাকায় ককটেল নিক্ষেপ",
-          "summary": "মোটরসাইকেলে এসে ব্রাহ্মণবাড়িয়া রেলস্টেশন এলাকায় ককটেল নিক্ষেপ",
-          "url": "https://www.jagonews24.com/country/news/1185554"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "44b61dd46278480bb838a1def4af80ac"
-    },
-    {
       "title": "জেলা জজ আদালতের সামনে ককটেল বিস্ফোরণ, পিপি বললেন ভবনের ভেতর থেকে ছুড়েছে",
       "summary": "সিলেটের জেলা ও দায়রা জজ আদালতের সামনে ককটেল বিস্ফোরণের ঘটনা ঘটেছে। তবে এতে কেউ হতাহতের খবর পাওয়া যায়নি। সোমবার (৩০ নভেম্বর) বিকাল সাড়ে ৪টার দিকে এ ঘটনা ঘটে। প্রত্যক্ষদর্শীরা জানান, বিকাল সাড়ে ৪টার দিকে আদালত প্রাঙ্গণে আকস্মিক ককটেল নিক্ষেপ করা হলে তা বিস্ফোরিত হয়। তবে বিস্ফোরণের পর কাউকে পালিয়ে যেতে দেখা যায়নি। আদালত ভবনের কোনও স্থান থেকে ককটেলটি নিক্ষেপ করা হয়ে থাকতে পারে বলে... বিস্তারিত",
       "link": "https://www.banglatribune.com/country/sylhet/984359/%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%9C%E0%A6%9C-%E0%A6%86%E0%A6%A6%E0%A6%BE%E0%A6%B2%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3-%E0%A6%AA%E0%A6%BF%E0%A6%AA%E0%A6%BF-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8",
@@ -1503,37 +1472,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "1c62697abb80abdd1a0257c84e8c5346"
-    },
-    {
-      "title": "মোটরসাইকেলে এসে বিশ্ববিদ্যালয়ের ছাত্রী হলের দেয়ালে পেট্রোল বোমা নিক্ষেপ",
-      "summary": "ময়মনসিংহের জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়ের ছাত্রী হল ‘শিউলি মালা’র দেয়ালে পেট্রোল বোমা নিক্ষেপের ঘটনা ঘটেছে। রবিবার (২৯ নভেম্বর) রাত ১০ টার দিকে বিশ্ববিদ্যালয়ের বটতলা সংলগ্ন শিউলি মালা হলের দেয়ালে এ ঘটনা ঘটে। বোমাটি হলের দেয়ালে আঘাত হেনে বিস্ফোরিত হলে আগুন ধরে যায়। তবে কেউ হতাহত হয়নি। প্রত্যক্ষদর্শীরা জানান, বটতলা সংলগ্ন স্থান থেকে শিউলি মালা হল লক্ষ্য করে পেট্রোল... বিস্তারিত",
-      "link": "https://www.banglatribune.com/country/mymensing/984330/%E0%A6%AE%E0%A7%8B%E0%A6%9F%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%8F%E0%A6%B8%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%B9%E0%A6%B2%E0%A7%87%E0%A6%B0",
-      "publisherUrl": "https://www.banglatribune.com/country/mymensing/984330/%E0%A6%AE%E0%A7%8B%E0%A6%9F%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%8F%E0%A6%B8%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%B9%E0%A6%B2%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2026-11-30T16:45:24+00:00",
-      "source": "Bangla Tribune",
-      "publisherName": "Bangla Tribune",
-      "sourceEvidence": [
-        "Bangla Tribune"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/country/mymensing/984330/%E0%A6%AE%E0%A7%8B%E0%A6%9F%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%8F%E0%A6%B8%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%B9%E0%A6%B2%E0%A7%87%E0%A6%B0"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bangla Tribune",
-          "title": "মোটরসাইকেলে এসে বিশ্ববিদ্যালয়ের ছাত্রী হলের দেয়ালে পেট্রোল বোমা নিক্ষেপ",
-          "summary": "ময়মনসিংহের জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়ের ছাত্রী হল ‘শিউলি মালা’র দেয়ালে পেট্রোল বোমা নিক্ষেপের ঘটনা ঘটেছে। রবিবার (২৯ নভেম্বর) রাত ১০ টার দিকে বিশ্ববিদ্যালয়ের বটতলা সংলগ্ন শিউলি মালা হলের দেয়ালে এ ঘটনা ঘটে। বোমাটি হলের দেয়ালে আঘাত হেনে বিস্ফোরিত হলে আগুন ধরে যায়। তবে কেউ হতাহত হয়নি। প্রত্যক্ষদর্শীরা জানান, বটতলা সংলগ্ন স্থান থেকে শিউলি মালা হল লক্ষ্য করে পেট্রোল... বিস্তারিত",
-          "url": "https://www.banglatribune.com/country/mymensing/984330/%E0%A6%AE%E0%A7%8B%E0%A6%9F%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%8F%E0%A6%B8%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%B9%E0%A6%B2%E0%A7%87%E0%A6%B0"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "9c513562162c19d2fef0152915646289"
     },
     {
       "title": "পদ্মা সেতুতে দুর্ঘটনায় নিহত কিশোরীর বাড়ি মেহেরপুরে - Risingbd.com",
@@ -1672,37 +1610,6 @@
       "alertEventId": "fd94daf7312f4f21089fd09401190188"
     },
     {
-      "title": "বরিশালে বিএনপি কার্যালয়ে আগুন, পুড়ল ১৭ দোকান - Banglanews24",
-      "summary": "বরিশালে বিএনপি কার্যালয়ে আগুন, পুড়ল ১৭ দোকান Banglanews24",
-      "link": "https://www.banglanews24.com/saradesh/news/bd/1696867.details",
-      "publisherUrl": "https://www.banglanews24.com/saradesh/news/bd/1696867.details",
-      "publishedAt": "2026-11-30T11:19:26+00:00",
-      "source": "Banglanews24",
-      "publisherName": "Banglanews24",
-      "sourceEvidence": [
-        "Banglanews24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Banglanews24",
-          "url": "https://www.banglanews24.com/saradesh/news/bd/1696867.details"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Banglanews24",
-          "title": "বরিশালে বিএনপি কার্যালয়ে আগুন, পুড়ল ১৭ দোকান - Banglanews24",
-          "summary": "বরিশালে বিএনপি কার্যালয়ে আগুন, পুড়ল ১৭ দোকান Banglanews24",
-          "url": "https://www.banglanews24.com/saradesh/news/bd/1696867.details"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "488ccb4d2245c1cdf52a360291bf08ec"
-    },
-    {
       "title": "কিশোরগঞ্জে বিএনপির সংসদ সদস্যের বাসায় দুটি ককটেল বিস্ফোরণ - Banglanews24",
       "summary": "কিশোরগঞ্জে বিএনপির সংসদ সদস্যের বাসায় দুটি ককটেল বিস্ফোরণ Banglanews24",
       "link": "https://www.banglanews24.com/saradesh/news/bd/1696848.details",
@@ -1732,6 +1639,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "43c5dcf1456a0868a73e3c69d33b3557"
+    },
+    {
+      "title": "গাজীপুরে ছাত্র শিবির নেতার বাড়িতে অগ্নিসংযোগ - Dhaka Tribune Bangla",
+      "summary": "গাজীপুরে ছাত্র শিবির নেতার বাড়িতে অগ্নিসংযোগ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/amp/bangladesh/114064/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97",
+      "publisherUrl": "https://bangla.dhakatribune.com/amp/bangladesh/114064/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97",
+      "publishedAt": "2026-11-30T09:44:45+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/amp/bangladesh/114064/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "গাজীপুরে ছাত্র শিবির নেতার বাড়িতে অগ্নিসংযোগ - Dhaka Tribune Bangla",
+          "summary": "গাজীপুরে ছাত্র শিবির নেতার বাড়িতে অগ্নিসংযোগ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/amp/bangladesh/114064/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9d6a2eae957a0ef742b086cdbff2b0d2"
     },
     {
       "title": "চকরিয়ায় সাবেক পৌর মেয়র আলমগীর চৌধুরীর বাড়িতে ভয়াবহ অগ্নিকাণ্ড",
@@ -1825,68 +1763,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "cb883dc6c43d48fc85b3332b037ac8b7"
-    },
-    {
-      "title": "‘বন্ধু’ ইউনূসের বাড়িতে আগুনের খবরে বাংলাদেশ সফর স্থগিত: আনোয়ার ইব্রাহিম - bdnews24.com",
-      "summary": "‘বন্ধু’ ইউনূসের বাড়িতে আগুনের খবরে বাংলাদেশ সফর স্থগিত: আনোয়ার ইব্রাহিম bdnews24.com",
-      "link": "https://bangla.bdnews24.com/bangladesh/7k84emdw8u",
-      "publisherUrl": "https://bangla.bdnews24.com/bangladesh/7k84emdw8u",
-      "publishedAt": "2026-11-30T07:13:00+00:00",
-      "source": "bdnews24.com",
-      "publisherName": "bdnews24.com",
-      "sourceEvidence": [
-        "bdnews24.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/7k84emdw8u"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "bdnews24.com",
-          "title": "‘বন্ধু’ ইউনূসের বাড়িতে আগুনের খবরে বাংলাদেশ সফর স্থগিত: আনোয়ার ইব্রাহিম - bdnews24.com",
-          "summary": "‘বন্ধু’ ইউনূসের বাড়িতে আগুনের খবরে বাংলাদেশ সফর স্থগিত: আনোয়ার ইব্রাহিম bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/7k84emdw8u"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f5bfcc7f4c3dabffe652559bdd768ad5"
-    },
-    {
-      "title": "মেহেরপুরে গ্রামীণ ব্যাংকে পেট্রোল বোমা নিক্ষেপ - Jamuna Television",
-      "summary": "মেহেরপুরে গ্রামীণ ব্যাংকে পেট্রোল বোমা নিক্ষেপ Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/668941",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/668941",
-      "publishedAt": "2026-11-30T07:11:49+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/668941"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "মেহেরপুরে গ্রামীণ ব্যাংকে পেট্রোল বোমা নিক্ষেপ - Jamuna Television",
-          "summary": "মেহেরপুরে গ্রামীণ ব্যাংকে পেট্রোল বোমা নিক্ষেপ Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/668941"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "feb11ca6970a1d04b97aaba388c9eb74"
     }
   ]
 }
