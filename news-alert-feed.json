@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-01T18:40:49.164552+00:00",
-  "updatedAt": "2026-12-01T18:40:49.164552+00:00",
+  "generatedAt": "2026-12-01T18:55:44.208826+00:00",
+  "updatedAt": "2026-12-01T18:55:44.208826+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
-  "directHealthySourceCount": 20,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 21,
   "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 35,
+  "directFailedSourceCount": 34,
   "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 9,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -227,17 +227,17 @@
     {
       "name": "UNB",
       "domain": "unb.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Risingbd",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -840,8 +840,41 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 29,
+  "candidateCount": 33,
   "alertItems": [
+    {
+      "title": "বাসচাপায় গেল অটোরিকশাচালকের প্রাণ, আহত ২ যাত্রী",
+      "summary": "চট্টগ্রামের পটিয়ায় একটি দূরপাল্লার যাত্রীবাহী বাসের সঙ্গে মুখোমুখি সংঘর্ষে সিএনজিচালিত অটোরিকশার চালক নিহত হয়েছেন। এ ঘটনায় সিএনজির দুই যাত্রী গুরুতর আহত হয়েছেন...",
+      "link": "https://www.jagonews24.com/national/news/1185931",
+      "publisherUrl": "https://www.jagonews24.com/national/news/1185931",
+      "publishedAt": "2026-12-01T18:50:12+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1185931"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "বাসচাপায় গেল অটোরিকশাচালকের প্রাণ, আহত ২ যাত্রী",
+          "summary": "চট্টগ্রামের পটিয়ায় একটি দূরপাল্লার যাত্রীবাহী বাসের সঙ্গে মুখোমুখি সংঘর্ষে সিএনজিচালিত অটোরিকশার চালক নিহত হয়েছেন। এ ঘটনায় সিএনজির দুই যাত্রী গুরুতর আহত হয়েছেন...",
+          "url": "https://www.jagonews24.com/national/news/1185931",
+          "incidentDateText": "মঙ্গলবার (১ ডিসেম্বর)",
+          "locationText": "জিরি মাদরাসা গেট এলাকায়, চট্টগ্রাম, কক্সবাজার"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1cd6da1537eee6994f3ff31ec9099283"
+    },
     {
       "title": "পটিয়ায় বাস-সিএনজি মুখোমুখি সংঘর্ষে চালক নিহত",
       "summary": "পটিয়ায় যাত্রীবাহী বাস ও সিএনজিচালিত অটোরিকশার মুখোমুখি সংঘর্ষে মোহাম্মদ নাছির (৩৫) নামের এক সিএনজিচালক নিহত হয়েছেন। এ ঘটনায় অটোরিকশার আরও তিন যাত্রী গুরুতর আহত হয়েছেন। মঙ্গলবার (১ ডিসেম্বর) রাত সাড়ে ৯টার দিকে চট্টগ্রাম-কক্সবাজার আরাকান সড়কের পটিয়া শান্তিরহাট পেট্রল পাম্প এলাকায় এ দুর্ঘটনা ঘটে। নিহত মোহাম্মদ নাছির পটিয়া উপজেলার দক্ষিণ জিরি গ্রামের বাসিন্দা। প্রত্যক্ষদর্শী ও পুলিশ […] The post পটিয়ায় বাস-সিএনজি মুখোমুখি সংঘর্ষে চালক নিহত appeared first on দৈনিক আজাদী .",
@@ -1039,8 +1072,8 @@
       "publisherName": "Channel 24",
       "sourceEvidence": [
         "Channel 24",
-        "Barta 24",
-        "SAMAKAL"
+        "SAMAKAL",
+        "Barta 24"
       ],
       "sourceLinks": [
         {
@@ -1048,12 +1081,12 @@
           "url": "https://www.channel24bd.tv/countries/article/362455/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4"
         },
         {
-          "name": "Barta 24",
-          "url": "https://barta24.com/details/national/350581"
-        },
-        {
           "name": "SAMAKAL",
           "url": "https://samakal.com/whole-country/article/386073/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4"
+        },
+        {
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/national/350581"
         }
       ],
       "category": "Bangladesh",
@@ -1067,20 +1100,51 @@
           "url": "https://www.channel24bd.tv/countries/article/362455/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4"
         },
         {
-          "name": "Barta 24",
-          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত - Barta 24",
-          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত Barta 24",
-          "url": "https://barta24.com/details/national/350581"
-        },
-        {
           "name": "SAMAKAL",
           "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত - SAMAKAL",
           "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত SAMAKAL",
           "url": "https://samakal.com/whole-country/article/386073/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4"
+        },
+        {
+          "name": "Barta 24",
+          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত - Barta 24",
+          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত Barta 24",
+          "url": "https://barta24.com/details/national/350581"
         }
       ],
       "corroborationCount": 3,
       "alertEventId": "657516d0b076e98ad64871f3ec3b237c"
+    },
+    {
+      "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - dhakapost.com",
+      "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত dhakapost.com",
+      "link": "https://www.dhakapost.com/country/502328",
+      "publisherUrl": "https://www.dhakapost.com/country/502328",
+      "publishedAt": "2026-12-01T15:36:29+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/country/502328"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - dhakapost.com",
+          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত dhakapost.com",
+          "url": "https://www.dhakapost.com/country/502328"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b8a3dc5400401458192b06fd51d4ec85"
     },
     {
       "title": "নরসিংদীতে ‘ককটেল বিস্ফোরণে’ ২ জন নিহত, আহত ৩",
@@ -1112,6 +1176,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "f41fb497bbc4c072320476fc9345f45e"
+    },
+    {
+      "title": "লক্ষ্মীপুরে সাবেক উপদেষ্টা মাহফুজ আলমের গ্রামের বাড়িতে আগুন দেওয়ার চেষ্টা | Lakshmipur | UNB - United News of Bangladesh",
+      "summary": "লক্ষ্মীপুরে সাবেক উপদেষ্টা মাহফুজ আলমের গ্রামের বাড়িতে আগুন দেওয়ার চেষ্টা | Lakshmipur | UNB United News of Bangladesh",
+      "link": "https://unb.com.bd/video/10132/%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%89%E0%A6%AA%E0%A6%A6%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%B9%E0%A6%AB%E0%A7%81%E0%A6%9C-%E0%A6%86%E0%A6%B2%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE---Lakshmipur---UNB",
+      "publisherUrl": "https://unb.com.bd/video/10132/%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%89%E0%A6%AA%E0%A6%A6%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%B9%E0%A6%AB%E0%A7%81%E0%A6%9C-%E0%A6%86%E0%A6%B2%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE---Lakshmipur---UNB",
+      "publishedAt": "2026-12-01T15:12:00+00:00",
+      "source": "UNB",
+      "publisherName": "UNB",
+      "sourceEvidence": [
+        "UNB"
+      ],
+      "sourceLinks": [
+        {
+          "name": "UNB",
+          "url": "https://unb.com.bd/video/10132/%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%89%E0%A6%AA%E0%A6%A6%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%B9%E0%A6%AB%E0%A7%81%E0%A6%9C-%E0%A6%86%E0%A6%B2%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE---Lakshmipur---UNB"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "UNB",
+          "title": "লক্ষ্মীপুরে সাবেক উপদেষ্টা মাহফুজ আলমের গ্রামের বাড়িতে আগুন দেওয়ার চেষ্টা | Lakshmipur | UNB - United News of Bangladesh",
+          "summary": "লক্ষ্মীপুরে সাবেক উপদেষ্টা মাহফুজ আলমের গ্রামের বাড়িতে আগুন দেওয়ার চেষ্টা | Lakshmipur | UNB United News of Bangladesh",
+          "url": "https://unb.com.bd/video/10132/%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%89%E0%A6%AA%E0%A6%A6%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%B9%E0%A6%AB%E0%A7%81%E0%A6%9C-%E0%A6%86%E0%A6%B2%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE---Lakshmipur---UNB"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "cbb5b4ee77d5394b3bd1c9221cd04ac3"
     },
     {
       "title": "বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - Banglanews24",
@@ -1453,6 +1548,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "f23823413a3d41cc9d2a1fd3edc8c83d"
+    },
+    {
+      "title": "রাঙ্গাবালীর চরবেস্টিন আবাসন প্রকল্পের ১৫টি ঘরে দুর্বৃত্তদের আ/গু/ন | Patuakhali | House Fire | UNB - United News of Bangladesh",
+      "summary": "রাঙ্গাবালীর চরবেস্টিন আবাসন প্রকল্পের ১৫টি ঘরে দুর্বৃত্তদের আ/গু/ন | Patuakhali | House Fire | UNB United News of Bangladesh",
+      "link": "https://unb.com.bd/video/10123/%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%B0-%E0%A6%9A%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%A8-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A7%A7%E0%A7%AB%E0%A6%9F%E0%A6%BF-%E0%A6%98%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8---Patuakhali----House-Fire---UNB",
+      "publisherUrl": "https://unb.com.bd/video/10123/%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%B0-%E0%A6%9A%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%A8-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A7%A7%E0%A7%AB%E0%A6%9F%E0%A6%BF-%E0%A6%98%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8---Patuakhali----House-Fire---UNB",
+      "publishedAt": "2026-12-01T07:12:00+00:00",
+      "source": "UNB",
+      "publisherName": "UNB",
+      "sourceEvidence": [
+        "UNB"
+      ],
+      "sourceLinks": [
+        {
+          "name": "UNB",
+          "url": "https://unb.com.bd/video/10123/%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%B0-%E0%A6%9A%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%A8-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A7%A7%E0%A7%AB%E0%A6%9F%E0%A6%BF-%E0%A6%98%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8---Patuakhali----House-Fire---UNB"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "UNB",
+          "title": "রাঙ্গাবালীর চরবেস্টিন আবাসন প্রকল্পের ১৫টি ঘরে দুর্বৃত্তদের আ/গু/ন | Patuakhali | House Fire | UNB - United News of Bangladesh",
+          "summary": "রাঙ্গাবালীর চরবেস্টিন আবাসন প্রকল্পের ১৫টি ঘরে দুর্বৃত্তদের আ/গু/ন | Patuakhali | House Fire | UNB United News of Bangladesh",
+          "url": "https://unb.com.bd/video/10123/%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%B0-%E0%A6%9A%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%A8-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A7%A7%E0%A7%AB%E0%A6%9F%E0%A6%BF-%E0%A6%98%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8---Patuakhali----House-Fire---UNB"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "18bb557fce561da0e8d01a624f082ff8"
     },
     {
       "title": "এবার মিল্কভিটার চেয়ারম্যানের বাড়িতে ককটেল নিক্ষেপ - Dhaka Tribune Bangla",
