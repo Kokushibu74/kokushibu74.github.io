@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-02T06:55:44.503084+00:00",
-  "updatedAt": "2026-12-02T06:55:44.503084+00:00",
+  "generatedAt": "2026-12-02T07:05:43.025630+00:00",
+  "updatedAt": "2026-12-02T07:05:43.025630+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 54,
   "failedSourceCount": 1,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 9,
+  "directHealthySourceCount": 21,
+  "fallbackHealthySourceCount": 33,
+  "directFailedSourceCount": 34,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 6,
+      "fallbackItems": 7,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Observer",
@@ -392,17 +392,17 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bhorer Kagoj",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 35,
+  "candidateCount": 33,
   "alertItems": [
     {
       "title": "‘মাদক বিক্রি’ ছেড়ে ভালো হতে বলায় টর্চলাইট জ্বালিয়ে রাতভর সংঘর্ষ, পুলিশসহ আহত ২০",
@@ -936,7 +936,7 @@
       "alertEventId": "ce6d9c5290aa8612d316a18c190dd5e0"
     },
     {
-      "title": "‘মাদক বিক্রি ছেড়ে ভালো হতে বলায়’ ভৈরবে টর্চ জ্বালিয়ে সংঘর্ষ, পুলিশসহ আহত ২০",
+      "title": "ভৈরবে সাড়ে চার ঘণ্টা ধরে টর্চ জ্বালিয়ে সংঘর্ষ, পুলিশসহ আহত ২০",
       "summary": "কিশোরগঞ্জের ভৈরবে মাদক নিয়ে বিরোধের জেরে টর্চলাইট জ্বালিয়ে গভীর রাত পর্যন্ত দুই পক্ষের মধ্যে সংঘর্ষ হয়েছে।",
       "link": "https://www.prothomalo.com/bangladesh/district/wvbfp5fu1s",
       "publisherUrl": "https://www.prothomalo.com/bangladesh/district/wvbfp5fu1s",
@@ -944,17 +944,12 @@
       "source": "Prothom Alo",
       "publisherName": "Prothom Alo",
       "sourceEvidence": [
-        "Prothom Alo",
-        "RTV News"
+        "Prothom Alo"
       ],
       "sourceLinks": [
         {
           "name": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/district/wvbfp5fu1s"
-        },
-        {
-          "name": "RTV News ·",
-          "url": "https://www.youtube.com/shorts/74BkGbRd1RI"
         }
       ],
       "category": "Bangladesh",
@@ -963,52 +958,15 @@
       "sourceStories": [
         {
           "name": "Prothom Alo",
-          "title": "‘মাদক বিক্রি ছেড়ে ভালো হতে বলায়’ ভৈরবে টর্চ জ্বালিয়ে সংঘর্ষ, পুলিশসহ আহত ২০",
+          "title": "ভৈরবে সাড়ে চার ঘণ্টা ধরে টর্চ জ্বালিয়ে সংঘর্ষ, পুলিশসহ আহত ২০",
           "summary": "কিশোরগঞ্জের ভৈরবে মাদক নিয়ে বিরোধের জেরে টর্চলাইট জ্বালিয়ে গভীর রাত পর্যন্ত দুই পক্ষের মধ্যে সংঘর্ষ হয়েছে।",
           "url": "https://www.prothomalo.com/bangladesh/district/wvbfp5fu1s",
           "incidentDateText": "০২ ডিসেম্বর ২০২৬",
           "locationText": "পৌর শহরের ঘোড়াকান্দা এলাকায়, মধ্যে নয়জন ভৈরব উপজেলা, সদস্য আশরাফুল হোসেনও উপজেলা, পরে ভৈরব বাজার, ঘটনাস্থলে ছিলেন ভৈরব থানার"
-        },
-        {
-          "name": "RTV News",
-          "title": "মাদক বিক্রিতে বাধা দেওয়ায় টর্চলাইট জ্বালিয়ে সং/ঘর্ষ #Bhairab #Kishoreganj #Clash #rtvnews",
-          "summary": "",
-          "url": "https://www.youtube.com/shorts/74BkGbRd1RI"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "2ce6e00596d34e7ff1105f9a9e68e80f"
-    },
-    {
-      "title": "রংপুরে গ্যারেজে আগুন; পুড়ে গেছে ১১টি ব্যাটারিচালিত ভ্যান | Rangpur | News | JamunaTV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=Vn6nOGZ34Lo",
-      "publisherUrl": "https://www.youtube.com/watch?v=Vn6nOGZ34Lo",
-      "publishedAt": "2026-12-02T05:56:42+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
-      "sourceEvidence": [
-        "Jamuna TV"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=Vn6nOGZ34Lo"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna TV",
-          "title": "রংপুরে গ্যারেজে আগুন; পুড়ে গেছে ১১টি ব্যাটারিচালিত ভ্যান | Rangpur | News | JamunaTV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=Vn6nOGZ34Lo"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "5456e887cb3d36365b52eb071169cb49"
+      "alertEventId": "d0c249198bc1c4c0fbad3a3a0848b3a7"
     },
     {
       "title": "মেহেরপুরে পৃথক পাঁচ স্থান থেকে ১০টি ককটেল সাদৃশ্য বস্তু উদ্ধার - Jamuna Television",
@@ -1119,6 +1077,37 @@
       "alertEventId": "7d6ff8513204ef014075d10aca73350e"
     },
     {
+      "title": "কুমিল্লায় সড়ক দুর্ঘটনায় ৪ জনের মৃত্যু - Barta 24",
+      "summary": "কুমিল্লায় সড়ক দুর্ঘটনায় ৪ জনের মৃত্যু Barta 24",
+      "link": "https://barta24.com/details/national/149499/husband-wife-and-children-died-in-a-road-accident-in-comilla",
+      "publisherUrl": "https://barta24.com/details/national/149499/husband-wife-and-children-died-in-a-road-accident-in-comilla",
+      "publishedAt": "2026-12-02T01:04:27+00:00",
+      "source": "Barta 24",
+      "publisherName": "Barta 24",
+      "sourceEvidence": [
+        "Barta 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/national/149499/husband-wife-and-children-died-in-a-road-accident-in-comilla"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Barta 24",
+          "title": "কুমিল্লায় সড়ক দুর্ঘটনায় ৪ জনের মৃত্যু - Barta 24",
+          "summary": "কুমিল্লায় সড়ক দুর্ঘটনায় ৪ জনের মৃত্যু Barta 24",
+          "url": "https://barta24.com/details/national/149499/husband-wife-and-children-died-in-a-road-accident-in-comilla"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "2aab6635f682b18407ac0880f849379d"
+    },
+    {
       "title": "ছুটে যাওয়া গরু ফেরাতে গিয়ে বিএসএফের গুলিতে আহত বাংলাদেশি যুবক",
       "summary": "ছুটে যাওয়া গরু ফেরাতে গিয়ে বিএসএফের গুলিতে আহত বাংলাদেশি যুবক",
       "link": "https://www.jagonews24.com/country/news/1185938",
@@ -1143,7 +1132,9 @@
           "name": "Jago News 24",
           "title": "ছুটে যাওয়া গরু ফেরাতে গিয়ে বিএসএফের গুলিতে আহত বাংলাদেশি যুবক",
           "summary": "ছুটে যাওয়া গরু ফেরাতে গিয়ে বিএসএফের গুলিতে আহত বাংলাদেশি যুবক",
-          "url": "https://www.jagonews24.com/country/news/1185938"
+          "url": "https://www.jagonews24.com/country/news/1185938",
+          "incidentDateText": "মঙ্গলবার (১ ডিসেম্বর)",
+          "locationText": "গাজীরভিটা ইউনিয়নের গাবরাখালী এলাকায়"
         }
       ],
       "corroborationCount": 1,
@@ -1314,37 +1305,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "8b2a8ff9a52fb2fc3da411c24fb20d44"
-    },
-    {
-      "title": "নরসিংদীতে ‘ককটেল বিস্ফোরণে’ ২ জন নিহত, আহত ৩",
-      "summary": "নরসিংদীর মনোহরদীতে ‘ককটেল বিস্ফোরণে’ আহত দুজন মারা গেছেন। এই ঘটনায় আহত হয়েছেন আরও তিনজন। মঙ্গলবার (১ ডিসেম্বর) বিকালে নরসিংদীর মনোহরদীর চন্দনবাড়ী ইউনিয়নের মইশাকান্দীতে এই ঘটনা ঘটে। পরে আহতদের উদ্ধার করে গাজীপুরের কাপাসিয়া হাসপাতাল হয়ে সন্ধ্যা সাড়ে ৭টায় ঢাকা মেডিক্যাল কলেজ (ঢামেক) হাসপাতালের জরুরি বিভাগে নিয়ে আসলে কর্তব্যরত চিকিৎসক পরীক্ষা-নিরীক্ষার পর দুজনকে মৃত ঘোষণা করেন।... বিস্তারিত",
-      "link": "https://www.banglatribune.com/law-and-crime/984560/%E0%A6%A8%E0%A6%B0%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%A6%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A8-%E0%A6%9C%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9",
-      "publisherUrl": "https://www.banglatribune.com/law-and-crime/984560/%E0%A6%A8%E0%A6%B0%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%A6%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A8-%E0%A6%9C%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9",
-      "publishedAt": "2026-12-01T15:33:12+00:00",
-      "source": "Bangla Tribune",
-      "publisherName": "Bangla Tribune",
-      "sourceEvidence": [
-        "Bangla Tribune"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/law-and-crime/984560/%E0%A6%A8%E0%A6%B0%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%A6%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A8-%E0%A6%9C%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bangla Tribune",
-          "title": "নরসিংদীতে ‘ককটেল বিস্ফোরণে’ ২ জন নিহত, আহত ৩",
-          "summary": "নরসিংদীর মনোহরদীতে ‘ককটেল বিস্ফোরণে’ আহত দুজন মারা গেছেন। এই ঘটনায় আহত হয়েছেন আরও তিনজন। মঙ্গলবার (১ ডিসেম্বর) বিকালে নরসিংদীর মনোহরদীর চন্দনবাড়ী ইউনিয়নের মইশাকান্দীতে এই ঘটনা ঘটে। পরে আহতদের উদ্ধার করে গাজীপুরের কাপাসিয়া হাসপাতাল হয়ে সন্ধ্যা সাড়ে ৭টায় ঢাকা মেডিক্যাল কলেজ (ঢামেক) হাসপাতালের জরুরি বিভাগে নিয়ে আসলে কর্তব্যরত চিকিৎসক পরীক্ষা-নিরীক্ষার পর দুজনকে মৃত ঘোষণা করেন।... বিস্তারিত",
-          "url": "https://www.banglatribune.com/law-and-crime/984560/%E0%A6%A8%E0%A6%B0%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%A6%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A8-%E0%A6%9C%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f41fb497bbc4c072320476fc9345f45e"
     },
     {
       "title": "লক্ষ্মীপুরে সাবেক উপদেষ্টা মাহফুজ আলমের গ্রামের বাড়িতে আগুন দেওয়ার চেষ্টা | Lakshmipur | UNB - United News of Bangladesh",
