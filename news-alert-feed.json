@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-02T06:30:40.514117+00:00",
-  "updatedAt": "2026-12-02T06:30:40.514117+00:00",
+  "generatedAt": "2026-12-02T06:40:55.889327+00:00",
+  "updatedAt": "2026-12-02T06:40:55.889327+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 50,
+  "failedSourceCount": 5,
   "directHealthySourceCount": 21,
-  "fallbackHealthySourceCount": 34,
+  "fallbackHealthySourceCount": 29,
   "directFailedSourceCount": 34,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackOnlySourceCount": 29,
+  "fallbackWithItemsSourceCount": 23,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -212,17 +212,17 @@
     {
       "name": "BSS",
       "domain": "bssnews.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "UNB",
@@ -257,17 +257,17 @@
     {
       "name": "Samakal",
       "domain": "samakal.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Post",
@@ -317,17 +317,17 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24",
@@ -512,32 +512,32 @@
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Azadi",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 36,
+  "candidateCount": 30,
   "alertItems": [
     {
       "title": "‘মাদক বিক্রি’ ছেড়ে ভালো হতে বলায় টর্চলাইট জ্বালিয়ে রাতভর সংঘর্ষ, পুলিশসহ আহত ২০",
@@ -1011,41 +1011,6 @@
       "alertEventId": "5456e887cb3d36365b52eb071169cb49"
     },
     {
-      "title": "মাদক বিক্রিকে কেন্দ্র করে দুপক্ষের সংঘর্ষ, আহত ১৫",
-      "summary": "কিশোরগঞ্জের ভৈরবে মাদক বিক্রিকে কেন্দ্র করে টর্চলাইট জ্বালিয়ে দুপক্ষের সংঘর্ষে উভয় পক্ষের আনুমানিক ১৫ জন আহত হয়েছেন...",
-      "link": "https://www.jagonews24.com/country/news/1186007",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1186007",
-      "publishedAt": "2026-12-02T05:50:55+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1186007"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "মাদক বিক্রিকে কেন্দ্র করে দুপক্ষের সংঘর্ষ, আহত ১৫",
-          "summary": "কিশোরগঞ্জের ভৈরবে মাদক বিক্রিকে কেন্দ্র করে টর্চলাইট জ্বালিয়ে দুপক্ষের সংঘর্ষে উভয় পক্ষের আনুমানিক ১৫ জন আহত হয়েছেন...",
-          "url": "https://www.jagonews24.com/country/news/1186007",
-          "incidentDateText": "মঙ্গলবার (১ ডিসেম্বর)",
-          "incidentTimeText": "রাত ৯টার দিকে",
-          "incidentTimeSource": "Jago News 24",
-          "locationText": "জ্বালিয়ে দুপক্ষের সংঘর্ষ উপজেলা, কিশোরগঞ্জ, পৌর শহরের ঘোড়াকান্দা এলাকায়, পরে ভৈরব থানা, আহতরা উপজেলা, বিষয়ে ভৈরব থানার"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ed35d9a64d044c6084eade0013c9cf40"
-    },
-    {
       "title": "মেহেরপুরে পৃথক পাঁচ স্থান থেকে ১০টি ককটেল সাদৃশ্য বস্তু উদ্ধার - Jamuna Television",
       "summary": "মেহেরপুরে পৃথক পাঁচ স্থান থেকে ১০টি ককটেল সাদৃশ্য বস্তু উদ্ধার Jamuna Television",
       "link": "https://www.jamuna.tv/all-bangladesh/669061",
@@ -1144,7 +1109,10 @@
           "name": "Jago News 24",
           "title": "মেহেরপুরে একরাতে ৫ জায়গা থেকে বোমা সাদৃশ্য বস্তু উদ্ধার",
           "summary": "মেহেরপুরে একরাতে ৫ জায়গা থেকে বোমা সাদৃশ্য বস্তু উদ্ধার",
-          "url": "https://www.jagonews24.com/country/news/1185951"
+          "url": "https://www.jagonews24.com/country/news/1185951",
+          "incidentTimeText": "রাত ১১টা ৪৫ মিনিটে",
+          "incidentTimeSource": "Jago News 24",
+          "locationText": "তবে একদিনে উপজেলার"
         }
       ],
       "corroborationCount": 1,
@@ -1565,37 +1533,6 @@
       "alertEventId": "c452ef9edefa371b6cd1c7401b36088b"
     },
     {
-      "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত - SAMAKAL",
-      "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত SAMAKAL",
-      "link": "https://samakal.com/whole-country/article/386073/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4",
-      "publisherUrl": "https://samakal.com/whole-country/article/386073/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4",
-      "publishedAt": "2026-12-01T13:48:25+00:00",
-      "source": "SAMAKAL",
-      "publisherName": "SAMAKAL",
-      "sourceEvidence": [
-        "SAMAKAL"
-      ],
-      "sourceLinks": [
-        {
-          "name": "SAMAKAL",
-          "url": "https://samakal.com/whole-country/article/386073/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "SAMAKAL",
-          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত - SAMAKAL",
-          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত SAMAKAL",
-          "url": "https://samakal.com/whole-country/article/386073/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "657516d0b076e98ad64871f3ec3b237c"
-    },
-    {
       "title": "ঠাকুরগাঁও জেলা নির্বাচন অফিসে পেট্রোলবোমা নিক্ষেপ - ডেইলি সান বাংলা",
       "summary": "ঠাকুরগাঁও জেলা নির্বাচন অফিসে পেট্রোলবোমা নিক্ষেপ ডেইলি সান বাংলা",
       "link": "https://bangla.daily-sun.com/bangladesh/63173/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-%E0%A6%85%E0%A6%AB%E0%A6%BF%E0%A6%B8%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA",
@@ -1726,68 +1663,6 @@
       "alertEventId": "6cd2ad8878404628dbb8a015c4db5bcf"
     },
     {
-      "title": "গোপালগঞ্জে সড়ক দুর্ঘটনায় বৃদ্ধা নিহত - Banglanews24",
-      "summary": "গোপালগঞ্জে সড়ক দুর্ঘটনায় বৃদ্ধা নিহত Banglanews24",
-      "link": "https://www.banglanews24.com/saradesh/news/bd/1697071.details",
-      "publisherUrl": "https://www.banglanews24.com/saradesh/news/bd/1697071.details",
-      "publishedAt": "2026-12-01T10:11:58+00:00",
-      "source": "Banglanews24",
-      "publisherName": "Banglanews24",
-      "sourceEvidence": [
-        "Banglanews24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Banglanews24",
-          "url": "https://www.banglanews24.com/saradesh/news/bd/1697071.details"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Banglanews24",
-          "title": "গোপালগঞ্জে সড়ক দুর্ঘটনায় বৃদ্ধা নিহত - Banglanews24",
-          "summary": "গোপালগঞ্জে সড়ক দুর্ঘটনায় বৃদ্ধা নিহত Banglanews24",
-          "url": "https://www.banglanews24.com/saradesh/news/bd/1697071.details"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "58bb16aeca398e7a3d610049926157ff"
-    },
-    {
-      "title": "নড়াইলে মধ্যরাতে নোঙর করা ফেরির ইঞ্জিনে আগুন, বাঁচতে নদীতে লাফ দেন চালক - Risingbd.com",
-      "summary": "নড়াইলে মধ্যরাতে নোঙর করা ফেরির ইঞ্জিনে আগুন, বাঁচতে নদীতে লাফ দেন চালক Risingbd.com",
-      "link": "https://www.risingbd.com/bangladesh/news/673640",
-      "publisherUrl": "https://www.risingbd.com/bangladesh/news/673640",
-      "publishedAt": "2026-12-01T08:45:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
-      "sourceEvidence": [
-        "Risingbd.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/673640"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Risingbd.com",
-          "title": "নড়াইলে মধ্যরাতে নোঙর করা ফেরির ইঞ্জিনে আগুন, বাঁচতে নদীতে লাফ দেন চালক - Risingbd.com",
-          "summary": "নড়াইলে মধ্যরাতে নোঙর করা ফেরির ইঞ্জিনে আগুন, বাঁচতে নদীতে লাফ দেন চালক Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/673640"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "eb1adc6de76084cad0ab906d3ea6fa91"
-    },
-    {
       "title": "সাবেক উপদেষ্টা মাহফুজ আলমের বাড়িতে পেট্রোল ঢেলে আগুন - Dhaka Tribune Bangla",
       "summary": "সাবেক উপদেষ্টা মাহফুজ আলমের বাড়িতে পেট্রোল ঢেলে আগুন Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/114122/%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%89%E0%A6%AA%E0%A6%A6%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%B9%E0%A6%AB%E0%A7%81%E0%A6%9C-%E0%A6%86%E0%A6%B2%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97",
@@ -1813,47 +1688,10 @@
           "title": "সাবেক উপদেষ্টা মাহফুজ আলমের বাড়িতে পেট্রোল ঢেলে আগুন - Dhaka Tribune Bangla",
           "summary": "সাবেক উপদেষ্টা মাহফুজ আলমের বাড়িতে পেট্রোল ঢেলে আগুন Dhaka Tribune Bangla",
           "url": "https://bangla.dhakatribune.com/bangladesh/114122/%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%89%E0%A6%AA%E0%A6%A6%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%B9%E0%A6%AB%E0%A7%81%E0%A6%9C-%E0%A6%86%E0%A6%B2%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "এবার মিল্কভিটার চেয়ারম্যানের বাড়িতে ককটেল নিক্ষেপ - Dhaka Tribune Bangla",
-          "summary": "এবার মিল্কভিটার চেয়ারম্যানের বাড়িতে ককটেল নিক্ষেপ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/amp/bangladesh/114119/%E0%A6%8F%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%95%E0%A6%AD%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "6fbe3aca52da2d6eb8d7d33af7b5ad56"
-    },
-    {
-      "title": "রাঙ্গাবালীর চরবেস্টিন আবাসন প্রকল্পের ১৫টি ঘরে দুর্বৃত্তদের আ/গু/ন | Patuakhali | House Fire | UNB - United News of Bangladesh",
-      "summary": "রাঙ্গাবালীর চরবেস্টিন আবাসন প্রকল্পের ১৫টি ঘরে দুর্বৃত্তদের আ/গু/ন | Patuakhali | House Fire | UNB United News of Bangladesh",
-      "link": "https://unb.com.bd/video/10123/%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%B0-%E0%A6%9A%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%A8-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A7%A7%E0%A7%AB%E0%A6%9F%E0%A6%BF-%E0%A6%98%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8---Patuakhali----House-Fire---UNB",
-      "publisherUrl": "https://unb.com.bd/video/10123/%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%B0-%E0%A6%9A%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%A8-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A7%A7%E0%A7%AB%E0%A6%9F%E0%A6%BF-%E0%A6%98%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8---Patuakhali----House-Fire---UNB",
-      "publishedAt": "2026-12-01T07:12:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/video/10123/%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%B0-%E0%A6%9A%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%A8-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A7%A7%E0%A7%AB%E0%A6%9F%E0%A6%BF-%E0%A6%98%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8---Patuakhali----House-Fire---UNB"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "রাঙ্গাবালীর চরবেস্টিন আবাসন প্রকল্পের ১৫টি ঘরে দুর্বৃত্তদের আ/গু/ন | Patuakhali | House Fire | UNB - United News of Bangladesh",
-          "summary": "রাঙ্গাবালীর চরবেস্টিন আবাসন প্রকল্পের ১৫টি ঘরে দুর্বৃত্তদের আ/গু/ন | Patuakhali | House Fire | UNB United News of Bangladesh",
-          "url": "https://unb.com.bd/video/10123/%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%B0-%E0%A6%9A%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%A8-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A7%A7%E0%A7%AB%E0%A6%9F%E0%A6%BF-%E0%A6%98%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8---Patuakhali----House-Fire---UNB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "18bb557fce561da0e8d01a624f082ff8"
+      "alertEventId": "715e6845bb05d14632ad3b679fdbf2f6"
     }
   ]
 }
