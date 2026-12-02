@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-02T20:00:46.687784+00:00",
-  "updatedAt": "2026-12-02T20:00:46.687784+00:00",
+  "generatedAt": "2026-12-02T20:15:55.617745+00:00",
+  "updatedAt": "2026-12-02T20:15:55.617745+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 52,
@@ -11,8 +11,8 @@
   "fallbackHealthySourceCount": 32,
   "directFailedSourceCount": 35,
   "fallbackOnlySourceCount": 32,
-  "fallbackWithItemsSourceCount": 24,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 13,
+      "fallbackItems": 12,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -242,17 +242,17 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Samakal",
@@ -497,24 +497,9 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "Daily Naya Diganta",
-      "domain": "dailynayadiganta.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -523,6 +508,21 @@
       "fallbackWithItems": true,
       "fallbackZeroItems": false,
       "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Daily Naya Diganta",
+      "domain": "dailynayadiganta.com",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Janakantha",
@@ -557,32 +557,32 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Post",
@@ -632,17 +632,17 @@
     {
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "The read operation timed out",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 9,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "GDACS",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 16,
+  "candidateCount": 13,
   "alertItems": [
     {
       "title": "দুই মোটরসাইকেলের সংঘর্ষে ছিটকে ট্রাকের নিচে যুবক",
@@ -1162,6 +1162,37 @@
       "alertEventId": "8a41fb86394cd59da6c53c9dbde16940"
     },
     {
+      "title": "ব্রাহ্মণবাড়িয়ায় রেললাইনের পয়েন্ট মেশিনে দুর্বৃত্তদের আগুন - Risingbd.com",
+      "summary": "ব্রাহ্মণবাড়িয়ায় রেললাইনের পয়েন্ট মেশিনে দুর্বৃত্তদের আগুন Risingbd.com",
+      "link": "https://www.risingbd.com/bangladesh/news/673814",
+      "publisherUrl": "https://www.risingbd.com/bangladesh/news/673814",
+      "publishedAt": "2026-12-02T12:05:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
+      "sourceEvidence": [
+        "Risingbd.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/673814"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Risingbd.com",
+          "title": "ব্রাহ্মণবাড়িয়ায় রেললাইনের পয়েন্ট মেশিনে দুর্বৃত্তদের আগুন - Risingbd.com",
+          "summary": "ব্রাহ্মণবাড়িয়ায় রেললাইনের পয়েন্ট মেশিনে দুর্বৃত্তদের আগুন Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/673814"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "a5ba0a81b909152822d466a7df170827"
+    },
+    {
       "title": "এক রেললাইনের বিদ্যুতের তিন পয়েন্টে অগ্নিসংযোগ",
       "summary": "ব্রাহ্মণবাড়িয়ার আখাউড়ায় রেললাইনের তিনটি ইলেকট্রিক পয়েন্ট মেশিনে অগ্নিসংযোগ করেছে দুর্বৃত্তরা। তবে এ ঘটনায় ট্রেন চলাচল স্বাভাবিক রয়েছে। বুধবার (২ ডিসেম্বর) ভোরে সিলেট-চট্টগ্রাম ও সিলেট-ঢাকা রেলপথের আজমপুর এলাকায় এ ঘটনা। বিকালে বিষয়টি বাংলা ট্রিবিউনকে নিশ্চিত করেছেন আখাউড়া রেলওয়ে পুলিশের ভারপ্রাপ্ত কর্মকর্তা (ওসি) আব্দুল কুদ্দুস। রেলওয়ে পুলিশ জানায়, ভোরে আজমপুর রেলওয়ে স্টেশনের দক্ষিণে রেললাইনের... বিস্তারিত",
       "link": "https://www.banglatribune.com/country/chitagong/984703/%E0%A6%8F%E0%A6%95-%E0%A6%B0%E0%A7%87%E0%A6%B2%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%AA%E0%A7%9F%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97",
@@ -1222,130 +1253,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "d4c8c6ff335a14746a8ea0a44af12dad"
-    },
-    {
-      "title": "খুলনায় জামায়াতের ওয়ার্ড কার্যালয়ে আগুন - কালের কণ্ঠ",
-      "summary": "খুলনায় জামায়াতের ওয়ার্ড কার্যালয়ে আগুন কালের কণ্ঠ",
-      "link": "https://www.kalerkantho.com/online/country-news/2026/12/02/1775626",
-      "publisherUrl": "https://www.kalerkantho.com/online/country-news/2026/12/02/1775626",
-      "publishedAt": "2026-12-02T09:18:42+00:00",
-      "source": "কালের কণ্ঠ",
-      "publisherName": "কালের কণ্ঠ",
-      "sourceEvidence": [
-        "কালের কণ্ঠ"
-      ],
-      "sourceLinks": [
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/02/1775626"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "খুলনায় জামায়াতের ওয়ার্ড কার্যালয়ে আগুন - কালের কণ্ঠ",
-          "summary": "খুলনায় জামায়াতের ওয়ার্ড কার্যালয়ে আগুন কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/02/1775626"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "68bc3f3c97c6664237406803b5a3b7b2"
-    },
-    {
-      "title": "বগুড়ার সবজির বাজারে ফের আগুন, দাম বেড়েছে দ্বিগুণ|1333663 - bd-pratidin.com",
-      "summary": "বগুড়ার সবজির বাজারে ফের আগুন, দাম বেড়েছে দ্বিগুণ|1333663 bd-pratidin.com",
-      "link": "https://www.bd-pratidin.com/printnews/1333663",
-      "publisherUrl": "https://www.bd-pratidin.com/printnews/1333663",
-      "publishedAt": "2026-12-02T06:42:00+00:00",
-      "source": "bd-pratidin.com",
-      "publisherName": "bd-pratidin.com",
-      "sourceEvidence": [
-        "bd-pratidin.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1333663"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "bd-pratidin.com",
-          "title": "বগুড়ার সবজির বাজারে ফের আগুন, দাম বেড়েছে দ্বিগুণ|1333663 - bd-pratidin.com",
-          "summary": "বগুড়ার সবজির বাজারে ফের আগুন, দাম বেড়েছে দ্বিগুণ|1333663 bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1333663"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "229c67d77a572f9c80f39e51d7a2c607"
-    },
-    {
-      "title": "বাংলাদেশের ব্যাটিংয়ে আবারও ধস নামাতে চান ডুয়ান জানসেন|1333658 - bd-pratidin.com",
-      "summary": "বাংলাদেশের ব্যাটিংয়ে আবারও ধস নামাতে চান ডুয়ান জানসেন|1333658 bd-pratidin.com",
-      "link": "https://www.bd-pratidin.com/printnews/1333658",
-      "publisherUrl": "https://www.bd-pratidin.com/printnews/1333658",
-      "publishedAt": "2026-12-02T06:13:00+00:00",
-      "source": "bd-pratidin.com",
-      "publisherName": "bd-pratidin.com",
-      "sourceEvidence": [
-        "bd-pratidin.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1333658"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "bd-pratidin.com",
-          "title": "বাংলাদেশের ব্যাটিংয়ে আবারও ধস নামাতে চান ডুয়ান জানসেন|1333658 - bd-pratidin.com",
-          "summary": "বাংলাদেশের ব্যাটিংয়ে আবারও ধস নামাতে চান ডুয়ান জানসেন|1333658 bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1333658"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0d5f9c0f651137eb580a9da6d88cafb6"
-    },
-    {
-      "title": "মেহেরপুরে পৃথক পাঁচ স্থান থেকে ১০টি ককটেল সাদৃশ্য বস্তু উদ্ধার - Jamuna Television",
-      "summary": "মেহেরপুরে পৃথক পাঁচ স্থান থেকে ১০টি ককটেল সাদৃশ্য বস্তু উদ্ধার Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/669061",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669061",
-      "publishedAt": "2026-12-02T05:04:58+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669061"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "মেহেরপুরে পৃথক পাঁচ স্থান থেকে ১০টি ককটেল সাদৃশ্য বস্তু উদ্ধার - Jamuna Television",
-          "summary": "মেহেরপুরে পৃথক পাঁচ স্থান থেকে ১০টি ককটেল সাদৃশ্য বস্তু উদ্ধার Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669061"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "d1058fbd0f46d6bad7fad9536a13cec9"
     }
   ]
 }
