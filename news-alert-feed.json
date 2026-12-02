@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-02T16:45:49.538933+00:00",
-  "updatedAt": "2026-12-02T16:45:49.538933+00:00",
+  "generatedAt": "2026-12-02T17:00:55.504200+00:00",
+  "updatedAt": "2026-12-02T17:00:55.504200+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 50,
-  "failedSourceCount": 5,
+  "healthySourceCount": 49,
+  "failedSourceCount": 6,
   "directHealthySourceCount": 21,
-  "fallbackHealthySourceCount": 29,
+  "fallbackHealthySourceCount": 28,
   "directFailedSourceCount": 34,
-  "fallbackOnlySourceCount": 29,
+  "fallbackOnlySourceCount": 28,
   "fallbackWithItemsSourceCount": 23,
-  "fallbackZeroItemsSourceCount": 6,
+  "fallbackZeroItemsSourceCount": 5,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 19,
+      "fallbackItems": 17,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Observer",
@@ -242,17 +242,17 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Samakal",
@@ -319,7 +319,7 @@
       "domain": "somoynews.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "The read operation timed out",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Ajker Patrika",
@@ -487,27 +487,27 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
+    },
+    {
+      "name": "Dainik Amader Shomoy",
+      "domain": "dainikamadershomoy.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 30,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
       "fallbackZeroItems": false,
       "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Dainik Amader Shomoy",
-      "domain": "dainikamadershomoy.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
     },
     {
       "name": "Daily Naya Diganta",
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "BD24Live",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 15,
+  "candidateCount": 11,
   "alertItems": [
     {
       "title": "ব্যাংক ও এটিএম বুথে নিরাপত্তা জোরদারের নির্দেশ",
@@ -1046,37 +1046,6 @@
       "alertEventId": "2521dae15df21f79cb62d0c1c06be9d0"
     },
     {
-      "title": "ব্রাহ্মণবাড়িয়ায় রেললাইনের পয়েন্ট মেশিনে দুর্বৃত্তদের আগুন - Risingbd.com",
-      "summary": "ব্রাহ্মণবাড়িয়ায় রেললাইনের পয়েন্ট মেশিনে দুর্বৃত্তদের আগুন Risingbd.com",
-      "link": "https://www.risingbd.com/bangladesh/news/673814",
-      "publisherUrl": "https://www.risingbd.com/bangladesh/news/673814",
-      "publishedAt": "2026-12-02T12:05:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
-      "sourceEvidence": [
-        "Risingbd.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/673814"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Risingbd.com",
-          "title": "ব্রাহ্মণবাড়িয়ায় রেললাইনের পয়েন্ট মেশিনে দুর্বৃত্তদের আগুন - Risingbd.com",
-          "summary": "ব্রাহ্মণবাড়িয়ায় রেললাইনের পয়েন্ট মেশিনে দুর্বৃত্তদের আগুন Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/673814"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "a5ba0a81b909152822d466a7df170827"
-    },
-    {
       "title": "আখাউড়ায় রেললাইনে বিদ্যুতের পয়েন্ট মেশিনে অগ্নিসংযোগ - Dhaka Tribune Bangla",
       "summary": "আখাউড়ায় রেললাইনে বিদ্যুতের পয়েন্ট মেশিনে অগ্নিসংযোগ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/114205/%E0%A6%86%E0%A6%96%E0%A6%BE%E0%A6%89%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%87%E0%A6%B2%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%9F%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F-%E0%A6%AE%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%A8%E0%A7%87",
@@ -1107,7 +1076,7 @@
           "name": "Dhaka Tribune Bangla",
           "title": "রাজধানীর রামপুরায় পাঁচটি ককটেল উদ্ধার - Dhaka Tribune Bangla",
           "summary": "রাজধানীর রামপুরায় পাঁচটি ককটেল উদ্ধার Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/amp/bangladesh/114201/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0"
+          "url": "https://bangla.dhakatribune.com/bangladesh/114201/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0"
         }
       ],
       "corroborationCount": 1,
@@ -1145,68 +1114,6 @@
       "alertEventId": "6b4e0f410dabf24bbae2d7a87fd5ec3f"
     },
     {
-      "title": "বগুড়ার সবজির বাজারে ফের আগুন, দাম বেড়েছে দ্বিগুণ|1333663 - bd-pratidin.com",
-      "summary": "বগুড়ার সবজির বাজারে ফের আগুন, দাম বেড়েছে দ্বিগুণ|1333663 bd-pratidin.com",
-      "link": "https://www.bd-pratidin.com/printnews/1333663",
-      "publisherUrl": "https://www.bd-pratidin.com/printnews/1333663",
-      "publishedAt": "2026-12-02T06:42:00+00:00",
-      "source": "bd-pratidin.com",
-      "publisherName": "bd-pratidin.com",
-      "sourceEvidence": [
-        "bd-pratidin.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1333663"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "bd-pratidin.com",
-          "title": "বগুড়ার সবজির বাজারে ফের আগুন, দাম বেড়েছে দ্বিগুণ|1333663 - bd-pratidin.com",
-          "summary": "বগুড়ার সবজির বাজারে ফের আগুন, দাম বেড়েছে দ্বিগুণ|1333663 bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1333663"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "229c67d77a572f9c80f39e51d7a2c607"
-    },
-    {
-      "title": "বাংলাদেশের ব্যাটিংয়ে আবারও ধস নামাতে চান ডুয়ান জানসেন|1333658 - bd-pratidin.com",
-      "summary": "বাংলাদেশের ব্যাটিংয়ে আবারও ধস নামাতে চান ডুয়ান জানসেন|1333658 bd-pratidin.com",
-      "link": "https://www.bd-pratidin.com/printnews/1333658",
-      "publisherUrl": "https://www.bd-pratidin.com/printnews/1333658",
-      "publishedAt": "2026-12-02T06:13:00+00:00",
-      "source": "bd-pratidin.com",
-      "publisherName": "bd-pratidin.com",
-      "sourceEvidence": [
-        "bd-pratidin.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1333658"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "bd-pratidin.com",
-          "title": "বাংলাদেশের ব্যাটিংয়ে আবারও ধস নামাতে চান ডুয়ান জানসেন|1333658 - bd-pratidin.com",
-          "summary": "বাংলাদেশের ব্যাটিংয়ে আবারও ধস নামাতে চান ডুয়ান জানসেন|1333658 bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1333658"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0d5f9c0f651137eb580a9da6d88cafb6"
-    },
-    {
       "title": "নারায়ণগঞ্জে মাদক কারবারিদের হামলায় কনস্টেবল আহত - ডেইলি সান বাংলা",
       "summary": "নারায়ণগঞ্জে মাদক কারবারিদের হামলায় কনস্টেবল আহত ডেইলি সান বাংলা",
       "link": "https://bangla.daily-sun.com/bangladesh/63190/%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A6%A3%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%95%E0%A6%A8%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%AC%E0%A6%B2-%E0%A6%86%E0%A6%B9%E0%A6%A4",
@@ -1236,37 +1143,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "57f8d7f1f143ef4c73e8f9d4ca1855c7"
-    },
-    {
-      "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - দৈনিক ইনকিলাব",
-      "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত দৈনিক ইনকিলাব",
-      "link": "https://dailyinqilab.com/bangladesh/news/969608",
-      "publisherUrl": "https://dailyinqilab.com/bangladesh/news/969608",
-      "publishedAt": "2026-12-01T17:39:16+00:00",
-      "source": "দৈনিক ইনকিলাব",
-      "publisherName": "দৈনিক ইনকিলাব",
-      "sourceEvidence": [
-        "দৈনিক ইনকিলাব"
-      ],
-      "sourceLinks": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/news/969608"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - দৈনিক ইনকিলাব",
-          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/news/969608"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b8a3dc5400401458192b06fd51d4ec85"
     }
   ]
 }
