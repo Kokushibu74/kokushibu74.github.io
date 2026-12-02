@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-02T02:50:44.829617+00:00",
-  "updatedAt": "2026-12-02T02:50:44.829617+00:00",
+  "generatedAt": "2026-12-02T03:00:50.322575+00:00",
+  "updatedAt": "2026-12-02T03:00:50.322575+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 50,
+  "failedSourceCount": 5,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
+  "fallbackHealthySourceCount": 30,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 26,
+  "fallbackOnlySourceCount": 30,
+  "fallbackWithItemsSourceCount": 21,
   "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
@@ -197,17 +197,17 @@
     {
       "name": "Daily Observer",
       "domain": "observerbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "BSS",
@@ -397,7 +397,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 21,
+      "fallbackItems": 30,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ajker Patrika",
@@ -497,32 +497,32 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Janakantha",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 34,
+  "candidateCount": 32,
   "alertItems": [
     {
       "title": "মেহেরপুরে একরাতে ৫ জায়গা থেকে বোমা সাদৃশ্য বস্তু উদ্ধার",
@@ -902,7 +902,10 @@
           "title": "লকডাউনবিরোধী শোভাযাত্রায় বাইক দুর্ঘটনায় বিএনপি-যুবদলের ৪ নেতা আহত",
           "summary": "চট্টগ্রামের পটিয়ায় লকডাউনবিরোধী শোভাযাত্রায় মোটরসাইকেল দুর্ঘটনায় বিএনপি ও যুবদলের চার নেতা আহত হয়েছেন। মঙ্গলবার (১ ডিসেম্বর) রাত ১১টার দিকে...",
           "url": "https://www.jagonews24.com/national/news/1185947",
-          "locationText": "শাহগদী মার্কেট এলাকায়, চট্টগ্রাম, কক্সবাজার"
+          "incidentDateText": "মঙ্গলবার (১ ডিসেম্বর)",
+          "incidentTimeText": "রাত ১১টার দিকে",
+          "incidentTimeSource": "Jago News 24",
+          "locationText": "শাহগদী মার্কেট এলাকায়, চট্টগ্রাম, কক্সবাজার, মধ্যে একজন পটিয়া উপজেলা, পটিয়ার শাহগদী মার্কেট এলাকায়, ব্যবধানে নয়াহাট বাদামতল এলাকায়"
         }
       ],
       "corroborationCount": 1,
@@ -1017,37 +1020,6 @@
       "alertEventId": "b8a3dc5400401458192b06fd51d4ec85"
     },
     {
-      "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত - The Daily Ittefaq",
-      "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত The Daily Ittefaq",
-      "link": "https://www.ittefaq.com.bd/823984/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4",
-      "publisherUrl": "https://www.ittefaq.com.bd/823984/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4",
-      "publishedAt": "2026-12-01T16:54:13+00:00",
-      "source": "The Daily Ittefaq",
-      "publisherName": "The Daily Ittefaq",
-      "sourceEvidence": [
-        "The Daily Ittefaq"
-      ],
-      "sourceLinks": [
-        {
-          "name": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/823984/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "The Daily Ittefaq",
-          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত - The Daily Ittefaq",
-          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/823984/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "70ece6927a04840f74e7c2742a368c0b"
-    },
-    {
       "title": "নিজেদের ক ক টে ল বিস্ফোরণে নিষিদ্ধ আওয়ামী লীগের ২ কর্মী নিহত | Narsingdi | Awami League | Somoy TV",
       "summary": "নরসিংদীতে হাতবোমা বিস্ফোরণে নিহত ২, আহত ৩ Jamuna Television",
       "link": "https://www.youtube.com/watch?v=F5EwdStPTGQ",
@@ -1118,11 +1090,7 @@
           "name": "Chandpur Times",
           "title": "নিজেদের ককটেল বিস্ফোরণে আ. লীগের দু’কর্মী নিহ/ত, আহত ৩",
           "summary": "নরসিংদীর মনোহরদীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ, যুবলীগ এবং ছাত্রলীগের নেতাকর্মীরা নাশকতার চেষ্টা করার সময় ককটেল ফোটাতে গিয়ে লক্ষ্যভ্রষ্ট হয়ে দুইজনের মৃত্যু হয়েছে। এসময় আহত হয়েছেন আরও তিনজন। নিহতরা হলেন – চন্দনবাড়ী ইউনিয়নের লেবুতলা ইউনিয়নের নলুয়া গ্রামের আবদুর রহমানের ছেলে ফাহিমুর রহমান ফাহিম (২২) ও কাজী মমতাজ উদ্দিনের ছেলে কাজী মুমিন (২৫)। গুরুতর আহতরা হলেন – ...",
-          "url": "https://chandpurtimes.com/%e0%a6%a8%e0%a6%bf%e0%a6%9c%e0%a7%87%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%95%e0%a6%95%e0%a6%9f%e0%a7%87%e0%a6%b2-%e0%a6%ac%e0%a6%bf%e0%a6%b8%e0%a7%8d%e0%a6%ab%e0%a7%8b%e0%a6%b0%e0%a6%a3%e0%a7%87/",
-          "incidentDateText": "মঙ্গলবার (১ ডিসেম্বর)",
-          "incidentTimeText": "দুপুর ২টার দিকে",
-          "incidentTimeSource": "Chandpur Times",
-          "locationText": "চন্দনবাড়ী ইউনিয়নের লেবুতলা ইউনিয়নে, নলুয়া গ্রামে, একই গ্রামে, উদ্ধার করে মনোহরদী উপজেলা, চেষ্টাকারীরাই পার্শ্ববর্তী কাপাসিয়া উপজেলা, মনোহরদী থানার"
+          "url": "https://chandpurtimes.com/%e0%a6%a8%e0%a6%bf%e0%a6%9c%e0%a7%87%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%95%e0%a6%95%e0%a6%9f%e0%a7%87%e0%a6%b2-%e0%a6%ac%e0%a6%bf%e0%a6%b8%e0%a7%8d%e0%a6%ab%e0%a7%8b%e0%a6%b0%e0%a6%a3%e0%a7%87/"
         }
       ],
       "corroborationCount": 1,
@@ -1437,37 +1405,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "548e4202f7943f1a4bd65ee5db325ea0"
-    },
-    {
-      "title": "বগুড়ায় আবারও গ্রামীণ ব্যাংকের কার্যালয়ে আগুন: কেউ হেলমেট পরা, কারও মুখে মাস্ক",
-      "summary": "বগুড়ার আদমদীঘির সান্তাহারের পর এবার সারিয়াকান্দিতে গ্রামীণ ব্যাংকের কার্যালয়ে আগুন দিয়েছে দুর্বৃত্তরা। তারা হেলমেট ও মাস্ক পরে আগুন দিয়েছে। সোমবার (৩০ নভেম্বর) দিবাগত রাত ৪টার দিকে উপজেলার কুতুবপুর ইউনিয়নে ব্যাংকটির কার্যালয়ে এ ঘটনা ঘটে। আগুন জ্বলতে দেখে গ্রামীণ ব্যাংকের কর্মীরা তাৎক্ষণিক নিয়ন্ত্রণে আনেন। তবে আগুনে কার্যালয়ের কোনও ক্ষয়ক্ষতি হয়নি। খবর পেয়ে সারিয়াকান্দি থানা পুলিশ ঘটনাস্থল... বিস্তারিত",
-      "link": "https://www.banglatribune.com/country/rajshahi/984497/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%95%E0%A7%87%E0%A6%89",
-      "publisherUrl": "https://www.banglatribune.com/country/rajshahi/984497/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%95%E0%A7%87%E0%A6%89",
-      "publishedAt": "2026-12-01T11:40:44+00:00",
-      "source": "Bangla Tribune",
-      "publisherName": "Bangla Tribune",
-      "sourceEvidence": [
-        "Bangla Tribune"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/country/rajshahi/984497/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%95%E0%A7%87%E0%A6%89"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bangla Tribune",
-          "title": "বগুড়ায় আবারও গ্রামীণ ব্যাংকের কার্যালয়ে আগুন: কেউ হেলমেট পরা, কারও মুখে মাস্ক",
-          "summary": "বগুড়ার আদমদীঘির সান্তাহারের পর এবার সারিয়াকান্দিতে গ্রামীণ ব্যাংকের কার্যালয়ে আগুন দিয়েছে দুর্বৃত্তরা। তারা হেলমেট ও মাস্ক পরে আগুন দিয়েছে। সোমবার (৩০ নভেম্বর) দিবাগত রাত ৪টার দিকে উপজেলার কুতুবপুর ইউনিয়নে ব্যাংকটির কার্যালয়ে এ ঘটনা ঘটে। আগুন জ্বলতে দেখে গ্রামীণ ব্যাংকের কর্মীরা তাৎক্ষণিক নিয়ন্ত্রণে আনেন। তবে আগুনে কার্যালয়ের কোনও ক্ষয়ক্ষতি হয়নি। খবর পেয়ে সারিয়াকান্দি থানা পুলিশ ঘটনাস্থল... বিস্তারিত",
-          "url": "https://www.banglatribune.com/country/rajshahi/984497/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%95%E0%A7%87%E0%A6%89"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "4b44a4edebeddde54f5e58abc9df5958"
     },
     {
       "title": "যারা জনগণের সম্পদে আগুন দেয়— তারাই সন্ত্রাসী: প্রধানমন্ত্রী",
