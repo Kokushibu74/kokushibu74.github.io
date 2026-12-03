@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-03T20:25:59.029636+00:00",
-  "updatedAt": "2026-12-03T20:25:59.029636+00:00",
+  "generatedAt": "2026-12-03T20:40:51.920262+00:00",
+  "updatedAt": "2026-12-03T20:40:51.920262+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 52,
   "failedSourceCount": 3,
-  "directHealthySourceCount": 21,
-  "fallbackHealthySourceCount": 31,
-  "directFailedSourceCount": 34,
-  "fallbackOnlySourceCount": 31,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 32,
   "fallbackWithItemsSourceCount": 24,
-  "fallbackZeroItemsSourceCount": 7,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -287,27 +287,12 @@
     {
       "name": "Bangladesh Pratidin",
       "domain": "bd-pratidin.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "Daily Sun",
-      "domain": "daily-sun.com",
       "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 26,
+      "fallbackItems": 30,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -315,11 +300,11 @@
       "healthClass": "fallback_with_items"
     },
     {
-      "name": "Somoy News",
-      "domain": "somoynews.tv",
+      "name": "Daily Sun",
+      "domain": "daily-sun.com",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -328,6 +313,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Somoy News",
+      "domain": "somoynews.tv",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Channel 24",
@@ -362,17 +362,17 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Inqilab",
@@ -407,17 +407,17 @@
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Bonik Barta",
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error timed out>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 39,
+  "candidateCount": 38,
   "alertItems": [
     {
       "title": "বিএনপি নেতার বাড়ির সামনে ‘বোমাসদৃশ বস্তু’",
@@ -1004,6 +1004,37 @@
       "alertEventId": "e174cfd91bc8e4df65da51a3003f1ec3"
     },
     {
+      "title": "সিলেটে শপিং মল গাজীপুর-সোনারগাঁয়ে কারখানায় আগুন - bd-pratidin.com",
+      "summary": "সিলেটে শপিং মল গাজীপুর-সোনারগাঁয়ে কারখানায় আগুন bd-pratidin.com",
+      "link": "https://www.bd-pratidin.com/last-page/2026/12/04/1334394",
+      "publisherUrl": "https://www.bd-pratidin.com/last-page/2026/12/04/1334394",
+      "publishedAt": "2026-12-03T18:00:00+00:00",
+      "source": "bd-pratidin.com",
+      "publisherName": "bd-pratidin.com",
+      "sourceEvidence": [
+        "bd-pratidin.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/last-page/2026/12/04/1334394"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "bd-pratidin.com",
+          "title": "সিলেটে শপিং মল গাজীপুর-সোনারগাঁয়ে কারখানায় আগুন - bd-pratidin.com",
+          "summary": "সিলেটে শপিং মল গাজীপুর-সোনারগাঁয়ে কারখানায় আগুন bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/last-page/2026/12/04/1334394"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1a4eff81ed1abe4baa7c5de49763cdc0"
+    },
+    {
       "title": "বান্দরবানে ‘কেএনএফের সঙ্গে গোলাগুলিতে’ সেনা সদস্য নিহত",
       "summary": "বান্দরবানের রুমার হাতিছড়া সীমান্তে নিরাপত্তাবাহিনীর সঙ্গে সশস্ত্র গোষ্ঠী কেএনএফের গুলি বিনিময়ের ঘটনা ঘটেছে। এতে এক সেনাসদস্য নিহত হয়েছেন বলে আন্তঃবাহিনী জনসংযোগ পরিদপ্তর (আইএসপিআর) জানিয়েছে। আজ বৃহস্পতিবার এ ঘটনা ঘটে। একই ঘটনায় ৪ বিজিবি সদস্য ও ২ বেসামরিক চালক নিখোঁজ রয়েছেন। নিখোঁজদের উদ্ধারে সেনাবাহিনীর তল্লাশি অভিযান চলছে। ঘটনাস্থল হাতিরছড়া এলাকাটি বাংলাদেশ-ভারত-মিয়ানরের ত্রিদেশিয় সীমানার কাছাকাছি এবং বান্দরবান […] The post বান্দরবানে ‘কেএনএফের সঙ্গে গোলাগুলিতে’ সেনা সদস্য নিহত appeared first on চট্টগ্রাম নিউজ .",
       "link": "https://chattogramnews.com/archives/161820",
@@ -1140,8 +1171,7 @@
           "name": "bdnews24.com",
           "title": "বান্দরবানে ‘কেএনএফের সঙ্গে গোলাগুলিতে’ সেনা সদস্য নিহত - bdnews24.com",
           "summary": "বান্দরবানে ‘কেএনএফের সঙ্গে গোলাগুলিতে’ সেনা সদস্য নিহত bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/l7z5g01ze7",
-          "locationText": "রাঙামাটির সীমান্তবর্তী ধুপানিছড়া এলাকা, বান্দরবান, রাঙামাটি"
+          "url": "https://bangla.bdnews24.com/bangladesh/l7z5g01ze7"
         }
       ],
       "corroborationCount": 1,
@@ -1210,37 +1240,6 @@
       "alertEventId": "d599ac2c6a5d89759e5e4d516a12cb6c"
     },
     {
-      "title": "বান্দরবানে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত: আইএসপিআর",
-      "summary": "",
-      "link": "https://www.prothomalo.com/bangladesh/ylrxd7edze",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/ylrxd7edze",
-      "publishedAt": "2026-12-03T16:32:30+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
-      "sourceEvidence": [
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/ylrxd7edze"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "বান্দরবানে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত: আইএসপিআর",
-          "summary": "",
-          "url": "https://www.prothomalo.com/bangladesh/ylrxd7edze"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "2c15af68061bc5dc319c74773ae4f814"
-    },
-    {
       "title": "হানিফ ফ্লাইওভারে বাসের ধাক্কায় প্রাণ গেল ৭০ বছরের বৃদ্ধের",
       "summary": "রাজধানীর হানিফ ফ্লাইওভারের ঢালে বাসের ধাক্কায় হারুন অর রশিদ নামে ৭০ বছরের এক বৃদ্ধ নিহত হয়েছেন। বৃহস্পতিবার (৩ ডিসেম্বর) সন্ধ‌্যা ৭টার দিকে দুর্ঘটনাটি ঘটে। তাকে আহত অবস্থায় উদ্ধার করে ঢাকা মেডিক্যাল কলেজ (ঢামেক) হাসপাতালে জরুরি বিভাগে নেওয়া হয়। সেখানে পরিক্ষা-নিরীক্ষার পর রাত ৮টার দিকে তাকে মৃত ঘোষণা করেন কর্তব্যরত চিকিৎসক। বিষয়টি নিশ্চিত করেছেন উপপরিদর্শক মো. আলমগীর মোড়ল। তিনি জানান,... বিস্তারিত",
       "link": "https://www.banglatribune.com/national/985009/%E0%A6%B9%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%AB-%E0%A6%AB%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%93%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%A7%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2-%E0%A7%AD%E0%A7%A6-%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%B0",
@@ -1301,70 +1300,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "5d3fb9088ae5abf7e765f10c59817b30"
-    },
-    {
-      "title": "সিলেটে শপিং মলের আগুন নিয়ন্ত্রণে, আহত বেশ কয়েকজন - Ekattor Television",
-      "summary": "সিলেটে শপিং মলের আগুন নিয়ন্ত্রণে, আহত বেশ কয়েকজন Ekattor Television",
-      "link": "https://ekattor.tv/news/352137",
-      "publisherUrl": "https://ekattor.tv/news/352137",
-      "publishedAt": "2026-12-03T15:32:04+00:00",
-      "source": "Ekattor Television",
-      "publisherName": "Ekattor Television",
-      "sourceEvidence": [
-        "Ekattor Television",
-        "Bangla Tribune",
-        "Prothom Alo",
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/news/352137"
-        },
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/country/sylhet/984932/%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%AA%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%8F%E0%A6%B8%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%AA%E0%A6%BF%E0%A6%82%E0%A6%AE%E0%A6%B2%E0%A7%87%E0%A6%B0"
-        },
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/lb3db3polu"
-        },
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669143"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ekattor Television",
-          "title": "সিলেটে শপিং মলের আগুন নিয়ন্ত্রণে, আহত বেশ কয়েকজন - Ekattor Television",
-          "summary": "সিলেটে শপিং মলের আগুন নিয়ন্ত্রণে, আহত বেশ কয়েকজন Ekattor Television",
-          "url": "https://ekattor.tv/news/352137"
-        },
-        {
-          "name": "Bangla Tribune",
-          "title": "দুই ঘণ্টা পর নিয়ন্ত্রণে এসেছে সিলেটের শপিংমলের আগুন",
-          "summary": "সিলেট নগরীর জিন্দাবাজার এলাকার বহুতল বিপণিবিতান আলহামরা শপিং সিটির আগুন দুই ঘণ্টার চেষ্টায় নিয়ন্ত্রণে এসেছে। বৃহস্পতিবার (৩ ডিসেম্বর) বিকাল ৩টার দিকে আগুন নিয়ন্ত্রণে আনেন ফায়ার সার্ভিসের সদস্যরা। এর আগে দুপুর ১টার দিকে সেখানে আগুনের সূত্রপাত হয়। অগ্নিকাণ্ডে অন্তত ১০ জন আহত হয়েছেন। আহত ব্যক্তিদের মধ্যে কয়েকজন আগুন দেখে আতঙ্কে ভবনের জানালার কাচ ভেঙে নিচে লাফিয়ে পড়েন। অন্যদিকে কয়েকজন ধোঁয়ায়... বিস্তারিত",
-          "url": "https://www.banglatribune.com/country/sylhet/984932/%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%AA%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%8F%E0%A6%B8%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%AA%E0%A6%BF%E0%A6%82%E0%A6%AE%E0%A6%B2%E0%A7%87%E0%A6%B0"
-        },
-        {
-          "name": "Prothom Alo",
-          "title": "সিলেটে দুই ঘণ্টার চেষ্টায় নিয়ন্ত্রণে এল বিপণিবিতানের আগুন, আহত ১০",
-          "summary": "সিলেট নগরের জিন্দাবাজার এলাকার বহুতল বিপণিবিতান আল-হামরা শপিং সিটির আগুন দুই ঘণ্টার চেষ্টায় নিয়ন্ত্রণে এসেছে। আজ বৃহস্পতিবার বেলা তিনটার দিকে আগুন নিয়ন্ত্রণে আনেন ফায়ার সার্ভিসের সদস্যরা। এর আগে বেলা একটার দিকে সেখানে আগুনের সূত্রপাত হয়।",
-          "url": "https://www.prothomalo.com/bangladesh/district/lb3db3polu"
-        },
-        {
-          "name": "Jamuna Television",
-          "title": "সিলেটে শপিংমলে আগুন, নিয়ন্ত্রণে ১১ ইউনিট - Jamuna Television",
-          "summary": "সিলেটে শপিংমলে আগুন, নিয়ন্ত্রণে ১১ ইউনিট Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669143"
-        }
-      ],
-      "corroborationCount": 4,
-      "alertEventId": "19e5152d28088cc0887f51f6840a517c"
     },
     {
       "title": "কারখানায় আগুন, পুড়েছে কয়েক কোম্পানির ২০০ কোটি টাকার মোবাইল",
@@ -1522,6 +1457,70 @@
       "alertEventId": "53925c48cf9b66cbdfd5ac1c308ebdd0"
     },
     {
+      "title": "দুই ঘণ্টা পর নিয়ন্ত্রণে এসেছে সিলেটের শপিংমলের আগুন",
+      "summary": "সিলেট নগরীর জিন্দাবাজার এলাকার বহুতল বিপণিবিতান আলহামরা শপিং সিটির আগুন দুই ঘণ্টার চেষ্টায় নিয়ন্ত্রণে এসেছে। বৃহস্পতিবার (৩ ডিসেম্বর) বিকাল ৩টার দিকে আগুন নিয়ন্ত্রণে আনেন ফায়ার সার্ভিসের সদস্যরা। এর আগে দুপুর ১টার দিকে সেখানে আগুনের সূত্রপাত হয়। অগ্নিকাণ্ডে অন্তত ১০ জন আহত হয়েছেন। আহত ব্যক্তিদের মধ্যে কয়েকজন আগুন দেখে আতঙ্কে ভবনের জানালার কাচ ভেঙে নিচে লাফিয়ে পড়েন। অন্যদিকে কয়েকজন ধোঁয়ায়... বিস্তারিত",
+      "link": "https://www.banglatribune.com/country/sylhet/984932/%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%AA%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%8F%E0%A6%B8%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%AA%E0%A6%BF%E0%A6%82%E0%A6%AE%E0%A6%B2%E0%A7%87%E0%A6%B0",
+      "publisherUrl": "https://www.banglatribune.com/country/sylhet/984932/%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%AA%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%8F%E0%A6%B8%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%AA%E0%A6%BF%E0%A6%82%E0%A6%AE%E0%A6%B2%E0%A7%87%E0%A6%B0",
+      "publishedAt": "2026-12-03T11:26:58+00:00",
+      "source": "Bangla Tribune",
+      "publisherName": "Bangla Tribune",
+      "sourceEvidence": [
+        "Bangla Tribune",
+        "Prothom Alo",
+        "Risingbd.com",
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/country/sylhet/984932/%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%AA%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%8F%E0%A6%B8%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%AA%E0%A6%BF%E0%A6%82%E0%A6%AE%E0%A6%B2%E0%A7%87%E0%A6%B0"
+        },
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/lb3db3polu"
+        },
+        {
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/673914"
+        },
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669143"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Bangla Tribune",
+          "title": "দুই ঘণ্টা পর নিয়ন্ত্রণে এসেছে সিলেটের শপিংমলের আগুন",
+          "summary": "সিলেট নগরীর জিন্দাবাজার এলাকার বহুতল বিপণিবিতান আলহামরা শপিং সিটির আগুন দুই ঘণ্টার চেষ্টায় নিয়ন্ত্রণে এসেছে। বৃহস্পতিবার (৩ ডিসেম্বর) বিকাল ৩টার দিকে আগুন নিয়ন্ত্রণে আনেন ফায়ার সার্ভিসের সদস্যরা। এর আগে দুপুর ১টার দিকে সেখানে আগুনের সূত্রপাত হয়। অগ্নিকাণ্ডে অন্তত ১০ জন আহত হয়েছেন। আহত ব্যক্তিদের মধ্যে কয়েকজন আগুন দেখে আতঙ্কে ভবনের জানালার কাচ ভেঙে নিচে লাফিয়ে পড়েন। অন্যদিকে কয়েকজন ধোঁয়ায়... বিস্তারিত",
+          "url": "https://www.banglatribune.com/country/sylhet/984932/%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%AA%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%8F%E0%A6%B8%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%AA%E0%A6%BF%E0%A6%82%E0%A6%AE%E0%A6%B2%E0%A7%87%E0%A6%B0"
+        },
+        {
+          "name": "Prothom Alo",
+          "title": "সিলেটে দুই ঘণ্টার চেষ্টায় নিয়ন্ত্রণে এল বিপণিবিতানের আগুন, আহত ১০",
+          "summary": "সিলেট নগরের জিন্দাবাজার এলাকার বহুতল বিপণিবিতান আল-হামরা শপিং সিটির আগুন দুই ঘণ্টার চেষ্টায় নিয়ন্ত্রণে এসেছে। আজ বৃহস্পতিবার বেলা তিনটার দিকে আগুন নিয়ন্ত্রণে আনেন ফায়ার সার্ভিসের সদস্যরা। এর আগে বেলা একটার দিকে সেখানে আগুনের সূত্রপাত হয়।",
+          "url": "https://www.prothomalo.com/bangladesh/district/lb3db3polu"
+        },
+        {
+          "name": "Risingbd.com",
+          "title": "সিলেটে শপিং মলে আগুন: সূত্রপাত বিয়ের অনুষ্ঠান থেকে, আইসিইউতে ২ - Risingbd.com",
+          "summary": "সিলেটে শপিং মলে আগুন: সূত্রপাত বিয়ের অনুষ্ঠান থেকে, আইসিইউতে ২ Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/673914"
+        },
+        {
+          "name": "Jamuna Television",
+          "title": "সিলেটে শপিংমলে আগুন, নিয়ন্ত্রণে ১১ ইউনিট - Jamuna Television",
+          "summary": "সিলেটে শপিংমলে আগুন, নিয়ন্ত্রণে ১১ ইউনিট Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669143"
+        }
+      ],
+      "corroborationCount": 4,
+      "alertEventId": "19e5152d28088cc0887f51f6840a517c"
+    },
+    {
       "title": "সাতক্ষীরায় বিএনপি নেতার বাড়িতে পেট্রলবোমা নিক্ষেপের অভিযোগ - Banglanews24",
       "summary": "সাতক্ষীরায় বিএনপি নেতার বাড়িতে পেট্রলবোমা নিক্ষেপের অভিযোগ Banglanews24",
       "link": "https://banglanews24.com/politics/news/bd/1697543.details",
@@ -1582,37 +1581,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "efe20d1fb4f40df88ecad8a7d1082649"
-    },
-    {
-      "title": "গাজীপুরে পোশাক কারখানায় ভয়াবহ অ/গ্নি/কাণ্ডে দ/গ্ধ ১৫ | Gazipur | Factory Fire - United News of Bangladesh",
-      "summary": "গাজীপুরে পোশাক কারখানায় ভয়াবহ অ/গ্নি/কাণ্ডে দ/গ্ধ ১৫ | Gazipur | Factory Fire United News of Bangladesh",
-      "link": "https://unb.com.bd/video/10159/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%8B%E0%A6%B6%E0%A6%BE%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85-%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF-%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%A6-%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%A7%E0%A7%AB---Gazipur---Factory-Fire---UNB",
-      "publisherUrl": "https://unb.com.bd/video/10159/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%8B%E0%A6%B6%E0%A6%BE%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85-%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF-%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%A6-%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%A7%E0%A7%AB---Gazipur---Factory-Fire---UNB",
-      "publishedAt": "2026-12-03T10:12:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/video/10159/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%8B%E0%A6%B6%E0%A6%BE%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85-%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF-%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%A6-%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%A7%E0%A7%AB---Gazipur---Factory-Fire---UNB"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "গাজীপুরে পোশাক কারখানায় ভয়াবহ অ/গ্নি/কাণ্ডে দ/গ্ধ ১৫ | Gazipur | Factory Fire - United News of Bangladesh",
-          "summary": "গাজীপুরে পোশাক কারখানায় ভয়াবহ অ/গ্নি/কাণ্ডে দ/গ্ধ ১৫ | Gazipur | Factory Fire United News of Bangladesh",
-          "url": "https://unb.com.bd/video/10159/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%8B%E0%A6%B6%E0%A6%BE%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85-%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF-%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%A6-%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%A7%E0%A7%AB---Gazipur---Factory-Fire---UNB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0602f4ef3f9981e535277e9954e66f7f"
     },
     {
       "title": "সিলেটের আল হামরা শপিং সিটিতে ভয়াবহ আগুন - Dhaka Tribune Bangla",
@@ -1701,8 +1669,8 @@
     {
       "title": "গাজীপুরে সিলিন্ডার বিস্ফোরণে দগ্ধ ৯, চারজনের অবস্থা আশঙ্কাজনক - Dhaka Tribune Bangla",
       "summary": "গাজীপুরে সিলিন্ডার বিস্ফোরণে দগ্ধ ৯, চারজনের অবস্থা আশঙ্কাজনক Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/amp/bangladesh/114266/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%AF-%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0",
-      "publisherUrl": "https://bangla.dhakatribune.com/amp/bangladesh/114266/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%AF-%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0",
+      "link": "https://bangla.dhakatribune.com/bangladesh/114266/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%AF-%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114266/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%AF-%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0",
       "publishedAt": "2026-12-03T08:47:44+00:00",
       "source": "Dhaka Tribune Bangla",
       "publisherName": "Dhaka Tribune Bangla",
@@ -1712,7 +1680,7 @@
       "sourceLinks": [
         {
           "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/amp/bangladesh/114266/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%AF-%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0"
+          "url": "https://bangla.dhakatribune.com/bangladesh/114266/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%AF-%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0"
         }
       ],
       "category": "Bangladesh",
@@ -1723,7 +1691,7 @@
           "name": "Dhaka Tribune Bangla",
           "title": "গাজীপুরে সিলিন্ডার বিস্ফোরণে দগ্ধ ৯, চারজনের অবস্থা আশঙ্কাজনক - Dhaka Tribune Bangla",
           "summary": "গাজীপুরে সিলিন্ডার বিস্ফোরণে দগ্ধ ৯, চারজনের অবস্থা আশঙ্কাজনক Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/amp/bangladesh/114266/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%AF-%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0"
+          "url": "https://bangla.dhakatribune.com/bangladesh/114266/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%AF-%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0"
         }
       ],
       "corroborationCount": 1,
@@ -1761,10 +1729,10 @@
       "alertEventId": "32f71e21cf935d3a22dd10b378710f5a"
     },
     {
-      "title": "নারায়ণগঞ্জে মোবাইল কারখানায় আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিসের ৭ ইউনিট - Dhaka Tribune Bangla",
-      "summary": "নারায়ণগঞ্জে মোবাইল কারখানায় আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিসের ৭ ইউনিট Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/amp/bangladesh/114241/%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A6%A3%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AE%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%B2-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AB%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%B0",
-      "publisherUrl": "https://bangla.dhakatribune.com/amp/bangladesh/114241/%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A6%A3%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AE%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%B2-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AB%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%B0",
+      "title": "নারায়ণগঞ্জে মোবাইল কারখানায় আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিসের ১০ ইউনিট - Dhaka Tribune Bangla",
+      "summary": "নারায়ণগঞ্জে মোবাইল কারখানায় আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিসের ১০ ইউনিট Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/114241/%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A6%A3%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AE%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%B2-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AB%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%B0",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114241/%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A6%A3%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AE%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%B2-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AB%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%B0",
       "publishedAt": "2026-12-03T04:05:53+00:00",
       "source": "Dhaka Tribune Bangla",
       "publisherName": "Dhaka Tribune Bangla",
@@ -1774,7 +1742,7 @@
       "sourceLinks": [
         {
           "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/amp/bangladesh/114241/%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A6%A3%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AE%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%B2-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AB%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%B0"
+          "url": "https://bangla.dhakatribune.com/bangladesh/114241/%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A6%A3%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AE%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%B2-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AB%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%B0"
         }
       ],
       "category": "Bangladesh",
@@ -1783,13 +1751,13 @@
       "sourceStories": [
         {
           "name": "Dhaka Tribune Bangla",
-          "title": "নারায়ণগঞ্জে মোবাইল কারখানায় আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিসের ৭ ইউনিট - Dhaka Tribune Bangla",
-          "summary": "নারায়ণগঞ্জে মোবাইল কারখানায় আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিসের ৭ ইউনিট Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/amp/bangladesh/114241/%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A6%A3%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AE%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%B2-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AB%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%B0"
+          "title": "নারায়ণগঞ্জে মোবাইল কারখানায় আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিসের ১০ ইউনিট - Dhaka Tribune Bangla",
+          "summary": "নারায়ণগঞ্জে মোবাইল কারখানায় আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিসের ১০ ইউনিট Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114241/%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A6%A3%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AE%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%B2-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AB%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%B0"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "f063874081a65b50cb9ab387cd9b6fb5"
+      "alertEventId": "ff218df5851c34be461b91d7faacb815"
     },
     {
       "title": "সাতক্ষীরার ২ মোটরসাইকেলের সংঘর্ষ, ট্রাকচাপায় যুবক নিহত - Risingbd.com",
@@ -1823,20 +1791,30 @@
       "alertEventId": "7cabd71359519248204a794b94c96a47"
     },
     {
-      "title": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, নিখোঁজ ৬ - Bonik Barta",
-      "summary": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, নিখোঁজ ৬ Bonik Barta",
-      "link": "https://www.bonikbarta.com/bangladesh/LH9JJzWhzRwL7mz7/",
-      "publisherUrl": "https://www.bonikbarta.com/bangladesh/LH9JJzWhzRwL7mz7/",
-      "publishedAt": "2026-12-03T02:35:00+00:00",
+      "title": "সিলেটে শপিং মলে আগুন নিয়ন্ত্রণে - Bonik Barta",
+      "summary": "সিলেটে শপিং মলে আগুন নিয়ন্ত্রণে Bonik Barta",
+      "link": "https://bonikbarta.com/bangladesh/v9fgVxdDGF0pElt9",
+      "publisherUrl": "https://bonikbarta.com/bangladesh/v9fgVxdDGF0pElt9",
+      "publishedAt": "2026-12-02T22:59:00+00:00",
       "source": "Bonik Barta",
       "publisherName": "Bonik Barta",
       "sourceEvidence": [
-        "Bonik Barta"
+        "Bonik Barta",
+        "The Financial Express",
+        "Barta 24"
       ],
       "sourceLinks": [
         {
           "name": "Bonik Barta",
-          "url": "https://www.bonikbarta.com/bangladesh/LH9JJzWhzRwL7mz7/"
+          "url": "https://bonikbarta.com/bangladesh/v9fgVxdDGF0pElt9"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/national/sileter-al-hamra-sping-sitite-vyabh-agun-niyntrne-11-iunit"
+        },
+        {
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/national/350836"
         }
       ],
       "category": "Bangladesh",
@@ -1845,13 +1823,25 @@
       "sourceStories": [
         {
           "name": "Bonik Barta",
-          "title": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, নিখোঁজ ৬ - Bonik Barta",
-          "summary": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, নিখোঁজ ৬ Bonik Barta",
-          "url": "https://www.bonikbarta.com/bangladesh/LH9JJzWhzRwL7mz7/"
+          "title": "সিলেটে শপিং মলে আগুন নিয়ন্ত্রণে - Bonik Barta",
+          "summary": "সিলেটে শপিং মলে আগুন নিয়ন্ত্রণে Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/v9fgVxdDGF0pElt9"
+        },
+        {
+          "name": "The Financial Express",
+          "title": "সিলেটের আল-হামরা শপিং সিটিতে ভয়াবহ আগুন, নিয়ন্ত্রণে ১১ ইউনিট - The Financial Express",
+          "summary": "সিলেটের আল-হামরা শপিং সিটিতে ভয়াবহ আগুন, নিয়ন্ত্রণে ১১ ইউনিট The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/national/sileter-al-hamra-sping-sitite-vyabh-agun-niyntrne-11-iunit"
+        },
+        {
+          "name": "Barta 24",
+          "title": "সিলেটে শপিং মলে আগুন, ভবন থেকে পড়ে আহত অন্তত ৫ - Barta 24",
+          "summary": "সিলেটে শপিং মলে আগুন, ভবন থেকে পড়ে আহত অন্তত ৫ Barta 24",
+          "url": "https://barta24.com/details/national/350836"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "012065a32e9d9e24d7bd31c67961f7ed"
+      "corroborationCount": 3,
+      "alertEventId": "690e4a06859a3d5188db702e3a1ed946"
     },
     {
       "title": "সাতক্ষীরায় পৃথক দুর্ঘটনায় সরকারি হাইস্কুলের অফিস সহকারীসহ দুইজন নিহত - The Financial Express",
@@ -1883,68 +1873,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "e11f7deacbb54e5bf77712b8cfd784a7"
-    },
-    {
-      "title": "সিলেটের আল-হামরা শপিং সিটিতে ভয়াবহ আগুন, নিয়ন্ত্রণে ১১ ইউনিট - The Financial Express",
-      "summary": "সিলেটের আল-হামরা শপিং সিটিতে ভয়াবহ আগুন, নিয়ন্ত্রণে ১১ ইউনিট The Financial Express",
-      "link": "https://bangla.thefinancialexpress.com.bd/national/sileter-al-hamra-sping-sitite-vyabh-agun-niyntrne-11-iunit",
-      "publisherUrl": "https://bangla.thefinancialexpress.com.bd/national/sileter-al-hamra-sping-sitite-vyabh-agun-niyntrne-11-iunit",
-      "publishedAt": "2026-12-02T21:35:00+00:00",
-      "source": "The Financial Express",
-      "publisherName": "The Financial Express",
-      "sourceEvidence": [
-        "The Financial Express"
-      ],
-      "sourceLinks": [
-        {
-          "name": "The Financial Express",
-          "url": "https://bangla.thefinancialexpress.com.bd/national/sileter-al-hamra-sping-sitite-vyabh-agun-niyntrne-11-iunit"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "The Financial Express",
-          "title": "সিলেটের আল-হামরা শপিং সিটিতে ভয়াবহ আগুন, নিয়ন্ত্রণে ১১ ইউনিট - The Financial Express",
-          "summary": "সিলেটের আল-হামরা শপিং সিটিতে ভয়াবহ আগুন, নিয়ন্ত্রণে ১১ ইউনিট The Financial Express",
-          "url": "https://bangla.thefinancialexpress.com.bd/national/sileter-al-hamra-sping-sitite-vyabh-agun-niyntrne-11-iunit"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "74a07bac39d2f6021446d749d08d597f"
-    },
-    {
-      "title": "সিলেটে শপিং মলে আগুন, ভবন থেকে পড়ে আহত অন্তত ৫ - Barta 24",
-      "summary": "সিলেটে শপিং মলে আগুন, ভবন থেকে পড়ে আহত অন্তত ৫ Barta 24",
-      "link": "https://barta24.com/details/national/350836",
-      "publisherUrl": "https://barta24.com/details/national/350836",
-      "publishedAt": "2026-12-02T20:42:00+00:00",
-      "source": "Barta 24",
-      "publisherName": "Barta 24",
-      "sourceEvidence": [
-        "Barta 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Barta 24",
-          "url": "https://barta24.com/details/national/350836"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Barta 24",
-          "title": "সিলেটে শপিং মলে আগুন, ভবন থেকে পড়ে আহত অন্তত ৫ - Barta 24",
-          "summary": "সিলেটে শপিং মলে আগুন, ভবন থেকে পড়ে আহত অন্তত ৫ Barta 24",
-          "url": "https://barta24.com/details/national/350836"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "690e4a06859a3d5188db702e3a1ed946"
     }
   ]
 }
