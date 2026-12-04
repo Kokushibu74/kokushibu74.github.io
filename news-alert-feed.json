@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-04T16:30:42.352335+00:00",
-  "updatedAt": "2026-12-04T16:30:42.352335+00:00",
+  "generatedAt": "2026-12-04T16:40:57.294358+00:00",
+  "updatedAt": "2026-12-04T16:40:57.294358+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
   "directHealthySourceCount": 21,
-  "fallbackHealthySourceCount": 34,
+  "fallbackHealthySourceCount": 32,
   "directFailedSourceCount": 34,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -332,17 +332,17 @@
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jamuna TV",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 23,
+      "fallbackItems": 24,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Post",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 58,
+  "candidateCount": 55,
   "alertItems": [
+    {
+      "title": "আওয়ামী লীগ গোটা বিশ্বে সন্ত্রাসী দল হিসেবে চিহ্নিত হয়ে গেছে",
+      "summary": "জিয়াউর রহমানের আদর্শের সৈনিকেরা, বাংলাদেশপন্থি মানুষেরা, বাংলাদেশিরা অতন্দ্র প্রহরীর মতো জেগে আছে, ওইসব আগুন সন্ত্রাসীদের হাতেনাতে...",
+      "link": "https://www.jagonews24.com/country/news/1186910",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1186910",
+      "publishedAt": "2026-12-04T16:36:24+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1186910"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "আওয়ামী লীগ গোটা বিশ্বে সন্ত্রাসী দল হিসেবে চিহ্নিত হয়ে গেছে",
+          "summary": "জিয়াউর রহমানের আদর্শের সৈনিকেরা, বাংলাদেশপন্থি মানুষেরা, বাংলাদেশিরা অতন্দ্র প্রহরীর মতো জেগে আছে, ওইসব আগুন সন্ত্রাসীদের হাতেনাতে...",
+          "url": "https://www.jagonews24.com/country/news/1186910"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "2a00946f44f62b69f4bad241b3e7b0eb"
+    },
     {
       "title": "সামনে শুধুই প্রতিরোধ: সারজিস আলম",
       "summary": "বান্দরবানে সশস্ত্র হামলায় সেনাবাহিনী ও বিজিবির সদস্য নিহত হওয়ার পরিপ্রেক্ষিতে সামনে শুধুই প্রতিরোধের হুঁশিয়ারি দিয়েছেন জাতীয় নাগরিক পার্টির...",
@@ -882,7 +913,11 @@
           "name": "Jago News 24",
           "title": "সামনে শুধুই প্রতিরোধ: সারজিস আলম",
           "summary": "বান্দরবানে সশস্ত্র হামলায় সেনাবাহিনী ও বিজিবির সদস্য নিহত হওয়ার পরিপ্রেক্ষিতে সামনে শুধুই প্রতিরোধের হুঁশিয়ারি দিয়েছেন জাতীয় নাগরিক পার্টির...",
-          "url": "https://www.jagonews24.com/politics/news/1186905"
+          "url": "https://www.jagonews24.com/politics/news/1186905",
+          "incidentDateText": "বৃহস্পতিবার (৩ ডিসেম্বর)",
+          "incidentTimeText": "রাত ৮টার দিকে",
+          "incidentTimeSource": "Jago News 24",
+          "locationText": "সীমান্তবর্তী হাতিছড়া পাড়া এলাকায়, বান্দরবান"
         },
         {
           "name": "Prothom Alo",
@@ -916,20 +951,6 @@
           "title": "পাহাড়ে সন্ত্রাসী হামলার রাজনৈতিক সমর্থন জোগায় বামদলগুলো: হেফাজতে ইসলাম",
           "summary": "জাতীয় সংসদের স্পিকার মেজর (অব.) হাফিজ উদ্দিন আহমদ মতপ্রকাশের স্বাধীনতা রুদ্ধ করতে বাম দলগুলো মাথাচারা দিয়ে ওঠেছে বলে মন্তব্য করেছেন হেফাজতে ইসলাম বাংলাদেশের আমির মুহিবুল্লাহ বাবুনগরী ও মহাসচিব আল্লামা সাজেদুর রহমান। তারা আরও বলেন, পাহাড়ে ভারতের মদতপুষ্ট বিচ্ছিন্নতাবাদীদের সন্ত্রাসী হামলার পক্ষে রাজনৈতিক সমর্থন জোগায় এই বাম দলগুলো। বান্দরবানে সন্ত্রাসী হামলায় নিহত সেনা ও বিজিবির সদস্যদের... বিস্তারিত",
           "url": "https://www.banglatribune.com/politics/other-politics/985172/%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A7%9C%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%88%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%B8%E0%A6%AE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%A8-%E0%A6%9C%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A7%9F"
-        },
-        {
-          "name": "Prothom Alo",
-          "title": "বান্দরবানে কেএনএফের হামলা: ৩ বিজিবি সদস্যের কার বাড়ি কোথায়?",
-          "summary": "",
-          "url": "https://www.prothomalo.com/video/bangladesh/zqlw5qhs3z",
-          "incidentDateText": "০৪ ডিসেম্বর ২০২৬"
-        },
-        {
-          "name": "Prothom Alo",
-          "title": "বান্দরবানে কেএনএফের হামলা: ৩ বিজিবি সদস্যের কার বাড়ি কোথায়?",
-          "summary": "",
-          "url": "https://www.prothomalo.com/video/bangladesh/p0vahsqtf9",
-          "incidentDateText": "০৪ ডিসেম্বর ২০২৬"
         },
         {
           "name": "UNB",
@@ -1212,37 +1233,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "c5b0c40f2101c3feb3268043c1e0d079"
-    },
-    {
-      "title": "সবুজ জ্বালানির নতুন আগুন: বাংলাদেশ কতটা প্রস্তুত? - bdnews24.com",
-      "summary": "সবুজ জ্বালানির নতুন আগুন: বাংলাদেশ কতটা প্রস্তুত? bdnews24.com",
-      "link": "https://bangla.bdnews24.com/opinion/snoboe005o",
-      "publisherUrl": "https://bangla.bdnews24.com/opinion/snoboe005o",
-      "publishedAt": "2026-12-04T13:48:00+00:00",
-      "source": "bdnews24.com",
-      "publisherName": "bdnews24.com",
-      "sourceEvidence": [
-        "bdnews24.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/opinion/snoboe005o"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "bdnews24.com",
-          "title": "সবুজ জ্বালানির নতুন আগুন: বাংলাদেশ কতটা প্রস্তুত? - bdnews24.com",
-          "summary": "সবুজ জ্বালানির নতুন আগুন: বাংলাদেশ কতটা প্রস্তুত? bdnews24.com",
-          "url": "https://bangla.bdnews24.com/opinion/snoboe005o"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "6e96437bf93cb2d906998c2ee49f222d"
     },
     {
       "title": "বাচ্চাগো বাপরে ফিরায় দেন, ফিরোজের অন্তঃসত্ত্বা স্ত্রীর আহাজারি: মা এখনও জানেন না ছেলে বেঁচে নেই",
@@ -1617,37 +1607,6 @@
       "alertEventId": "a1e963fcb027f533714be6ab843cc92c"
     },
     {
-      "title": "সাতক্ষীরায় মৎস্যজীবী দলের সমাবেশে সংঘর্ষ; লাঠিসোঁটা নিয়ে ধাওয়া-পাল্টা ধাওয়া | Satkhira - United News of Bangladesh",
-      "summary": "সাতক্ষীরায় মৎস্যজীবী দলের সমাবেশে সংঘর্ষ; লাঠিসোঁটা নিয়ে ধাওয়া-পাল্টা ধাওয়া | Satkhira United News of Bangladesh",
-      "link": "https://unb.com.bd/video/10175/%E0%A6%B8%E0%A6%BE%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%80%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%AE%E0%A7%8E%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80-%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7;-%E0%A6%B2%E0%A6%BE%E0%A6%A0%E0%A6%BF%E0%A6%B8%E0%A7%8B%E0%A6%81%E0%A6%9F%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%A7%E0%A6%BE%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%A7%E0%A6%BE%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE---Satkhira---UNB",
-      "publisherUrl": "https://unb.com.bd/video/10175/%E0%A6%B8%E0%A6%BE%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%80%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%AE%E0%A7%8E%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80-%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7;-%E0%A6%B2%E0%A6%BE%E0%A6%A0%E0%A6%BF%E0%A6%B8%E0%A7%8B%E0%A6%81%E0%A6%9F%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%A7%E0%A6%BE%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%A7%E0%A6%BE%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE---Satkhira---UNB",
-      "publishedAt": "2026-12-04T11:12:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/video/10175/%E0%A6%B8%E0%A6%BE%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%80%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%AE%E0%A7%8E%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80-%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7;-%E0%A6%B2%E0%A6%BE%E0%A6%A0%E0%A6%BF%E0%A6%B8%E0%A7%8B%E0%A6%81%E0%A6%9F%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%A7%E0%A6%BE%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%A7%E0%A6%BE%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE---Satkhira---UNB"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "সাতক্ষীরায় মৎস্যজীবী দলের সমাবেশে সংঘর্ষ; লাঠিসোঁটা নিয়ে ধাওয়া-পাল্টা ধাওয়া | Satkhira - United News of Bangladesh",
-          "summary": "সাতক্ষীরায় মৎস্যজীবী দলের সমাবেশে সংঘর্ষ; লাঠিসোঁটা নিয়ে ধাওয়া-পাল্টা ধাওয়া | Satkhira United News of Bangladesh",
-          "url": "https://unb.com.bd/video/10175/%E0%A6%B8%E0%A6%BE%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%80%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%AE%E0%A7%8E%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80-%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7;-%E0%A6%B2%E0%A6%BE%E0%A6%A0%E0%A6%BF%E0%A6%B8%E0%A7%8B%E0%A6%81%E0%A6%9F%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%A7%E0%A6%BE%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%A7%E0%A6%BE%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE---Satkhira---UNB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "965f700db9c9384e7a117d0066942852"
-    },
-    {
       "title": "ট্রাকের ধাক্কায় নিহত স্বামী, হাসপাতালে কাতরাচ্ছেন স্ত্রী",
       "summary": "রাজধানীতে দ্রুতগতির ট্রাকের ধাক্কায় সিএনজিচালিত এক অটোরিকশার যাত্রী মো. ইসমাইল হোসেন (৫০) নিহত হয়েছেন। এ ঘটনায় গুরুতর আহত হয়েছেন নিহতের স্ত্রী হোসনে আরা (৪০) ও অটোরিকশাচালক তুহিন (২৬)। শুক্রবার (৪ ডিসেম্বর) ভোর পাঁচটার দিকে পুরানা পল্টন মোড়ে দুর্ঘটনাটি ঘটে। জানা গেছে, গুরুতর অবস্থায় তিনজনকে উদ্ধার করে সকাল পৌনে ৬টার দিকে ঢাকা মেডিক্যাল কলেজ (ঢামেক) হাসপাতালের জরুরি বিভাগে নেওয়া হয়। সেখানে... বিস্তারিত",
       "link": "https://www.banglatribune.com/others/capital-city/985134/%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%A7%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A8",
@@ -1913,6 +1872,37 @@
       "alertEventId": "446d9511c264b56991178ae40671d141"
     },
     {
+      "title": "সিলেটে শপিং সিটিতে আগুন, প্রাণ গেলো আরও একজনের - Dhaka Tribune Bangla",
+      "summary": "সিলেটে শপিং সিটিতে আগুন, প্রাণ গেলো আরও একজনের Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/amp/bangladesh/114324/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B2-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2%E0%A7%8B-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0",
+      "publisherUrl": "https://bangla.dhakatribune.com/amp/bangladesh/114324/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B2-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2%E0%A7%8B-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0",
+      "publishedAt": "2026-12-04T08:30:51+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/amp/bangladesh/114324/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B2-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2%E0%A7%8B-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "সিলেটে শপিং সিটিতে আগুন, প্রাণ গেলো আরও একজনের - Dhaka Tribune Bangla",
+          "summary": "সিলেটে শপিং সিটিতে আগুন, প্রাণ গেলো আরও একজনের Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/amp/bangladesh/114324/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B2-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2%E0%A7%8B-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "6dae61a6b51cea8f45bd0ffa2cc40f92"
+    },
+    {
       "title": "Three still missing on border: Search continues, BGB DG on the way",
       "summary": "Following the clashes and gunfire between security forces and the Kuki-Chin National Front (KNF) in the Bandarban border area, the bodies of three out of the four missing Border Guard… The post Three still missing on border: Search continues, BGB DG on the way appeared first on Bangla Online News Portal .",
       "link": "https://www.bd24live.com/three-still-missing-on-border-search-continues-bgb-dg-on-the-way/",
@@ -1948,6 +1938,68 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "d21971a83526f46bfd900472a306be05"
+    },
+    {
+      "title": "আল-হামরা শপিং সিটির আগুন লাগা ভবন থেকে একজনের মরদেহ উদ্ধার - dhakapost.com",
+      "summary": "আল-হামরা শপিং সিটির আগুন লাগা ভবন থেকে একজনের মরদেহ উদ্ধার dhakapost.com",
+      "link": "https://www.dhakapost.com/country/502939",
+      "publisherUrl": "https://www.dhakapost.com/country/502939",
+      "publishedAt": "2026-12-04T08:23:00+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/country/502939"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "আল-হামরা শপিং সিটির আগুন লাগা ভবন থেকে একজনের মরদেহ উদ্ধার - dhakapost.com",
+          "summary": "আল-হামরা শপিং সিটির আগুন লাগা ভবন থেকে একজনের মরদেহ উদ্ধার dhakapost.com",
+          "url": "https://www.dhakapost.com/country/502939"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "f5ce18d7be9421682cdae0c4084998f4"
+    },
+    {
+      "title": "কুয়েতের মরুভূমিতে মাইন বিস্ফোরণে বাংলাদেশি নিহত - SAMAKAL",
+      "summary": "কুয়েতের মরুভূমিতে মাইন বিস্ফোরণে বাংলাদেশি নিহত SAMAKAL",
+      "link": "https://samakal.com/index.php/international/article/384693/%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A7%87%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B0%E0%A7%81%E0%A6%AD%E0%A7%82%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
+      "publisherUrl": "https://samakal.com/index.php/international/article/384693/%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A7%87%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B0%E0%A7%81%E0%A6%AD%E0%A7%82%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
+      "publishedAt": "2026-12-04T08:21:20+00:00",
+      "source": "SAMAKAL",
+      "publisherName": "SAMAKAL",
+      "sourceEvidence": [
+        "SAMAKAL"
+      ],
+      "sourceLinks": [
+        {
+          "name": "SAMAKAL",
+          "url": "https://samakal.com/index.php/international/article/384693/%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A7%87%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B0%E0%A7%81%E0%A6%AD%E0%A7%82%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "SAMAKAL",
+          "title": "কুয়েতের মরুভূমিতে মাইন বিস্ফোরণে বাংলাদেশি নিহত - SAMAKAL",
+          "summary": "কুয়েতের মরুভূমিতে মাইন বিস্ফোরণে বাংলাদেশি নিহত SAMAKAL",
+          "url": "https://samakal.com/index.php/international/article/384693/%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A7%87%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B0%E0%A7%81%E0%A6%AD%E0%A7%82%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "132c7a33e9d5521937975c72817e3b8d"
     },
     {
       "title": "বাংলাদেশ ব্যাংক কর্মকর্তার উপর নিষিদ্ধ ছাত্রলীগের হামলা - দৈনিক ইনকিলাব",
@@ -2136,22 +2188,17 @@
       "alertEventId": "6e66dc1bbd2e41b34201450ab743b4b1"
     },
     {
-      "title": "সিলেটে শপিং কমপ্লেক্সে আগুনের ঘটনায় নিখোঁজ আরেকজনের মরদেহ উদ্ধার - Bonik Barta",
-      "summary": "সিলেটে শপিং কমপ্লেক্সে আগুনের ঘটনায় নিখোঁজ আরেকজনের মরদেহ উদ্ধার Bonik Barta",
-      "link": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz/",
-      "publisherUrl": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz/",
-      "publishedAt": "2026-12-03T21:19:00+00:00",
-      "source": "Bonik Barta",
-      "publisherName": "Bonik Barta",
+      "title": "সিলেটে শপিং সিটিতে আগুন: প্রাণ বাঁচাতে লাফ দেওয়া আহত যুবকের মৃত্যু - Jamuna Television",
+      "summary": "সিলেটে শপিং সিটিতে আগুন: প্রাণ বাঁচাতে লাফ দেওয়া আহত যুবকের মৃত্যু Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/669171",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669171",
+      "publishedAt": "2026-12-03T18:40:23+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
       "sourceEvidence": [
-        "Bonik Barta",
         "Jamuna Television"
       ],
       "sourceLinks": [
-        {
-          "name": "Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz/"
-        },
         {
           "name": "Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/669171"
@@ -2162,19 +2209,13 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Bonik Barta",
-          "title": "সিলেটে শপিং কমপ্লেক্সে আগুনের ঘটনায় নিখোঁজ আরেকজনের মরদেহ উদ্ধার - Bonik Barta",
-          "summary": "সিলেটে শপিং কমপ্লেক্সে আগুনের ঘটনায় নিখোঁজ আরেকজনের মরদেহ উদ্ধার Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz/"
-        },
-        {
           "name": "Jamuna Television",
           "title": "সিলেটে শপিং সিটিতে আগুন: প্রাণ বাঁচাতে লাফ দেওয়া আহত যুবকের মৃত্যু - Jamuna Television",
           "summary": "সিলেটে শপিং সিটিতে আগুন: প্রাণ বাঁচাতে লাফ দেওয়া আহত যুবকের মৃত্যু Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/669171"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "alertEventId": "06ecd793a612b3962f91f931b136357b"
     },
     {
@@ -2269,68 +2310,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "75c37529589c471808684f354670679d"
-    },
-    {
-      "title": "বাংলাদেশ-ভারত-মিয়ানমার সীমান্তের ট্রাই-জংশনে কেএনএফের সশস্ত্র হামলা, সেনাসদস্য নিহত - Banglanews24",
-      "summary": "বাংলাদেশ-ভারত-মিয়ানমার সীমান্তের ট্রাই-জংশনে কেএনএফের সশস্ত্র হামলা, সেনাসদস্য নিহত Banglanews24",
-      "link": "https://www.banglanews24.com/saradesh/news/bd/1697639.details",
-      "publisherUrl": "https://www.banglanews24.com/saradesh/news/bd/1697639.details",
-      "publishedAt": "2026-12-03T16:34:04+00:00",
-      "source": "Banglanews24",
-      "publisherName": "Banglanews24",
-      "sourceEvidence": [
-        "Banglanews24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Banglanews24",
-          "url": "https://www.banglanews24.com/saradesh/news/bd/1697639.details"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Banglanews24",
-          "title": "বাংলাদেশ-ভারত-মিয়ানমার সীমান্তের ট্রাই-জংশনে কেএনএফের সশস্ত্র হামলা, সেনাসদস্য নিহত - Banglanews24",
-          "summary": "বাংলাদেশ-ভারত-মিয়ানমার সীমান্তের ট্রাই-জংশনে কেএনএফের সশস্ত্র হামলা, সেনাসদস্য নিহত Banglanews24",
-          "url": "https://www.banglanews24.com/saradesh/news/bd/1697639.details"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "d599ac2c6a5d89759e5e4d516a12cb6c"
-    },
-    {
-      "title": "বান্দরবানে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, নিখোঁজ ৬ - dhakapost.com",
-      "summary": "বান্দরবানে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, নিখোঁজ ৬ dhakapost.com",
-      "link": "https://www.dhakapost.com/national/502872",
-      "publisherUrl": "https://www.dhakapost.com/national/502872",
-      "publishedAt": "2026-12-03T16:32:54+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/national/502872"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "বান্দরবানে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, নিখোঁজ ৬ - dhakapost.com",
-          "summary": "বান্দরবানে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, নিখোঁজ ৬ dhakapost.com",
-          "url": "https://www.dhakapost.com/national/502872"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b15e7baaedf8ed32cc2bfdfe3324caee"
     }
   ]
 }
