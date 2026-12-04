@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-04T13:20:59.863465+00:00",
-  "updatedAt": "2026-12-04T13:20:59.863465+00:00",
+  "generatedAt": "2026-12-04T13:35:40.351990+00:00",
+  "updatedAt": "2026-12-04T13:35:40.351990+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
-  "directHealthySourceCount": 21,
-  "fallbackHealthySourceCount": 31,
-  "directFailedSourceCount": 34,
-  "fallbackOnlySourceCount": 31,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 33,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 33,
   "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 6,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Kaler Kantho",
@@ -167,24 +167,9 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 8,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "New Age",
-      "domain": "newagebd.net",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -193,6 +178,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "New Age",
+      "domain": "newagebd.net",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Daily Observer",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 28,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 14,
+      "fallbackItems": 16,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 25,
+      "fallbackItems": 21,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dainik Azadi",
@@ -603,16 +603,16 @@
       "name": "BD24Live",
       "domain": "bd24live.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "BBC News বাংলা",
@@ -840,14 +840,14 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 58,
+  "candidateCount": 53,
   "alertItems": [
     {
-      "title": "অস্ত্র হাতে ঘটনাস্থলে বিজিবির মহাপরিচালক, বললেন ইঞ্চিতে ইঞ্চিতে সৈনিকদের রক্তের প্রতিটি ফোটার বদলা নেওয়া হবে",
+      "title": "বিজিবির মহাপরিচালক বললেন ইঞ্চিতে ইঞ্চিতে সৈনিকদের রক্তের প্রতিটি ফোটার বদলা নেওয়া হবে",
       "summary": "বান্দরবানের হাতিছড়া পাড়া সীমান্ত এলাকায় সশস্ত্র সন্ত্রাসী গোষ্ঠী কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) অতর্কিত হামলায় বাংলাদেশ সেনাবাহিনী ও বিজিবি সদস্যদের হতাহতের ঘটনায় কড়া হুঁশিয়ারি দিয়েছেন বর্ডার গার্ড বাংলাদেশের (বিজিবি) মহাপরিচালক মেজর জেনারেল মোহাম্মদ আশরাফুজ্জামান সিদ্দিকী। তিনি বলেছেন, ‘বান্দরবান সীমান্তে সেনা ও বিজিবি সদস্যদের ওপর অতর্কিত এ হামলায় জড়িতদের চরম মূল্য দিতে হবে।’... বিস্তারিত",
       "link": "https://www.banglatribune.com/country/chitagong/985179/%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%95-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8",
       "publisherUrl": "https://www.banglatribune.com/country/chitagong/985179/%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%95-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8",
-      "publishedAt": "2026-12-04T13:18:12+00:00",
+      "publishedAt": "2026-12-04T13:22:14+00:00",
       "source": "Bangla Tribune",
       "publisherName": "Bangla Tribune",
       "sourceEvidence": [
@@ -880,7 +880,7 @@
       "sourceStories": [
         {
           "name": "Bangla Tribune",
-          "title": "অস্ত্র হাতে ঘটনাস্থলে বিজিবির মহাপরিচালক, বললেন ইঞ্চিতে ইঞ্চিতে সৈনিকদের রক্তের প্রতিটি ফোটার বদলা নেওয়া হবে",
+          "title": "বিজিবির মহাপরিচালক বললেন ইঞ্চিতে ইঞ্চিতে সৈনিকদের রক্তের প্রতিটি ফোটার বদলা নেওয়া হবে",
           "summary": "বান্দরবানের হাতিছড়া পাড়া সীমান্ত এলাকায় সশস্ত্র সন্ত্রাসী গোষ্ঠী কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) অতর্কিত হামলায় বাংলাদেশ সেনাবাহিনী ও বিজিবি সদস্যদের হতাহতের ঘটনায় কড়া হুঁশিয়ারি দিয়েছেন বর্ডার গার্ড বাংলাদেশের (বিজিবি) মহাপরিচালক মেজর জেনারেল মোহাম্মদ আশরাফুজ্জামান সিদ্দিকী। তিনি বলেছেন, ‘বান্দরবান সীমান্তে সেনা ও বিজিবি সদস্যদের ওপর অতর্কিত এ হামলায় জড়িতদের চরম মূল্য দিতে হবে।’... বিস্তারিত",
           "url": "https://www.banglatribune.com/country/chitagong/985179/%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%95-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8"
         },
@@ -1171,6 +1171,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "2497fad597f56c0ed2be4df644a16e90"
+    },
+    {
+      "title": "ময়মনসিংহে বালুমহাল দখল নিয়ে সংঘর্ষে যুবক নিহত, আহত ২ - Ajker Patrika",
+      "summary": "ময়মনসিংহে বালুমহাল দখল নিয়ে সংঘর্ষে যুবক নিহত, আহত ২ Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/mymensingh/ajpxptb2cafj6",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/mymensingh/ajpxptb2cafj6",
+      "publishedAt": "2026-12-04T12:23:27+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/mymensingh/ajpxptb2cafj6"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "ময়মনসিংহে বালুমহাল দখল নিয়ে সংঘর্ষে যুবক নিহত, আহত ২ - Ajker Patrika",
+          "summary": "ময়মনসিংহে বালুমহাল দখল নিয়ে সংঘর্ষে যুবক নিহত, আহত ২ Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/mymensingh/ajpxptb2cafj6"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "cbbb6377cf50d558810834a8f619af60"
     },
     {
       "title": "বিএমইউ হাসপাতালে ককটেল আতঙ্ক",
@@ -1717,74 +1748,6 @@
       "alertEventId": "6dae61a6b51cea8f45bd0ffa2cc40f92"
     },
     {
-      "title": "Three still missing on border: Search continues, BGB DG on the way",
-      "summary": "Following the clashes and gunfire between security forces and the Kuki-Chin National Front (KNF) in the Bandarban border area, the bodies of three out of the four missing Border Guard… The post Three still missing on border: Search continues, BGB DG on the way appeared first on Bangla Online News Portal .",
-      "link": "https://www.bd24live.com/three-still-missing-on-border-search-continues-bgb-dg-on-the-way/",
-      "publisherUrl": "https://www.bd24live.com/three-still-missing-on-border-search-continues-bgb-dg-on-the-way/",
-      "publishedAt": "2026-12-04T08:25:05+00:00",
-      "source": "BD24Live",
-      "publisherName": "BD24Live",
-      "sourceEvidence": [
-        "BD24Live"
-      ],
-      "sourceLinks": [
-        {
-          "name": "BD24Live",
-          "url": "https://www.bd24live.com/three-still-missing-on-border-search-continues-bgb-dg-on-the-way/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "BD24Live",
-          "title": "Three still missing on border: Search continues, BGB DG on the way",
-          "summary": "Following the clashes and gunfire between security forces and the Kuki-Chin National Front (KNF) in the Bandarban border area, the bodies of three out of the four missing Border Guard… The post Three still missing on border: Search continues, BGB DG on the way appeared first on Bangla Online News Portal .",
-          "url": "https://www.bd24live.com/three-still-missing-on-border-search-continues-bgb-dg-on-the-way/"
-        },
-        {
-          "name": "BD24Live",
-          "title": "Bodies of 3 out of 4 missing BGB members recovered",
-          "summary": "The bodies of three out of the four Border Guard Bangladesh (BGB) members, who went missing following a clash and gunfire exchange between security forces and the Kuki-Chin National Front… The post Bodies of 3 out of 4 missing BGB members recovered appeared first on Bangla Online News Portal .",
-          "url": "https://www.bd24live.com/bodies-of-3-out-of-4-missing-bgb-members-recovered/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "d21971a83526f46bfd900472a306be05"
-    },
-    {
-      "title": "আল-হামরা শপিং সিটির আগুন লাগা ভবন থেকে একজনের মরদেহ উদ্ধার - dhakapost.com",
-      "summary": "আল-হামরা শপিং সিটির আগুন লাগা ভবন থেকে একজনের মরদেহ উদ্ধার dhakapost.com",
-      "link": "https://www.dhakapost.com/country/502939",
-      "publisherUrl": "https://www.dhakapost.com/country/502939",
-      "publishedAt": "2026-12-04T08:23:00+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/502939"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "আল-হামরা শপিং সিটির আগুন লাগা ভবন থেকে একজনের মরদেহ উদ্ধার - dhakapost.com",
-          "summary": "আল-হামরা শপিং সিটির আগুন লাগা ভবন থেকে একজনের মরদেহ উদ্ধার dhakapost.com",
-          "url": "https://www.dhakapost.com/country/502939"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f5ce18d7be9421682cdae0c4084998f4"
-    },
-    {
       "title": "কেএনএফের সঙ্গে সংঘর্ষে নিহত বিজিবি ও সেনা সদস্যের কার বাড়ি কোথায়?",
       "summary": "বান্দরবানের হাতিছড়া পাড়া সীমান্ত এলাকায় নিরাপত্তা বাহিনীর সঙ্গে সশস্ত্র গোষ্ঠী কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) গুলিবিনিময়ের ঘটনায় এক সেনাসদস্যের পর নিখোঁজ থাকা তিন বিজিবি সদস্যের লাশ উদ্ধার করা হয়েছে। তবে এ ঘটনায় এখনও বিজিবির এক সদস্যসহ দুই বেসামরিক ব্যক্তি নিখোঁজ রয়েছেন। শুক্রবার (৪ ডিসেম্বর) বিজিবি সূত্রে এসব তথ্য নিশ্চিত করা হয়েছে। নিহত বিজিবি সদস্যরা হলেন— গাজীপুরের... বিস্তারিত",
       "link": "https://www.banglatribune.com/country/chitagong/985094/%E0%A6%95%E0%A7%87%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%93-%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0",
@@ -1816,25 +1779,20 @@
       "alertEventId": "f2f21783141b63a7bee562fa7e1d2486"
     },
     {
-      "title": "সীমান্তে এখনও নিখোঁজ ৩: চলছে অভিযান, যাচ্ছেন বিজিবির ডিজি",
-      "summary": "বান্দরবানের হাতিছড়া পাড়া সীমান্তে নিরাপত্তা বাহিনীর সঙ্গে কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) সংঘর্ষ ও গুলিবিনিময়ের পর নিখোঁজ চার বিজিবি সদস্যের মধ্যে তিন জনের লাশ উদ্ধার করা হয়েছে। এই ঘটনায় অপর বিজিবি সদস্য ও দুই বেসামরিক ব্যক্তি নিখোঁজ রয়েছেন। তাদের সন্ধানে বিজিবির অভিযান অব্যাহত রয়েছে। এদিকে, পরিস্থিতি পর্যবেক্ষণে ঘটনাস্থলে যাচ্ছেন বিজিবির মহাপরিচালক (ডিজি) মেজর জেনারেল মোহাম্মদ... বিস্তারিত",
-      "link": "https://www.banglatribune.com/national/985081/%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%93-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A7%A9-%E0%A6%9A%E0%A6%B2%E0%A6%9B%E0%A7%87-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A6%BE%E0%A6%A8-%E0%A6%AF%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A8",
-      "publisherUrl": "https://www.banglatribune.com/national/985081/%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%93-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A7%A9-%E0%A6%9A%E0%A6%B2%E0%A6%9B%E0%A7%87-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A6%BE%E0%A6%A8-%E0%A6%AF%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A8",
-      "publishedAt": "2026-12-04T06:12:00+00:00",
+      "title": "সীমান্তে নিহত ৩ বিজিবি সদস্যের নাম ও পদবি মিলেছে",
+      "summary": "বান্দরবানের হাতিছড়া পাড়া সীমান্তে নিরাপত্তা বাহিনীর সঙ্গে কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) সংঘর্ষ ও গুলিবিনিময়ের পর নিখোঁজ চার বিজিবি সদস্যের মধ্যে তিন জনের লাশ উদ্ধার করা হয়েছে। নিহত তিন জনের পরিচয় মিলেছে। বিজিবির নিহত সদস‌্যরা হলেন- সিপাহী মো. মেহেদী, ল্যান্স নায়েক রাজীব ও সিপাহী রাজন। একই ঘটনায় ২৬ ইঞ্জিনিয়ার কনস্ট্রাকশন ব্যাটালিয়নের (২৬ ইসিবি) সেনাসদস্য ক‌র্পোরাল মো.... বিস্তারিত",
+      "link": "https://www.banglatribune.com/country/chitagong/985083/%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BE%E0%A6%AE-%E0%A6%93-%E0%A6%AA%E0%A6%A6%E0%A6%AC%E0%A6%BF-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9B%E0%A7%87",
+      "publisherUrl": "https://www.banglatribune.com/country/chitagong/985083/%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BE%E0%A6%AE-%E0%A6%93-%E0%A6%AA%E0%A6%A6%E0%A6%AC%E0%A6%BF-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9B%E0%A7%87",
+      "publishedAt": "2026-12-04T06:01:17+00:00",
       "source": "Bangla Tribune",
       "publisherName": "Bangla Tribune",
       "sourceEvidence": [
-        "Bangla Tribune",
-        "The Financial Express"
+        "Bangla Tribune"
       ],
       "sourceLinks": [
         {
           "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/national/985081/%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%93-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A7%A9-%E0%A6%9A%E0%A6%B2%E0%A6%9B%E0%A7%87-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A6%BE%E0%A6%A8-%E0%A6%AF%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A8"
-        },
-        {
-          "name": "The Financial Express",
-          "url": "https://bangla.thefinancialexpress.com.bd/national/bandrban-seemante-keenefer-snge-sngghrsh-bijibir-3-sdsz-niht"
+          "url": "https://www.banglatribune.com/country/chitagong/985083/%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BE%E0%A6%AE-%E0%A6%93-%E0%A6%AA%E0%A6%A6%E0%A6%AC%E0%A6%BF-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9B%E0%A7%87"
         }
       ],
       "category": "Bangladesh",
@@ -1843,25 +1801,13 @@
       "sourceStories": [
         {
           "name": "Bangla Tribune",
-          "title": "সীমান্তে এখনও নিখোঁজ ৩: চলছে অভিযান, যাচ্ছেন বিজিবির ডিজি",
-          "summary": "বান্দরবানের হাতিছড়া পাড়া সীমান্তে নিরাপত্তা বাহিনীর সঙ্গে কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) সংঘর্ষ ও গুলিবিনিময়ের পর নিখোঁজ চার বিজিবি সদস্যের মধ্যে তিন জনের লাশ উদ্ধার করা হয়েছে। এই ঘটনায় অপর বিজিবি সদস্য ও দুই বেসামরিক ব্যক্তি নিখোঁজ রয়েছেন। তাদের সন্ধানে বিজিবির অভিযান অব্যাহত রয়েছে। এদিকে, পরিস্থিতি পর্যবেক্ষণে ঘটনাস্থলে যাচ্ছেন বিজিবির মহাপরিচালক (ডিজি) মেজর জেনারেল মোহাম্মদ... বিস্তারিত",
-          "url": "https://www.banglatribune.com/national/985081/%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%93-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A7%A9-%E0%A6%9A%E0%A6%B2%E0%A6%9B%E0%A7%87-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A6%BE%E0%A6%A8-%E0%A6%AF%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A8"
-        },
-        {
-          "name": "Bangla Tribune",
           "title": "সীমান্তে নিহত ৩ বিজিবি সদস্যের নাম ও পদবি মিলেছে",
           "summary": "বান্দরবানের হাতিছড়া পাড়া সীমান্তে নিরাপত্তা বাহিনীর সঙ্গে কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) সংঘর্ষ ও গুলিবিনিময়ের পর নিখোঁজ চার বিজিবি সদস্যের মধ্যে তিন জনের লাশ উদ্ধার করা হয়েছে। নিহত তিন জনের পরিচয় মিলেছে। বিজিবির নিহত সদস‌্যরা হলেন- সিপাহী মো. মেহেদী, ল্যান্স নায়েক রাজীব ও সিপাহী রাজন। একই ঘটনায় ২৬ ইঞ্জিনিয়ার কনস্ট্রাকশন ব্যাটালিয়নের (২৬ ইসিবি) সেনাসদস্য ক‌র্পোরাল মো.... বিস্তারিত",
           "url": "https://www.banglatribune.com/country/chitagong/985083/%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BE%E0%A6%AE-%E0%A6%93-%E0%A6%AA%E0%A6%A6%E0%A6%AC%E0%A6%BF-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9B%E0%A7%87"
-        },
-        {
-          "name": "The Financial Express",
-          "title": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে সংঘর্ষ, বিজিবির ৩ সদস্য নিহত - The Financial Express",
-          "summary": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে সংঘর্ষ, বিজিবির ৩ সদস্য নিহত The Financial Express",
-          "url": "https://bangla.thefinancialexpress.com.bd/national/bandrban-seemante-keenefer-snge-sngghrsh-bijibir-3-sdsz-niht"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "a94484bbe47637718f4d90749fb2a4fe"
+      "corroborationCount": 1,
+      "alertEventId": "9887f7224c5d9b70e15f3f2fee2e27cf"
     },
     {
       "title": "বাংলাদেশ-ভারত-মায়ানমার সীমান্তের ট্রাই-জংশনে কেএনএফ'র সশস্ত্র হামলায় সেনাসদস্য নিহত, নিখোঁজ ৬ - দৈনিক ইনকিলাব",
@@ -1957,41 +1903,10 @@
       "alertEventId": "c5a67d76e910a22ac87687106291c02e"
     },
     {
-      "title": "গাজীপুরে পোশাক কারখানায় বিস্ফোরণ, চিকিৎসাধীন শিউলির মৃত্যু - The Financial Express",
-      "summary": "গাজীপুরে পোশাক কারখানায় বিস্ফোরণ, চিকিৎসাধীন শিউলির মৃত্যু The Financial Express",
-      "link": "https://bangla.thefinancialexpress.com.bd/national/gajeepure-posak-karkhanay-bisforn-cikittsadheen-siulir-mrritzu",
-      "publisherUrl": "https://bangla.thefinancialexpress.com.bd/national/gajeepure-posak-karkhanay-bisforn-cikittsadheen-siulir-mrritzu",
-      "publishedAt": "2026-12-03T22:11:00+00:00",
-      "source": "The Financial Express",
-      "publisherName": "The Financial Express",
-      "sourceEvidence": [
-        "The Financial Express"
-      ],
-      "sourceLinks": [
-        {
-          "name": "The Financial Express",
-          "url": "https://bangla.thefinancialexpress.com.bd/national/gajeepure-posak-karkhanay-bisforn-cikittsadheen-siulir-mrritzu"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "The Financial Express",
-          "title": "গাজীপুরে পোশাক কারখানায় বিস্ফোরণ, চিকিৎসাধীন শিউলির মৃত্যু - The Financial Express",
-          "summary": "গাজীপুরে পোশাক কারখানায় বিস্ফোরণ, চিকিৎসাধীন শিউলির মৃত্যু The Financial Express",
-          "url": "https://bangla.thefinancialexpress.com.bd/national/gajeepure-posak-karkhanay-bisforn-cikittsadheen-siulir-mrritzu"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "6e66dc1bbd2e41b34201450ab743b4b1"
-    },
-    {
       "title": "সিলেটে শপিং কমপ্লেক্সে আগুনের ঘটনায় নিখোঁজ আরেকজনের মরদেহ উদ্ধার - Bonik Barta",
       "summary": "সিলেটে শপিং কমপ্লেক্সে আগুনের ঘটনায় নিখোঁজ আরেকজনের মরদেহ উদ্ধার Bonik Barta",
-      "link": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz",
-      "publisherUrl": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz",
+      "link": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz/",
+      "publisherUrl": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz/",
       "publishedAt": "2026-12-03T21:19:00+00:00",
       "source": "Bonik Barta",
       "publisherName": "Bonik Barta",
@@ -2002,7 +1917,7 @@
       "sourceLinks": [
         {
           "name": "Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz"
+          "url": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz/"
         },
         {
           "name": "Jamuna Television",
@@ -2017,7 +1932,7 @@
           "name": "Bonik Barta",
           "title": "সিলেটে শপিং কমপ্লেক্সে আগুনের ঘটনায় নিখোঁজ আরেকজনের মরদেহ উদ্ধার - Bonik Barta",
           "summary": "সিলেটে শপিং কমপ্লেক্সে আগুনের ঘটনায় নিখোঁজ আরেকজনের মরদেহ উদ্ধার Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz"
+          "url": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz/"
         },
         {
           "name": "Jamuna Television",
