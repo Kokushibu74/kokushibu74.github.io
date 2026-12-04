@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-04T13:10:46.990526+00:00",
-  "updatedAt": "2026-12-04T13:10:46.990526+00:00",
+  "generatedAt": "2026-12-04T13:20:59.863465+00:00",
+  "updatedAt": "2026-12-04T13:20:59.863465+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
+  "directHealthySourceCount": 21,
+  "fallbackHealthySourceCount": 31,
+  "directFailedSourceCount": 34,
+  "fallbackOnlySourceCount": 31,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Kaler Kantho",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 6,
+      "fallbackItems": 8,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Observer",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 29,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 12,
+      "fallbackItems": 14,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 20,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Azadi",
@@ -633,16 +633,16 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 12,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "GDACS",
@@ -840,8 +840,90 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 56,
+  "candidateCount": 58,
   "alertItems": [
+    {
+      "title": "অস্ত্র হাতে ঘটনাস্থলে বিজিবির মহাপরিচালক, বললেন ইঞ্চিতে ইঞ্চিতে সৈনিকদের রক্তের প্রতিটি ফোটার বদলা নেওয়া হবে",
+      "summary": "বান্দরবানের হাতিছড়া পাড়া সীমান্ত এলাকায় সশস্ত্র সন্ত্রাসী গোষ্ঠী কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) অতর্কিত হামলায় বাংলাদেশ সেনাবাহিনী ও বিজিবি সদস্যদের হতাহতের ঘটনায় কড়া হুঁশিয়ারি দিয়েছেন বর্ডার গার্ড বাংলাদেশের (বিজিবি) মহাপরিচালক মেজর জেনারেল মোহাম্মদ আশরাফুজ্জামান সিদ্দিকী। তিনি বলেছেন, ‘বান্দরবান সীমান্তে সেনা ও বিজিবি সদস্যদের ওপর অতর্কিত এ হামলায় জড়িতদের চরম মূল্য দিতে হবে।’... বিস্তারিত",
+      "link": "https://www.banglatribune.com/country/chitagong/985179/%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%95-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8",
+      "publisherUrl": "https://www.banglatribune.com/country/chitagong/985179/%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%95-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8",
+      "publishedAt": "2026-12-04T13:18:12+00:00",
+      "source": "Bangla Tribune",
+      "publisherName": "Bangla Tribune",
+      "sourceEvidence": [
+        "Bangla Tribune",
+        "Jago News 24",
+        "Somoy News",
+        "Prothom Alo"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/country/chitagong/985179/%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%95-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1186862"
+        },
+        {
+          "name": "Somoy News ·",
+          "url": "https://www.youtube.com/watch?v=NS1ecwOoDVM"
+        },
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/bangladesh/zqlw5qhs3z"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Bangla Tribune",
+          "title": "অস্ত্র হাতে ঘটনাস্থলে বিজিবির মহাপরিচালক, বললেন ইঞ্চিতে ইঞ্চিতে সৈনিকদের রক্তের প্রতিটি ফোটার বদলা নেওয়া হবে",
+          "summary": "বান্দরবানের হাতিছড়া পাড়া সীমান্ত এলাকায় সশস্ত্র সন্ত্রাসী গোষ্ঠী কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) অতর্কিত হামলায় বাংলাদেশ সেনাবাহিনী ও বিজিবি সদস্যদের হতাহতের ঘটনায় কড়া হুঁশিয়ারি দিয়েছেন বর্ডার গার্ড বাংলাদেশের (বিজিবি) মহাপরিচালক মেজর জেনারেল মোহাম্মদ আশরাফুজ্জামান সিদ্দিকী। তিনি বলেছেন, ‘বান্দরবান সীমান্তে সেনা ও বিজিবি সদস্যদের ওপর অতর্কিত এ হামলায় জড়িতদের চরম মূল্য দিতে হবে।’... বিস্তারিত",
+          "url": "https://www.banglatribune.com/country/chitagong/985179/%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%95-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8"
+        },
+        {
+          "name": "Jago News 24",
+          "title": "কেএনএফের হামলায় নিহত সেনাসদস্য ফিরোজের দাফন সম্পন্ন",
+          "summary": "বান্দরবানের হাতিছড়া পাড়া সীমান্তে সশস্ত্র গোষ্ঠী কেএনএফের হামলায় নিহত সেনাসদস্য মো. ফিরোজের জানাজা শেষে তাকে পারিবারিক কবরস্থানে দাফন করা হয়েছে...",
+          "url": "https://www.jagonews24.com/country/news/1186862",
+          "incidentDateText": "শুক্রবার (৪ ডিসেম্বর)",
+          "incidentTimeText": "বিকেল ৩টা ৫২ মিনিটে",
+          "incidentTimeSource": "Jago News 24",
+          "locationText": "ফিরোজ ভোলা সদর উপজেলার, ভোলা, ভেদুরিয়া ইউনিয়নে, ওয়ার্ডের চর রমেশ গ্রামে"
+        },
+        {
+          "name": "Bangla Tribune",
+          "title": "পাহাড়ে সন্ত্রাসী হামলার রাজনৈতিক সমর্থন জোগায় বামদলগুলো: হেফাজতে ইসলাম",
+          "summary": "জাতীয় সংসদের স্পিকার মেজর (অব.) হাফিজ উদ্দিন আহমদ মতপ্রকাশের স্বাধীনতা রুদ্ধ করতে বাম দলগুলো মাথাচারা দিয়ে ওঠেছে বলে মন্তব্য করেছেন হেফাজতে ইসলাম বাংলাদেশের আমির মুহিবুল্লাহ বাবুনগরী ও মহাসচিব আল্লামা সাজেদুর রহমান। তারা আরও বলেন, পাহাড়ে ভারতের মদতপুষ্ট বিচ্ছিন্নতাবাদীদের সন্ত্রাসী হামলার পক্ষে রাজনৈতিক সমর্থন জোগায় এই বাম দলগুলো। বান্দরবানে সন্ত্রাসী হামলায় নিহত সেনা ও বিজিবির সদস্যদের... বিস্তারিত",
+          "url": "https://www.banglatribune.com/politics/other-politics/985172/%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A7%9C%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%88%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%B8%E0%A6%AE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%A8-%E0%A6%9C%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A7%9F"
+        },
+        {
+          "name": "Somoy News",
+          "title": "বান্দরবানে সড়ক নির্মাণে জড়িত সদস্যদের ওপর হামলার ঘটনা কাপুরুষোচিত: বিজিবি মহাপরিচালক | Somoy TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=NS1ecwOoDVM"
+        },
+        {
+          "name": "Prothom Alo",
+          "title": "বান্দরবানে কেএনএফের হামলা: ৩ বিজিবি সদস্যের কার বাড়ি কোথায়?",
+          "summary": "",
+          "url": "https://www.prothomalo.com/video/bangladesh/zqlw5qhs3z",
+          "incidentDateText": "০৪ ডিসেম্বর ২০২৬"
+        },
+        {
+          "name": "Prothom Alo",
+          "title": "বান্দরবানে কেএনএফের হামলা: ৩ বিজিবি সদস্যের কার বাড়ি কোথায়?",
+          "summary": "",
+          "url": "https://www.prothomalo.com/video/bangladesh/p0vahsqtf9",
+          "incidentDateText": "০৪ ডিসেম্বর ২০২৬"
+        }
+      ],
+      "corroborationCount": 4,
+      "alertEventId": "1e8e1c2ed60ceec709bb9792e8c4d3b9"
+    },
     {
       "title": "কেএনএফ কাপুরুষের মতো পরিকল্পিতভাবে হত্যাকাণ্ড ঘটিয়েছে: বিজিবি মহাপরিচালক",
       "summary": "বান্দরবানে পাহাড়ের সশস্ত্র সংগঠন কেএনএফের হামলায় সেনা-বিজিবির চার সদস্যের মৃত্যুর ঘটনায় ঘটনাস্থল পরিদর্শন করেছেন বিজিবির মহাপরিচালক মেজর জেনারেল মোহাম্মদ আশরাফুজ্জামান সিদ্দিকী। রুমা ও রাঙামাটির বিলাইছড়ি উপজেলার সীমান্তবর্তী হাতিছড়া পাড়া এলাকা পরিদর্শন শেষে রুমা উপজেলা বিজিবি ব্যাটালিয়নে আনুষ্ঠানিক প্রেস ব্রিফিংয়ে তিনি বলেন, কুকিচিন ন্যাশনাল ফ্রন্ট বা কেএনএ আর্মি কাপুরুষের মতো পরিকল্পিতভাবে এ হত্যাকাণ্ড ঘটিয়েছে। সীমান্ত সড়কের […] The post কেএনএফ কাপুরুষের মতো পরিকল্পিতভাবে হত্যাকাণ্ড ঘটিয়েছে: বিজিবি মহাপরিচালক appeared first on দৈনিক আজাদী .",
@@ -998,7 +1080,7 @@
       "alertEventId": "8ddc9e296da66f7b9a905138a8bbd6ef"
     },
     {
-      "title": "সীমান্তে এ হামলা পূর্বপরিকল্পিত: বিজিবি মহাপরিচালক",
+      "title": "বান্দরবান সীমান্তে কেএনএফের হামলা পূর্বপরিকল্পিত: বিজিবি মহাপরিচালক",
       "summary": "বিজিবি মহাপরিচালক বলেছেন, সরকারি সংস্থাগুলোকে চ্যালেঞ্জ ছুড়ে দেওয়া এবং পার্বত্য চট্টগ্রামে অশান্তি সৃষ্টি করাই হামলার উদ্দেশ্য।",
       "link": "https://www.prothomalo.com/bangladesh/district/5p3nmz8j1y",
       "publisherUrl": "https://www.prothomalo.com/bangladesh/district/5p3nmz8j1y",
@@ -1020,78 +1102,13 @@
       "sourceStories": [
         {
           "name": "Prothom Alo",
-          "title": "সীমান্তে এ হামলা পূর্বপরিকল্পিত: বিজিবি মহাপরিচালক",
+          "title": "বান্দরবান সীমান্তে কেএনএফের হামলা পূর্বপরিকল্পিত: বিজিবি মহাপরিচালক",
           "summary": "বিজিবি মহাপরিচালক বলেছেন, সরকারি সংস্থাগুলোকে চ্যালেঞ্জ ছুড়ে দেওয়া এবং পার্বত্য চট্টগ্রামে অশান্তি সৃষ্টি করাই হামলার উদ্দেশ্য।",
-          "url": "https://www.prothomalo.com/bangladesh/district/5p3nmz8j1y",
-          "incidentDateText": "০৪ ডিসেম্বর ২০২৬",
-          "incidentTimeText": "আজ সকালে",
-          "incidentTimeSource": "Prothom Alo",
-          "locationText": "হলেন শরীয়তপুরের গোসাইরহাট উপজেলার, শরীয়তপুর, ময়মনসিংহ, গাজীপুর, শিবের চর গ্রামে, ময়মনসিংহের ঈশ্বরগঞ্জ উপজেলার"
+          "url": "https://www.prothomalo.com/bangladesh/district/5p3nmz8j1y"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "65c15bd91f2186316776b1739a568626"
-    },
-    {
-      "title": "পাহাড়ে সন্ত্রাসী হামলার রাজনৈতিক সমর্থন জোগায় বামদলগুলো: হেফাজতে ইসলাম",
-      "summary": "জাতীয় সংসদের স্পিকার মেজর (অব.) হাফিজ উদ্দিন আহমদ মতপ্রকাশের স্বাধীনতা রুদ্ধ করতে বাম দলগুলো মাথাচারা দিয়ে ওঠেছে বলে মন্তব্য করেছেন হেফাজতে ইসলাম বাংলাদেশের আমির মুহিবুল্লাহ বাবুনগরী ও মহাসচিব আল্লামা সাজেদুর রহমান। তারা আরও বলেন, পাহাড়ে ভারতের মদতপুষ্ট বিচ্ছিন্নতাবাদীদের সন্ত্রাসী হামলার পক্ষে রাজনৈতিক সমর্থন জোগায় এই বাম দলগুলো। বান্দরবানে সন্ত্রাসী হামলায় নিহত সেনা ও বিজিবির সদস্যদের... বিস্তারিত",
-      "link": "https://www.banglatribune.com/politics/other-politics/985172/%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A7%9C%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%88%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%B8%E0%A6%AE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%A8-%E0%A6%9C%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A7%9F",
-      "publisherUrl": "https://www.banglatribune.com/politics/other-politics/985172/%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A7%9C%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%88%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%B8%E0%A6%AE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%A8-%E0%A6%9C%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A7%9F",
-      "publishedAt": "2026-12-04T12:47:39+00:00",
-      "source": "Bangla Tribune",
-      "publisherName": "Bangla Tribune",
-      "sourceEvidence": [
-        "Bangla Tribune",
-        "Somoy News",
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/politics/other-politics/985172/%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A7%9C%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%88%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%B8%E0%A6%AE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%A8-%E0%A6%9C%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A7%9F"
-        },
-        {
-          "name": "Somoy News ·",
-          "url": "https://www.youtube.com/watch?v=NS1ecwOoDVM"
-        },
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/video/bangladesh/zqlw5qhs3z"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bangla Tribune",
-          "title": "পাহাড়ে সন্ত্রাসী হামলার রাজনৈতিক সমর্থন জোগায় বামদলগুলো: হেফাজতে ইসলাম",
-          "summary": "জাতীয় সংসদের স্পিকার মেজর (অব.) হাফিজ উদ্দিন আহমদ মতপ্রকাশের স্বাধীনতা রুদ্ধ করতে বাম দলগুলো মাথাচারা দিয়ে ওঠেছে বলে মন্তব্য করেছেন হেফাজতে ইসলাম বাংলাদেশের আমির মুহিবুল্লাহ বাবুনগরী ও মহাসচিব আল্লামা সাজেদুর রহমান। তারা আরও বলেন, পাহাড়ে ভারতের মদতপুষ্ট বিচ্ছিন্নতাবাদীদের সন্ত্রাসী হামলার পক্ষে রাজনৈতিক সমর্থন জোগায় এই বাম দলগুলো। বান্দরবানে সন্ত্রাসী হামলায় নিহত সেনা ও বিজিবির সদস্যদের... বিস্তারিত",
-          "url": "https://www.banglatribune.com/politics/other-politics/985172/%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A7%9C%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%88%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%B8%E0%A6%AE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%A8-%E0%A6%9C%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A7%9F"
-        },
-        {
-          "name": "Somoy News",
-          "title": "বান্দরবানে সড়ক নির্মাণে জড়িত সদস্যদের ওপর হামলার ঘটনা কাপুরুষোচিত: বিজিবি মহাপরিচালক | Somoy TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=NS1ecwOoDVM"
-        },
-        {
-          "name": "Prothom Alo",
-          "title": "বান্দরবানে কেএনএফের হামলা: ৩ বিজিবি সদস্যের কার বাড়ি কোথায়?",
-          "summary": "",
-          "url": "https://www.prothomalo.com/video/bangladesh/zqlw5qhs3z",
-          "incidentDateText": "০৪ ডিসেম্বর ২০২৬"
-        },
-        {
-          "name": "Prothom Alo",
-          "title": "বান্দরবানে কেএনএফের হামলা: ৩ বিজিবি সদস্যের কার বাড়ি কোথায়?",
-          "summary": "",
-          "url": "https://www.prothomalo.com/video/bangladesh/p0vahsqtf9",
-          "incidentDateText": "০৪ ডিসেম্বর ২০২৬"
-        }
-      ],
-      "corroborationCount": 3,
-      "alertEventId": "1e8e1c2ed60ceec709bb9792e8c4d3b9"
+      "alertEventId": "878fee357e5522ccfd459e8e89d7f50b"
     },
     {
       "title": "বান্দরবানে কেএনএফের সঙ্গে গোলাগুলিতে ৩ বিজিবি সদস্যের মরদেহ উদ্ধার",
@@ -1799,37 +1816,6 @@
       "alertEventId": "f2f21783141b63a7bee562fa7e1d2486"
     },
     {
-      "title": "ব্রাহ্মণবাড়িয়ায় ব্র্যাক কার্যালয়ে পেট্রোল বোমা নিক্ষেপ",
-      "summary": "ব্রাহ্মণবাড়িয়ায় ব্র্যাক কার্যালয়ে পেট্রোল বোমা নিক্ষেপ",
-      "link": "https://www.jagonews24.com/country/news/1186739",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1186739",
-      "publishedAt": "2026-12-04T06:46:31+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1186739"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "ব্রাহ্মণবাড়িয়ায় ব্র্যাক কার্যালয়ে পেট্রোল বোমা নিক্ষেপ",
-          "summary": "ব্রাহ্মণবাড়িয়ায় ব্র্যাক কার্যালয়ে পেট্রোল বোমা নিক্ষেপ",
-          "url": "https://www.jagonews24.com/country/news/1186739"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "72cb24e8282ec473585b9935752aab82"
-    },
-    {
       "title": "সীমান্তে এখনও নিখোঁজ ৩: চলছে অভিযান, যাচ্ছেন বিজিবির ডিজি",
       "summary": "বান্দরবানের হাতিছড়া পাড়া সীমান্তে নিরাপত্তা বাহিনীর সঙ্গে কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) সংঘর্ষ ও গুলিবিনিময়ের পর নিখোঁজ চার বিজিবি সদস্যের মধ্যে তিন জনের লাশ উদ্ধার করা হয়েছে। এই ঘটনায় অপর বিজিবি সদস্য ও দুই বেসামরিক ব্যক্তি নিখোঁজ রয়েছেন। তাদের সন্ধানে বিজিবির অভিযান অব্যাহত রয়েছে। এদিকে, পরিস্থিতি পর্যবেক্ষণে ঘটনাস্থলে যাচ্ছেন বিজিবির মহাপরিচালক (ডিজি) মেজর জেনারেল মোহাম্মদ... বিস্তারিত",
       "link": "https://www.banglatribune.com/national/985081/%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%93-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A7%A9-%E0%A6%9A%E0%A6%B2%E0%A6%9B%E0%A7%87-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A6%BE%E0%A6%A8-%E0%A6%AF%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A8",
@@ -1838,12 +1824,17 @@
       "source": "Bangla Tribune",
       "publisherName": "Bangla Tribune",
       "sourceEvidence": [
-        "Bangla Tribune"
+        "Bangla Tribune",
+        "The Financial Express"
       ],
       "sourceLinks": [
         {
           "name": "Bangla Tribune",
           "url": "https://www.banglatribune.com/national/985081/%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%93-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A7%A9-%E0%A6%9A%E0%A6%B2%E0%A6%9B%E0%A7%87-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A6%BE%E0%A6%A8-%E0%A6%AF%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A8"
+        },
+        {
+          "name": "The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/national/bandrban-seemante-keenefer-snge-sngghrsh-bijibir-3-sdsz-niht"
         }
       ],
       "category": "Bangladesh",
@@ -1861,10 +1852,16 @@
           "title": "সীমান্তে নিহত ৩ বিজিবি সদস্যের নাম ও পদবি মিলেছে",
           "summary": "বান্দরবানের হাতিছড়া পাড়া সীমান্তে নিরাপত্তা বাহিনীর সঙ্গে কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) সংঘর্ষ ও গুলিবিনিময়ের পর নিখোঁজ চার বিজিবি সদস্যের মধ্যে তিন জনের লাশ উদ্ধার করা হয়েছে। নিহত তিন জনের পরিচয় মিলেছে। বিজিবির নিহত সদস‌্যরা হলেন- সিপাহী মো. মেহেদী, ল্যান্স নায়েক রাজীব ও সিপাহী রাজন। একই ঘটনায় ২৬ ইঞ্জিনিয়ার কনস্ট্রাকশন ব্যাটালিয়নের (২৬ ইসিবি) সেনাসদস্য ক‌র্পোরাল মো.... বিস্তারিত",
           "url": "https://www.banglatribune.com/country/chitagong/985083/%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BE%E0%A6%AE-%E0%A6%93-%E0%A6%AA%E0%A6%A6%E0%A6%AC%E0%A6%BF-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9B%E0%A7%87"
+        },
+        {
+          "name": "The Financial Express",
+          "title": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে সংঘর্ষ, বিজিবির ৩ সদস্য নিহত - The Financial Express",
+          "summary": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে সংঘর্ষ, বিজিবির ৩ সদস্য নিহত The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/national/bandrban-seemante-keenefer-snge-sngghrsh-bijibir-3-sdsz-niht"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "9887f7224c5d9b70e15f3f2fee2e27cf"
+      "corroborationCount": 2,
+      "alertEventId": "a94484bbe47637718f4d90749fb2a4fe"
     },
     {
       "title": "বাংলাদেশ-ভারত-মায়ানমার সীমান্তের ট্রাই-জংশনে কেএনএফ'র সশস্ত্র হামলায় সেনাসদস্য নিহত, নিখোঁজ ৬ - দৈনিক ইনকিলাব",
@@ -1993,8 +1990,8 @@
     {
       "title": "সিলেটে শপিং কমপ্লেক্সে আগুনের ঘটনায় নিখোঁজ আরেকজনের মরদেহ উদ্ধার - Bonik Barta",
       "summary": "সিলেটে শপিং কমপ্লেক্সে আগুনের ঘটনায় নিখোঁজ আরেকজনের মরদেহ উদ্ধার Bonik Barta",
-      "link": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz/",
-      "publisherUrl": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz/",
+      "link": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz",
+      "publisherUrl": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz",
       "publishedAt": "2026-12-03T21:19:00+00:00",
       "source": "Bonik Barta",
       "publisherName": "Bonik Barta",
@@ -2005,7 +2002,7 @@
       "sourceLinks": [
         {
           "name": "Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz/"
+          "url": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz"
         },
         {
           "name": "Jamuna Television",
@@ -2020,7 +2017,7 @@
           "name": "Bonik Barta",
           "title": "সিলেটে শপিং কমপ্লেক্সে আগুনের ঘটনায় নিখোঁজ আরেকজনের মরদেহ উদ্ধার - Bonik Barta",
           "summary": "সিলেটে শপিং কমপ্লেক্সে আগুনের ঘটনায় নিখোঁজ আরেকজনের মরদেহ উদ্ধার Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz/"
+          "url": "https://bonikbarta.com/bangladesh/87zapR8QL84SJLSz"
         },
         {
           "name": "Jamuna Television",
