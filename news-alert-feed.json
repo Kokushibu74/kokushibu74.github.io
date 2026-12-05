@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-05T09:50:54.538190+00:00",
-  "updatedAt": "2026-12-05T09:50:54.538190+00:00",
+  "generatedAt": "2026-12-05T10:05:42.254439+00:00",
+  "updatedAt": "2026-12-05T10:05:42.254439+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 50,
-  "failedSourceCount": 5,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
   "directHealthySourceCount": 21,
-  "fallbackHealthySourceCount": 29,
+  "fallbackHealthySourceCount": 34,
   "directFailedSourceCount": 34,
-  "fallbackOnlySourceCount": 29,
-  "fallbackWithItemsSourceCount": 22,
-  "fallbackZeroItemsSourceCount": 7,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -137,17 +137,17 @@
     {
       "name": "Dhaka Tribune",
       "domain": "dhakatribune.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "The Business Standard",
@@ -272,17 +272,17 @@
     {
       "name": "Dhaka Post",
       "domain": "dhakapost.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bangladesh Pratidin",
@@ -317,32 +317,32 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV",
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 27,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 20,
+      "fallbackItems": 23,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dhaka Courier",
@@ -840,8 +840,52 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 17,
+  "candidateCount": 22,
   "alertItems": [
+    {
+      "title": "বান্দরবান সীমান্তে হামলা পূর্ব পরিকল্পিত হ/ত্যাকাণ্ড: স্বরাষ্ট্রমন্ত্রী #Bandarban #rtvnews",
+      "summary": "বান্দরবানে রুমার সীমান্তবর্তী হাতিছড়া এলাকায় নিরাপত্তা বাহিনীর সঙ্গে কেএনএফের গোলাগুলির ঘটনায় আইএসপিআরের বিজ্ঞপ্তি অনুযায়ী এক সেনাসদস্য ও তিন বিজিবি সদস্যের মৃত্যুর পর নিখোঁজ এক বিজিবি সদস্য ও দুই গাড়িচালকের সন্ধানে অভিযান চলছে। গত বৃহস্পতিবারের এই হামলার পর আজ শনিবার ভোরেও হাতিছড়াসহ আশপাশের দুর্গম এলাকাগুলোতে নিখোঁজদের সন্ধানে অভিযান চলছে। এমন পরিস্থিতিতে পাহাড়ে বসবাসকারী বাঙালি এবং ক্ষুদ্র […] The post কেএনএফের তৎপরতায় বম জনপদে ভোগান্তি, শান্তি আলোচনার মধ্যেও সন্ত্রাসী হামলা appeared first on দৈনিক আজাদী .",
+      "link": "https://www.youtube.com/shorts/q6-tfpBiAi0",
+      "publisherUrl": "https://www.youtube.com/shorts/q6-tfpBiAi0",
+      "publishedAt": "2026-12-05T09:38:50+00:00",
+      "source": "RTV News",
+      "publisherName": "RTV News",
+      "sourceEvidence": [
+        "RTV News",
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "RTV News · YouTube",
+          "url": "https://www.youtube.com/shorts/q6-tfpBiAi0"
+        },
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/knf-conflict-bawm-community-bandarban/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "RTV News",
+          "title": "বান্দরবান সীমান্তে হামলা পূর্ব পরিকল্পিত হ/ত্যাকাণ্ড: স্বরাষ্ট্রমন্ত্রী #Bandarban #rtvnews",
+          "summary": "",
+          "url": "https://www.youtube.com/shorts/q6-tfpBiAi0"
+        },
+        {
+          "name": "Dainik Azadi",
+          "title": "কেএনএফের তৎপরতায় বম জনপদে ভোগান্তি, শান্তি আলোচনার মধ্যেও সন্ত্রাসী হামলা",
+          "summary": "বান্দরবানে রুমার সীমান্তবর্তী হাতিছড়া এলাকায় নিরাপত্তা বাহিনীর সঙ্গে কেএনএফের গোলাগুলির ঘটনায় আইএসপিআরের বিজ্ঞপ্তি অনুযায়ী এক সেনাসদস্য ও তিন বিজিবি সদস্যের মৃত্যুর পর নিখোঁজ এক বিজিবি সদস্য ও দুই গাড়িচালকের সন্ধানে অভিযান চলছে। গত বৃহস্পতিবারের এই হামলার পর আজ শনিবার ভোরেও হাতিছড়াসহ আশপাশের দুর্গম এলাকাগুলোতে নিখোঁজদের সন্ধানে অভিযান চলছে। এমন পরিস্থিতিতে পাহাড়ে বসবাসকারী বাঙালি এবং ক্ষুদ্র […] The post কেএনএফের তৎপরতায় বম জনপদে ভোগান্তি, শান্তি আলোচনার মধ্যেও সন্ত্রাসী হামলা appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/knf-conflict-bawm-community-bandarban/",
+          "incidentDateText": "৩ এপ্রিল",
+          "locationText": "হাতিছড়াসহ আশপাশের দুর্গম এলাকা, ঘটনাস্থল হাতিছড়া এলাকা, বাংলাদেশ, রাঙামাটির সীমান্তবর্তী দুর্গম এলাকা, বান্দরবান, রাঙামাটি"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "b0b1608ff54885c5e135dafcb1c26b2b"
+    },
     {
       "title": "দুর্গম পাহাড়ে তল্লাশি চালাচ্ছে বিজিবি ও সেনাবাহিনী, ঘটনাস্থলে প্রতিরক্ষা উপদেষ্টা",
       "summary": "দুর্গম পাহাড়ে যৌথভাবে অভিযান ও তল্লাশি চালাচ্ছে সেনাবাহিনী ও বর্ডার গার্ড বাংলাদেশ-বিজিবি। রাঙামাটির বিলাইছড়ি উপজেলার দুর্গম হাতিছড়া পাড়া সীমান্তে সশস্ত্র সন্ত্রাসী সংগঠন কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) হামলায় সেনাবাহিনী ও বিজিবির চার সদস্যের মরদেহ উদ্ধারের পর এক বিজিবি সদস্য ও দুই বেসামরিক চালক নিখোঁজ হন। তাদের উদ্ধারেই এই অভিযান চালানো হচ্ছে। এদিকে উদ্ভূত পরিস্থিতি পর্যবেক্ষণ এবং... বিস্তারিত",
@@ -868,16 +912,10 @@
           "title": "দুর্গম পাহাড়ে তল্লাশি চালাচ্ছে বিজিবি ও সেনাবাহিনী, ঘটনাস্থলে প্রতিরক্ষা উপদেষ্টা",
           "summary": "দুর্গম পাহাড়ে যৌথভাবে অভিযান ও তল্লাশি চালাচ্ছে সেনাবাহিনী ও বর্ডার গার্ড বাংলাদেশ-বিজিবি। রাঙামাটির বিলাইছড়ি উপজেলার দুর্গম হাতিছড়া পাড়া সীমান্তে সশস্ত্র সন্ত্রাসী সংগঠন কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) হামলায় সেনাবাহিনী ও বিজিবির চার সদস্যের মরদেহ উদ্ধারের পর এক বিজিবি সদস্য ও দুই বেসামরিক চালক নিখোঁজ হন। তাদের উদ্ধারেই এই অভিযান চালানো হচ্ছে। এদিকে উদ্ভূত পরিস্থিতি পর্যবেক্ষণ এবং... বিস্তারিত",
           "url": "https://www.banglatribune.com/law-and-crime/985342/%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A6%AE-%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A7%9C%E0%A7%87-%E0%A6%A4%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B6%E0%A6%BF-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%93"
-        },
-        {
-          "name": "Bangla Tribune",
-          "title": "‘সাহসী সন্তানদের আত্মত্যাগ জাতি চিরদিন কৃতজ্ঞচিত্তে স্মরণ করবে’",
-          "summary": "রাঙামাটির দুর্গম হাতিছড়া পাড়া সীমান্তে সশস্ত্র কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) হামলায় প্রাণ হারিয়েছেন সেনাবাহিনীর এক সদস্য ও বর্ডার গার্ড বাংলাদেশের (বিজিবি) তিন সদস্য। দায়িত্ব পালন করতে গিয়ে প্রাণ হারানো এসব সদস্যের আত্মত্যাগের কথা কৃতজ্ঞচিত্তে স্মরণ করেছে প্রধানমন্ত্রীর কার্যালয়। শোকসন্তপ্ত পরিবারের প্রতি গভীর সমবেদনা জানিয়েছে সরকার। শুক্রবার (৪ ডিসেম্বর) দিবাগত রাতে প্রধানমন্ত্রীর... বিস্তারিত",
-          "url": "https://www.banglatribune.com/national/985264/%E2%80%98%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A6%B8%E0%A7%80-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%A4%E0%A7%8D%E0%A6%AE%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%97-%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF-%E0%A6%9A%E0%A6%BF%E0%A6%B0%E0%A6%A6%E0%A6%BF%E0%A6%A8"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "06fd71b8ef3c1f88c4c2d7c46f00a6c4"
+      "alertEventId": "a2b7e77c2f1c179cc5c5626af8801b45"
     },
     {
       "title": "কার্যক্রম নিষিদ্ধ যুবলীগ নেতার বাড়িতে আগুন, বিএনপি ও পুলিশ বলছে ‘নিজেই দিয়েছে’",
@@ -940,39 +978,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "ec514a30cad0802e713aba9152407f3b"
-    },
-    {
-      "title": "কেএনএফের তৎপরতায় বম জনপদে ভোগান্তি, শান্তি আলোচনার মধ্যেও সন্ত্রাসী হামলা",
-      "summary": "বান্দরবানে রুমার সীমান্তবর্তী হাতিছড়া এলাকায় নিরাপত্তা বাহিনীর সঙ্গে কেএনএফের গোলাগুলির ঘটনায় আইএসপিআরের বিজ্ঞপ্তি অনুযায়ী এক সেনাসদস্য ও তিন বিজিবি সদস্যের মৃত্যুর পর নিখোঁজ এক বিজিবি সদস্য ও দুই গাড়িচালকের সন্ধানে অভিযান চলছে। গত বৃহস্পতিবারের এই হামলার পর আজ শনিবার ভোরেও হাতিছড়াসহ আশপাশের দুর্গম এলাকাগুলোতে নিখোঁজদের সন্ধানে অভিযান চলছে। এমন পরিস্থিতিতে পাহাড়ে বসবাসকারী বাঙালি এবং ক্ষুদ্র […] The post কেএনএফের তৎপরতায় বম জনপদে ভোগান্তি, শান্তি আলোচনার মধ্যেও সন্ত্রাসী হামলা appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/knf-conflict-bawm-community-bandarban/",
-      "publisherUrl": "https://dainikazadi.net/knf-conflict-bawm-community-bandarban/",
-      "publishedAt": "2026-12-05T08:10:01+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/knf-conflict-bawm-community-bandarban/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "কেএনএফের তৎপরতায় বম জনপদে ভোগান্তি, শান্তি আলোচনার মধ্যেও সন্ত্রাসী হামলা",
-          "summary": "বান্দরবানে রুমার সীমান্তবর্তী হাতিছড়া এলাকায় নিরাপত্তা বাহিনীর সঙ্গে কেএনএফের গোলাগুলির ঘটনায় আইএসপিআরের বিজ্ঞপ্তি অনুযায়ী এক সেনাসদস্য ও তিন বিজিবি সদস্যের মৃত্যুর পর নিখোঁজ এক বিজিবি সদস্য ও দুই গাড়িচালকের সন্ধানে অভিযান চলছে। গত বৃহস্পতিবারের এই হামলার পর আজ শনিবার ভোরেও হাতিছড়াসহ আশপাশের দুর্গম এলাকাগুলোতে নিখোঁজদের সন্ধানে অভিযান চলছে। এমন পরিস্থিতিতে পাহাড়ে বসবাসকারী বাঙালি এবং ক্ষুদ্র […] The post কেএনএফের তৎপরতায় বম জনপদে ভোগান্তি, শান্তি আলোচনার মধ্যেও সন্ত্রাসী হামলা appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/knf-conflict-bawm-community-bandarban/",
-          "incidentDateText": "৩ এপ্রিল",
-          "locationText": "হাতিছড়াসহ আশপাশের দুর্গম এলাকা, ঘটনাস্থল হাতিছড়া এলাকা, বাংলাদেশ, রাঙামাটির সীমান্তবর্তী দুর্গম এলাকা, বান্দরবান, রাঙামাটি"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b0b1608ff54885c5e135dafcb1c26b2b"
     },
     {
       "title": "‘আগে স্বামীর ছুটির অপেক্ষায় থাকতাম, এখন আছি লাশের অপেক্ষায়’",
@@ -1145,6 +1150,68 @@
       "alertEventId": "34ec361d984e8a4764b8a2a923ed8e88"
     },
     {
+      "title": "চীনে সুড়ঙ্গে ভয়াবহ আগুন, ২৬ জন নিহত - dhakapost.com",
+      "summary": "চীনে সুড়ঙ্গে ভয়াবহ আগুন, ২৬ জন নিহত dhakapost.com",
+      "link": "https://www.dhakapost.com/international/503096",
+      "publisherUrl": "https://www.dhakapost.com/international/503096",
+      "publishedAt": "2026-12-05T03:54:03+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/international/503096"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "চীনে সুড়ঙ্গে ভয়াবহ আগুন, ২৬ জন নিহত - dhakapost.com",
+          "summary": "চীনে সুড়ঙ্গে ভয়াবহ আগুন, ২৬ জন নিহত dhakapost.com",
+          "url": "https://www.dhakapost.com/international/503096"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "c2f58ae95c3e1fc6a2c227d37dcf9fc8"
+    },
+    {
+      "title": "খাগড়াছড়িতে গভীর রাতে আগুনে পুড়লো ৫ দোকান - Dhaka Tribune Bangla",
+      "summary": "খাগড়াছড়িতে গভীর রাতে আগুনে পুড়লো ৫ দোকান Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/114351/%E0%A6%96%E0%A6%BE%E0%A6%97%E0%A7%9C%E0%A6%BE%E0%A6%9B%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A6%AD%E0%A7%80%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%AB-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114351/%E0%A6%96%E0%A6%BE%E0%A6%97%E0%A7%9C%E0%A6%BE%E0%A6%9B%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A6%AD%E0%A7%80%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%AB-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8",
+      "publishedAt": "2026-12-05T03:29:40+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114351/%E0%A6%96%E0%A6%BE%E0%A6%97%E0%A7%9C%E0%A6%BE%E0%A6%9B%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A6%AD%E0%A7%80%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%AB-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "খাগড়াছড়িতে গভীর রাতে আগুনে পুড়লো ৫ দোকান - Dhaka Tribune Bangla",
+          "summary": "খাগড়াছড়িতে গভীর রাতে আগুনে পুড়লো ৫ দোকান Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114351/%E0%A6%96%E0%A6%BE%E0%A6%97%E0%A7%9C%E0%A6%BE%E0%A6%9B%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A6%AD%E0%A7%80%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%AB-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "fddca58ccad3855865c69a800f1fcd75"
+    },
+    {
       "title": "পাহাড়ে শান্তি ও স্থিতিশীলতা বজায় রাখতে পদক্ষেপ নেওয়ার আহ্বান পার্বত্যমন্ত্রীর",
       "summary": "বান্দরবানে হাতিছড়া এলাকায় সড়ক নির্মাণকাজে নিয়োজিত সেনাবাহিনী ও বিজিবি সদস্যদের ওপর সশস্ত্র সন্ত্রাসী গোষ্ঠীর হামলায় চার সদস্যের মৃত্যুর ঘটনায় শোক প্রকাশ করেছেন পার্বত্য চট্টগ্রামবিষয়ক মন্ত্রী সাচিং প্রু। একই সঙ্গে পার্বত্য অঞ্চলের সীমান্তবর্তী এলাকায় শান্তি ও স্থিতিশীলতা বজায় রাখা এবং উন্নয়ন প্রকল্পের নিরাপত্তা নিশ্চিত করতে প্রয়োজনীয় পদক্ষেপ নেওয়ার আহ্বান জানিয়েছেন তিনি। শুক্রবার (৪ ডিসেম্বর)... বিস্তারিত",
       "link": "https://www.banglatribune.com/national/985271/%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A7%9C%E0%A7%87-%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A4%E0%A6%BE-%E0%A6%AC%E0%A6%9C%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A6%BE%E0%A6%96%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%A6%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA",
@@ -1238,6 +1305,37 @@
       "alertEventId": "c0036b57e9f91ed700d56d0f65cc408a"
     },
     {
+      "title": "রাজধানীতে ককটেল নিক্ষেপের সময় বিস্ফোরণে যুবক আহত - Dhaka Tribune Bangla",
+      "summary": "রাজধানীতে ককটেল নিক্ষেপের সময় বিস্ফোরণে যুবক আহত Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/amp/bangladesh/114343/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%86%E0%A6%B9%E0%A6%A4",
+      "publisherUrl": "https://bangla.dhakatribune.com/amp/bangladesh/114343/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%86%E0%A6%B9%E0%A6%A4",
+      "publishedAt": "2026-12-04T14:56:35+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/amp/bangladesh/114343/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%86%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "রাজধানীতে ককটেল নিক্ষেপের সময় বিস্ফোরণে যুবক আহত - Dhaka Tribune Bangla",
+          "summary": "রাজধানীতে ককটেল নিক্ষেপের সময় বিস্ফোরণে যুবক আহত Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/amp/bangladesh/114343/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%86%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b27026dcaf6279556341f120785d778b"
+    },
+    {
       "title": "সন্ত্রাসী হামলায় সেনা ও বিজিবি সদস্যের মৃত্যুতে পার্বত্যমন্ত্রীর শোক | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
       "summary": "সন্ত্রাসী হামলায় সেনা ও বিজিবি সদস্যের মৃত্যুতে পার্বত্যমন্ত্রীর শোক | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
       "link": "https://www.bssnews.net/bangla/national/366819",
@@ -1329,6 +1427,68 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "05ff9090b82dc623703221e24b82c835"
+    },
+    {
+      "title": "রাশিয়ার পারমাণবিক গবেষণা কেন্দ্রে দুর্ঘটনায় নিহত ৫ - Dhaka Tribune Bangla",
+      "summary": "রাশিয়ার পারমাণবিক গবেষণা কেন্দ্রে দুর্ঘটনায় নিহত ৫ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/amp/international/114335/%E0%A6%B0%E0%A6%BE%E0%A6%B6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%A3%E0%A6%AC%E0%A6%BF%E0%A6%95-%E0%A6%97%E0%A6%AC%E0%A7%87%E0%A6%B7%E0%A6%A3%E0%A6%BE-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
+      "publisherUrl": "https://bangla.dhakatribune.com/amp/international/114335/%E0%A6%B0%E0%A6%BE%E0%A6%B6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%A3%E0%A6%AC%E0%A6%BF%E0%A6%95-%E0%A6%97%E0%A6%AC%E0%A7%87%E0%A6%B7%E0%A6%A3%E0%A6%BE-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
+      "publishedAt": "2026-12-04T11:18:04+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/amp/international/114335/%E0%A6%B0%E0%A6%BE%E0%A6%B6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%A3%E0%A6%AC%E0%A6%BF%E0%A6%95-%E0%A6%97%E0%A6%AC%E0%A7%87%E0%A6%B7%E0%A6%A3%E0%A6%BE-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "রাশিয়ার পারমাণবিক গবেষণা কেন্দ্রে দুর্ঘটনায় নিহত ৫ - Dhaka Tribune Bangla",
+          "summary": "রাশিয়ার পারমাণবিক গবেষণা কেন্দ্রে দুর্ঘটনায় নিহত ৫ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/amp/international/114335/%E0%A6%B0%E0%A6%BE%E0%A6%B6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%A3%E0%A6%AC%E0%A6%BF%E0%A6%95-%E0%A6%97%E0%A6%AC%E0%A7%87%E0%A6%B7%E0%A6%A3%E0%A6%BE-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "a1e963fcb027f533714be6ab843cc92c"
+    },
+    {
+      "title": "ইন্দোনেশিয়ায় পাপুয়া দ্বীপের স্বাধীনতার দাবিতে সংঘর্ষে নিহত ৬২ - Dhaka Tribune Bangla",
+      "summary": "ইন্দোনেশিয়ায় পাপুয়া দ্বীপের স্বাধীনতার দাবিতে সংঘর্ষে নিহত ৬২ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/amp/international/114333/%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%BE%E0%A6%AA%E0%A7%81%E0%A7%9F%E0%A6%BE-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%80%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%87",
+      "publisherUrl": "https://bangla.dhakatribune.com/amp/international/114333/%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%BE%E0%A6%AA%E0%A7%81%E0%A7%9F%E0%A6%BE-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%80%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%87",
+      "publishedAt": "2026-12-04T10:11:17+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/amp/international/114333/%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%BE%E0%A6%AA%E0%A7%81%E0%A7%9F%E0%A6%BE-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%80%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%87"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "ইন্দোনেশিয়ায় পাপুয়া দ্বীপের স্বাধীনতার দাবিতে সংঘর্ষে নিহত ৬২ - Dhaka Tribune Bangla",
+          "summary": "ইন্দোনেশিয়ায় পাপুয়া দ্বীপের স্বাধীনতার দাবিতে সংঘর্ষে নিহত ৬২ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/amp/international/114333/%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%BE%E0%A6%AA%E0%A7%81%E0%A7%9F%E0%A6%BE-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%80%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%87"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "506d344201dc8d97ea506a5a22967288"
     }
   ]
 }
