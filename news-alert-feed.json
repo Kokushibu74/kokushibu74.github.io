@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-05T21:35:36.192743+00:00",
-  "updatedAt": "2026-12-05T21:35:36.192743+00:00",
+  "generatedAt": "2026-12-05T21:45:50.562273+00:00",
+  "updatedAt": "2026-12-05T21:45:50.562273+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
   "directHealthySourceCount": 21,
-  "fallbackHealthySourceCount": 34,
+  "fallbackHealthySourceCount": 31,
   "directFailedSourceCount": 34,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackOnlySourceCount": 31,
+  "fallbackWithItemsSourceCount": 22,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jugantor",
@@ -172,12 +172,12 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 1,
+      "fallbackItems": 0,
       "directHealthy": false,
       "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "New Age",
@@ -227,17 +227,17 @@
     {
       "name": "UNB",
       "domain": "unb.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 17,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Risingbd",
@@ -332,17 +332,17 @@
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jamuna TV",
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -559,7 +559,7 @@
       "domain": "sangbad.net.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "feed redirected outside its publisher domain",
+      "directError": "<urlopen error timed out>",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 20,
+  "candidateCount": 19,
   "alertItems": [
     {
       "title": "সিলেটের আল হামরা শপিং সিটিতে যেভাবে আ'গু'নের সূত্রপাত | Sylhet | Shopping Mall | Fire | Somoy TV",
@@ -929,7 +929,9 @@
           "name": "Jago News 24",
           "title": "শ্বশুরবাড়ি থেকে ফেরার পথে বাসের ধাক্কায় স্ত্রীসহ ব্যাংক কর্মকর্তা নিহত",
           "summary": "মাগুরায় ঢাকাগামী পূর্বাশা পরিবহনের বাসের ধাক্কায় মোটরসাইকেল আরোহী দম্পতি নিহত হয়েছেন। দুর্ঘটনায় তাদের শিশু সন্তান শায়ান...",
-          "url": "https://www.jagonews24.com/country/news/1187235"
+          "url": "https://www.jagonews24.com/country/news/1187235",
+          "incidentDateText": "শনিবার (৫ ডিসেম্বর)",
+          "locationText": "মাগুরা হাইওয়ে থানার, মাগুরা"
         }
       ],
       "corroborationCount": 1,
@@ -1346,37 +1348,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "d94756dee5b112d33f22320959653b9b"
-    },
-    {
-      "title": "গোপালগঞ্জে সড়ক দুর্ঘটনায় প্রাণ হারালেন স্বামী-স্ত্রীর - Banglanews24",
-      "summary": "গোপালগঞ্জে সড়ক দুর্ঘটনায় প্রাণ হারালেন স্বামী-স্ত্রীর Banglanews24",
-      "link": "https://www.banglanews24.com/saradesh/news/bd/1697950.details",
-      "publisherUrl": "https://www.banglanews24.com/saradesh/news/bd/1697950.details",
-      "publishedAt": "2026-12-05T09:59:27+00:00",
-      "source": "Banglanews24",
-      "publisherName": "Banglanews24",
-      "sourceEvidence": [
-        "Banglanews24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Banglanews24",
-          "url": "https://www.banglanews24.com/saradesh/news/bd/1697950.details"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Banglanews24",
-          "title": "গোপালগঞ্জে সড়ক দুর্ঘটনায় প্রাণ হারালেন স্বামী-স্ত্রীর - Banglanews24",
-          "summary": "গোপালগঞ্জে সড়ক দুর্ঘটনায় প্রাণ হারালেন স্বামী-স্ত্রীর Banglanews24",
-          "url": "https://www.banglanews24.com/saradesh/news/bd/1697950.details"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "1da518c3b162e7c55b28daf8e6befdd8"
     },
     {
       "title": "চীনে সুড়ঙ্গে ভয়াবহ আগুন, ২৬ জন নিহত - dhakapost.com",
