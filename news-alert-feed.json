@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-06T07:45:44.590396+00:00",
-  "updatedAt": "2026-12-06T07:45:44.590396+00:00",
+  "generatedAt": "2026-12-06T08:00:53.235115+00:00",
+  "updatedAt": "2026-12-06T08:00:53.235115+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
   "directHealthySourceCount": 21,
-  "fallbackHealthySourceCount": 34,
+  "fallbackHealthySourceCount": 33,
   "directFailedSourceCount": 34,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 8,
+      "fallbackItems": 9,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -347,17 +347,17 @@
     {
       "name": "Jamuna TV",
       "domain": "jamuna.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 17,
+      "fallbackItems": 18,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -840,8 +840,43 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 25,
+  "candidateCount": 22,
   "alertItems": [
+    {
+      "title": "বাড়ির উঠানের পাশে চিরনিদ্রায় বিজিবির সদস্য রাজিব, এমন মৃত্যু মানতে পারছেন না কেউ",
+      "summary": "বান্দরবানের রুমায় কেএনএফের হামলার ঘটনায় নিহত বিজিবি সদস্য রাজিব জমাদ্দারের মরদেহ শরীয়তপুরের গ্রামের বাড়িতে নেওয়ার পর পারিবারিক কবরস্থানে দাফন করা হয়েছে।",
+      "link": "https://www.prothomalo.com/bangladesh/district/xug4r2fsu3",
+      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/xug4r2fsu3",
+      "publishedAt": "2026-12-06T07:46:15+00:00",
+      "source": "Prothom Alo",
+      "publisherName": "Prothom Alo",
+      "sourceEvidence": [
+        "Prothom Alo"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/xug4r2fsu3"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Prothom Alo",
+          "title": "বাড়ির উঠানের পাশে চিরনিদ্রায় বিজিবির সদস্য রাজিব, এমন মৃত্যু মানতে পারছেন না কেউ",
+          "summary": "বান্দরবানের রুমায় কেএনএফের হামলার ঘটনায় নিহত বিজিবি সদস্য রাজিব জমাদ্দারের মরদেহ শরীয়তপুরের গ্রামের বাড়িতে নেওয়ার পর পারিবারিক কবরস্থানে দাফন করা হয়েছে।",
+          "url": "https://www.prothomalo.com/bangladesh/district/xug4r2fsu3",
+          "incidentDateText": "০৬ ডিসেম্বর ২০২৬",
+          "incidentTimeText": "আজ সকালে",
+          "incidentTimeSource": "Prothom Alo",
+          "locationText": "বান্দরবানের রুমা উপজেলার, বান্দরবান"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "0622f1b2ea923fe73de7692739ab9a36"
+    },
     {
       "title": "রাষ্ট্রীয় মর্যাদায় দাফন হলেন রাজীব, চাকরি চাইলেন স্ত্রী",
       "summary": "দীর্ঘ অপেক্ষার পর বাড়িতে ফিরলেন বিজিবি সদস্য ল্যান্স নায়েক রাজীব জমাদার। তবে জীবিত নয়, কফিনে মোড়ানো নিথর দেহ হয়ে। সীমান্তে দায়িত্ব পালনকালে সশস্ত্র গোষ্ঠীর হামলায় নিহত এই সদস্যের মরদেহ শেষবারের মতো দেখতে ভিড় করেন স্বজন ও এলাকাবাসী। স্ত্রী-সন্তানসহ স্বজনদের কান্না আর আহাজারিতে শোকের পরিবেশ তৈরি হয় পুরো এলাকায়। রবিবার (৬ ডিসেম্বর) বেলা ১১টার দিকে বিজিবির একটি হেলিকপ্টারে রাজীবের মরদেহ শরীয়তপুরের... বিস্তারিত",
@@ -1001,68 +1036,6 @@
       "alertEventId": "4a7ceabb2f14a4ac5357d5bd01151bf5"
     },
     {
-      "title": "টাঙ্গাইলে চট্টগ্রাম মেইল ট্রেনের সাথে ট্রাকের সংঘর্ষ, আহত ৩ | Tangail Train | Independent TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=TMSYY7bidA8",
-      "publisherUrl": "https://www.youtube.com/watch?v=TMSYY7bidA8",
-      "publishedAt": "2026-12-06T06:12:46+00:00",
-      "source": "Independent Television",
-      "publisherName": "Independent Television",
-      "sourceEvidence": [
-        "Independent Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Independent Television · YouTube",
-          "url": "https://www.youtube.com/watch?v=TMSYY7bidA8"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Independent Television",
-          "title": "টাঙ্গাইলে চট্টগ্রাম মেইল ট্রেনের সাথে ট্রাকের সংঘর্ষ, আহত ৩ | Tangail Train | Independent TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=TMSYY7bidA8"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "63beb2ee7e9dbded46a2b56a8146fee3"
-    },
-    {
-      "title": "ট্রাকের সঙ্গে ট্রেনের সংঘর্ষে জামালপুর রেলপথে ট্রেন চলাচল বন্ধ, ৫ বগি লাইনচ্যুত | Independent TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=fwnbCMWGXV8",
-      "publisherUrl": "https://www.youtube.com/watch?v=fwnbCMWGXV8",
-      "publishedAt": "2026-12-06T06:03:46+00:00",
-      "source": "Independent Television",
-      "publisherName": "Independent Television",
-      "sourceEvidence": [
-        "Independent Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Independent Television · YouTube",
-          "url": "https://www.youtube.com/watch?v=fwnbCMWGXV8"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Independent Television",
-          "title": "ট্রাকের সঙ্গে ট্রেনের সংঘর্ষে জামালপুর রেলপথে ট্রেন চলাচল বন্ধ, ৫ বগি লাইনচ্যুত | Independent TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=fwnbCMWGXV8"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "df8c5f537e6c738d04daef4be69930d0"
-    },
-    {
       "title": "বিজিবি সদস্যদের মরদেহ হেলিকপ্টারে পৌঁছালো গ্রামের বাড়িতে",
       "summary": "সীমান্তে দায়িত্ব পালন করতে গিয়ে কেএনএফের গুলিতে নিহত বিজিবি সদস্য সিপাহী মেহেদী ইয়াছিরের মরদেহ হেলিকপ্টারে করে পৌঁছেছে গাজীপুরের কাপাসিয়ায় তার গ্রামের বাড়িতে। রবিবার (৬ ডিসেম্বর) বেলা সাড়ে ১১টার দিকে উপজেলার উত্তর খামের (ঈদগাহ) উচ্চবিদ্যালয় মাঠে হেলিকপ্টারটি অবতরণ করে। গাজীপুরের ৬৩ বিজিবি ব্যাটালিয়নের অধিনায়ক লেফটেন্যান্ট কর্নেল খালেকুজ্জামান এ তথ্য নিশ্চিত করেন। মেহেদীকে শেষবারের মতো... বিস্তারিত",
       "link": "https://www.banglatribune.com/country/dhaka/985515/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B0%E0%A6%A6%E0%A7%87%E0%A6%B9-%E0%A6%B9%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%AA%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%8C%E0%A6%81%E0%A6%9B%E0%A6%BE%E0%A6%B2%E0%A7%8B-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0",
@@ -1159,15 +1132,14 @@
     },
     {
       "title": "টাঙ্গাইলে ট্রেন-ট্রাক সংঘর্ষে ট্রাকচালক নিহত | DBC NEWS",
-      "summary": "টাঙ্গাইলের গোপালপুরে ট্রেন-ট্রাক সংঘর্ষে আহত ২, লাইনচ্যুত ৫ বগি; বন্ধ রেল চলাচল Jamuna Television",
+      "summary": "",
       "link": "https://www.youtube.com/watch?v=JeCtatX8EhQ",
       "publisherUrl": "https://www.youtube.com/watch?v=JeCtatX8EhQ",
       "publishedAt": "2026-12-06T04:11:07+00:00",
       "source": "DBC News",
       "publisherName": "DBC News",
       "sourceEvidence": [
-        "DBC News",
-        "Jamuna Television"
+        "DBC News"
       ],
       "sourceLinks": [
         {
@@ -1177,10 +1149,6 @@
         {
           "name": "DBC News ·",
           "url": "https://www.youtube.com/shorts/98aimAqDhho"
-        },
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669273"
         }
       ],
       "category": "Bangladesh",
@@ -1198,16 +1166,10 @@
           "title": "টাঙ্গাইলে ট্রেন-ট্রাক সংঘর্ষে ট্রাক চালক ও হেলপার গুরুতর আহত, ট্রেন চলাচল বন্ধ | DBC NEWS",
           "summary": "",
           "url": "https://www.youtube.com/shorts/98aimAqDhho"
-        },
-        {
-          "name": "Jamuna Television",
-          "title": "টাঙ্গাইলের গোপালপুরে ট্রেন-ট্রাক সংঘর্ষে আহত ২, লাইনচ্যুত ৫ বগি; বন্ধ রেল চলাচল - Jamuna Television",
-          "summary": "টাঙ্গাইলের গোপালপুরে ট্রেন-ট্রাক সংঘর্ষে আহত ২, লাইনচ্যুত ৫ বগি; বন্ধ রেল চলাচল Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669273"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "ad002151a3797e0299669bb51416657e"
+      "corroborationCount": 1,
+      "alertEventId": "f2ac385464c1f0ee3f8fc19d09ec9c93"
     },
     {
       "title": "ট্রাকের সঙ্গে ট্রেনের সংঘর্ষ: পাঁচ বগি লাইনচ্যুত, বন্ধ ভূঞাপুর-জামালপুর রেলপথ",
@@ -1394,37 +1356,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "1b05759c07fa160e2217876f90da8063"
-    },
-    {
-      "title": "সৌদির রাজধানীতে বহুতল ভবন-আরামকোর সদরদপ্তরে হামলার হুমকি - dhakapost.com",
-      "summary": "সৌদির রাজধানীতে বহুতল ভবন-আরামকোর সদরদপ্তরে হামলার হুমকি dhakapost.com",
-      "link": "https://www.dhakapost.com/international/503267",
-      "publisherUrl": "https://www.dhakapost.com/international/503267",
-      "publishedAt": "2026-12-05T16:31:16+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/international/503267"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "সৌদির রাজধানীতে বহুতল ভবন-আরামকোর সদরদপ্তরে হামলার হুমকি - dhakapost.com",
-          "summary": "সৌদির রাজধানীতে বহুতল ভবন-আরামকোর সদরদপ্তরে হামলার হুমকি dhakapost.com",
-          "url": "https://www.dhakapost.com/international/503267"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "54d641d2fec333d186eb31111d7e0b7f"
     },
     {
       "title": "কেএনএফের হামলায় সেনা ও বিজিবির চার সদস্যের মৃত্যুর প্রতিশোধ নেওয়ার অঙ্গীকার স্বরাষ্ট্রমন্ত্রীর | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
