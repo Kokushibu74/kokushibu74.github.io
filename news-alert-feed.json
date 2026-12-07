@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-07T07:40:50.728302+00:00",
-  "updatedAt": "2026-12-07T07:40:50.728302+00:00",
+  "generatedAt": "2026-12-07T07:55:45.657101+00:00",
+  "updatedAt": "2026-12-07T07:55:45.657101+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
-  "directHealthySourceCount": 20,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 21,
   "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 35,
+  "directFailedSourceCount": 34,
   "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Daily Observer",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 13,
+      "fallbackItems": 11,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -543,16 +543,16 @@
       "name": "Dainik Azadi",
       "domain": "dainikazadi.net",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Sangbad",
@@ -840,8 +840,41 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 26,
+  "candidateCount": 28,
   "alertItems": [
+    {
+      "title": "রাউজানে জিপ-মোটরসাইকেল সংঘর্ষে আহত যুবকের মৃত্যু",
+      "summary": "চট্টগ্রামের রাউজানে জিপ গাড়ির সঙ্গে মোটরসাইকেলের সংঘর্ষে গুরুতর আহত মোহাম্মদ সেলিম (২২) মারা গেছেন...",
+      "link": "https://www.jagonews24.com/national/news/1187722",
+      "publisherUrl": "https://www.jagonews24.com/national/news/1187722",
+      "publishedAt": "2026-12-07T07:47:12+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1187722"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "রাউজানে জিপ-মোটরসাইকেল সংঘর্ষে আহত যুবকের মৃত্যু",
+          "summary": "চট্টগ্রামের রাউজানে জিপ গাড়ির সঙ্গে মোটরসাইকেলের সংঘর্ষে গুরুতর আহত মোহাম্মদ সেলিম (২২) মারা গেছেন...",
+          "url": "https://www.jagonews24.com/national/news/1187722",
+          "incidentDateText": "৬ ডিসেম্বর",
+          "locationText": "শাহ সড়কের ভট্টপাড়া এলাকায়"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "264696d7da93cdbececa67570aa62c4d"
+    },
     {
       "title": "মুক্তিযুদ্ধের ‘তর্জনি’ উপড়ে ফেলে বসানো হয়েছে নরসিংদীর ‘সাগর কলা’",
       "summary": "মুক্তিযুদ্ধের ইতিহাস ও শহীদদের স্মৃতি নতুন প্রজন্মের কাছে তুলে ধরতে নরসিংদীতে নির্মাণ করা হয়েছিল ‘তর্জনি’ ভাস্কর্য ও জেলা মুক্তিযোদ্ধা কমপ্লেক্স। ২০২৪ সালের ৫ আগস্টের রাজনৈতিক পটপরিবর্তনের পর দুটি স্থাপনাতেই হামলা, ভাঙচুর ও লুটপাটের ঘটনা ঘটে। ভেঙে ফেলা হয় ভাস্কর্যের মূল অংশ, লুট হয় মুক্তিযোদ্ধা কমপ্লেক্সের মালামাল। ঘটনার দুই বছরের বেশি সময় পেরিয়ে গেলেও স্থাপনাগুলো সংস্কার বা পুনর্নির্মাণে... বিস্তারিত",
@@ -915,17 +948,12 @@
       "source": "Jago News 24",
       "publisherName": "Jago News 24",
       "sourceEvidence": [
-        "Jago News 24",
-        "Jamuna TV"
+        "Jago News 24"
       ],
       "sourceLinks": [
         {
           "name": "Jago News 24",
           "url": "https://www.jagonews24.com/country/news/1187704"
-        },
-        {
-          "name": "Jamuna TV ·",
-          "url": "https://www.youtube.com/watch?v=1Sfe7ZykWuU"
         }
       ],
       "category": "Bangladesh",
@@ -939,16 +967,10 @@
           "url": "https://www.jagonews24.com/country/news/1187704",
           "incidentDateText": "সোমবার (৭ ডিসেম্বর)",
           "locationText": "যশোর মহাসড়কের শালিখা উপজেলার, মাগুরা, যশোর, শতখালী এলাকায়, পথে শতখালী এলাকায়"
-        },
-        {
-          "name": "Jamuna TV",
-          "title": "মাগুরায় যাত্রীবাহী দুই বাসের মুখোমুখি সংঘর্ষে নিহত ২ | Magura | News | Jamuna TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=1Sfe7ZykWuU"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "846fc65fec3753a372e0a38f2feb4444"
+      "corroborationCount": 1,
+      "alertEventId": "039948b11ba814049c21a045337ff9ce"
     },
     {
       "title": "মগবাজারে কাভার্ডভ্যানের ধাক্কায় মোটরসাইকেল আরোহী নিহত",
@@ -980,6 +1002,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "45a2f5440bee83f2091388c3df21acf8"
+    },
+    {
+      "title": "নেত্রকোণায় মাদানীর বাড়িতে অগ্নিসংযোগের অভিযোগ - Dhaka Tribune Bangla",
+      "summary": "নেত্রকোণায় মাদানীর বাড়িতে অগ্নিসংযোগের অভিযোগ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/114482/%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8B%E0%A6%A3%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114482/%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8B%E0%A6%A3%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97",
+      "publishedAt": "2026-12-07T06:24:42+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114482/%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8B%E0%A6%A3%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "নেত্রকোণায় মাদানীর বাড়িতে অগ্নিসংযোগের অভিযোগ - Dhaka Tribune Bangla",
+          "summary": "নেত্রকোণায় মাদানীর বাড়িতে অগ্নিসংযোগের অভিযোগ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114482/%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8B%E0%A6%A3%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "647c0383d782576584265d88c8d05626"
     },
     {
       "title": "সিলেটে শপিং সিটিতে আগুন: ভবন থেকে লাফিয়ে পড়া বুশরার মৃত্যু",
@@ -1220,17 +1273,12 @@
       "source": "Jamuna Television",
       "publisherName": "Jamuna Television",
       "sourceEvidence": [
-        "Jamuna Television",
-        "Jago News 24"
+        "Jamuna Television"
       ],
       "sourceLinks": [
         {
           "name": "Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/669325"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1187604"
         }
       ],
       "category": "Bangladesh",
@@ -1242,16 +1290,10 @@
           "title": "চাঁদপুরে মোটরসাইকেল দুর্ঘটনায় কলেজ ছাত্রী নিহত - Jamuna Television",
           "summary": "চাঁদপুরে মোটরসাইকেল দুর্ঘটনায় কলেজ ছাত্রী নিহত Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/669325"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "চাঁদপুরে মোটরসাইকেল দুর্ঘটনায় কলেজছাত্রী নিহত, গুরুতর আহত ১",
-          "summary": "চাঁদপুরে মোটরসাইকেল দুর্ঘটনায় কলেজছাত্রী নিহত, গুরুতর আহত ১",
-          "url": "https://www.jagonews24.com/country/news/1187604"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "720b68839c0f01bf1b7058c8e6ece6d2"
+      "corroborationCount": 1,
+      "alertEventId": "8a8550965b99855a487a9611d9614b3e"
     },
     {
       "title": "খুলনায় যুবদলের নেতা তুহিনকে গুলিতে হত্যা করল কারা? - দেশ রূপান্তর",
@@ -1506,6 +1548,68 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "72e7d642d5384088b1f4e3d5510de0fb"
+    },
+    {
+      "title": "‘পার্বত্য চট্টগ্রামে হামলা দেশের স্থিতিশীলতা নষ্টের পরিকল্পিত চেষ্টা’ - Dhaka Tribune Bangla",
+      "summary": "‘পার্বত্য চট্টগ্রামে হামলা দেশের স্থিতিশীলতা নষ্টের পরিকল্পিত চেষ্টা’ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/114451/%E2%80%98%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A7%8D%E0%A6%AF-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A4%E0%A6%BE",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114451/%E2%80%98%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A7%8D%E0%A6%AF-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A4%E0%A6%BE",
+      "publishedAt": "2026-12-06T13:16:00+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114451/%E2%80%98%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A7%8D%E0%A6%AF-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A4%E0%A6%BE"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "‘পার্বত্য চট্টগ্রামে হামলা দেশের স্থিতিশীলতা নষ্টের পরিকল্পিত চেষ্টা’ - Dhaka Tribune Bangla",
+          "summary": "‘পার্বত্য চট্টগ্রামে হামলা দেশের স্থিতিশীলতা নষ্টের পরিকল্পিত চেষ্টা’ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114451/%E2%80%98%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A7%8D%E0%A6%AF-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A4%E0%A6%BE"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "cbc179ba778e158f657e793b6df32978"
+    },
+    {
+      "title": "নভেম্বরে ৫০৫ সড়ক দুর্ঘটনায় নিহত ৫১৩, আহত ১১০৩ - dhakapost.com",
+      "summary": "নভেম্বরে ৫০৫ সড়ক দুর্ঘটনায় নিহত ৫১৩, আহত ১১০৩ dhakapost.com",
+      "link": "https://www.dhakapost.com/national/503379",
+      "publisherUrl": "https://www.dhakapost.com/national/503379",
+      "publishedAt": "2026-12-06T08:53:06+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/national/503379"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "নভেম্বরে ৫০৫ সড়ক দুর্ঘটনায় নিহত ৫১৩, আহত ১১০৩ - dhakapost.com",
+          "summary": "নভেম্বরে ৫০৫ সড়ক দুর্ঘটনায় নিহত ৫১৩, আহত ১১০৩ dhakapost.com",
+          "url": "https://www.dhakapost.com/national/503379"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "c3340f3e837e1a4b2438f427b50c5795"
     },
     {
       "title": "নড়াইলে পুলিশের ওপর কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের হামলা, আহত ২ - Risingbd.com",
