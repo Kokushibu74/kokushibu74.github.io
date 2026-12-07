@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-07T18:25:36.594974+00:00",
-  "updatedAt": "2026-12-07T18:25:36.594974+00:00",
+  "generatedAt": "2026-12-07T18:40:33.523155+00:00",
+  "updatedAt": "2026-12-07T18:40:33.523155+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 55,
   "failedSourceCount": 0,
-  "directHealthySourceCount": 21,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 34,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 25,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 36,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 27,
   "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -603,16 +603,16 @@
       "name": "BD24Live",
       "domain": "bd24live.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "BBC News বাংলা",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 1,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,8 +840,42 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 26,
+  "candidateCount": 25,
   "alertItems": [
+    {
+      "title": "চট্টগ্রামের একটি কারখানায় আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিসের ৭টি ইউনিট - Jamuna Television",
+      "summary": "চট্টগ্রামের একটি কারখানায় আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিসের ৭টি ইউনিট Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/669383",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669383",
+      "publishedAt": "2026-12-07T18:33:50+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669383"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "চট্টগ্রামের একটি কারখানায় আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিসের ৭টি ইউনিট - Jamuna Television",
+          "summary": "চট্টগ্রামের একটি কারখানায় আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিসের ৭টি ইউনিট Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669383",
+          "incidentDateText": "সোমবার (৭ ডিসেম্বর)",
+          "incidentTimeText": "রাত ১০টা ১৭ মিনিটে",
+          "incidentTimeSource": "Jamuna Television"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "0a70c49f47405ac8da99f319f1d7b4fc"
+    },
     {
       "title": "কুমিল্লা বিশ্ববিদ্যালয়ে হলের সিট নিয়ে সিনিয়র-জুনিয়র সংঘর্ষে আহত ৩",
       "summary": "কুমিল্লা বিশ্ববিদ্যালয়ের শহীদ ধীরেন্দ্রনাথ দত্ত হলে আবাসিক সিট বরাদ্দকে কেন্দ্র করে শিক্ষার্থীদের দুই পক্ষের সংঘর্ষ হয়েছে। এ সময় পাল্টাপাল্টি ধাওয়ার ঘটনা ঘটে। এতে তিন শিক্ষার্থী আহত হয়েছেন।",
@@ -1123,11 +1157,7 @@
           "name": "Prothom Alo",
           "title": "রাজশাহীতে ছয় বাড়িতে হামলা–লুটপাট, অভিযোগ ওঠার পর ছাত্রদল বলল, ‘ক্ষুব্ধ লোকজনের’ কাজ",
           "summary": "রাজশাহীর বাঘা উপজেলায় এক রাতে ছয়টি বাড়িতে হামলা হয়েছে। এর মধ্যে তিনটি বাড়িতে ভাঙচুরের পাশাপাশি লুটপাট করা হয়েছে। গতকাল রোববার দিবাগত রাতে এসব ঘটনা ঘটে। এ ঘটনার জন্য স্থানীয় ছাত্রদলকে দায়ী করেছেন ভুক্তভোগীরা।",
-          "url": "https://www.prothomalo.com/bangladesh/district/0uud3s0pz9",
-          "incidentDateText": "০৭ ডিসেম্বর ২০২৬",
-          "incidentTimeText": "গতকাল রাত ১২টা ২০ মিনিটে",
-          "incidentTimeSource": "Prothom Alo",
-          "locationText": "ব্যাঙগাড়ি শিমুলতলা গ্রামে, বাঘা পৌরসভার বানিয়াপাড়া মহল্লায়, দেড়টায় বাঘা বাসস্ট্যান্ড এলাকায়, শুধু ব্যাঙগাড়ি শিমুলতলা গ্রামে, বাঘা থানা বাঘা থানার"
+          "url": "https://www.prothomalo.com/bangladesh/district/0uud3s0pz9"
         }
       ],
       "corroborationCount": 1,
@@ -1351,37 +1381,6 @@
       "alertEventId": "200184206db9774debc4cc1f7c7c71b1"
     },
     {
-      "title": "নেত্রকোণায় রফিকুল ইসলাম মাদানীর বাড়িতে আগুন - dhakapost.com",
-      "summary": "নেত্রকোণায় রফিকুল ইসলাম মাদানীর বাড়িতে আগুন dhakapost.com",
-      "link": "https://www.dhakapost.com/country/503589",
-      "publisherUrl": "https://www.dhakapost.com/country/503589",
-      "publishedAt": "2026-12-07T07:09:20+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/503589"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "নেত্রকোণায় রফিকুল ইসলাম মাদানীর বাড়িতে আগুন - dhakapost.com",
-          "summary": "নেত্রকোণায় রফিকুল ইসলাম মাদানীর বাড়িতে আগুন dhakapost.com",
-          "url": "https://www.dhakapost.com/country/503589"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "835e75fd00af3f5d7bde3f8853101b92"
-    },
-    {
       "title": "সিলেটের আল-হামরার অগ্নিকাণ্ড: ভবন থেকে লাফ দেওয়া বুশরা মারা গেছেন - Jamuna Television",
       "summary": "সিলেটের আল-হামরার অগ্নিকাণ্ড: ভবন থেকে লাফ দেওয়া বুশরা মারা গেছেন Jamuna Television",
       "link": "https://www.jamuna.tv/all-bangladesh/669335",
@@ -1444,43 +1443,6 @@
       "alertEventId": "409ed2be947aaedc3dd43a64c3a38237"
     },
     {
-      "title": "সৌদির পর্যটন দ্বীপের বিদ্যুৎকেন্দ্রে হুথিদের হামলা - dhakapost.com",
-      "summary": "সৌদির পর্যটন দ্বীপের বিদ্যুৎকেন্দ্রে হুথিদের হামলা dhakapost.com",
-      "link": "https://www.dhakapost.com/international/503541",
-      "publisherUrl": "https://www.dhakapost.com/international/503541",
-      "publishedAt": "2026-12-07T02:43:56+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/international/503541"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "সৌদির পর্যটন দ্বীপের বিদ্যুৎকেন্দ্রে হুথিদের হামলা - dhakapost.com",
-          "summary": "সৌদির পর্যটন দ্বীপের বিদ্যুৎকেন্দ্রে হুথিদের হামলা dhakapost.com",
-          "url": "https://www.dhakapost.com/international/503541"
-        },
-        {
-          "name": "dhakapost.com",
-          "title": "কেএনএফের হামলার পর টেকনাফ বন্দর থেকে মিয়ানমারে সিমেন্ট রপ্তানি বন্ধ - dhakapost.com",
-          "summary": "কেএনএফের হামলার পর টেকনাফ বন্দর থেকে মিয়ানমারে সিমেন্ট রপ্তানি বন্ধ dhakapost.com",
-          "url": "https://www.dhakapost.com/country/503522"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "316b37f3ec83854e139ecbce732eda40"
-    },
-    {
       "title": "চাঁদপুরে মোটরসাইকেল দুর্ঘটনায় কলেজ ছাত্রী নিহত - Jamuna Television",
       "summary": "চাঁদপুরে মোটরসাইকেল দুর্ঘটনায় কলেজ ছাত্রী নিহত Jamuna Television",
       "link": "https://www.jamuna.tv/all-bangladesh/669325",
@@ -1541,6 +1503,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "1b608cfde543f31c372837d0a97cf9c7"
+    },
+    {
+      "title": "কেএনএফের হামলার পর টেকনাফ বন্দর থেকে মিয়ানমারে সিমেন্ট রপ্তানি বন্ধ - dhakapost.com",
+      "summary": "কেএনএফের হামলার পর টেকনাফ বন্দর থেকে মিয়ানমারে সিমেন্ট রপ্তানি বন্ধ dhakapost.com",
+      "link": "https://www.dhakapost.com/country/503522",
+      "publisherUrl": "https://www.dhakapost.com/country/503522",
+      "publishedAt": "2026-12-06T20:22:05+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/country/503522"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "কেএনএফের হামলার পর টেকনাফ বন্দর থেকে মিয়ানমারে সিমেন্ট রপ্তানি বন্ধ - dhakapost.com",
+          "summary": "কেএনএফের হামলার পর টেকনাফ বন্দর থেকে মিয়ানমারে সিমেন্ট রপ্তানি বন্ধ dhakapost.com",
+          "url": "https://www.dhakapost.com/country/503522"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "316b37f3ec83854e139ecbce732eda40"
     },
     {
       "title": "পর্তুগালে গাড়ির সঙ্গে ই-বাইকের সংঘর্ষ, বাংলাদেশি তরুণ নিহত - bdnews24.com",
