@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-07T10:10:54.351563+00:00",
-  "updatedAt": "2026-12-07T10:10:54.351563+00:00",
+  "generatedAt": "2026-12-07T10:25:50.944486+00:00",
+  "updatedAt": "2026-12-07T10:25:50.944486+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 33,
+  "fallbackHealthySourceCount": 32,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 33,
+  "fallbackOnlySourceCount": 32,
   "fallbackWithItemsSourceCount": 24,
-  "fallbackZeroItemsSourceCount": 9,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -227,17 +227,17 @@
     {
       "name": "UNB",
       "domain": "unb.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Risingbd",
@@ -287,17 +287,17 @@
     {
       "name": "Bangladesh Pratidin",
       "domain": "bd-pratidin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Sun",
@@ -317,17 +317,17 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24",
@@ -422,17 +422,17 @@
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 13,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Desh Rupantor",
@@ -497,17 +497,17 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Naya Diganta",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 30,
+  "candidateCount": 29,
   "alertItems": [
+    {
+      "title": "সবচেয়ে নিরাপদ শহর ময়মনসিংহ, ঝুঁকিপূর্ণ ঢাকা",
+      "summary": "ঢাকা শহরের মানুষ ব্যক্তিগত নিরাপত্তাহীনতায় রয়েছেন। শারীরিক হামলা বা ছিনতাইয়ের শঙ্কায় প্রায় অর্ধেক নাগরিক। বিভাগওয়ারি ব্যক্তিগত নিরাপত্তাহীনতায়...",
+      "link": "https://www.jagonews24.com/national/news/1187795",
+      "publisherUrl": "https://www.jagonews24.com/national/news/1187795",
+      "publishedAt": "2026-12-07T10:20:14+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1187795"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "সবচেয়ে নিরাপদ শহর ময়মনসিংহ, ঝুঁকিপূর্ণ ঢাকা",
+          "summary": "ঢাকা শহরের মানুষ ব্যক্তিগত নিরাপত্তাহীনতায় রয়েছেন। শারীরিক হামলা বা ছিনতাইয়ের শঙ্কায় প্রায় অর্ধেক নাগরিক। বিভাগওয়ারি ব্যক্তিগত নিরাপত্তাহীনতায়...",
+          "url": "https://www.jagonews24.com/national/news/1187795"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "d26bbfd077e79f1092e7b2055ebb5912"
+    },
     {
       "title": "রোহিঙ্গা ক্যাম্পে বড় হামলার শঙ্কা, মাঝিদের জরুরি নির্দেশনা",
       "summary": "কক্সবাজারের টেকনাফের চারটি রোহিঙ্গা ক্যাম্পে আগামী ৭২ ঘণ্টার মধ্যে হামলা, নাশকতা ও অপ্রীতিকর ঘটনা ঘটতে পারে বলে আশঙ্কা করছে গোয়েন্দা সংস্থা। এ পরিস্থিতিতে ক্যাম্পের মাঝিদের সতর্ক থাকার নির্দেশ দেওয়া হয়েছে। পাশাপাশি প্রতিটি ব্লকে নজরদারি বাড়ানো, সন্দেহভাজন ব্যক্তিদের গতিবিধি পর্যবেক্ষণ এবং যেকোনও অপ্রীতিকর পরিস্থিতির তথ্য দ্রুত আইনশৃঙ্খলা বাহিনীকে জানানোর নির্দেশনা দেওয়া হয়েছে। রবিবার (৬... বিস্তারিত",
@@ -1136,8 +1167,7 @@
       "publisherName": "Prothom Alo",
       "sourceEvidence": [
         "Prothom Alo",
-        "Bangla Tribune",
-        "Jago News 24"
+        "Bangla Tribune"
       ],
       "sourceLinks": [
         {
@@ -1147,10 +1177,6 @@
         {
           "name": "Bangla Tribune",
           "url": "https://www.banglatribune.com/country/sylhet/985717/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%B6%E0%A6%AA%E0%A6%BF%E0%A6%82-%E0%A6%B8%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%B2%E0%A6%BE%E0%A6%AB%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%9C%E0%A6%BE"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1187678"
         }
       ],
       "category": "Bangladesh",
@@ -1168,16 +1194,10 @@
           "title": "সিলেটে শপিং সিটিতে আগুন: ভবন থেকে লাফিয়ে পড়া বুশরার মৃত্যু",
           "summary": "সিলেটের জিন্দাবাজারের আলহামরা শপিং সিটিতে আগ্নিকাণ্ডর সময় ভবন থেকে লাফ দিয়ে গুরুতর আহত শিক্ষার্থী বুশরা আক্তার (২৬) মারা গেছেন। সোমবার (৭ ডিসেম্বর) সকাল সাড়ে ৭টার দিকে সিলেট এম এ জি ওসমানী মেডিক্যাল কলেজ হাসপাতালের নিবিড় পরিচর্যা কেন্দ্রে (আইসিইউ) চিকিৎসাধীন অবস্থায় তার মৃত্যু হয়। এ নিয়ে আলহামরা শপিং সিটিতে অগ্নিকাণ্ডের ঘটনায় মৃতের সংখ্যা বেড়ে দাঁড়ালো তিন জনে। বৃহস্পতিবার (৩ ডিসেম্বর) বিকালে... বিস্তারিত",
           "url": "https://www.banglatribune.com/country/sylhet/985717/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%B6%E0%A6%AA%E0%A6%BF%E0%A6%82-%E0%A6%B8%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%B2%E0%A6%BE%E0%A6%AB%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%9C%E0%A6%BE"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "সিলেটে শপিংমলে আগুন: মারা গেলেন ভবন থেকে লাফ দেওয়া বুশরা",
-          "summary": "সিলেটে শপিংমলে আগুন: মারা গেলেন ভবন থেকে লাফ দেওয়া বুশরা",
-          "url": "https://www.jagonews24.com/country/news/1187678"
         }
       ],
-      "corroborationCount": 3,
-      "alertEventId": "648b95501e69971c35dbdf4463cbc792"
+      "corroborationCount": 2,
+      "alertEventId": "01fd9d5f8efb3e1f8831578736d53544"
     },
     {
       "title": "মুক্তিযুদ্ধের ‘তর্জনি’ উপড়ে ফেলে বসানো হয়েছে নরসিংদীর ‘সাগর কলা’",
@@ -1399,8 +1419,8 @@
     {
       "title": "রাজধানীর গাবতলীতে পার্কিং করা বাসে আগুন - Dhaka Tribune Bangla",
       "summary": "রাজধানীর গাবতলীতে পার্কিং করা বাসে আগুন Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114467/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A6%AC%E0%A6%A4%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114467/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A6%AC%E0%A6%A4%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
+      "link": "https://bangla.dhakatribune.com/amp/bangladesh/114467/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A6%AC%E0%A6%A4%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
+      "publisherUrl": "https://bangla.dhakatribune.com/amp/bangladesh/114467/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A6%AC%E0%A6%A4%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
       "publishedAt": "2026-12-07T03:10:23+00:00",
       "source": "Dhaka Tribune Bangla",
       "publisherName": "Dhaka Tribune Bangla",
@@ -1410,7 +1430,7 @@
       "sourceLinks": [
         {
           "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114467/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A6%AC%E0%A6%A4%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
+          "url": "https://bangla.dhakatribune.com/amp/bangladesh/114467/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A6%AC%E0%A6%A4%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
         }
       ],
       "category": "Bangladesh",
@@ -1421,7 +1441,7 @@
           "name": "Dhaka Tribune Bangla",
           "title": "রাজধানীর গাবতলীতে পার্কিং করা বাসে আগুন - Dhaka Tribune Bangla",
           "summary": "রাজধানীর গাবতলীতে পার্কিং করা বাসে আগুন Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114467/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A6%AC%E0%A6%A4%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
+          "url": "https://bangla.dhakatribune.com/amp/bangladesh/114467/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A6%AC%E0%A6%A4%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
         }
       ],
       "corroborationCount": 1,
@@ -1515,16 +1535,10 @@
           "title": "কেএনএফের হামলার পর টেকনাফ বন্দর থেকে মিয়ানমারে সিমেন্ট রপ্তানি বন্ধ - dhakapost.com",
           "summary": "কেএনএফের হামলার পর টেকনাফ বন্দর থেকে মিয়ানমারে সিমেন্ট রপ্তানি বন্ধ dhakapost.com",
           "url": "https://www.dhakapost.com/country/503522"
-        },
-        {
-          "name": "dhakapost.com",
-          "title": "গাবতলীতে বসুমতি পরিবহনের বাসে আগুন - dhakapost.com",
-          "summary": "গাবতলীতে বসুমতি পরিবহনের বাসে আগুন dhakapost.com",
-          "url": "https://www.dhakapost.com/national/503514"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "30459bf3f8c84c933a6491cc356e757d"
+      "alertEventId": "316b37f3ec83854e139ecbce732eda40"
     },
     {
       "title": "পর্তুগালে গাড়ির সঙ্গে ই-বাইকের সংঘর্ষ, বাংলাদেশি তরুণ নিহত - bdnews24.com",
@@ -1556,6 +1570,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "2ff970bb35e95acd492d721b903baeaf"
+    },
+    {
+      "title": "মেহেরপুরে প্রবাসীর বাড়ির সামনে থেকে বোমাসদৃশ দুটি বস্তু উদ্ধার - Bonik Barta",
+      "summary": "মেহেরপুরে প্রবাসীর বাড়ির সামনে থেকে বোমাসদৃশ দুটি বস্তু উদ্ধার Bonik Barta",
+      "link": "https://www.bonikbarta.com/bangladesh/33vOyv5NMXyblaUA/",
+      "publisherUrl": "https://www.bonikbarta.com/bangladesh/33vOyv5NMXyblaUA/",
+      "publishedAt": "2026-12-06T17:46:00+00:00",
+      "source": "Bonik Barta",
+      "publisherName": "Bonik Barta",
+      "sourceEvidence": [
+        "Bonik Barta"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Bonik Barta",
+          "url": "https://www.bonikbarta.com/bangladesh/33vOyv5NMXyblaUA/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Bonik Barta",
+          "title": "মেহেরপুরে প্রবাসীর বাড়ির সামনে থেকে বোমাসদৃশ দুটি বস্তু উদ্ধার - Bonik Barta",
+          "summary": "মেহেরপুরে প্রবাসীর বাড়ির সামনে থেকে বোমাসদৃশ দুটি বস্তু উদ্ধার Bonik Barta",
+          "url": "https://www.bonikbarta.com/bangladesh/33vOyv5NMXyblaUA/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "45b9551e8a98077a0070717e8a68659c"
     },
     {
       "title": "চাঁদপুরে মোটরসাইকেল করে ঘুরতে বের হয়ে প্রাণ গেল স্কুলছাত্রীর",
@@ -1618,37 +1663,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "bdfb350faf460c66c380b2d6c578139c"
-    },
-    {
-      "title": "ফ্রিজের আগুনে সর্বস্ব হারালেন ছানু, ক্ষয়ক্ষতি প্রায় ৩০ লাখ টাকা - Dhaka Tribune Bangla",
-      "summary": "ফ্রিজের আগুনে সর্বস্ব হারালেন ছানু, ক্ষয়ক্ষতি প্রায় ৩০ লাখ টাকা Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114457/%E0%A6%AB%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%B8%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%AC-%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%9B%E0%A6%BE%E0%A6%A8%E0%A7%81-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114457/%E0%A6%AB%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%B8%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%AC-%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%9B%E0%A6%BE%E0%A6%A8%E0%A7%81-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF",
-      "publishedAt": "2026-12-06T14:12:56+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114457/%E0%A6%AB%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%B8%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%AC-%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%9B%E0%A6%BE%E0%A6%A8%E0%A7%81-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "ফ্রিজের আগুনে সর্বস্ব হারালেন ছানু, ক্ষয়ক্ষতি প্রায় ৩০ লাখ টাকা - Dhaka Tribune Bangla",
-          "summary": "ফ্রিজের আগুনে সর্বস্ব হারালেন ছানু, ক্ষয়ক্ষতি প্রায় ৩০ লাখ টাকা Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114457/%E0%A6%AB%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%B8%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%AC-%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%9B%E0%A6%BE%E0%A6%A8%E0%A7%81-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "72e7d642d5384088b1f4e3d5510de0fb"
     }
   ]
 }
