@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-08T09:50:43.338628+00:00",
-  "updatedAt": "2026-12-08T09:50:43.338628+00:00",
+  "generatedAt": "2026-12-08T10:15:59.338576+00:00",
+  "updatedAt": "2026-12-08T10:15:59.338576+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 50,
+  "failedSourceCount": 5,
   "directHealthySourceCount": 21,
-  "fallbackHealthySourceCount": 34,
+  "fallbackHealthySourceCount": 29,
   "directFailedSourceCount": 34,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 9,
+  "fallbackOnlySourceCount": 29,
+  "fallbackWithItemsSourceCount": 23,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 11,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "New Age",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -407,17 +407,17 @@
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Bonik Barta",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 13,
+      "fallbackItems": 12,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ajker Patrika",
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Azadi",
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Post",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 42,
+  "candidateCount": 40,
   "alertItems": [
+    {
+      "title": "মালয়েশিয়ায় প্রাণঘাতী সড়ক দুর্ঘটনা: জামিন পেলেন অভিযুক্ত বাংলাদেশি শিক্ষার্থী - দৈনিক ইনকিলাব",
+      "summary": "মালয়েশিয়ায় প্রাণঘাতী সড়ক দুর্ঘটনা: জামিন পেলেন অভিযুক্ত বাংলাদেশি শিক্ষার্থী দৈনিক ইনকিলাব",
+      "link": "https://dailyinqilab.com/international/news/972160",
+      "publisherUrl": "https://dailyinqilab.com/international/news/972160",
+      "publishedAt": "2026-12-08T09:50:44+00:00",
+      "source": "দৈনিক ইনকিলাব",
+      "publisherName": "দৈনিক ইনকিলাব",
+      "sourceEvidence": [
+        "দৈনিক ইনকিলাব"
+      ],
+      "sourceLinks": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/international/news/972160"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "মালয়েশিয়ায় প্রাণঘাতী সড়ক দুর্ঘটনা: জামিন পেলেন অভিযুক্ত বাংলাদেশি শিক্ষার্থী - দৈনিক ইনকিলাব",
+          "summary": "মালয়েশিয়ায় প্রাণঘাতী সড়ক দুর্ঘটনা: জামিন পেলেন অভিযুক্ত বাংলাদেশি শিক্ষার্থী দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/international/news/972160"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "be471e015d9b42d703542f0a047f3aa4"
+    },
     {
       "title": "কেএনএফ ও ৩ জিম্মির অবস্থান আমরা জানি: সেনা কমান্ডার",
       "summary": "রাঙামাটির হাতিছড়া পাড়ায় কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) হামলায় নিখোঁজ এক বিজিবি সদস্য ও দুই বেসামরিক গাড়িচালককে জীবিত উদ্ধারের বিষয়ে প্রেস ব্রিফিং করেছেন বান্দরবান সেনা রিজিয়ন কমান্ডার ব্রিগেডিয়ার জেনারেল মোহাম্মদ আরিফুল ইসলাম। মঙ্গলবার (৮ ডিসেম্বর) দুপুর ২টার দিকে বান্দরবান সেনা জোনের মাঠে আয়োজিত এ প্রেস ব্রিফিংয়ে তিনি ঘটনার সর্বশেষ পরিস্থিতি তুলে ধরেন। প্রেস ব্রিফিংয়ে সাধারণ জনগণের... বিস্তারিত",
@@ -882,17 +913,12 @@
       "source": "Dhaka Tribune Bangla",
       "publisherName": "Dhaka Tribune Bangla",
       "sourceEvidence": [
-        "Dhaka Tribune Bangla",
-        "Ajker Patrika"
+        "Dhaka Tribune Bangla"
       ],
       "sourceLinks": [
         {
           "name": "Dhaka Tribune Bangla",
           "url": "https://bangla.dhakatribune.com/bangladesh/114555/%E0%A6%AC%E0%A7%87%E0%A6%B2%E0%A7%81%E0%A6%9A%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%96%E0%A6%A8%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87-%E0%A6%B8%E0%A6%B6%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE"
-        },
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/amp/national/ajpi7gddg70wg"
         }
       ],
       "category": "Bangladesh",
@@ -904,17 +930,10 @@
           "title": "বেলুচিস্তানে খনি প্রকল্পে সশস্ত্র হামলা, নিন্দা জানালো বাংলাদেশ - Dhaka Tribune Bangla",
           "summary": "বেলুচিস্তানে খনি প্রকল্পে সশস্ত্র হামলা, নিন্দা জানালো বাংলাদেশ Dhaka Tribune Bangla",
           "url": "https://bangla.dhakatribune.com/bangladesh/114555/%E0%A6%AC%E0%A7%87%E0%A6%B2%E0%A7%81%E0%A6%9A%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%96%E0%A6%A8%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87-%E0%A6%B8%E0%A6%B6%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE"
-        },
-        {
-          "name": "Ajker Patrika",
-          "title": "পাকিস্তানের বেলুচিস্তানে খনি প্রকল্পে সশস্ত্র হামলার নিন্দা জানাল বাংলাদেশ - Ajker Patrika",
-          "summary": "পাকিস্তানের বেলুচিস্তানে খনি প্রকল্পে সশস্ত্র হামলার নিন্দা জানাল বাংলাদেশ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/amp/national/ajpi7gddg70wg",
-          "incidentDateText": "০৮ ডিসেম্বর ২০২৬"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "eeaa911b76674dc87f296f3b05043326"
+      "corroborationCount": 1,
+      "alertEventId": "6e3ba437fdf448ca0db979fadb78671b"
     },
     {
       "title": "পাকিস্তানে শ্রমিক ক্যাম্পে হামলার নিন্দা জানাল বাংলাদেশ - কালের কণ্ঠ",
@@ -1417,37 +1436,6 @@
       "alertEventId": "fed7c4f01c7b5dd7994cf1acb02e577e"
     },
     {
-      "title": "চট্টগ্রামে শিক্ষার্থীকে যৌন নিপীড়নের অভিযোগ, মাদরাসায় হামলা-ভাঙচুর",
-      "summary": "চট্টগ্রামে শিক্ষার্থীকে যৌন নিপীড়নের অভিযোগ, মাদরাসায় হামলা-ভাঙচুর",
-      "link": "https://www.jagonews24.com/national/news/1188067",
-      "publisherUrl": "https://www.jagonews24.com/national/news/1188067",
-      "publishedAt": "2026-12-08T05:59:53+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1188067"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "চট্টগ্রামে শিক্ষার্থীকে যৌন নিপীড়নের অভিযোগ, মাদরাসায় হামলা-ভাঙচুর",
-          "summary": "চট্টগ্রামে শিক্ষার্থীকে যৌন নিপীড়নের অভিযোগ, মাদরাসায় হামলা-ভাঙচুর",
-          "url": "https://www.jagonews24.com/national/news/1188067"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "54b30f3a7baf46a07da08cf74ba44078"
-    },
-    {
       "title": "দুর্গমাঞ্চলে যৌথ বাহিনীর অভিযান অব্যাহত, জিম্মিদের ছাড়াতে বমদের কমিটি গঠন",
       "summary": "বান্দরবানের সীমান্তবর্তী রাঙামাটির বিলাইছড়ি উপজেলার হাতিছড়ায় কেএনএফের হামলার ঘটনায় অপহৃতদের ৬ দিনেও উদ্ধার করা যায়নি। তবে জিম্মিদের ছাড়াতে সরকারের আলোচনার পাশাপাশি স্থানীয় বম জনগোষ্ঠীর লোকজন ৩ সদস্যের কমিটিও গঠন করেছেন। অন্যদিকে অপহৃতদের পরিবার উদ্বেগ-উৎকণ্ঠায় দিন কাটাচ্ছে। আজ মঙ্গলবার (৮ ডিসেম্বর) সকাল পর্যন্ত জিম্মিদের কোনো খোঁজ পাওয়া যায়নি বলে জানিয়েছে যৌথ বাহিনী। অপহৃতরা হলেন বিজিবির ল্যান্স […] The post দুর্গমাঞ্চলে যৌথ বাহিনীর অভিযান অব্যাহত, জিম্মিদের ছাড়াতে বমদের কমিটি গঠন appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/knf-hostage-bandarban-bom-committee/",
@@ -1508,37 +1496,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "dacd9cd88bd19839ed70e483a0f1508d"
-    },
-    {
-      "title": "আজ ঝালকাঠি মুক্ত দিবস: রক্তক্ষয়ী সংগ্রাম শেষে উড়েছিল স্বাধীনতার পতাকা",
-      "summary": "আজ ৮ ডিসেম্বর, ঝালকাঠি মুক্ত দিবস। ১৯৭১ সালের এই দিনে পাকিস্তানি হানাদার বাহিনীর দখলদারত্ব থেকে মুক্ত হয় ঝালকাঠি শহর। দীর্ঘদিনের হত্যা, নির্যাতন, লুটপাট ও অগ্নিসংযোগের ভয়াবহ অভিজ্ঞতা পেরিয়ে এদিন শহরে প্রবেশ করেন মুক্তিযোদ্ধারা। উত্তোলন করা হয় স্বাধীন বাংলাদেশের লাল-সবুজের পতাকা। উল্লাসে মেতে ওঠেন মুক্তিকামী মানুষ। মুক্তিযুদ্ধের স্থানীয় ইতিহাস থেকে জানা যায়, ১৯৭১ সালের ২৬ এপ্রিল পর্যন্ত ঝালকাঠি... বিস্তারিত",
-      "link": "https://www.banglatribune.com/country/barishal/985922/%E0%A6%86%E0%A6%9C-%E0%A6%9D%E0%A6%BE%E0%A6%B2%E0%A6%95%E0%A6%BE%E0%A6%A0%E0%A6%BF-%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%9F%E0%A7%80-%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%B6%E0%A7%87%E0%A6%B7%E0%A7%87",
-      "publisherUrl": "https://www.banglatribune.com/country/barishal/985922/%E0%A6%86%E0%A6%9C-%E0%A6%9D%E0%A6%BE%E0%A6%B2%E0%A6%95%E0%A6%BE%E0%A6%A0%E0%A6%BF-%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%9F%E0%A7%80-%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%B6%E0%A7%87%E0%A6%B7%E0%A7%87",
-      "publishedAt": "2026-12-08T04:58:20+00:00",
-      "source": "Bangla Tribune",
-      "publisherName": "Bangla Tribune",
-      "sourceEvidence": [
-        "Bangla Tribune"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/country/barishal/985922/%E0%A6%86%E0%A6%9C-%E0%A6%9D%E0%A6%BE%E0%A6%B2%E0%A6%95%E0%A6%BE%E0%A6%A0%E0%A6%BF-%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%9F%E0%A7%80-%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%B6%E0%A7%87%E0%A6%B7%E0%A7%87"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bangla Tribune",
-          "title": "আজ ঝালকাঠি মুক্ত দিবস: রক্তক্ষয়ী সংগ্রাম শেষে উড়েছিল স্বাধীনতার পতাকা",
-          "summary": "আজ ৮ ডিসেম্বর, ঝালকাঠি মুক্ত দিবস। ১৯৭১ সালের এই দিনে পাকিস্তানি হানাদার বাহিনীর দখলদারত্ব থেকে মুক্ত হয় ঝালকাঠি শহর। দীর্ঘদিনের হত্যা, নির্যাতন, লুটপাট ও অগ্নিসংযোগের ভয়াবহ অভিজ্ঞতা পেরিয়ে এদিন শহরে প্রবেশ করেন মুক্তিযোদ্ধারা। উত্তোলন করা হয় স্বাধীন বাংলাদেশের লাল-সবুজের পতাকা। উল্লাসে মেতে ওঠেন মুক্তিকামী মানুষ। মুক্তিযুদ্ধের স্থানীয় ইতিহাস থেকে জানা যায়, ১৯৭১ সালের ২৬ এপ্রিল পর্যন্ত ঝালকাঠি... বিস্তারিত",
-          "url": "https://www.banglatribune.com/country/barishal/985922/%E0%A6%86%E0%A6%9C-%E0%A6%9D%E0%A6%BE%E0%A6%B2%E0%A6%95%E0%A6%BE%E0%A6%A0%E0%A6%BF-%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%9F%E0%A7%80-%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%B6%E0%A7%87%E0%A6%B7%E0%A7%87"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "cd4aecd0a992be50ff12f3b7bdf9a2b2"
     },
     {
       "title": "সৌদিতে ওয়ার্কশপে কাজের সময় তেলের ট্যাংক বিস্ফোরণ, ফরিদপুরের আজম নিহত",
@@ -1758,6 +1715,37 @@
       "alertEventId": "febbae55a46fad2de96dc4b35baf3c21"
     },
     {
+      "title": "যশোরে বিএনপি নেতার বাড়ির উঠানে মিলল ককটেল, সঙ্গে চিরকুটে হত্যার হুমকি - Bonik Barta",
+      "summary": "যশোরে বিএনপি নেতার বাড়ির উঠানে মিলল ককটেল, সঙ্গে চিরকুটে হত্যার হুমকি Bonik Barta",
+      "link": "https://bonikbarta.com/bangladesh/FnafPcBlyH46DnXO",
+      "publisherUrl": "https://bonikbarta.com/bangladesh/FnafPcBlyH46DnXO",
+      "publishedAt": "2026-12-08T02:02:11+00:00",
+      "source": "Bonik Barta",
+      "publisherName": "Bonik Barta",
+      "sourceEvidence": [
+        "Bonik Barta"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/FnafPcBlyH46DnXO"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Bonik Barta",
+          "title": "যশোরে বিএনপি নেতার বাড়ির উঠানে মিলল ককটেল, সঙ্গে চিরকুটে হত্যার হুমকি - Bonik Barta",
+          "summary": "যশোরে বিএনপি নেতার বাড়ির উঠানে মিলল ককটেল, সঙ্গে চিরকুটে হত্যার হুমকি Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/FnafPcBlyH46DnXO"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "4b044fa012abc629687ca9e8deefa4ba"
+    },
+    {
       "title": "জামালপুরে পুলিশ ও কার্যক্রম নিষিদ্ধ আ.লীগ নেতাকর্মীদের সংঘর্ষ - Jamuna Television",
       "summary": "জামালপুরে পুলিশ ও কার্যক্রম নিষিদ্ধ আ.লীগ নেতাকর্মীদের সংঘর্ষ Jamuna Television",
       "link": "https://www.jamuna.tv/all-bangladesh/669387",
@@ -1973,37 +1961,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "c2f2697e7fb9b441b1c3ab3514702277"
-    },
-    {
-      "title": "বাংলাদেশে ম্যাচ ফিক্সিং নিয়ে পাকিস্তানি ফুটবলারের বিস্ফোরক মন্তব্য - দেশ রূপান্তর",
-      "summary": "বাংলাদেশে ম্যাচ ফিক্সিং নিয়ে পাকিস্তানি ফুটবলারের বিস্ফোরক মন্তব্য দেশ রূপান্তর",
-      "link": "https://www.deshrupantor.com/740787/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A-%E0%A6%AB%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%82-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%AB%E0%A7%81%E0%A6%9F%E0%A6%AC%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0",
-      "publisherUrl": "https://www.deshrupantor.com/740787/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A-%E0%A6%AB%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%82-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%AB%E0%A7%81%E0%A6%9F%E0%A6%AC%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2026-12-07T12:47:57+00:00",
-      "source": "দেশ রূপান্তর",
-      "publisherName": "দেশ রূপান্তর",
-      "sourceEvidence": [
-        "দেশ রূপান্তর"
-      ],
-      "sourceLinks": [
-        {
-          "name": "দেশ রূপান্তর",
-          "url": "https://www.deshrupantor.com/740787/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A-%E0%A6%AB%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%82-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%AB%E0%A7%81%E0%A6%9F%E0%A6%AC%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "দেশ রূপান্তর",
-          "title": "বাংলাদেশে ম্যাচ ফিক্সিং নিয়ে পাকিস্তানি ফুটবলারের বিস্ফোরক মন্তব্য - দেশ রূপান্তর",
-          "summary": "বাংলাদেশে ম্যাচ ফিক্সিং নিয়ে পাকিস্তানি ফুটবলারের বিস্ফোরক মন্তব্য দেশ রূপান্তর",
-          "url": "https://www.deshrupantor.com/740787/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A-%E0%A6%AB%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%82-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%AB%E0%A7%81%E0%A6%9F%E0%A6%AC%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0c613a1dd955a6f9c70134c1743f1cb7"
     },
     {
       "title": "পর্তুগালে সড়ক দুর্ঘটনায় বাংলাদেশি যুবক নিহত - কালের কণ্ঠ",
