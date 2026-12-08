@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-08T11:25:47.099400+00:00",
-  "updatedAt": "2026-12-08T11:25:47.099400+00:00",
+  "generatedAt": "2026-12-08T11:36:06.892532+00:00",
+  "updatedAt": "2026-12-08T11:36:06.892532+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 55,
   "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 26,
+  "directHealthySourceCount": 21,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 34,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 12,
+      "fallbackItems": 13,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -559,7 +559,7 @@
       "domain": "sangbad.net.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "feed redirected outside its publisher domain",
+      "directError": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -574,7 +574,7 @@
       "domain": "dhakacourier.com.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "The read operation timed out",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 1,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 45,
+  "candidateCount": 42,
   "alertItems": [
+    {
+      "title": "৯০ শতাংশ ভবনে নেই পর্যাপ্ত নিরাপত্তা ব্যবস্থা; সিলেটের বহুতল ভবনে আগুনের ঝুঁকি | Fire|Independent TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=9K1fcoa6lVY",
+      "publisherUrl": "https://www.youtube.com/watch?v=9K1fcoa6lVY",
+      "publishedAt": "2026-12-08T11:30:31+00:00",
+      "source": "Independent Television",
+      "publisherName": "Independent Television",
+      "sourceEvidence": [
+        "Independent Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Independent Television · YouTube",
+          "url": "https://www.youtube.com/watch?v=9K1fcoa6lVY"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Independent Television",
+          "title": "৯০ শতাংশ ভবনে নেই পর্যাপ্ত নিরাপত্তা ব্যবস্থা; সিলেটের বহুতল ভবনে আগুনের ঝুঁকি | Fire|Independent TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=9K1fcoa6lVY"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "542fd9161cf53666e8c1fbe3d950058a"
+    },
     {
       "title": "পাকিস্তানে শ্রমিক ক্যাম্পে হামলার ঘটনায় বাংলাদেশের নিন্দা | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
       "summary": "পাকিস্তানে শ্রমিক ক্যাম্পে হামলার ঘটনায় বাংলাদেশের নিন্দা | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
@@ -1021,17 +1052,12 @@
       "source": "Dhaka Tribune Bangla",
       "publisherName": "Dhaka Tribune Bangla",
       "sourceEvidence": [
-        "Dhaka Tribune Bangla",
-        "Ajker Patrika"
+        "Dhaka Tribune Bangla"
       ],
       "sourceLinks": [
         {
           "name": "Dhaka Tribune Bangla",
           "url": "https://bangla.dhakatribune.com/bangladesh/114555/%E0%A6%AC%E0%A7%87%E0%A6%B2%E0%A7%81%E0%A6%9A%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%96%E0%A6%A8%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87-%E0%A6%B8%E0%A6%B6%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE"
-        },
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/national/ajpi7gddg70wg"
         }
       ],
       "category": "Bangladesh",
@@ -1043,17 +1069,10 @@
           "title": "বেলুচিস্তানে খনি প্রকল্পে সশস্ত্র হামলা, নিন্দা জানালো বাংলাদেশ - Dhaka Tribune Bangla",
           "summary": "বেলুচিস্তানে খনি প্রকল্পে সশস্ত্র হামলা, নিন্দা জানালো বাংলাদেশ Dhaka Tribune Bangla",
           "url": "https://bangla.dhakatribune.com/bangladesh/114555/%E0%A6%AC%E0%A7%87%E0%A6%B2%E0%A7%81%E0%A6%9A%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%96%E0%A6%A8%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87-%E0%A6%B8%E0%A6%B6%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE"
-        },
-        {
-          "name": "Ajker Patrika",
-          "title": "পাকিস্তানের বেলুচিস্তানে খনি প্রকল্পে সশস্ত্র হামলার নিন্দা জানাল বাংলাদেশ - Ajker Patrika",
-          "summary": "পাকিস্তানের বেলুচিস্তানে খনি প্রকল্পে সশস্ত্র হামলার নিন্দা জানাল বাংলাদেশ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/national/ajpi7gddg70wg",
-          "incidentDateText": "০৮ ডিসেম্বর ২০২৬"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "eeaa911b76674dc87f296f3b05043326"
+      "corroborationCount": 1,
+      "alertEventId": "6e3ba437fdf448ca0db979fadb78671b"
     },
     {
       "title": "পাকিস্তানে সন্ত্রাসী হামলার তীব্র নিন্দা বাংলাদেশের - Channel 24",
@@ -1138,17 +1157,12 @@
       "publisherName": "কালের কণ্ঠ",
       "sourceEvidence": [
         "কালের কণ্ঠ",
-        "দেশ রূপান্তর",
         "দৈনিক ইনকিলাব"
       ],
       "sourceLinks": [
         {
           "name": "কালের কণ্ঠ",
           "url": "https://www.kalerkantho.com/online/national/2026/12/08/1778087"
-        },
-        {
-          "name": "দেশ রূপান্তর",
-          "url": "https://www.deshrupantor.com/amp/740986/%E0%A6%AC%E0%A7%87%E0%A6%B2%E0%A7%81%E0%A6%9A%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%96%E0%A6%A8%E0%A6%BF-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE"
         },
         {
           "name": "দৈনিক ইনকিলাব",
@@ -1166,19 +1180,13 @@
           "url": "https://www.kalerkantho.com/online/national/2026/12/08/1778087"
         },
         {
-          "name": "দেশ রূপান্তর",
-          "title": "বেলুচিস্তানে খনি শ্রমিকদের ওপর হামলার নিন্দা বাংলাদেশের - দেশ রূপান্তর",
-          "summary": "বেলুচিস্তানে খনি শ্রমিকদের ওপর হামলার নিন্দা বাংলাদেশের দেশ রূপান্তর",
-          "url": "https://www.deshrupantor.com/amp/740986/%E0%A6%AC%E0%A7%87%E0%A6%B2%E0%A7%81%E0%A6%9A%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%96%E0%A6%A8%E0%A6%BF-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE"
-        },
-        {
           "name": "দৈনিক ইনকিলাব",
           "title": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলার নিন্দা বাংলাদেশের - দৈনিক ইনকিলাব",
           "summary": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলার নিন্দা বাংলাদেশের দৈনিক ইনকিলাব",
           "url": "https://dailyinqilab.com/national/news/972125"
         }
       ],
-      "corroborationCount": 3,
+      "corroborationCount": 2,
       "alertEventId": "6cc716691a7f2427b1ee3682f5748627"
     },
     {
@@ -1653,37 +1661,6 @@
       "alertEventId": "304dbc76fddd973d1c3b36aff4a8f7b5"
     },
     {
-      "title": "ঢাকা-খুলনা মহাসড়কে তিন গাড়ির সংঘর্ষে প্রাণ গেলো ৫ জনের",
-      "summary": "ফরিদপুরের নগরকান্দায় ঢাকা-খুলনা মহাসড়কে যাত্রীবাহী দুটি বাস ও একটি কাভার্ড ভ্যানের সংঘর্ষে পাঁচজন নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন অন্তত ১৫ থেকে ২০ জন। মঙ্গলবার (৮ ডিসেম্বর) সকাল সাড়ে ৭টার দিকে নগরকান্দা উপজেলার চরযোশরদী ইউনিয়নের গজারিয়া এলাকায় শাহিন মাতুব্বরের বাড়ির সামনে এ দুর্ঘটনা ঘটে। নগরকান্দা থানার ওসি রাসুল সামদানী আজাদ জানান, ঢাকা থেকে খুলনাগামী একটি কাভার্ড ভ্যানের সঙ্গে খুলনা থেকে... বিস্তারিত",
-      "link": "https://www.banglatribune.com/country/dhaka/985935/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A7%9C%E0%A6%95%E0%A7%87-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2%E0%A7%8B-%E0%A7%AB",
-      "publisherUrl": "https://www.banglatribune.com/country/dhaka/985935/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A7%9C%E0%A6%95%E0%A7%87-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2%E0%A7%8B-%E0%A7%AB",
-      "publishedAt": "2026-12-08T03:59:43+00:00",
-      "source": "Bangla Tribune",
-      "publisherName": "Bangla Tribune",
-      "sourceEvidence": [
-        "Bangla Tribune"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/country/dhaka/985935/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A7%9C%E0%A6%95%E0%A7%87-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2%E0%A7%8B-%E0%A7%AB"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bangla Tribune",
-          "title": "ঢাকা-খুলনা মহাসড়কে তিন গাড়ির সংঘর্ষে প্রাণ গেলো ৫ জনের",
-          "summary": "ফরিদপুরের নগরকান্দায় ঢাকা-খুলনা মহাসড়কে যাত্রীবাহী দুটি বাস ও একটি কাভার্ড ভ্যানের সংঘর্ষে পাঁচজন নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন অন্তত ১৫ থেকে ২০ জন। মঙ্গলবার (৮ ডিসেম্বর) সকাল সাড়ে ৭টার দিকে নগরকান্দা উপজেলার চরযোশরদী ইউনিয়নের গজারিয়া এলাকায় শাহিন মাতুব্বরের বাড়ির সামনে এ দুর্ঘটনা ঘটে। নগরকান্দা থানার ওসি রাসুল সামদানী আজাদ জানান, ঢাকা থেকে খুলনাগামী একটি কাভার্ড ভ্যানের সঙ্গে খুলনা থেকে... বিস্তারিত",
-          "url": "https://www.banglatribune.com/country/dhaka/985935/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A7%9C%E0%A6%95%E0%A7%87-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2%E0%A7%8B-%E0%A7%AB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "7e4bad0e8ca0cce351cfd2cd600ebea3"
-    },
-    {
       "title": "ফরিদপুরে বাস ও কাভার্ড ভ্যানের মুখোমুখি সংঘর্ষে মা–মেয়েসহ পাঁচজন নিহত",
       "summary": "ঢাকা-খুলনা মহাসড়কে ফরিদপুরের গজারিয়া বাসস্ট্যান্ড এলাকায় বাস ও কাভার্ডভ্যানের মুখোমুখি সংঘর্ষ হয়।",
       "link": "https://www.prothomalo.com/bangladesh/district/5d2o4uc4ye",
@@ -1713,6 +1690,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "3aed4cb9a1042a429d3cd6112e8d3292"
+    },
+    {
+      "title": "যশোরে বিএনপি নেতার বাড়ির উঠানে মিলল ককটেল, সঙ্গে চিরকুটে হত্যার হুমকি - Bonik Barta",
+      "summary": "যশোরে বিএনপি নেতার বাড়ির উঠানে মিলল ককটেল, সঙ্গে চিরকুটে হত্যার হুমকি Bonik Barta",
+      "link": "https://bonikbarta.com/bangladesh/FnafPcBlyH46DnXO",
+      "publisherUrl": "https://bonikbarta.com/bangladesh/FnafPcBlyH46DnXO",
+      "publishedAt": "2026-12-08T02:02:11+00:00",
+      "source": "Bonik Barta",
+      "publisherName": "Bonik Barta",
+      "sourceEvidence": [
+        "Bonik Barta"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/FnafPcBlyH46DnXO"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Bonik Barta",
+          "title": "যশোরে বিএনপি নেতার বাড়ির উঠানে মিলল ককটেল, সঙ্গে চিরকুটে হত্যার হুমকি - Bonik Barta",
+          "summary": "যশোরে বিএনপি নেতার বাড়ির উঠানে মিলল ককটেল, সঙ্গে চিরকুটে হত্যার হুমকি Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/FnafPcBlyH46DnXO"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "4b044fa012abc629687ca9e8deefa4ba"
     },
     {
       "title": "জামালপুরে পুলিশ ও কার্যক্রম নিষিদ্ধ আ.লীগ নেতাকর্মীদের সংঘর্ষ - Jamuna Television",
@@ -1797,37 +1805,6 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "f93c2585ba0842dba3f26fa7e1430207"
-    },
-    {
-      "title": "ঠাকুরগাঁওয়ে পৃথক দুর্ঘটনায় ৩ জন নিহত - Risingbd.com",
-      "summary": "ঠাকুরগাঁওয়ে পৃথক দুর্ঘটনায় ৩ জন নিহত Risingbd.com",
-      "link": "https://www.risingbd.com/bangladesh/news/674539",
-      "publisherUrl": "https://www.risingbd.com/bangladesh/news/674539",
-      "publishedAt": "2026-12-07T18:42:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
-      "sourceEvidence": [
-        "Risingbd.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/674539"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Risingbd.com",
-          "title": "ঠাকুরগাঁওয়ে পৃথক দুর্ঘটনায় ৩ জন নিহত - Risingbd.com",
-          "summary": "ঠাকুরগাঁওয়ে পৃথক দুর্ঘটনায় ৩ জন নিহত Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/674539"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ebc4ad37c5a1d3aab6831ceb29bfd11b"
     },
     {
       "title": "চট্টগ্রামের একটি কারখানায় আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিসের ৭টি ইউনিট - Jamuna Television",
@@ -2014,37 +1991,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "c2f2697e7fb9b441b1c3ab3514702277"
-    },
-    {
-      "title": "বাংলাদেশে ম্যাচ ফিক্সিং নিয়ে পাকিস্তানি ফুটবলারের বিস্ফোরক মন্তব্য - দেশ রূপান্তর",
-      "summary": "বাংলাদেশে ম্যাচ ফিক্সিং নিয়ে পাকিস্তানি ফুটবলারের বিস্ফোরক মন্তব্য দেশ রূপান্তর",
-      "link": "https://www.deshrupantor.com/amp/740787/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A-%E0%A6%AB%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%82-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%AB%E0%A7%81%E0%A6%9F%E0%A6%AC%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0",
-      "publisherUrl": "https://www.deshrupantor.com/amp/740787/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A-%E0%A6%AB%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%82-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%AB%E0%A7%81%E0%A6%9F%E0%A6%AC%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2026-12-07T12:47:57+00:00",
-      "source": "দেশ রূপান্তর",
-      "publisherName": "দেশ রূপান্তর",
-      "sourceEvidence": [
-        "দেশ রূপান্তর"
-      ],
-      "sourceLinks": [
-        {
-          "name": "দেশ রূপান্তর",
-          "url": "https://www.deshrupantor.com/amp/740787/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A-%E0%A6%AB%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%82-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%AB%E0%A7%81%E0%A6%9F%E0%A6%AC%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "দেশ রূপান্তর",
-          "title": "বাংলাদেশে ম্যাচ ফিক্সিং নিয়ে পাকিস্তানি ফুটবলারের বিস্ফোরক মন্তব্য - দেশ রূপান্তর",
-          "summary": "বাংলাদেশে ম্যাচ ফিক্সিং নিয়ে পাকিস্তানি ফুটবলারের বিস্ফোরক মন্তব্য দেশ রূপান্তর",
-          "url": "https://www.deshrupantor.com/amp/740787/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A-%E0%A6%AB%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%82-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%AB%E0%A7%81%E0%A6%9F%E0%A6%AC%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0c613a1dd955a6f9c70134c1743f1cb7"
     },
     {
       "title": "পর্তুগালে সড়ক দুর্ঘটনায় বাংলাদেশি যুবক নিহত - কালের কণ্ঠ",
