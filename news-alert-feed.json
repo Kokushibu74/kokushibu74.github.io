@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-09T06:55:43.285668+00:00",
-  "updatedAt": "2026-12-09T06:55:43.285668+00:00",
+  "generatedAt": "2026-12-09T07:10:41.848938+00:00",
+  "updatedAt": "2026-12-09T07:10:41.848938+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 9,
+  "healthySourceCount": 47,
+  "failedSourceCount": 8,
+  "directHealthySourceCount": 14,
+  "fallbackHealthySourceCount": 33,
+  "directFailedSourceCount": 41,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 6,
+      "fallbackItems": 7,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -467,17 +467,17 @@
     {
       "name": "Ajker Patrika",
       "domain": "ajkerpatrika.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Manab Zamin",
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Courier",
@@ -722,47 +722,47 @@
     {
       "name": "Jamuna TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Somoy TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV YouTube",
@@ -782,17 +782,17 @@
     {
       "name": "DBC News YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Independent Television YouTube",
@@ -812,36 +812,67 @@
     {
       "name": "News24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "RTV News YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     }
   ],
-  "candidateCount": 35,
+  "candidateCount": 33,
   "alertItems": [
+    {
+      "title": "চাঁদা না দেওয়ায় ইটভাটার চুল্লির আগুন নিভিয়ে দিল মুখোশধারীরা",
+      "summary": "লক্ষ্মীপুরে ১০ লাখ টাকা চাঁদার দাবিতে এইচ বি ব্রিকস নামে একটি ইটভাটায় হামলা ও ভাঙচুর চালিয়েছে ১৫-২০ জন মুখোশধারী। এ সময় তারা ইটভাটার চুল্লির আগুন নিভিয়ে দেয় এবং ককটেল বিস্ফোরণ ঘটায়। মঙ্গলবার (৮ ডিসেম্বর) রাত সাড়ে ১২টার দিকে সদর উপজেলার তেওয়ারীগঞ্জ ইউনিয়নের আন্ধারমানিক এলাকায় এ ঘটনা ঘটে। ইটভাটার স্বত্বাধিকারী রুবেল হাওলাদার এ তথ্য নিশ্চিত করেছেন। রুবেল হাওলাদার জানান, রাত সাড়ে ১২টার দিকে ১৫... বিস্তারিত",
+      "link": "https://www.banglatribune.com/country/chitagong/986224/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A6%BE-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%87%E0%A6%9F%E0%A6%AD%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%81%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%B2",
+      "publisherUrl": "https://www.banglatribune.com/country/chitagong/986224/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A6%BE-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%87%E0%A6%9F%E0%A6%AD%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%81%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%B2",
+      "publishedAt": "2026-12-09T06:57:15+00:00",
+      "source": "Bangla Tribune",
+      "publisherName": "Bangla Tribune",
+      "sourceEvidence": [
+        "Bangla Tribune"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/country/chitagong/986224/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A6%BE-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%87%E0%A6%9F%E0%A6%AD%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%81%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%B2"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Bangla Tribune",
+          "title": "চাঁদা না দেওয়ায় ইটভাটার চুল্লির আগুন নিভিয়ে দিল মুখোশধারীরা",
+          "summary": "লক্ষ্মীপুরে ১০ লাখ টাকা চাঁদার দাবিতে এইচ বি ব্রিকস নামে একটি ইটভাটায় হামলা ও ভাঙচুর চালিয়েছে ১৫-২০ জন মুখোশধারী। এ সময় তারা ইটভাটার চুল্লির আগুন নিভিয়ে দেয় এবং ককটেল বিস্ফোরণ ঘটায়। মঙ্গলবার (৮ ডিসেম্বর) রাত সাড়ে ১২টার দিকে সদর উপজেলার তেওয়ারীগঞ্জ ইউনিয়নের আন্ধারমানিক এলাকায় এ ঘটনা ঘটে। ইটভাটার স্বত্বাধিকারী রুবেল হাওলাদার এ তথ্য নিশ্চিত করেছেন। রুবেল হাওলাদার জানান, রাত সাড়ে ১২টার দিকে ১৫... বিস্তারিত",
+          "url": "https://www.banglatribune.com/country/chitagong/986224/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A6%BE-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%87%E0%A6%9F%E0%A6%AD%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%81%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%B2"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "a98a9f44c14129204620266632119250"
+    },
     {
       "title": "বাংলাদেশ পেট্রোলিয়াম করপোরেশনের কার্যালয়ে পেট্রোল বোমা নিক্ষেপ",
       "summary": "বাংলাদেশ পেট্রোলিয়াম করপোরেশনের (বিপিসি) প্রধান কার্যালয়ের প্রধান ফটকে পেট্রোল বোমা নিক্ষেপ করেছে দুর্বৃত্তরা। বুধবার (৯ ডিসেম্বর) ভোরে এ ঘটনা ঘটে। আনসার ও গ্রাম প্রতিরক্ষা বাহিনীর সহকারী পরিচালক ও গণসংযোগ কর্মকর্তা মো. নাজমুস সাকিব জানান, ঘটনার সময় ঘন কুয়াশার মধ্যে বিপিসির প্রধান ফটকে দায়িত্ব পালন করছিলেন আনসার সদস্যরা। ওই সময় একটি মোটরসাইকেল ফটকের সামনে এসে থামলে তিনি সতর্কতামূলক বাঁশি... বিস্তারিত",
@@ -1034,37 +1065,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "d34104497b0ddb6be3f4b3bd0eaf0664"
-    },
-    {
-      "title": "খাগড়াছড়িতে বসতঘরে আগুনে বৃদ্ধ দম্পতির মৃত্যু, কক্সবাজারে রিসোর্টে অগ্নিকাণ্ড | DBC NEWS",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=LW8F1H3fzms",
-      "publisherUrl": "https://www.youtube.com/watch?v=LW8F1H3fzms",
-      "publishedAt": "2026-12-09T02:05:16+00:00",
-      "source": "DBC News",
-      "publisherName": "DBC News",
-      "sourceEvidence": [
-        "DBC News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "DBC News · YouTube",
-          "url": "https://www.youtube.com/watch?v=LW8F1H3fzms"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "DBC News",
-          "title": "খাগড়াছড়িতে বসতঘরে আগুনে বৃদ্ধ দম্পতির মৃত্যু, কক্সবাজারে রিসোর্টে অগ্নিকাণ্ড | DBC NEWS",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=LW8F1H3fzms"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "4df654655bddb39c6d543d6e315f6983"
     },
     {
       "title": "ছাত্রদল নেতার বাড়িতে পেট্রোল বোমা ছুড়ে অগ্নিসংযোগ, বললেন নিষিদ্ধ ছাত্রলীগ জড়িত",
@@ -1318,6 +1318,37 @@
       "alertEventId": "59c5c5243eb851f45dd2a279babbe8db"
     },
     {
+      "title": "লক্ষ্মীপুরে আগুনে দগ্ধ হয়ে গৃহবধূর মৃত্যু, তিন দিন পর দাফন - Risingbd.com",
+      "summary": "লক্ষ্মীপুরে আগুনে দগ্ধ হয়ে গৃহবধূর মৃত্যু, তিন দিন পর দাফন Risingbd.com",
+      "link": "https://www.risingbd.com/bangladesh/news/674651",
+      "publisherUrl": "https://www.risingbd.com/bangladesh/news/674651",
+      "publishedAt": "2026-12-08T12:16:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
+      "sourceEvidence": [
+        "Risingbd.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/674651"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Risingbd.com",
+          "title": "লক্ষ্মীপুরে আগুনে দগ্ধ হয়ে গৃহবধূর মৃত্যু, তিন দিন পর দাফন - Risingbd.com",
+          "summary": "লক্ষ্মীপুরে আগুনে দগ্ধ হয়ে গৃহবধূর মৃত্যু, তিন দিন পর দাফন Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/674651"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "67d44e21a1a15986b79e8b9d49b3c2d1"
+    },
+    {
       "title": "পাকিস্তানে শ্রমিক ক্যাম্পে হামলার ঘটনায় বাংলাদেশের নিন্দা | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
       "summary": "পাকিস্তানে শ্রমিক ক্যাম্পে হামলার ঘটনায় বাংলাদেশের নিন্দা | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
       "link": "https://www.bssnews.net/bangla/national/368002",
@@ -1360,37 +1391,6 @@
       "alertEventId": "907df9c490295cd5399ab1e5c2f5a8fe"
     },
     {
-      "title": "মালয়েশিয়ায় সড়ক দুর্ঘটনায় নিরাপত্তাকর্মীর মৃত্যুতে অভিযুক্ত বাংলাদেশি শিক্ষার্থী তারান্নুম - Ajker Patrika",
-      "summary": "মালয়েশিয়ায় সড়ক দুর্ঘটনায় নিরাপত্তাকর্মীর মৃত্যুতে অভিযুক্ত বাংলাদেশি শিক্ষার্থী তারান্নুম Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/international/asia/ajpyn74bw2881",
-      "publisherUrl": "https://www.ajkerpatrika.com/international/asia/ajpyn74bw2881",
-      "publishedAt": "2026-12-08T10:43:19+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/international/asia/ajpyn74bw2881"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "মালয়েশিয়ায় সড়ক দুর্ঘটনায় নিরাপত্তাকর্মীর মৃত্যুতে অভিযুক্ত বাংলাদেশি শিক্ষার্থী তারান্নুম - Ajker Patrika",
-          "summary": "মালয়েশিয়ায় সড়ক দুর্ঘটনায় নিরাপত্তাকর্মীর মৃত্যুতে অভিযুক্ত বাংলাদেশি শিক্ষার্থী তারান্নুম Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/international/asia/ajpyn74bw2881"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "a242e66c31a750b3fbad8dd8551acc29"
-    },
-    {
       "title": "পাকিস্তানের বিমান হামলায় আফগানিস্তানে তিন ডজনের বেশি নিহত - dhakapost.com",
       "summary": "পাকিস্তানের বিমান হামলায় আফগানিস্তানে তিন ডজনের বেশি নিহত dhakapost.com",
       "link": "https://www.dhakapost.com/international/503888",
@@ -1426,37 +1426,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "eda26ba92c748fb8caf3bb91f8be82c4"
-    },
-    {
-      "title": "মালয়েশিয়ায় প্রাণঘাতী সড়ক দুর্ঘটনা: জামিন পেলেন অভিযুক্ত বাংলাদেশি শিক্ষার্থী - দৈনিক ইনকিলাব",
-      "summary": "মালয়েশিয়ায় প্রাণঘাতী সড়ক দুর্ঘটনা: জামিন পেলেন অভিযুক্ত বাংলাদেশি শিক্ষার্থী দৈনিক ইনকিলাব",
-      "link": "https://dailyinqilab.com/international/news/972160",
-      "publisherUrl": "https://dailyinqilab.com/international/news/972160",
-      "publishedAt": "2026-12-08T09:50:44+00:00",
-      "source": "দৈনিক ইনকিলাব",
-      "publisherName": "দৈনিক ইনকিলাব",
-      "sourceEvidence": [
-        "দৈনিক ইনকিলাব"
-      ],
-      "sourceLinks": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/international/news/972160"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "মালয়েশিয়ায় প্রাণঘাতী সড়ক দুর্ঘটনা: জামিন পেলেন অভিযুক্ত বাংলাদেশি শিক্ষার্থী - দৈনিক ইনকিলাব",
-          "summary": "মালয়েশিয়ায় প্রাণঘাতী সড়ক দুর্ঘটনা: জামিন পেলেন অভিযুক্ত বাংলাদেশি শিক্ষার্থী দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/international/news/972160"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "be471e015d9b42d703542f0a047f3aa4"
     },
     {
       "title": "পাকিস্তানে শ্রমিকদের ক্যাম্পে হামলার নিন্দা বাংলাদেশের - Manab Zamin",
@@ -1634,37 +1603,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "bdf0a03fd902d2dd47b3e8a4f2de9bba"
-    },
-    {
-      "title": "পাকিস্তানের বেলুচিস্তানে খনি প্রকল্পে সশস্ত্র হামলার নিন্দা জানাল বাংলাদেশ - Ajker Patrika",
-      "summary": "পাকিস্তানের বেলুচিস্তানে খনি প্রকল্পে সশস্ত্র হামলার নিন্দা জানাল বাংলাদেশ Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/national/ajpi7gddg70wg",
-      "publisherUrl": "https://www.ajkerpatrika.com/national/ajpi7gddg70wg",
-      "publishedAt": "2026-12-08T08:05:37+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/national/ajpi7gddg70wg"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "পাকিস্তানের বেলুচিস্তানে খনি প্রকল্পে সশস্ত্র হামলার নিন্দা জানাল বাংলাদেশ - Ajker Patrika",
-          "summary": "পাকিস্তানের বেলুচিস্তানে খনি প্রকল্পে সশস্ত্র হামলার নিন্দা জানাল বাংলাদেশ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/national/ajpi7gddg70wg"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "eeaa911b76674dc87f296f3b05043326"
     },
     {
       "title": "সুনামগঞ্জে নৈরাজ্য ও অগ্নিসংযোগের প্রতিবাদে স্বেচ্ছাসেবক দলের বিক্ষোভ - Barta 24",
