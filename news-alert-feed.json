@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-09T17:15:46.941166+00:00",
-  "updatedAt": "2026-12-09T17:15:46.941166+00:00",
+  "generatedAt": "2026-12-09T17:30:44.719271+00:00",
+  "updatedAt": "2026-12-09T17:30:44.719271+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 51,
+  "failedSourceCount": 4,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -482,32 +482,32 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Naya Diganta",
@@ -559,7 +559,7 @@
       "domain": "sangbad.net.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "feed redirected outside its publisher domain",
+      "directError": "<urlopen error timed out>",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -572,24 +572,9 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
-    },
-    {
-      "name": "The Business Post",
-      "domain": "businesspostbd.com",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "feed redirected outside its publisher domain",
+      "directError": "HTTP 404",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -598,6 +583,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "The Business Post",
+      "domain": "businesspostbd.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "feed redirected outside its publisher domain",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "BD24Live",
@@ -617,32 +617,32 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 9,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "GDACS",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 19,
+  "candidateCount": 18,
   "alertItems": [
+    {
+      "title": "নারায়ণগঞ্জের এসপির গাড়িতে ট্রাকের ধাক্কা, বড় দুর্ঘটনা থেকে রক্ষা",
+      "summary": "নারায়ণগঞ্জ জেলা পুলিশ সুপার (এসপি) হাবিবুর রহমানের গাড়িতে সজোরে ধাক্কা দিয়েছে দ্রুতগতির ট্রাক। ট্রাকের ধাক্কায় পুলিশ সুপারের গাড়ির সামনের অংশ...",
+      "link": "https://www.jagonews24.com/country/news/1188735",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1188735",
+      "publishedAt": "2026-12-09T17:26:35+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1188735"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "নারায়ণগঞ্জের এসপির গাড়িতে ট্রাকের ধাক্কা, বড় দুর্ঘটনা থেকে রক্ষা",
+          "summary": "নারায়ণগঞ্জ জেলা পুলিশ সুপার (এসপি) হাবিবুর রহমানের গাড়িতে সজোরে ধাক্কা দিয়েছে দ্রুতগতির ট্রাক। ট্রাকের ধাক্কায় পুলিশ সুপারের গাড়ির সামনের অংশ...",
+          "url": "https://www.jagonews24.com/country/news/1188735"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "f06b9813808d1cdd1e50778ed4ce3a22"
+    },
     {
       "title": "চট্টগ্রামে দুর্বৃত্তের গুলিতে স্বেচ্ছাসেবক দল নেতা নিহত | Chattogram | BNP | Death | Jamuna TV",
       "summary": "",
@@ -872,37 +903,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "e0c87e4396fced416b1726f04f984215"
-    },
-    {
-      "title": "হাইমচরে অগ্নিকাণ্ডে ক্ষতিগ্রস্ত দু’পরিবারকে এমপি মানিকের সহায়তা",
-      "summary": "চাঁদপুরের হাইমচরে অগ্নিকাণ্ডে বসতঘর পুড়ে ক্ষতিগ্রস্ত দুটি পরিবারের পাশে দাঁড়িয়েছেন চাঁদপুর-৩ আসনের সংসদ সদস্য শেখ ফরিদ আহমেদ মানিক। তাঁর পক্ষ থেকে ক্ষতিগ্রস্ত পরিবার দুটিকে ঢেউটিন, শুকনো খাবার ও নগদ অর্থ সহায়তা দেওয়া হয়েছে। বুধবার (৯ ডিসেম্বর) সকাল ১১টায় উপজেলা পরিষদের সামনে ক্ষতিগ্রস্ত পরিবারের সদস্যদের হাতে এসব সহায়তা তুলে দেওয়া হয়। মঙ্গলবার (০৮ ডিসেম্বর) উপজেলার ৩ ...",
-      "link": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%87%e0%a6%ae%e0%a6%9a%e0%a6%b0%e0%a7%87-%e0%a6%85%e0%a6%97%e0%a7%8d%e0%a6%a8%e0%a6%bf%e0%a6%95%e0%a6%be%e0%a6%a3%e0%a7%8d%e0%a6%a1%e0%a7%87-%e0%a6%95%e0%a7%8d%e0%a6%b7-3/",
-      "publisherUrl": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%87%e0%a6%ae%e0%a6%9a%e0%a6%b0%e0%a7%87-%e0%a6%85%e0%a6%97%e0%a7%8d%e0%a6%a8%e0%a6%bf%e0%a6%95%e0%a6%be%e0%a6%a3%e0%a7%8d%e0%a6%a1%e0%a7%87-%e0%a6%95%e0%a7%8d%e0%a6%b7-3/",
-      "publishedAt": "2026-12-09T15:15:15+00:00",
-      "source": "Chandpur Times",
-      "publisherName": "Chandpur Times",
-      "sourceEvidence": [
-        "Chandpur Times"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chandpur Times",
-          "url": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%87%e0%a6%ae%e0%a6%9a%e0%a6%b0%e0%a7%87-%e0%a6%85%e0%a6%97%e0%a7%8d%e0%a6%a8%e0%a6%bf%e0%a6%95%e0%a6%be%e0%a6%a3%e0%a7%8d%e0%a6%a1%e0%a7%87-%e0%a6%95%e0%a7%8d%e0%a6%b7-3/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chandpur Times",
-          "title": "হাইমচরে অগ্নিকাণ্ডে ক্ষতিগ্রস্ত দু’পরিবারকে এমপি মানিকের সহায়তা",
-          "summary": "চাঁদপুরের হাইমচরে অগ্নিকাণ্ডে বসতঘর পুড়ে ক্ষতিগ্রস্ত দুটি পরিবারের পাশে দাঁড়িয়েছেন চাঁদপুর-৩ আসনের সংসদ সদস্য শেখ ফরিদ আহমেদ মানিক। তাঁর পক্ষ থেকে ক্ষতিগ্রস্ত পরিবার দুটিকে ঢেউটিন, শুকনো খাবার ও নগদ অর্থ সহায়তা দেওয়া হয়েছে। বুধবার (৯ ডিসেম্বর) সকাল ১১টায় উপজেলা পরিষদের সামনে ক্ষতিগ্রস্ত পরিবারের সদস্যদের হাতে এসব সহায়তা তুলে দেওয়া হয়। মঙ্গলবার (০৮ ডিসেম্বর) উপজেলার ৩ ...",
-          "url": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%87%e0%a6%ae%e0%a6%9a%e0%a6%b0%e0%a7%87-%e0%a6%85%e0%a6%97%e0%a7%8d%e0%a6%a8%e0%a6%bf%e0%a6%95%e0%a6%be%e0%a6%a3%e0%a7%8d%e0%a6%a1%e0%a7%87-%e0%a6%95%e0%a7%8d%e0%a6%b7-3/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "e6a85f2509ba8ce5626d796bd4ad681b"
     },
     {
       "title": "চট্টগ্রামে দুর্বৃত্তের গুলিতে স্বেচ্ছাসেবক দল নেতা নিহত - Jamuna Television",
@@ -1195,20 +1195,20 @@
       "alertEventId": "f52bcd43863da0b5df0366633a8590f6"
     },
     {
-      "title": "বগুড়ায় পরিত্যক্ত ভবন থেকে ককটেল-পেট্রোল বোমা উদ্ধার - Dhaka Tribune Bangla",
-      "summary": "বগুড়ায় পরিত্যক্ত ভবন থেকে ককটেল-পেট্রোল বোমা উদ্ধার Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114612/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114612/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE",
-      "publishedAt": "2026-12-09T08:59:52+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
+      "title": "প্রাণঘাতী হামলার দাবি আফগানিস্তানের, পাকিস্তান বলল কেউ হতাহত হয়নি - dhakapost.com",
+      "summary": "প্রাণঘাতী হামলার দাবি আফগানিস্তানের, পাকিস্তান বলল কেউ হতাহত হয়নি dhakapost.com",
+      "link": "https://www.dhakapost.com/international/504126",
+      "publisherUrl": "https://www.dhakapost.com/international/504126",
+      "publishedAt": "2026-12-09T09:49:10+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
       "sourceEvidence": [
-        "Dhaka Tribune Bangla"
+        "dhakapost.com"
       ],
       "sourceLinks": [
         {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114612/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE"
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/international/504126"
         }
       ],
       "category": "Bangladesh",
@@ -1216,14 +1216,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Dhaka Tribune Bangla",
-          "title": "বগুড়ায় পরিত্যক্ত ভবন থেকে ককটেল-পেট্রোল বোমা উদ্ধার - Dhaka Tribune Bangla",
-          "summary": "বগুড়ায় পরিত্যক্ত ভবন থেকে ককটেল-পেট্রোল বোমা উদ্ধার Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114612/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE"
+          "name": "dhakapost.com",
+          "title": "প্রাণঘাতী হামলার দাবি আফগানিস্তানের, পাকিস্তান বলল কেউ হতাহত হয়নি - dhakapost.com",
+          "summary": "প্রাণঘাতী হামলার দাবি আফগানিস্তানের, পাকিস্তান বলল কেউ হতাহত হয়নি dhakapost.com",
+          "url": "https://www.dhakapost.com/international/504126"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "8fc1789699692364f1543b89853eb143"
+      "alertEventId": "c72d31080d930f80e63ca63bb12fbb09"
     },
     {
       "title": "সিলেট সীমান্তে বিএসএফ’র গুলিতে বাংলাদেশি মৃত্যু সবচেয়ে বেশি - Bangla Tribune",
@@ -1389,17 +1389,12 @@
       "source": "দৈনিক ইনকিলাব",
       "publisherName": "দৈনিক ইনকিলাব",
       "sourceEvidence": [
-        "দৈনিক ইনকিলাব",
-        "Daily Naya Diganta"
+        "দৈনিক ইনকিলাব"
       ],
       "sourceLinks": [
         {
           "name": "দৈনিক ইনকিলাব",
           "url": "https://dailyinqilab.com/national/news/972451"
-        },
-        {
-          "name": "Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/other/1076830"
         }
       ],
       "category": "Bangladesh",
@@ -1411,16 +1406,10 @@
           "title": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলা, নিন্দা জানাল বাংলাদেশ - দৈনিক ইনকিলাব",
           "summary": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলা, নিন্দা জানাল বাংলাদেশ দৈনিক ইনকিলাব",
           "url": "https://dailyinqilab.com/national/news/972451"
-        },
-        {
-          "name": "Daily Naya Diganta",
-          "title": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলার নিন্দা জানিয়েছে বাংলাদেশ: Daily Naya Diganta (দৈনিক নয়া দিগন্ত) - Daily Naya Diganta",
-          "summary": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলার নিন্দা জানিয়েছে বাংলাদেশ: Daily Naya Diganta (দৈনিক নয়া দিগন্ত) Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/other/1076830"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "c0c02a91c21ad2eb3fec0dfdfb6f463e"
+      "corroborationCount": 1,
+      "alertEventId": "1ecccd41ad53e61f54780bd0a97f0116"
     }
   ]
 }
