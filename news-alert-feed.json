@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-09T11:35:53.783123+00:00",
-  "updatedAt": "2026-12-09T11:35:53.783123+00:00",
+  "generatedAt": "2026-12-09T11:45:57.021305+00:00",
+  "updatedAt": "2026-12-09T11:45:57.021305+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 51,
-  "failedSourceCount": 4,
+  "healthySourceCount": 48,
+  "failedSourceCount": 7,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 31,
+  "fallbackHealthySourceCount": 28,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 31,
-  "fallbackWithItemsSourceCount": 24,
+  "fallbackOnlySourceCount": 28,
+  "fallbackWithItemsSourceCount": 21,
   "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 11,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "New Age",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -257,17 +257,17 @@
     {
       "name": "Samakal",
       "domain": "samakal.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Post",
@@ -572,24 +572,9 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
-    },
-    {
-      "name": "The Business Post",
-      "domain": "businesspostbd.com",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "feed redirected outside its publisher domain",
+      "directError": "HTTP 404",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -598,6 +583,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "The Business Post",
+      "domain": "businesspostbd.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "feed redirected outside its publisher domain",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "BD24Live",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 23,
+  "candidateCount": 22,
   "alertItems": [
     {
       "title": "সীমান্তে বিজিবি সদস্যের ওপর হামলা, অস্ত্র ছিনিয়ে নেওয়ার চেষ্টা",
@@ -872,6 +872,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "e297b0f717fe87230216f168a19aaea5"
+    },
+    {
+      "title": "ধানমন্ডিতে আগুনে পুড়ে সাবেক প্রকৌশলীর মৃত্যু - Dhaka Tribune Bangla",
+      "summary": "ধানমন্ডিতে আগুনে পুড়ে সাবেক প্রকৌশলীর মৃত্যু Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/114618/%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8C%E0%A6%B6%E0%A6%B2%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114618/%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8C%E0%A6%B6%E0%A6%B2%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81",
+      "publishedAt": "2026-12-09T10:29:19+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114618/%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8C%E0%A6%B6%E0%A6%B2%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "ধানমন্ডিতে আগুনে পুড়ে সাবেক প্রকৌশলীর মৃত্যু - Dhaka Tribune Bangla",
+          "summary": "ধানমন্ডিতে আগুনে পুড়ে সাবেক প্রকৌশলীর মৃত্যু Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114618/%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8C%E0%A6%B6%E0%A6%B2%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "a07d877f9e278bdc112a143e9ebeb975"
     },
     {
       "title": "উখিয়ায় আবারও রিসোর্টে আগুন, পুড়েছে একটি কক্ষ",
@@ -979,6 +1010,37 @@
       "alertEventId": "8fc1789699692364f1543b89853eb143"
     },
     {
+      "title": "সিলেট সীমান্তে বিএসএস’র গুলিতে বাংলাদেশি মৃত্যু সবচেয়ে বেশি - Bangla Tribune",
+      "summary": "সিলেট সীমান্তে বিএসএস’র গুলিতে বাংলাদেশি মৃত্যু সবচেয়ে বেশি Bangla Tribune",
+      "link": "https://www.banglatribune.com/law-and-crime/986252/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B8%E2%80%99%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81",
+      "publisherUrl": "https://www.banglatribune.com/law-and-crime/986252/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B8%E2%80%99%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81",
+      "publishedAt": "2026-12-09T08:59:47+00:00",
+      "source": "Bangla Tribune",
+      "publisherName": "Bangla Tribune",
+      "sourceEvidence": [
+        "Bangla Tribune"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/law-and-crime/986252/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B8%E2%80%99%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Bangla Tribune",
+          "title": "সিলেট সীমান্তে বিএসএস’র গুলিতে বাংলাদেশি মৃত্যু সবচেয়ে বেশি - Bangla Tribune",
+          "summary": "সিলেট সীমান্তে বিএসএস’র গুলিতে বাংলাদেশি মৃত্যু সবচেয়ে বেশি Bangla Tribune",
+          "url": "https://www.banglatribune.com/law-and-crime/986252/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B8%E2%80%99%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "4ef3afc8ac97529011d32b36e6ba99a2"
+    },
+    {
       "title": "ত্রিদেশীয় সীমান্তের পাহাড়ে আইন প্রয়োগ কেন কঠিন",
       "summary": "বান্দরবানের রুমা ও থানচির দুর্গম পাহাড়ে বাংলাদেশ, ভারতের মিজোরাম ও মিয়ানমারের চিন রাজ্যের সীমানা মিলেছে। এ অঞ্চলের বড় অংশে সড়ক নেই, বসতি কম, নজরদারিও সীমিত। এই সুযোগে মাদক আসে, মানুষ পাচার হয়, সশস্ত্র গোষ্ঠী চলাচল করে। ৩ ডিসেম্বর হাতিছড়াপাড়ায় কেএনএফের হামলা ও জিম্মির ঘটনা এই পটভূমিতেই ঘটেছে। দুর্গম ভূগোল বান্দরবান দেশের সবচেয়ে দুর্গম ও সবচেয়ে […] The post ত্রিদেশীয় সীমান্তের পাহাড়ে আইন প্রয়োগ কেন কঠিন appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/tri-border-bandarban-law-enforcement-knf-explainer-2/",
@@ -1079,11 +1141,7 @@
           "name": "Chattogram News",
           "title": "মিরসরাইয়ে দুর্বৃত্তের আগুনে পুড়ল কৃষকের চার একর জমির ধান",
           "summary": "বুকভরা আশা নিয়ে জমিতে আমন ধান চাষ করেছেন কৃষক মকসুদ আহম্মদ প্রকাশ মিয়াধন। রোপা থেকে শুরু করে ধান কাটা পর্যন্ত চার একর জমিতে ধান চাষে তাঁর প্রায় তিন লাখ টাকা খরচ হয়েছে। জমি থেকে ধান কেটে বাড়ির পাশে এনে স্তুপ করে রেখেছেন। এরপর মাড়াই করে বাজারে বিক্রি করবেন। কিন্তু দুর্বৃত্তের আগুন সব ধান পুড়ে ছাই […] The post মিরসরাইয়ে দুর্বৃত্তের আগুনে পুড়ল কৃষকের চার একর জমির ধান appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/162095",
-          "incidentDateText": "মঙ্গলবার (৮ ডিসেম্বর)",
-          "incidentTimeText": "বিকেল ৫টার দিকে",
-          "incidentTimeSource": "Chattogram News",
-          "locationText": "১১নং মঘাদিয়া ইউনিয়নে, চট্টগ্রাম, নোয়াপাড়া সিপির মোড় এলাকায়, বিষয়ে মিরসরাই থানার"
+          "url": "https://chattogramnews.com/archives/162095"
         }
       ],
       "corroborationCount": 1,
@@ -1114,11 +1172,7 @@
           "name": "Chattogram News",
           "title": "খাগড়াছড়িতে আগুনে পুড়ে প্রবীণ দম্পতির মৃত্যু",
           "summary": "খাগড়াছড়ির গুইমারায় বসতবাড়িতে আগুনে পুড়ে প্রবীণ দম্পতির মৃত্যু হয়েছে। মঙ্গলবার রাত সাড়ে ১১ টার দিকে গুইমারার রামসু বাজারের হেডম্যান পাড়ায় এ দুর্ঘটনা ঘটে। এতে বসতবাড়ির ভেতরে আগুনে আঙ্গার হয়ে মংহ্লা প্রু চৌধুরী (৯৫) ও তার স্ত্রী রাবাই চৌধুরী (৮২) প্রাণ হারান। পুলিশ জানায়, বৈদ্যুতিক শর্টসার্কিট থেকে আগুনের সূত্রপাত বলে প্রাথমিক ভাবে ধারণা করা হচ্ছে। ফায়ার […] The post খাগড়াছড়িতে আগুনে পুড়ে প্রবীণ দম্পতির মৃত্যু appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/162092",
-          "incidentDateText": "৯ ডিসেম্বর ২০২৬",
-          "incidentTimeText": "বিকেল ৫টার দিকে",
-          "incidentTimeSource": "Chattogram News",
-          "locationText": "গুইমারা উপজেলা"
+          "url": "https://chattogramnews.com/archives/162092"
         }
       ],
       "corroborationCount": 1,
@@ -1300,8 +1354,7 @@
       "publisherName": "দৈনিক ইনকিলাব",
       "sourceEvidence": [
         "দৈনিক ইনকিলাব",
-        "Daily Naya Diganta",
-        "কালের কণ্ঠ"
+        "Daily Naya Diganta"
       ],
       "sourceLinks": [
         {
@@ -1311,10 +1364,6 @@
         {
           "name": "Daily Naya Diganta",
           "url": "https://dailynayadiganta.com/post/other/1076830"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/world/2026/12/08/1778093"
         }
       ],
       "category": "Bangladesh",
@@ -1332,84 +1381,10 @@
           "title": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলার নিন্দা জানিয়েছে বাংলাদেশ: Daily Naya Diganta (দৈনিক নয়া দিগন্ত) - Daily Naya Diganta",
           "summary": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলার নিন্দা জানিয়েছে বাংলাদেশ: Daily Naya Diganta (দৈনিক নয়া দিগন্ত) Daily Naya Diganta",
           "url": "https://dailynayadiganta.com/post/other/1076830"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "পাকিস্তানে শ্রমিক ক্যাম্পে হামলার নিন্দা জানাল বাংলাদেশ - কালের কণ্ঠ",
-          "summary": "পাকিস্তানে শ্রমিক ক্যাম্পে হামলার নিন্দা জানাল বাংলাদেশ কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/world/2026/12/08/1778093"
         }
       ],
-      "corroborationCount": 3,
-      "alertEventId": "907df9c490295cd5399ab1e5c2f5a8fe"
-    },
-    {
-      "title": "আশুলিয়ায় জুটের গোডাউনে আগুন নিয়ন্ত্রণে - Dhaka Tribune Bangla",
-      "summary": "আশুলিয়ায় জুটের গোডাউনে আগুন নিয়ন্ত্রণে Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114579/%E0%A6%86%E0%A6%B6%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%9C%E0%A7%81%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87%C2%A0",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114579/%E0%A6%86%E0%A6%B6%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%9C%E0%A7%81%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87%C2%A0",
-      "publishedAt": "2026-12-08T13:44:23+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114579/%E0%A6%86%E0%A6%B6%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%9C%E0%A7%81%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87%C2%A0"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "আশুলিয়ায় জুটের গোডাউনে আগুন নিয়ন্ত্রণে - Dhaka Tribune Bangla",
-          "summary": "আশুলিয়ায় জুটের গোডাউনে আগুন নিয়ন্ত্রণে Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114579/%E0%A6%86%E0%A6%B6%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%9C%E0%A7%81%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87%C2%A0"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "আবারও স্লিপার বাসে আগুন, আহত ৫ - Dhaka Tribune Bangla",
-          "summary": "আবারও স্লিপার বাসে আগুন, আহত ৫ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114574/%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "6e74a3f5f9ba9fb63bb32695dcdb8043"
-    },
-    {
-      "title": "ঢাকা-চট্টগ্রাম মহাসড়কে স্লিপার বাসে আগুন - Jamuna Television",
-      "summary": "ঢাকা-চট্টগ্রাম মহাসড়কে স্লিপার বাসে আগুন Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/669438",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669438",
-      "publishedAt": "2026-12-08T13:43:27+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669438"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "ঢাকা-চট্টগ্রাম মহাসড়কে স্লিপার বাসে আগুন - Jamuna Television",
-          "summary": "ঢাকা-চট্টগ্রাম মহাসড়কে স্লিপার বাসে আগুন Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669438"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "cb5ffc7674f196085afc7ea8b41ef677"
+      "corroborationCount": 2,
+      "alertEventId": "c0c02a91c21ad2eb3fec0dfdfb6f463e"
     },
     {
       "title": "পার্বত্য চট্টগ্রামে সন্ত্রাসী হামলা প্রসঙ্গে যা বলছে ভারত - Channel 24",
@@ -1441,6 +1416,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "3e12d88419201dd512ab3ce382712d00"
+    },
+    {
+      "title": "আবারও স্লিপার বাসে আগুন, আহত ৫ - Dhaka Tribune Bangla",
+      "summary": "আবারও স্লিপার বাসে আগুন, আহত ৫ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/114574/%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AB",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114574/%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AB",
+      "publishedAt": "2026-12-08T12:55:59+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114574/%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AB"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "আবারও স্লিপার বাসে আগুন, আহত ৫ - Dhaka Tribune Bangla",
+          "summary": "আবারও স্লিপার বাসে আগুন, আহত ৫ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114574/%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AB"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "6e74a3f5f9ba9fb63bb32695dcdb8043"
     }
   ]
 }
