@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-09T16:20:48.302114+00:00",
-  "updatedAt": "2026-12-09T16:20:48.302114+00:00",
+  "generatedAt": "2026-12-09T16:30:49.891115+00:00",
+  "updatedAt": "2026-12-09T16:30:49.891115+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
+  "healthySourceCount": 43,
+  "failedSourceCount": 12,
   "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 35,
+  "fallbackHealthySourceCount": 24,
   "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 9,
+  "fallbackOnlySourceCount": 24,
+  "fallbackWithItemsSourceCount": 18,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -77,32 +77,32 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "directError": "HTTP 403",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Kaler Kantho",
@@ -122,17 +122,17 @@
     {
       "name": "Bangla Tribune",
       "domain": "banglatribune.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Tribune",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 16,
+      "fallbackItems": 15,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -272,17 +272,17 @@
     {
       "name": "Dhaka Post",
       "domain": "dhakapost.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangladesh Pratidin",
@@ -317,24 +317,9 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
-    },
-    {
-      "name": "Channel 24",
-      "domain": "channel24bd.tv",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
+      "directError": "HTTP 404",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -343,6 +328,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Channel 24",
+      "domain": "channel24bd.tv",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "syntax error: line 1, column 0",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV",
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -422,32 +422,32 @@
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Desh Rupantor",
       "domain": "deshrupantor.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "The Daily Ittefaq",
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -512,32 +512,32 @@
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Azadi",
@@ -559,7 +559,7 @@
       "domain": "sangbad.net.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "feed redirected outside its publisher domain",
+      "directError": "<urlopen error timed out>",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -617,32 +617,32 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 8,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "GDACS",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 21,
+  "candidateCount": 12,
   "alertItems": [
     {
       "title": "পানি ও জ্বালানি খাতে সহযোগিতা বাড়াতে নেপালের সঙ্গে বাংলাদেশের আলোচনা",
@@ -872,41 +872,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "4cf8006e36a4341118b44f70847c9557"
-    },
-    {
-      "title": "চট্টগ্রামে দুর্বৃত্তের গুলিতে স্বেচ্ছাসেবক দল নেতা নিহত - Jamuna Television",
-      "summary": "চট্টগ্রামে দুর্বৃত্তের গুলিতে স্বেচ্ছাসেবক দল নেতা নিহত Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/669498",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669498",
-      "publishedAt": "2026-12-09T15:09:16+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669498"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "চট্টগ্রামে দুর্বৃত্তের গুলিতে স্বেচ্ছাসেবক দল নেতা নিহত - Jamuna Television",
-          "summary": "চট্টগ্রামে দুর্বৃত্তের গুলিতে স্বেচ্ছাসেবক দল নেতা নিহত Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669498",
-          "incidentDateText": "বুধবার (৯ ডিসেম্বর)",
-          "incidentTimeText": "সন্ধ্যা ৭টার দিকে",
-          "incidentTimeSource": "Jamuna Television",
-          "locationText": "নগরীর মুরাদপুরের হামজারবাগ এলাকায়, নিহত আজাদ পাঁচলাইশ থানা"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "e79bb35bc6a47f32ea21d9bd078e1ea3"
     },
     {
       "title": "মুরাদপুরে প্রাইভেট কারে গুলি, প্রাণ বাঁচাতে দৌড়ে পালানোর চেষ্টা করেও রক্ষা পাননি যুবক",
@@ -1165,99 +1130,6 @@
       "alertEventId": "f52bcd43863da0b5df0366633a8590f6"
     },
     {
-      "title": "প্রাণঘাতী হামলার দাবি আফগানিস্তানের, পাকিস্তান বলল কেউ হতাহত হয়নি - dhakapost.com",
-      "summary": "প্রাণঘাতী হামলার দাবি আফগানিস্তানের, পাকিস্তান বলল কেউ হতাহত হয়নি dhakapost.com",
-      "link": "https://www.dhakapost.com/international/504126",
-      "publisherUrl": "https://www.dhakapost.com/international/504126",
-      "publishedAt": "2026-12-09T09:49:10+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/international/504126"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "প্রাণঘাতী হামলার দাবি আফগানিস্তানের, পাকিস্তান বলল কেউ হতাহত হয়নি - dhakapost.com",
-          "summary": "প্রাণঘাতী হামলার দাবি আফগানিস্তানের, পাকিস্তান বলল কেউ হতাহত হয়নি dhakapost.com",
-          "url": "https://www.dhakapost.com/international/504126"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "c72d31080d930f80e63ca63bb12fbb09"
-    },
-    {
-      "title": "বগুড়ায় পরিত্যক্ত ভবন থেকে ককটেল-পেট্রোল বোমা উদ্ধার - Dhaka Tribune Bangla",
-      "summary": "বগুড়ায় পরিত্যক্ত ভবন থেকে ককটেল-পেট্রোল বোমা উদ্ধার Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114612/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114612/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE",
-      "publishedAt": "2026-12-09T08:59:52+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114612/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "বগুড়ায় পরিত্যক্ত ভবন থেকে ককটেল-পেট্রোল বোমা উদ্ধার - Dhaka Tribune Bangla",
-          "summary": "বগুড়ায় পরিত্যক্ত ভবন থেকে ককটেল-পেট্রোল বোমা উদ্ধার Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114612/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "8fc1789699692364f1543b89853eb143"
-    },
-    {
-      "title": "সিলেট সীমান্তে বিএসএফ’র গুলিতে বাংলাদেশি মৃত্যু সবচেয়ে বেশি - Bangla Tribune",
-      "summary": "সিলেট সীমান্তে বিএসএফ’র গুলিতে বাংলাদেশি মৃত্যু সবচেয়ে বেশি Bangla Tribune",
-      "link": "https://www.banglatribune.com/law-and-crime/986252/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B8%E2%80%99%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81",
-      "publisherUrl": "https://www.banglatribune.com/law-and-crime/986252/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B8%E2%80%99%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81",
-      "publishedAt": "2026-12-09T08:59:47+00:00",
-      "source": "Bangla Tribune",
-      "publisherName": "Bangla Tribune",
-      "sourceEvidence": [
-        "Bangla Tribune"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/law-and-crime/986252/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B8%E2%80%99%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bangla Tribune",
-          "title": "সিলেট সীমান্তে বিএসএফ’র গুলিতে বাংলাদেশি মৃত্যু সবচেয়ে বেশি - Bangla Tribune",
-          "summary": "সিলেট সীমান্তে বিএসএফ’র গুলিতে বাংলাদেশি মৃত্যু সবচেয়ে বেশি Bangla Tribune",
-          "url": "https://www.banglatribune.com/law-and-crime/986252/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B8%E2%80%99%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "83b378e2bdefc97d292e02589b59de17"
-    },
-    {
       "title": "ত্রিদেশীয় সীমান্তের পাহাড়ে আইন প্রয়োগ কেন কঠিন",
       "summary": "বান্দরবানের রুমা ও থানচির দুর্গম পাহাড়ে বাংলাদেশ, ভারতের মিজোরাম ও মিয়ানমারের চিন রাজ্যের সীমানা মিলেছে। এ অঞ্চলের বড় অংশে সড়ক নেই, বসতি কম, নজরদারিও সীমিত। এই সুযোগে মাদক আসে, মানুষ পাচার হয়, সশস্ত্র গোষ্ঠী চলাচল করে। ৩ ডিসেম্বর হাতিছড়াপাড়ায় কেএনএফের হামলা ও জিম্মির ঘটনা এই পটভূমিতেই ঘটেছে। দুর্গম ভূগোল বান্দরবান দেশের সবচেয়ে দুর্গম ও সবচেয়ে […] The post ত্রিদেশীয় সীমান্তের পাহাড়ে আইন প্রয়োগ কেন কঠিন appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/tri-border-bandarban-law-enforcement-knf-explainer-2/",
@@ -1282,7 +1154,9 @@
           "name": "Dainik Azadi",
           "title": "ত্রিদেশীয় সীমান্তের পাহাড়ে আইন প্রয়োগ কেন কঠিন",
           "summary": "বান্দরবানের রুমা ও থানচির দুর্গম পাহাড়ে বাংলাদেশ, ভারতের মিজোরাম ও মিয়ানমারের চিন রাজ্যের সীমানা মিলেছে। এ অঞ্চলের বড় অংশে সড়ক নেই, বসতি কম, নজরদারিও সীমিত। এই সুযোগে মাদক আসে, মানুষ পাচার হয়, সশস্ত্র গোষ্ঠী চলাচল করে। ৩ ডিসেম্বর হাতিছড়াপাড়ায় কেএনএফের হামলা ও জিম্মির ঘটনা এই পটভূমিতেই ঘটেছে। দুর্গম ভূগোল বান্দরবান দেশের সবচেয়ে দুর্গম ও সবচেয়ে […] The post ত্রিদেশীয় সীমান্তের পাহাড়ে আইন প্রয়োগ কেন কঠিন appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/tri-border-bandarban-law-enforcement-knf-explainer-2/"
+          "url": "https://dainikazadi.net/tri-border-bandarban-law-enforcement-knf-explainer-2/",
+          "incidentDateText": "৩ ডিসেম্বর",
+          "locationText": "আরএসওর সংঘর্ষে সীমান্ত এলাকা, বান্দরবান"
         }
       ],
       "corroborationCount": 1,
@@ -1349,121 +1223,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "b42f811b5d48feabdd9c74abf2b6521f"
-    },
-    {
-      "title": "বাংলাদেশ পেট্রোলিয়াম করপোরেশনের কার্যালয়ে পেট্রোল বোমা নিক্ষেপ - Bangla Tribune",
-      "summary": "বাংলাদেশ পেট্রোলিয়াম করপোরেশনের কার্যালয়ে পেট্রোল বোমা নিক্ষেপ Bangla Tribune",
-      "link": "https://www.banglatribune.com/law-and-crime/986221/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%AE-%E0%A6%95%E0%A6%B0%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%87%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2",
-      "publisherUrl": "https://www.banglatribune.com/law-and-crime/986221/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%AE-%E0%A6%95%E0%A6%B0%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%87%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2",
-      "publishedAt": "2026-12-09T06:46:51+00:00",
-      "source": "Bangla Tribune",
-      "publisherName": "Bangla Tribune",
-      "sourceEvidence": [
-        "Bangla Tribune"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/law-and-crime/986221/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%AE-%E0%A6%95%E0%A6%B0%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%87%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bangla Tribune",
-          "title": "বাংলাদেশ পেট্রোলিয়াম করপোরেশনের কার্যালয়ে পেট্রোল বোমা নিক্ষেপ - Bangla Tribune",
-          "summary": "বাংলাদেশ পেট্রোলিয়াম করপোরেশনের কার্যালয়ে পেট্রোল বোমা নিক্ষেপ Bangla Tribune",
-          "url": "https://www.banglatribune.com/law-and-crime/986221/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%AE-%E0%A6%95%E0%A6%B0%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%87%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "6c5bcc89ff1650dcb0f0dd9ac6fc69a3"
-    },
-    {
-      "title": "চট্টগ্রামে বাংলাদেশ পেট্রোলিয়াম করপোরেশনের অফিসে নিষিদ্ধ লীগের পেট্রল বোমা - দৈনিক ইনকিলাব",
-      "summary": "চট্টগ্রামে বাংলাদেশ পেট্রোলিয়াম করপোরেশনের অফিসে নিষিদ্ধ লীগের পেট্রল বোমা দৈনিক ইনকিলাব",
-      "link": "https://dailyinqilab.com/bangladesh/news/972514",
-      "publisherUrl": "https://dailyinqilab.com/bangladesh/news/972514",
-      "publishedAt": "2026-12-09T05:57:32+00:00",
-      "source": "দৈনিক ইনকিলাব",
-      "publisherName": "দৈনিক ইনকিলাব",
-      "sourceEvidence": [
-        "দৈনিক ইনকিলাব"
-      ],
-      "sourceLinks": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/news/972514"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "চট্টগ্রামে বাংলাদেশ পেট্রোলিয়াম করপোরেশনের অফিসে নিষিদ্ধ লীগের পেট্রল বোমা - দৈনিক ইনকিলাব",
-          "summary": "চট্টগ্রামে বাংলাদেশ পেট্রোলিয়াম করপোরেশনের অফিসে নিষিদ্ধ লীগের পেট্রল বোমা দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/news/972514"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "1b870520098fb8d190b2b17d7cb55c1b"
-    },
-    {
-      "title": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলা, নিন্দা জানাল বাংলাদেশ - দৈনিক ইনকিলাব",
-      "summary": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলা, নিন্দা জানাল বাংলাদেশ দৈনিক ইনকিলাব",
-      "link": "https://dailyinqilab.com/national/news/972451",
-      "publisherUrl": "https://dailyinqilab.com/national/news/972451",
-      "publishedAt": "2026-12-08T18:32:43+00:00",
-      "source": "দৈনিক ইনকিলাব",
-      "publisherName": "দৈনিক ইনকিলাব",
-      "sourceEvidence": [
-        "দৈনিক ইনকিলাব",
-        "Daily Naya Diganta",
-        "কালের কণ্ঠ"
-      ],
-      "sourceLinks": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/national/news/972451"
-        },
-        {
-          "name": "Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/other/1076830"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/world/2026/12/08/1778093"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলা, নিন্দা জানাল বাংলাদেশ - দৈনিক ইনকিলাব",
-          "summary": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলা, নিন্দা জানাল বাংলাদেশ দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/national/news/972451"
-        },
-        {
-          "name": "Daily Naya Diganta",
-          "title": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলার নিন্দা জানিয়েছে বাংলাদেশ: Daily Naya Diganta (দৈনিক নয়া দিগন্ত) - Daily Naya Diganta",
-          "summary": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলার নিন্দা জানিয়েছে বাংলাদেশ: Daily Naya Diganta (দৈনিক নয়া দিগন্ত) Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/other/1076830"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "পাকিস্তানে শ্রমিক ক্যাম্পে হামলার নিন্দা জানাল বাংলাদেশ - কালের কণ্ঠ",
-          "summary": "পাকিস্তানে শ্রমিক ক্যাম্পে হামলার নিন্দা জানাল বাংলাদেশ কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/world/2026/12/08/1778093"
-        }
-      ],
-      "corroborationCount": 3,
-      "alertEventId": "907df9c490295cd5399ab1e5c2f5a8fe"
     }
   ]
 }
