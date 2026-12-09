@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-09T17:30:44.719271+00:00",
-  "updatedAt": "2026-12-09T17:30:44.719271+00:00",
+  "generatedAt": "2026-12-09T17:45:39.644630+00:00",
+  "updatedAt": "2026-12-09T17:45:39.644630+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 51,
-  "failedSourceCount": 4,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
   "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 32,
+  "fallbackHealthySourceCount": 34,
   "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 32,
-  "fallbackWithItemsSourceCount": 25,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 27,
   "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 14,
+      "fallbackItems": 13,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Observer",
@@ -482,32 +482,32 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Naya Diganta",
@@ -557,24 +557,9 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
-    },
-    {
-      "name": "Dhaka Courier",
-      "domain": "dhakacourier.com.bd",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "feed redirected outside its publisher domain",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -583,6 +568,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Dhaka Courier",
+      "domain": "dhakacourier.com.bd",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "The Business Post",
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Chandpur Times",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 18,
+  "candidateCount": 20,
   "alertItems": [
+    {
+      "title": "ঘূর্ণিঝড় ‘কানি’: শ্রীলঙ্কা ও মালদ্বীপে বাংলাদেশিদের সতর্ক থাকার আহ্বান - দৈনিক ইনকিলাব",
+      "summary": "ঘূর্ণিঝড় ‘কানি’: শ্রীলঙ্কা ও মালদ্বীপে বাংলাদেশিদের সতর্ক থাকার আহ্বান দৈনিক ইনকিলাব",
+      "link": "https://dailyinqilab.com/bangladesh/news/972867",
+      "publisherUrl": "https://dailyinqilab.com/bangladesh/news/972867",
+      "publishedAt": "2026-12-09T17:39:43+00:00",
+      "source": "দৈনিক ইনকিলাব",
+      "publisherName": "দৈনিক ইনকিলাব",
+      "sourceEvidence": [
+        "দৈনিক ইনকিলাব"
+      ],
+      "sourceLinks": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/972867"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "ঘূর্ণিঝড় ‘কানি’: শ্রীলঙ্কা ও মালদ্বীপে বাংলাদেশিদের সতর্ক থাকার আহ্বান - দৈনিক ইনকিলাব",
+          "summary": "ঘূর্ণিঝড় ‘কানি’: শ্রীলঙ্কা ও মালদ্বীপে বাংলাদেশিদের সতর্ক থাকার আহ্বান দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/972867"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "151472cc3b7fb979b0a9d8fa210708c6"
+    },
     {
       "title": "নারায়ণগঞ্জের এসপির গাড়িতে ট্রাকের ধাক্কা, বড় দুর্ঘটনা থেকে রক্ষা",
       "summary": "নারায়ণগঞ্জ জেলা পুলিশ সুপার (এসপি) হাবিবুর রহমানের গাড়িতে সজোরে ধাক্কা দিয়েছে দ্রুতগতির ট্রাক। ট্রাকের ধাক্কায় পুলিশ সুপারের গাড়ির সামনের অংশ...",
@@ -1195,20 +1226,20 @@
       "alertEventId": "f52bcd43863da0b5df0366633a8590f6"
     },
     {
-      "title": "প্রাণঘাতী হামলার দাবি আফগানিস্তানের, পাকিস্তান বলল কেউ হতাহত হয়নি - dhakapost.com",
-      "summary": "প্রাণঘাতী হামলার দাবি আফগানিস্তানের, পাকিস্তান বলল কেউ হতাহত হয়নি dhakapost.com",
-      "link": "https://www.dhakapost.com/international/504126",
-      "publisherUrl": "https://www.dhakapost.com/international/504126",
-      "publishedAt": "2026-12-09T09:49:10+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
+      "title": "বগুড়ায় পরিত্যক্ত ভবন থেকে ককটেল-পেট্রোল বোমা উদ্ধার - Dhaka Tribune Bangla",
+      "summary": "বগুড়ায় পরিত্যক্ত ভবন থেকে ককটেল-পেট্রোল বোমা উদ্ধার Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/114612/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114612/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE",
+      "publishedAt": "2026-12-09T08:59:52+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
       "sourceEvidence": [
-        "dhakapost.com"
+        "Dhaka Tribune Bangla"
       ],
       "sourceLinks": [
         {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/international/504126"
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114612/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE"
         }
       ],
       "category": "Bangladesh",
@@ -1216,14 +1247,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "dhakapost.com",
-          "title": "প্রাণঘাতী হামলার দাবি আফগানিস্তানের, পাকিস্তান বলল কেউ হতাহত হয়নি - dhakapost.com",
-          "summary": "প্রাণঘাতী হামলার দাবি আফগানিস্তানের, পাকিস্তান বলল কেউ হতাহত হয়নি dhakapost.com",
-          "url": "https://www.dhakapost.com/international/504126"
+          "name": "Dhaka Tribune Bangla",
+          "title": "বগুড়ায় পরিত্যক্ত ভবন থেকে ককটেল-পেট্রোল বোমা উদ্ধার - Dhaka Tribune Bangla",
+          "summary": "বগুড়ায় পরিত্যক্ত ভবন থেকে ককটেল-পেট্রোল বোমা উদ্ধার Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114612/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "c72d31080d930f80e63ca63bb12fbb09"
+      "alertEventId": "8fc1789699692364f1543b89853eb143"
     },
     {
       "title": "সিলেট সীমান্তে বিএসএফ’র গুলিতে বাংলাদেশি মৃত্যু সবচেয়ে বেশি - Bangla Tribune",
@@ -1389,12 +1420,17 @@
       "source": "দৈনিক ইনকিলাব",
       "publisherName": "দৈনিক ইনকিলাব",
       "sourceEvidence": [
-        "দৈনিক ইনকিলাব"
+        "দৈনিক ইনকিলাব",
+        "Daily Naya Diganta"
       ],
       "sourceLinks": [
         {
           "name": "দৈনিক ইনকিলাব",
           "url": "https://dailyinqilab.com/national/news/972451"
+        },
+        {
+          "name": "Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/other/1076830"
         }
       ],
       "category": "Bangladesh",
@@ -1406,10 +1442,16 @@
           "title": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলা, নিন্দা জানাল বাংলাদেশ - দৈনিক ইনকিলাব",
           "summary": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলা, নিন্দা জানাল বাংলাদেশ দৈনিক ইনকিলাব",
           "url": "https://dailyinqilab.com/national/news/972451"
+        },
+        {
+          "name": "Daily Naya Diganta",
+          "title": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলার নিন্দা জানিয়েছে বাংলাদেশ: Daily Naya Diganta (দৈনিক নয়া দিগন্ত) - Daily Naya Diganta",
+          "summary": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলার নিন্দা জানিয়েছে বাংলাদেশ: Daily Naya Diganta (দৈনিক নয়া দিগন্ত) Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/other/1076830"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "1ecccd41ad53e61f54780bd0a97f0116"
+      "corroborationCount": 2,
+      "alertEventId": "c0c02a91c21ad2eb3fec0dfdfb6f463e"
     }
   ]
 }
