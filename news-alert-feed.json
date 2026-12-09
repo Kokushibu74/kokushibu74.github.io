@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-09T07:10:41.848938+00:00",
-  "updatedAt": "2026-12-09T07:10:41.848938+00:00",
+  "generatedAt": "2026-12-09T07:25:53.803496+00:00",
+  "updatedAt": "2026-12-09T07:25:53.803496+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 47,
-  "failedSourceCount": 8,
-  "directHealthySourceCount": 14,
-  "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 41,
-  "fallbackOnlySourceCount": 33,
-  "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 46,
+  "failedSourceCount": 9,
+  "directHealthySourceCount": 11,
+  "fallbackHealthySourceCount": 35,
+  "directFailedSourceCount": 44,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 26,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -257,17 +257,17 @@
     {
       "name": "Samakal",
       "domain": "samakal.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Post",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -467,17 +467,17 @@
     {
       "name": "Ajker Patrika",
       "domain": "ajkerpatrika.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Manab Zamin",
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dhaka Courier",
@@ -633,16 +633,16 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 10,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "GDACS",
@@ -767,17 +767,17 @@
     {
       "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "DBC News YouTube",
@@ -797,17 +797,17 @@
     {
       "name": "Independent Television YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "News24 YouTube",
@@ -840,8 +840,39 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 33,
+  "candidateCount": 39,
   "alertItems": [
+    {
+      "title": "চট্টগ্রামে বাংলাদেশ পেট্রোলিয়াম করপোরেশনের অফিসে নিষিদ্ধ লীগের পেট্রল বোমা - দৈনিক ইনকিলাব",
+      "summary": "চট্টগ্রামে বাংলাদেশ পেট্রোলিয়াম করপোরেশনের অফিসে নিষিদ্ধ লীগের পেট্রল বোমা দৈনিক ইনকিলাব",
+      "link": "https://dailyinqilab.com/bangladesh/news/972514",
+      "publisherUrl": "https://dailyinqilab.com/bangladesh/news/972514",
+      "publishedAt": "2026-12-09T07:17:55+00:00",
+      "source": "দৈনিক ইনকিলাব",
+      "publisherName": "দৈনিক ইনকিলাব",
+      "sourceEvidence": [
+        "দৈনিক ইনকিলাব"
+      ],
+      "sourceLinks": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/972514"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "চট্টগ্রামে বাংলাদেশ পেট্রোলিয়াম করপোরেশনের অফিসে নিষিদ্ধ লীগের পেট্রল বোমা - দৈনিক ইনকিলাব",
+          "summary": "চট্টগ্রামে বাংলাদেশ পেট্রোলিয়াম করপোরেশনের অফিসে নিষিদ্ধ লীগের পেট্রল বোমা দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/972514"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1b870520098fb8d190b2b17d7cb55c1b"
+    },
     {
       "title": "চাঁদা না দেওয়ায় ইটভাটার চুল্লির আগুন নিভিয়ে দিল মুখোশধারীরা",
       "summary": "লক্ষ্মীপুরে ১০ লাখ টাকা চাঁদার দাবিতে এইচ বি ব্রিকস নামে একটি ইটভাটায় হামলা ও ভাঙচুর চালিয়েছে ১৫-২০ জন মুখোশধারী। এ সময় তারা ইটভাটার চুল্লির আগুন নিভিয়ে দেয় এবং ককটেল বিস্ফোরণ ঘটায়। মঙ্গলবার (৮ ডিসেম্বর) রাত সাড়ে ১২টার দিকে সদর উপজেলার তেওয়ারীগঞ্জ ইউনিয়নের আন্ধারমানিক এলাকায় এ ঘটনা ঘটে। ইটভাটার স্বত্বাধিকারী রুবেল হাওলাদার এ তথ্য নিশ্চিত করেছেন। রুবেল হাওলাদার জানান, রাত সাড়ে ১২টার দিকে ১৫... বিস্তারিত",
@@ -1202,6 +1233,37 @@
       "alertEventId": "ba34799b2183dcb4eae053c052746d63"
     },
     {
+      "title": "ঢাকা-চট্টগ্রাম মহাসড়কে চলন্ত স্লিপার বাসে আগুন, আহত ৫ - Chandpur Times",
+      "summary": "ঢাকা-চট্টগ্রাম মহাসড়কে চলন্ত স্লিপার বাসে আগুন, আহত ৫ Chandpur Times",
+      "link": "https://chandpurtimes.com/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%A1%E0%A6%BC%E0%A6%95%E0%A7%87-15/",
+      "publisherUrl": "https://chandpurtimes.com/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%A1%E0%A6%BC%E0%A6%95%E0%A7%87-15/",
+      "publishedAt": "2026-12-08T13:47:59+00:00",
+      "source": "Chandpur Times",
+      "publisherName": "Chandpur Times",
+      "sourceEvidence": [
+        "Chandpur Times"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chandpur Times",
+          "url": "https://chandpurtimes.com/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%A1%E0%A6%BC%E0%A6%95%E0%A7%87-15/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chandpur Times",
+          "title": "ঢাকা-চট্টগ্রাম মহাসড়কে চলন্ত স্লিপার বাসে আগুন, আহত ৫ - Chandpur Times",
+          "summary": "ঢাকা-চট্টগ্রাম মহাসড়কে চলন্ত স্লিপার বাসে আগুন, আহত ৫ Chandpur Times",
+          "url": "https://chandpurtimes.com/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%A1%E0%A6%BC%E0%A6%95%E0%A7%87-15/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "6dcec0cc9b85ffa921e903bff693cd04"
+    },
+    {
       "title": "আশুলিয়ায় জুটের গোডাউনে আগুন নিয়ন্ত্রণে - Dhaka Tribune Bangla",
       "summary": "আশুলিয়ায় জুটের গোডাউনে আগুন নিয়ন্ত্রণে Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/114579/%E0%A6%86%E0%A6%B6%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%9C%E0%A7%81%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87%C2%A0",
@@ -1245,6 +1307,37 @@
       "alertEventId": "6e3ba437fdf448ca0db979fadb78671b"
     },
     {
+      "title": "ঢাকা-চট্টগ্রাম মহাসড়কে স্লিপার বাসে আগুন - Jamuna Television",
+      "summary": "ঢাকা-চট্টগ্রাম মহাসড়কে স্লিপার বাসে আগুন Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/669438",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669438",
+      "publishedAt": "2026-12-08T13:43:27+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669438"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "ঢাকা-চট্টগ্রাম মহাসড়কে স্লিপার বাসে আগুন - Jamuna Television",
+          "summary": "ঢাকা-চট্টগ্রাম মহাসড়কে স্লিপার বাসে আগুন Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669438"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "cb5ffc7674f196085afc7ea8b41ef677"
+    },
+    {
       "title": "পার্বত্য চট্টগ্রামে সন্ত্রাসী হামলা প্রসঙ্গে যা বলছে ভারত - Channel 24",
       "summary": "পার্বত্য চট্টগ্রামে সন্ত্রাসী হামলা প্রসঙ্গে যা বলছে ভারত Channel 24",
       "link": "https://www.channel24bd.tv/international/article/363821/%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A7%8D%E0%A6%AF-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%AF%E0%A6%BE-%E0%A6%AC%E0%A6%B2%E0%A6%9B%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4",
@@ -1275,6 +1368,12 @@
           "title": "পার্বত্য চট্টগ্রামে সন্ত্রাসী হামলা প্রসঙ্গে যা বলছে ভারত - Channel 24",
           "summary": "পার্বত্য চট্টগ্রামে সন্ত্রাসী হামলা প্রসঙ্গে যা বলছে ভারত Channel 24",
           "url": "https://www.channel24bd.tv/international/article/363821/%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A7%8D%E0%A6%AF-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%AF%E0%A6%BE-%E0%A6%AC%E0%A6%B2%E0%A6%9B%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4"
+        },
+        {
+          "name": "Channel 24",
+          "title": "পাকিস্তানে সন্ত্রাসী হামলার তীব্র নিন্দা বাংলাদেশের - Channel 24",
+          "summary": "পাকিস্তানে সন্ত্রাসী হামলার তীব্র নিন্দা বাংলাদেশের Channel 24",
+          "url": "https://www.channel24bd.tv/national/article/363762/%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A7%80%E0%A6%AC%E0%A7%8D%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0"
         },
         {
           "name": "Jago News 24",
@@ -1391,6 +1490,37 @@
       "alertEventId": "907df9c490295cd5399ab1e5c2f5a8fe"
     },
     {
+      "title": "মালয়েশিয়ায় সড়ক দুর্ঘটনায় নিরাপত্তাকর্মীর মৃত্যুতে অভিযুক্ত বাংলাদেশি শিক্ষার্থী তারান্নুম - Ajker Patrika",
+      "summary": "মালয়েশিয়ায় সড়ক দুর্ঘটনায় নিরাপত্তাকর্মীর মৃত্যুতে অভিযুক্ত বাংলাদেশি শিক্ষার্থী তারান্নুম Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/international/asia/ajpyn74bw2881",
+      "publisherUrl": "https://www.ajkerpatrika.com/international/asia/ajpyn74bw2881",
+      "publishedAt": "2026-12-08T10:43:19+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/international/asia/ajpyn74bw2881"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "মালয়েশিয়ায় সড়ক দুর্ঘটনায় নিরাপত্তাকর্মীর মৃত্যুতে অভিযুক্ত বাংলাদেশি শিক্ষার্থী তারান্নুম - Ajker Patrika",
+          "summary": "মালয়েশিয়ায় সড়ক দুর্ঘটনায় নিরাপত্তাকর্মীর মৃত্যুতে অভিযুক্ত বাংলাদেশি শিক্ষার্থী তারান্নুম Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/international/asia/ajpyn74bw2881"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "a242e66c31a750b3fbad8dd8551acc29"
+    },
+    {
       "title": "পাকিস্তানের বিমান হামলায় আফগানিস্তানে তিন ডজনের বেশি নিহত - dhakapost.com",
       "summary": "পাকিস্তানের বিমান হামলায় আফগানিস্তানে তিন ডজনের বেশি নিহত dhakapost.com",
       "link": "https://www.dhakapost.com/international/503888",
@@ -1438,6 +1568,7 @@
       "sourceEvidence": [
         "Manab Zamin",
         "কালের কণ্ঠ",
+        "দেশ রূপান্তর",
         "দৈনিক ইনকিলাব"
       ],
       "sourceLinks": [
@@ -1448,6 +1579,10 @@
         {
           "name": "কালের কণ্ঠ",
           "url": "https://www.kalerkantho.com/online/national/2026/12/08/1778087"
+        },
+        {
+          "name": "দেশ রূপান্তর",
+          "url": "https://www.deshrupantor.com/amp/740986/%E0%A6%AC%E0%A7%87%E0%A6%B2%E0%A7%81%E0%A6%9A%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%96%E0%A6%A8%E0%A6%BF-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE"
         },
         {
           "name": "দৈনিক ইনকিলাব",
@@ -1471,13 +1606,19 @@
           "url": "https://www.kalerkantho.com/online/national/2026/12/08/1778087"
         },
         {
+          "name": "দেশ রূপান্তর",
+          "title": "বেলুচিস্তানে খনি শ্রমিকদের ওপর হামলার নিন্দা বাংলাদেশের - দেশ রূপান্তর",
+          "summary": "বেলুচিস্তানে খনি শ্রমিকদের ওপর হামলার নিন্দা বাংলাদেশের দেশ রূপান্তর",
+          "url": "https://www.deshrupantor.com/amp/740986/%E0%A6%AC%E0%A7%87%E0%A6%B2%E0%A7%81%E0%A6%9A%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%96%E0%A6%A8%E0%A6%BF-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE"
+        },
+        {
           "name": "দৈনিক ইনকিলাব",
           "title": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলার নিন্দা বাংলাদেশের - দৈনিক ইনকিলাব",
           "summary": "পাকিস্তানে খনি শ্রমিকদের ক্যাম্পে হামলার নিন্দা বাংলাদেশের দৈনিক ইনকিলাব",
           "url": "https://dailyinqilab.com/national/news/972125"
         }
       ],
-      "corroborationCount": 3,
+      "corroborationCount": 4,
       "alertEventId": "6cc716691a7f2427b1ee3682f5748627"
     },
     {
