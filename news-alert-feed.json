@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-09T12:40:53.406894+00:00",
-  "updatedAt": "2026-12-09T12:40:53.406894+00:00",
+  "generatedAt": "2026-12-09T12:55:47.218793+00:00",
+  "updatedAt": "2026-12-09T12:55:47.218793+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 19,
   "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
+  "directFailedSourceCount": 36,
   "fallbackOnlySourceCount": 35,
   "fallbackWithItemsSourceCount": 26,
   "fallbackZeroItemsSourceCount": 9,
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -392,17 +392,17 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bhorer Kagoj",
@@ -633,16 +633,16 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 12,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "GDACS",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 25,
+  "candidateCount": 26,
   "alertItems": [
+    {
+      "title": "ঠাকুরগাঁওয়ে যত্রতত্র ভবন নির্মাণ, দেয়াল ধসে স্কুলছাত্রীর মৃত্যু | Student Death | News | Jamuna TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=6c-3_en3Ejk",
+      "publisherUrl": "https://www.youtube.com/watch?v=6c-3_en3Ejk",
+      "publishedAt": "2026-12-09T12:40:20+00:00",
+      "source": "Jamuna TV",
+      "publisherName": "Jamuna TV",
+      "sourceEvidence": [
+        "Jamuna TV"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=6c-3_en3Ejk"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna TV",
+          "title": "ঠাকুরগাঁওয়ে যত্রতত্র ভবন নির্মাণ, দেয়াল ধসে স্কুলছাত্রীর মৃত্যু | Student Death | News | Jamuna TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=6c-3_en3Ejk"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "c02d9528169778c90821f13b6c68b69f"
+    },
     {
       "title": "রায়েরবাজারে ফার্নিচারের দোকানে আগুন #ekattortv #dhaka #fire",
       "summary": "ধানমন্ডিতে আগুনে পুড়ে সাবেক প্রকৌশলীর মৃত্যু Dhaka Tribune Bangla",
@@ -979,17 +1010,12 @@
       "source": "Dainik Azadi",
       "publisherName": "Dainik Azadi",
       "sourceEvidence": [
-        "Dainik Azadi",
-        "Jago News 24"
+        "Dainik Azadi"
       ],
       "sourceLinks": [
         {
           "name": "Dainik Azadi",
           "url": "https://dainikazadi.net/ukhiya-sunset-beach-resort-fire/"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1188529"
         }
       ],
       "category": "Bangladesh",
@@ -1002,16 +1028,10 @@
           "summary": "কক্সবাজারের উখিয়ার ইনানীর মেরিন ড্রাইভ সড়কের টুপটুপ রিসোর্টে ভয়াবহ অগ্নিকাণ্ডের দুই মাস পার না হতেই একই এলাকায় আবার আগুন লেগেছে। এবার ঘটনাস্থল ‘সানসেট বিচ রিসোর্ট’। মঙ্গলবার (৮ ডিসেম্বর) রাতে জালিয়াপালং ইউনিয়নের সোনার পাড়ায় অবস্থিত রিসোর্টটিতে আগুন লাগে। এতে মালপত্র সংরক্ষণের একটি কক্ষ সম্পূর্ণ পুড়ে গেছে। দ্রুত আগুন নিয়ন্ত্রণে আসায় রিসোর্টের অন্যান্য স্থাপনা রক্ষা পেয়েছে। এ […] The post উখিয়ায় আবারও রিসোর্টে আগুন, পুড়েছে একটি কক্ষ appeared first on দৈনিক আজাদী .",
           "url": "https://dainikazadi.net/ukhiya-sunset-beach-resort-fire/",
           "incidentDateText": "মঙ্গলবার (৮ ডিসেম্বর)"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "কক্সবাজারের মেরিন ড্রাইভে আবারো রিসোর্টে আগুন",
-          "summary": "কক্সবাজারের মেরিন ড্রাইভে আবারো রিসোর্টে আগুন",
-          "url": "https://www.jagonews24.com/country/news/1188529"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "ddfa03b8789dffb3ad71bdfc7ce1779a"
+      "corroborationCount": 1,
+      "alertEventId": "f52bcd43863da0b5df0366633a8590f6"
     },
     {
       "title": "মৌলভীবাজারে প্রাইভেট কার-মোটরসাইকেলের সংঘর্ষ, ২ তরুণ নিহত",
@@ -1363,20 +1383,20 @@
       "alertEventId": "907df9c490295cd5399ab1e5c2f5a8fe"
     },
     {
-      "title": "আশুলিয়ায় জুটের গোডাউনে আগুন নিয়ন্ত্রণে - Dhaka Tribune Bangla",
-      "summary": "আশুলিয়ায় জুটের গোডাউনে আগুন নিয়ন্ত্রণে Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114579/%E0%A6%86%E0%A6%B6%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%9C%E0%A7%81%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87%C2%A0",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114579/%E0%A6%86%E0%A6%B6%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%9C%E0%A7%81%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87%C2%A0",
-      "publishedAt": "2026-12-08T13:44:23+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
+      "title": "ঢাকা-চট্টগ্রাম মহাসড়কে চলন্ত স্লিপার বাসে আগুন, আহত ৫ - Chandpur Times",
+      "summary": "ঢাকা-চট্টগ্রাম মহাসড়কে চলন্ত স্লিপার বাসে আগুন, আহত ৫ Chandpur Times",
+      "link": "https://chandpurtimes.com/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%A1%E0%A6%BC%E0%A6%95%E0%A7%87-15/",
+      "publisherUrl": "https://chandpurtimes.com/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%A1%E0%A6%BC%E0%A6%95%E0%A7%87-15/",
+      "publishedAt": "2026-12-08T13:47:59+00:00",
+      "source": "Chandpur Times",
+      "publisherName": "Chandpur Times",
       "sourceEvidence": [
-        "Dhaka Tribune Bangla"
+        "Chandpur Times"
       ],
       "sourceLinks": [
         {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114579/%E0%A6%86%E0%A6%B6%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%9C%E0%A7%81%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87%C2%A0"
+          "name": "Chandpur Times",
+          "url": "https://chandpurtimes.com/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%A1%E0%A6%BC%E0%A6%95%E0%A7%87-15/"
         }
       ],
       "category": "Bangladesh",
@@ -1384,20 +1404,45 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Dhaka Tribune Bangla",
-          "title": "আশুলিয়ায় জুটের গোডাউনে আগুন নিয়ন্ত্রণে - Dhaka Tribune Bangla",
-          "summary": "আশুলিয়ায় জুটের গোডাউনে আগুন নিয়ন্ত্রণে Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114579/%E0%A6%86%E0%A6%B6%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%9C%E0%A7%81%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87%C2%A0"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "আবারও স্লিপার বাসে আগুন, আহত ৫ - Dhaka Tribune Bangla",
-          "summary": "আবারও স্লিপার বাসে আগুন, আহত ৫ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114574/%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AB"
+          "name": "Chandpur Times",
+          "title": "ঢাকা-চট্টগ্রাম মহাসড়কে চলন্ত স্লিপার বাসে আগুন, আহত ৫ - Chandpur Times",
+          "summary": "ঢাকা-চট্টগ্রাম মহাসড়কে চলন্ত স্লিপার বাসে আগুন, আহত ৫ Chandpur Times",
+          "url": "https://chandpurtimes.com/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%A1%E0%A6%BC%E0%A6%95%E0%A7%87-15/"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "6e74a3f5f9ba9fb63bb32695dcdb8043"
+      "alertEventId": "6dcec0cc9b85ffa921e903bff693cd04"
+    },
+    {
+      "title": "ঢাকা-চট্টগ্রাম মহাসড়কে স্লিপার বাসে আগুন - Jamuna Television",
+      "summary": "ঢাকা-চট্টগ্রাম মহাসড়কে স্লিপার বাসে আগুন Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/669438",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669438",
+      "publishedAt": "2026-12-08T13:43:27+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669438"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "ঢাকা-চট্টগ্রাম মহাসড়কে স্লিপার বাসে আগুন - Jamuna Television",
+          "summary": "ঢাকা-চট্টগ্রাম মহাসড়কে স্লিপার বাসে আগুন Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669438"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "cb5ffc7674f196085afc7ea8b41ef677"
     },
     {
       "title": "পার্বত্য চট্টগ্রামে সন্ত্রাসী হামলা প্রসঙ্গে যা বলছে ভারত - Channel 24",
@@ -1429,6 +1474,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "3e12d88419201dd512ab3ce382712d00"
+    },
+    {
+      "title": "আবারও স্লিপার বাসে আগুন, আহত ৫ - Dhaka Tribune Bangla",
+      "summary": "আবারও স্লিপার বাসে আগুন, আহত ৫ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/114574/%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AB",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114574/%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AB",
+      "publishedAt": "2026-12-08T12:55:59+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114574/%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AB"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "আবারও স্লিপার বাসে আগুন, আহত ৫ - Dhaka Tribune Bangla",
+          "summary": "আবারও স্লিপার বাসে আগুন, আহত ৫ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114574/%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AB"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "6e74a3f5f9ba9fb63bb32695dcdb8043"
     }
   ]
 }
