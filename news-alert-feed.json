@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-09T11:20:52.317047+00:00",
-  "updatedAt": "2026-12-09T11:20:52.317047+00:00",
+  "generatedAt": "2026-12-09T11:35:53.783123+00:00",
+  "updatedAt": "2026-12-09T11:35:53.783123+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 18,
-  "fallbackHealthySourceCount": 37,
-  "directFailedSourceCount": 37,
-  "fallbackOnlySourceCount": 37,
-  "fallbackWithItemsSourceCount": 28,
-  "fallbackZeroItemsSourceCount": 9,
+  "healthySourceCount": 51,
+  "failedSourceCount": 4,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 31,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 31,
+  "fallbackWithItemsSourceCount": 24,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -123,16 +123,16 @@
       "name": "Bangla Tribune",
       "domain": "banglatribune.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Dhaka Tribune",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 23,
+      "fallbackItems": 24,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -242,17 +242,17 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Samakal",
@@ -287,17 +287,17 @@
     {
       "name": "Bangladesh Pratidin",
       "domain": "bd-pratidin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Sun",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 26,
+      "fallbackItems": 30,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Courier",
@@ -587,32 +587,32 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "BD24Live",
       "domain": "bd24live.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "BBC News বাংলা",
@@ -693,31 +693,31 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 2,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 2,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,33 +840,23 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 32,
+  "candidateCount": 23,
   "alertItems": [
     {
-      "title": "বগুড়ায় পরিত্যক্ত ভবন থেকে ৩ ককটেল ও ২ পেট্রোল বোমা উদ্ধার - Risingbd.com",
-      "summary": "বগুড়ায় পরিত্যক্ত ভবন থেকে ৩ ককটেল ও ২ পেট্রোল বোমা উদ্ধার Risingbd.com",
-      "link": "https://www.risingbd.com/bangladesh/news/674798",
-      "publisherUrl": "https://www.risingbd.com/bangladesh/news/674798",
-      "publishedAt": "2026-12-09T10:40:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
+      "title": "সীমান্তে বিজিবি সদস্যের ওপর হামলা, অস্ত্র ছিনিয়ে নেওয়ার চেষ্টা",
+      "summary": "সিলেটের কানাইঘাট উপজেলার সুরইঘাট সীমান্তে দায়িত্বরত বর্ডার গার্ড বাংলাদেশের (বিজিবি) এক সদস্যের সরকারি অস্ত্র ছিনিয়ে নেওয়ার চেষ্টা করেছেন...",
+      "link": "https://www.jagonews24.com/country/news/1188597",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1188597",
+      "publishedAt": "2026-12-09T11:24:59+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
       "sourceEvidence": [
-        "Risingbd.com",
-        "Bangla Tribune",
         "Jago News 24"
       ],
       "sourceLinks": [
         {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/674798"
-        },
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/country/rajshahi/986255/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE"
-        },
-        {
           "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1188485"
+          "url": "https://www.jagonews24.com/country/news/1188597"
         }
       ],
       "category": "Bangladesh",
@@ -874,57 +864,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Risingbd.com",
-          "title": "বগুড়ায় পরিত্যক্ত ভবন থেকে ৩ ককটেল ও ২ পেট্রোল বোমা উদ্ধার - Risingbd.com",
-          "summary": "বগুড়ায় পরিত্যক্ত ভবন থেকে ৩ ককটেল ও ২ পেট্রোল বোমা উদ্ধার Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/674798"
-        },
-        {
-          "name": "Bangla Tribune",
-          "title": "বগুড়ায় পরিত্যক্ত ভবন থেকে ককটেল-পেট্রোল বোমা উদ্ধার",
-          "summary": "বগুড়ার শাজাহানপুরে পরিত্যক্ত একটি নির্মাণাধীন ভবন থেকে তিনটি ককটেল ও দুটি পেট্রোল বোমা উদ্ধার করেছে জেলা গোয়েন্দা (ডিবি) পুলিশ। মঙ্গলবার গভীর রাতে উপজেলার বেজোড়া জামতলা এলাকার ওই ভবনে অভিযান চালিয়ে এসব বিস্ফোরক উদ্ধার করা হয়। পুলিশ সূত্রে জানা যায়, মঙ্গলবার রাতে গোপন সংবাদের ভিত্তিতে ডিবি পুলিশ জানতে পারে, নাশকতামূলক কর্মকাণ্ডের উদ্দেশ্যে কয়েকজন দুর্বৃত্ত বেজোড়া জামতলা এলাকার একটি পরিত্যক্ত... বিস্তারিত",
-          "url": "https://www.banglatribune.com/country/rajshahi/986255/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE"
-        },
-        {
           "name": "Jago News 24",
-          "title": "বগুড়ায় পরিত্যক্ত ভবন থেকে ককটেল-পেট্রোল বোমা উদ্ধার",
-          "summary": "বগুড়ায় পরিত্যক্ত ভবন থেকে ককটেল-পেট্রোল বোমা উদ্ধার",
-          "url": "https://www.jagonews24.com/country/news/1188485"
-        }
-      ],
-      "corroborationCount": 3,
-      "alertEventId": "8fc1789699692364f1543b89853eb143"
-    },
-    {
-      "title": "ধানমন্ডিতে আগুনে পুড়ে সাবেক প্রকৌশলীর মৃত্যু - Dhaka Tribune Bangla",
-      "summary": "ধানমন্ডিতে আগুনে পুড়ে সাবেক প্রকৌশলীর মৃত্যু Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114618/%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8C%E0%A6%B6%E0%A6%B2%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114618/%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8C%E0%A6%B6%E0%A6%B2%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81",
-      "publishedAt": "2026-12-09T10:29:19+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114618/%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8C%E0%A6%B6%E0%A6%B2%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "ধানমন্ডিতে আগুনে পুড়ে সাবেক প্রকৌশলীর মৃত্যু - Dhaka Tribune Bangla",
-          "summary": "ধানমন্ডিতে আগুনে পুড়ে সাবেক প্রকৌশলীর মৃত্যু Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114618/%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8C%E0%A6%B6%E0%A6%B2%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81"
+          "title": "সীমান্তে বিজিবি সদস্যের ওপর হামলা, অস্ত্র ছিনিয়ে নেওয়ার চেষ্টা",
+          "summary": "সিলেটের কানাইঘাট উপজেলার সুরইঘাট সীমান্তে দায়িত্বরত বর্ডার গার্ড বাংলাদেশের (বিজিবি) এক সদস্যের সরকারি অস্ত্র ছিনিয়ে নেওয়ার চেষ্টা করেছেন...",
+          "url": "https://www.jagonews24.com/country/news/1188597"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "a07d877f9e278bdc112a143e9ebeb975"
+      "alertEventId": "e297b0f717fe87230216f168a19aaea5"
     },
     {
       "title": "উখিয়ায় আবারও রিসোর্টে আগুন, পুড়েছে একটি কক্ষ",
@@ -936,8 +883,7 @@
       "publisherName": "Dainik Azadi",
       "sourceEvidence": [
         "Dainik Azadi",
-        "Jago News 24",
-        "Bangla Tribune"
+        "Jago News 24"
       ],
       "sourceLinks": [
         {
@@ -947,10 +893,6 @@
         {
           "name": "Jago News 24",
           "url": "https://www.jagonews24.com/country/news/1188529"
-        },
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/country/chitagong/986251/%E0%A6%95%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E2%80%98%E0%A6%B8%E0%A6%BE%E0%A6%A8%E0%A6%B8%E0%A7%87%E0%A6%9F-%E0%A6%AC%E0%A6%BF%E0%A6%9A-%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F%E0%A7%87%E2%80%99-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
         }
       ],
       "category": "Bangladesh",
@@ -969,16 +911,10 @@
           "title": "কক্সবাজারের মেরিন ড্রাইভে আবারো রিসোর্টে আগুন",
           "summary": "কক্সবাজারের মেরিন ড্রাইভে আবারো রিসোর্টে আগুন",
           "url": "https://www.jagonews24.com/country/news/1188529"
-        },
-        {
-          "name": "Bangla Tribune",
-          "title": "আবারও কক্সবাজারের রিসোর্টে আগুন",
-          "summary": "কক্সবাজার-টেকনাফ মেরিন ড্রাইভের উখিয়ার জালিয়াপালং ইউনিয়নের সোনারপাড়ায় একটি রিসোর্টে অগ্নিকাণ্ডের ঘটনা ঘটেছে। মঙ্গলবার (৯) রাতে এ ঘটনা ঘটে। আগুনে সানসেট বিচ রিসোর্ট নামের ওই প্রতিষ্ঠানটির কিছু মালামাল পুড়ে গেলেও হতাহতের ঘটনা ঘটেনি। প্রত্যক্ষদর্শীরা জানান, রাত সোয়া ১০টার দিকে আগুনের সূত্রপাত হয়। স্থানীয় লোকজন তা দেখতে পেয়ে আগুন নিয়ন্ত্রণের চেষ্টা করেন। এর মধ্যে ফায়ার সার্ভিসকেও খবর দেওয়া হয়।... বিস্তারিত",
-          "url": "https://www.banglatribune.com/country/chitagong/986251/%E0%A6%95%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E2%80%98%E0%A6%B8%E0%A6%BE%E0%A6%A8%E0%A6%B8%E0%A7%87%E0%A6%9F-%E0%A6%AC%E0%A6%BF%E0%A6%9A-%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F%E0%A7%87%E2%80%99-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
         }
       ],
-      "corroborationCount": 3,
-      "alertEventId": "a417588e15dbb492a98ea5d8dfbd3c21"
+      "corroborationCount": 2,
+      "alertEventId": "ddfa03b8789dffb3ad71bdfc7ce1779a"
     },
     {
       "title": "মৌলভীবাজারে প্রাইভেট কার-মোটরসাইকেলের সংঘর্ষ, ২ তরুণ নিহত",
@@ -1010,68 +946,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "115fd8b222e67384709e3e82a70b5aa3"
-    },
-    {
-      "title": "সিলেট সীমান্তে বিএসএফ’র গুলিতে বাংলাদেশি মৃত্যু সবচেয়ে বেশি",
-      "summary": "২০২৬ সালের জানুয়ারি থেকে নভেম্বর পর্যন্ত ১১ মাসে ভারতীয় সীমান্তরক্ষী বাহিনীর (বিএসএফ) হাতে সীমান্তে অন্তত ১৫ জন বাংলাদেশি নিহত হয়েছেন। বুধবার (৯ ডিসেম্বর) আইন ও সালিশ কেন্দ্রে (আসক) ডকুমেন্টেশন ইউনিটের প্রতিবেদনে এই তথ্য তুলে ধরা হয়েছে। প্রতিবেদনে বলা হয়, নিহত ১৫ জনের মধ্যে ১২ জন বিএসএফের গুলিতে এবং ৩ জন শারীরিক নির্যাতনের কারণে মারা গেছেন। বিএসএফের ধাওয়ায় কিংবা মৃত্যুর কারণ... বিস্তারিত",
-      "link": "https://www.banglatribune.com/law-and-crime/986252/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B8%E2%80%99%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81",
-      "publisherUrl": "https://www.banglatribune.com/law-and-crime/986252/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B8%E2%80%99%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81",
-      "publishedAt": "2026-12-09T09:24:50+00:00",
-      "source": "Bangla Tribune",
-      "publisherName": "Bangla Tribune",
-      "sourceEvidence": [
-        "Bangla Tribune"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/law-and-crime/986252/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B8%E2%80%99%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bangla Tribune",
-          "title": "সিলেট সীমান্তে বিএসএফ’র গুলিতে বাংলাদেশি মৃত্যু সবচেয়ে বেশি",
-          "summary": "২০২৬ সালের জানুয়ারি থেকে নভেম্বর পর্যন্ত ১১ মাসে ভারতীয় সীমান্তরক্ষী বাহিনীর (বিএসএফ) হাতে সীমান্তে অন্তত ১৫ জন বাংলাদেশি নিহত হয়েছেন। বুধবার (৯ ডিসেম্বর) আইন ও সালিশ কেন্দ্রে (আসক) ডকুমেন্টেশন ইউনিটের প্রতিবেদনে এই তথ্য তুলে ধরা হয়েছে। প্রতিবেদনে বলা হয়, নিহত ১৫ জনের মধ্যে ১২ জন বিএসএফের গুলিতে এবং ৩ জন শারীরিক নির্যাতনের কারণে মারা গেছেন। বিএসএফের ধাওয়ায় কিংবা মৃত্যুর কারণ... বিস্তারিত",
-          "url": "https://www.banglatribune.com/law-and-crime/986252/%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B8%E2%80%99%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "83b378e2bdefc97d292e02589b59de17"
-    },
-    {
-      "title": "আগুন-ভাঙচুরে মুছে গেছে মুক্তিযুদ্ধের স্মৃতি, দেয়ালে রয়ে গেছে বিকৃত অবয়ব",
-      "summary": "একসময় চাঁপাইনবাবগঞ্জ শহরের গুরুত্বপূর্ণ তিনটি মোড়ে চোখে পড়তো মুক্তিযুদ্ধ ও স্বাধীনতার ইতিহাসনির্ভর ম্যুরাল। কোথাও বঙ্গবন্ধুর প্রতিকৃতির ওপরে শান্তির পায়রা, কোথাও জাতীয় চার নেতার সঙ্গে বঙ্গবন্ধুর অবয়ব। এসব ম্যুরাল শুধু শহরের সৌন্দর্য বাড়ায়নি, পথচারীদের সামনে তুলে ধরেছিল মুক্তিযুদ্ধের ইতিহাস ও স্বাধীনতা অর্জনের গৌরবগাথা। তবে ২০২৪ সালের ৫ আগস্ট আওয়ামী লীগ সরকারের পতনের পর ভাঙচুর ও অগ্নিসংযোগে... বিস্তারিত",
-      "link": "https://www.banglatribune.com/country/rajshahi/986211/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A6%9A%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AE%E0%A7%81%E0%A6%9B%E0%A7%87-%E0%A6%97%E0%A7%87%E0%A6%9B%E0%A7%87",
-      "publisherUrl": "https://www.banglatribune.com/country/rajshahi/986211/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A6%9A%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AE%E0%A7%81%E0%A6%9B%E0%A7%87-%E0%A6%97%E0%A7%87%E0%A6%9B%E0%A7%87",
-      "publishedAt": "2026-12-09T09:00:42+00:00",
-      "source": "Bangla Tribune",
-      "publisherName": "Bangla Tribune",
-      "sourceEvidence": [
-        "Bangla Tribune"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/country/rajshahi/986211/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A6%9A%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AE%E0%A7%81%E0%A6%9B%E0%A7%87-%E0%A6%97%E0%A7%87%E0%A6%9B%E0%A7%87"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bangla Tribune",
-          "title": "আগুন-ভাঙচুরে মুছে গেছে মুক্তিযুদ্ধের স্মৃতি, দেয়ালে রয়ে গেছে বিকৃত অবয়ব",
-          "summary": "একসময় চাঁপাইনবাবগঞ্জ শহরের গুরুত্বপূর্ণ তিনটি মোড়ে চোখে পড়তো মুক্তিযুদ্ধ ও স্বাধীনতার ইতিহাসনির্ভর ম্যুরাল। কোথাও বঙ্গবন্ধুর প্রতিকৃতির ওপরে শান্তির পায়রা, কোথাও জাতীয় চার নেতার সঙ্গে বঙ্গবন্ধুর অবয়ব। এসব ম্যুরাল শুধু শহরের সৌন্দর্য বাড়ায়নি, পথচারীদের সামনে তুলে ধরেছিল মুক্তিযুদ্ধের ইতিহাস ও স্বাধীনতা অর্জনের গৌরবগাথা। তবে ২০২৪ সালের ৫ আগস্ট আওয়ামী লীগ সরকারের পতনের পর ভাঙচুর ও অগ্নিসংযোগে... বিস্তারিত",
-          "url": "https://www.banglatribune.com/country/rajshahi/986211/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A6%9A%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AE%E0%A7%81%E0%A6%9B%E0%A7%87-%E0%A6%97%E0%A7%87%E0%A6%9B%E0%A7%87"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "27e361bd00145f9d1fec439df36519d0"
     },
     {
       "title": "বগুড়ায় পরিত্যক্ত ভবন থেকে ককটেল-পেট্রোল বোমা উদ্ধার - Dhaka Tribune Bangla",
@@ -1129,65 +1003,21 @@
           "name": "Dainik Azadi",
           "title": "ত্রিদেশীয় সীমান্তের পাহাড়ে আইন প্রয়োগ কেন কঠিন",
           "summary": "বান্দরবানের রুমা ও থানচির দুর্গম পাহাড়ে বাংলাদেশ, ভারতের মিজোরাম ও মিয়ানমারের চিন রাজ্যের সীমানা মিলেছে। এ অঞ্চলের বড় অংশে সড়ক নেই, বসতি কম, নজরদারিও সীমিত। এই সুযোগে মাদক আসে, মানুষ পাচার হয়, সশস্ত্র গোষ্ঠী চলাচল করে। ৩ ডিসেম্বর হাতিছড়াপাড়ায় কেএনএফের হামলা ও জিম্মির ঘটনা এই পটভূমিতেই ঘটেছে। দুর্গম ভূগোল বান্দরবান দেশের সবচেয়ে দুর্গম ও সবচেয়ে […] The post ত্রিদেশীয় সীমান্তের পাহাড়ে আইন প্রয়োগ কেন কঠিন appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/tri-border-bandarban-law-enforcement-knf-explainer-2/"
+          "url": "https://dainikazadi.net/tri-border-bandarban-law-enforcement-knf-explainer-2/",
+          "incidentDateText": "৩ ডিসেম্বর",
+          "locationText": "আরএসওর সংঘর্ষে সীমান্ত এলাকা, বান্দরবান"
         },
         {
           "name": "Dainik Azadi",
           "title": "ত্রিদেশীয় সীমান্তের পাহাড়ে আইন প্রয়োগ কেন কঠিন",
           "summary": "বান্দরবানের রুমা ও থানচির দুর্গম পাহাড়ে বাংলাদেশ, ভারতের মিজোরাম ও মিয়ানমারের চিন রাজ্যের সীমানা মিলেছে। এ অঞ্চলের বড় অংশে সড়ক নেই, বসতি কম, নজরদারিও সীমিত। এই সুযোগে মাদক আসে, মানুষ পাচার হয়, সশস্ত্র গোষ্ঠী চলাচল করে। ৩ ডিসেম্বর হাতিছড়াপাড়ায় কেএনএফের হামলা ও জিম্মির ঘটনা এই পটভূমিতেই ঘটেছে। দুর্গম ভূগোল বান্দরবান দেশের সবচেয়ে দুর্গম ও সবচেয়ে […] The post ত্রিদেশীয় সীমান্তের পাহাড়ে আইন প্রয়োগ কেন কঠিন appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/tri-border-bandarban-law-enforcement-knf-explainer/"
+          "url": "https://dainikazadi.net/tri-border-bandarban-law-enforcement-knf-explainer/",
+          "incidentDateText": "৩ ডিসেম্বর",
+          "locationText": "আরএসওর সংঘর্ষে সীমান্ত এলাকা, বান্দরবান"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "4f05d66d32d36eaeab31f628f9a1806a"
-    },
-    {
-      "title": "দুর্বৃত্তের আগুনে পুড়লো ৪ একর জমির ধান",
-      "summary": "চট্টগ্রামের মীরসরাইয়ে দুর্বৃত্তের দেওয়া আগুনে এক কৃষকের চার একর জমির কাটা আমন ধান পুড়ে ছাই হয়ে গেছে। এতে প্রায় চার লাখ টাকার ক্ষতি হয়েছে বলে দাবি করেছেন ক্ষতিগ্রস্ত কৃষক। মঙ্গলবার (৮ ডিসেম্বর) রাতে উপজেলার ১১ নম্বর মঘাদিয়া ইউনিয়নের নোয়াপাড়া সিপির মোড় এলাকায় এ ঘটনা ঘটে। ক্ষতিগ্রস্ত কৃষক মকসুদ আহম্মদ জানান, প্রতি বছর তিনি চার থেকে পাঁচ একর জমিতে ধান চাষ করেন। কৃষিকাজ করেই চলে তার পরিবারের... বিস্তারিত",
-      "link": "https://www.banglatribune.com/country/chitagong/986239/%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A6%95%E0%A7%83%E0%A6%B7%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A7%AA-%E0%A6%8F%E0%A6%95%E0%A6%B0-%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%B0-%E0%A6%A7%E0%A6%BE%E0%A6%A8",
-      "publisherUrl": "https://www.banglatribune.com/country/chitagong/986239/%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A6%95%E0%A7%83%E0%A6%B7%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A7%AA-%E0%A6%8F%E0%A6%95%E0%A6%B0-%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%B0-%E0%A6%A7%E0%A6%BE%E0%A6%A8",
-      "publishedAt": "2026-12-09T08:36:37+00:00",
-      "source": "Bangla Tribune",
-      "publisherName": "Bangla Tribune",
-      "sourceEvidence": [
-        "Bangla Tribune",
-        "Chattogram News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/country/chitagong/986239/%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A6%95%E0%A7%83%E0%A6%B7%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A7%AA-%E0%A6%8F%E0%A6%95%E0%A6%B0-%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%B0-%E0%A6%A7%E0%A6%BE%E0%A6%A8"
-        },
-        {
-          "name": "Chattogram News",
-          "url": "https://chattogramnews.com/archives/162095"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bangla Tribune",
-          "title": "দুর্বৃত্তের আগুনে পুড়লো ৪ একর জমির ধান",
-          "summary": "চট্টগ্রামের মীরসরাইয়ে দুর্বৃত্তের দেওয়া আগুনে এক কৃষকের চার একর জমির কাটা আমন ধান পুড়ে ছাই হয়ে গেছে। এতে প্রায় চার লাখ টাকার ক্ষতি হয়েছে বলে দাবি করেছেন ক্ষতিগ্রস্ত কৃষক। মঙ্গলবার (৮ ডিসেম্বর) রাতে উপজেলার ১১ নম্বর মঘাদিয়া ইউনিয়নের নোয়াপাড়া সিপির মোড় এলাকায় এ ঘটনা ঘটে। ক্ষতিগ্রস্ত কৃষক মকসুদ আহম্মদ জানান, প্রতি বছর তিনি চার থেকে পাঁচ একর জমিতে ধান চাষ করেন। কৃষিকাজ করেই চলে তার পরিবারের... বিস্তারিত",
-          "url": "https://www.banglatribune.com/country/chitagong/986239/%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A6%95%E0%A7%83%E0%A6%B7%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A7%AA-%E0%A6%8F%E0%A6%95%E0%A6%B0-%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%B0-%E0%A6%A7%E0%A6%BE%E0%A6%A8"
-        },
-        {
-          "name": "Chattogram News",
-          "title": "মিরসরাইয়ে দুর্বৃত্তের আগুনে পুড়ল কৃষকের চার একর জমির ধান",
-          "summary": "বুকভরা আশা নিয়ে জমিতে আমন ধান চাষ করেছেন কৃষক মকসুদ আহম্মদ প্রকাশ মিয়াধন। রোপা থেকে শুরু করে ধান কাটা পর্যন্ত চার একর জমিতে ধান চাষে তাঁর প্রায় তিন লাখ টাকা খরচ হয়েছে। জমি থেকে ধান কেটে বাড়ির পাশে এনে স্তুপ করে রেখেছেন। এরপর মাড়াই করে বাজারে বিক্রি করবেন। কিন্তু দুর্বৃত্তের আগুন সব ধান পুড়ে ছাই […] The post মিরসরাইয়ে দুর্বৃত্তের আগুনে পুড়ল কৃষকের চার একর জমির ধান appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/162095"
-        },
-        {
-          "name": "Bangla Tribune",
-          "title": "কার্যক্রম নিষিদ্ধ যুবলীগ কর্মীর ব্যবসা প্রতিষ্ঠানে গুলি, মোবাইল লুট",
-          "summary": "চট্টগ্রামের কর্ণফুলীতে কার্যক্রম নিষিদ্ধ যুবলীগ কর্মীর বালু-পাথর ব্যবসা সরবরাহকারী প্রতিষ্ঠানে গুলি চালিয়েছে মুখোশধারীরা। এ সময় কমপক্ষে ১৬ রাউন্ড গুলিবর্ষণ করা হয়। হামলায় প্রতিষ্ঠানটির কার্যালয়ের জানালার কাচ ভেঙে যায়। পাশাপাশি কয়েকটি মোবাইল ফোন লুট করে নিয়ে যায় দুর্বৃত্তরা। তবে এ ঘটনায় কেউ হতাহত হননি। মঙ্গলবার (৮ ডিসেম্বর) রাত ৯টার দিকে উপজেলার শিকলবাহা ইউনিয়নের ভেল্লাপাড়া এলাকায় এসএস... বিস্তারিত",
-          "url": "https://www.banglatribune.com/country/chitagong/986199/%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "e40281b749ce5947e6a6fd2f11d42fc1"
     },
     {
       "title": "কক্সবাজারে আবারও রিসোর্টে আগুন, পৌনে এক ঘণ্টা পর নিয়ন্ত্রণে",
@@ -1214,11 +1044,50 @@
           "name": "Prothom Alo",
           "title": "কক্সবাজারে আবারও রিসোর্টে আগুন, পৌনে এক ঘণ্টা পর নিয়ন্ত্রণে",
           "summary": "প্রাথমিকভাবে ধারণা করা হচ্ছে, কোনো ধূমপায়ীর ফেলে দেওয়া সিগারেটের জ্বলন্ত অংশ থেকে আগুনের সূত্রপাত হয়েছে। তবে আগুনের প্রকৃত কারণ অনুসন্ধান করা হচ্ছে।",
-          "url": "https://www.prothomalo.com/bangladesh/district/s34zttitgz"
+          "url": "https://www.prothomalo.com/bangladesh/district/s34zttitgz",
+          "incidentDateText": "০৯ ডিসেম্বর ২০২৬",
+          "incidentTimeText": "গতকাল রাতে",
+          "incidentTimeSource": "Prothom Alo",
+          "locationText": "মেরিন ড্রাইভের একই ইউনিয়নে"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "7709fd7fcb86f7a73b7ac36c858cbb05"
+    },
+    {
+      "title": "মিরসরাইয়ে দুর্বৃত্তের আগুনে পুড়ল কৃষকের চার একর জমির ধান",
+      "summary": "বুকভরা আশা নিয়ে জমিতে আমন ধান চাষ করেছেন কৃষক মকসুদ আহম্মদ প্রকাশ মিয়াধন। রোপা থেকে শুরু করে ধান কাটা পর্যন্ত চার একর জমিতে ধান চাষে তাঁর প্রায় তিন লাখ টাকা খরচ হয়েছে। জমি থেকে ধান কেটে বাড়ির পাশে এনে স্তুপ করে রেখেছেন। এরপর মাড়াই করে বাজারে বিক্রি করবেন। কিন্তু দুর্বৃত্তের আগুন সব ধান পুড়ে ছাই […] The post মিরসরাইয়ে দুর্বৃত্তের আগুনে পুড়ল কৃষকের চার একর জমির ধান appeared first on চট্টগ্রাম নিউজ .",
+      "link": "https://chattogramnews.com/archives/162095",
+      "publisherUrl": "https://chattogramnews.com/archives/162095",
+      "publishedAt": "2026-12-09T08:16:21+00:00",
+      "source": "Chattogram News",
+      "publisherName": "Chattogram News",
+      "sourceEvidence": [
+        "Chattogram News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chattogram News",
+          "url": "https://chattogramnews.com/archives/162095"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chattogram News",
+          "title": "মিরসরাইয়ে দুর্বৃত্তের আগুনে পুড়ল কৃষকের চার একর জমির ধান",
+          "summary": "বুকভরা আশা নিয়ে জমিতে আমন ধান চাষ করেছেন কৃষক মকসুদ আহম্মদ প্রকাশ মিয়াধন। রোপা থেকে শুরু করে ধান কাটা পর্যন্ত চার একর জমিতে ধান চাষে তাঁর প্রায় তিন লাখ টাকা খরচ হয়েছে। জমি থেকে ধান কেটে বাড়ির পাশে এনে স্তুপ করে রেখেছেন। এরপর মাড়াই করে বাজারে বিক্রি করবেন। কিন্তু দুর্বৃত্তের আগুন সব ধান পুড়ে ছাই […] The post মিরসরাইয়ে দুর্বৃত্তের আগুনে পুড়ল কৃষকের চার একর জমির ধান appeared first on চট্টগ্রাম নিউজ .",
+          "url": "https://chattogramnews.com/archives/162095",
+          "incidentDateText": "মঙ্গলবার (৮ ডিসেম্বর)",
+          "incidentTimeText": "বিকেল ৫টার দিকে",
+          "incidentTimeSource": "Chattogram News",
+          "locationText": "১১নং মঘাদিয়া ইউনিয়নে, চট্টগ্রাম, নোয়াপাড়া সিপির মোড় এলাকায়, বিষয়ে মিরসরাই থানার"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "2e456cbefc6a628fda914c7cd4954809"
     },
     {
       "title": "খাগড়াছড়িতে আগুনে পুড়ে প্রবীণ দম্পতির মৃত্যু",
@@ -1245,7 +1114,11 @@
           "name": "Chattogram News",
           "title": "খাগড়াছড়িতে আগুনে পুড়ে প্রবীণ দম্পতির মৃত্যু",
           "summary": "খাগড়াছড়ির গুইমারায় বসতবাড়িতে আগুনে পুড়ে প্রবীণ দম্পতির মৃত্যু হয়েছে। মঙ্গলবার রাত সাড়ে ১১ টার দিকে গুইমারার রামসু বাজারের হেডম্যান পাড়ায় এ দুর্ঘটনা ঘটে। এতে বসতবাড়ির ভেতরে আগুনে আঙ্গার হয়ে মংহ্লা প্রু চৌধুরী (৯৫) ও তার স্ত্রী রাবাই চৌধুরী (৮২) প্রাণ হারান। পুলিশ জানায়, বৈদ্যুতিক শর্টসার্কিট থেকে আগুনের সূত্রপাত বলে প্রাথমিক ভাবে ধারণা করা হচ্ছে। ফায়ার […] The post খাগড়াছড়িতে আগুনে পুড়ে প্রবীণ দম্পতির মৃত্যু appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/162092"
+          "url": "https://chattogramnews.com/archives/162092",
+          "incidentDateText": "৯ ডিসেম্বর ২০২৬",
+          "incidentTimeText": "বিকেল ৫টার দিকে",
+          "incidentTimeSource": "Chattogram News",
+          "locationText": "গুইমারা উপজেলা"
         }
       ],
       "corroborationCount": 1,
@@ -1294,37 +1167,6 @@
       "alertEventId": "1b870520098fb8d190b2b17d7cb55c1b"
     },
     {
-      "title": "খাগড়াছড়ির নিজ বাড়িতে অগ্নিকাণ্ডে বৃদ্ধ দম্পতির করুণ মৃত্যু - Dhaka Tribune Bangla",
-      "summary": "খাগড়াছড়ির নিজ বাড়িতে অগ্নিকাণ্ডে বৃদ্ধ দম্পতির করুণ মৃত্যু Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114602/%E0%A6%96%E0%A6%BE%E0%A6%97%E0%A7%9C%E0%A6%BE%E0%A6%9B%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%9C-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%AC%E0%A7%83%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%A6%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%A4%E0%A6%BF%E0%A6%B0",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114602/%E0%A6%96%E0%A6%BE%E0%A6%97%E0%A7%9C%E0%A6%BE%E0%A6%9B%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%9C-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%AC%E0%A7%83%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%A6%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%A4%E0%A6%BF%E0%A6%B0",
-      "publishedAt": "2026-12-09T07:38:04+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114602/%E0%A6%96%E0%A6%BE%E0%A6%97%E0%A7%9C%E0%A6%BE%E0%A6%9B%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%9C-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%AC%E0%A7%83%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%A6%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%A4%E0%A6%BF%E0%A6%B0"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "খাগড়াছড়ির নিজ বাড়িতে অগ্নিকাণ্ডে বৃদ্ধ দম্পতির করুণ মৃত্যু - Dhaka Tribune Bangla",
-          "summary": "খাগড়াছড়ির নিজ বাড়িতে অগ্নিকাণ্ডে বৃদ্ধ দম্পতির করুণ মৃত্যু Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114602/%E0%A6%96%E0%A6%BE%E0%A6%97%E0%A7%9C%E0%A6%BE%E0%A6%9B%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%9C-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%AC%E0%A7%83%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%A6%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%A4%E0%A6%BF%E0%A6%B0"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "07c64c3c95bcbaa3b284ea0f3a9e66f1"
-    },
-    {
       "title": "ভোর থেকে হেলিকপ্টারের শব্দ, বান্দরবানে অপহৃত উদ্ধার নিয়ে সর্বশেষ যা জানা যাচ্ছে",
       "summary": "বান্দরবানের রুমা ও রাঙামাটির বিলাইছড়ি উপজেলার সীমান্তবর্তী হাতিছড়া পাড়ায় কেএনএফের হামলায় অপহৃত এক বিজিবি সদস্য ও দুই বেসামরিক ব্যক্তিকে উদ্ধারের বিষয়ে এখনো নিশ্চিত কোনো তথ্য পাওয়া যায়নি। আজ বুধবার (৯ ডিসেম্বর) ভোরে হাতিছড়া পাড়া এলাকায় সরকারি সংস্থার হেলিকপ্টারের শব্দ শোনা গেছে। তবে তাঁদের উদ্ধার করা হয়েছে কি না, সে বিষয়ে যৌথ বাহিনীর পক্ষ থেকে আনুষ্ঠানিক […] The post ভোর থেকে হেলিকপ্টারের শব্দ, বান্দরবানে অপহৃত উদ্ধার নিয়ে সর্বশেষ যা জানা যাচ্ছে appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/bandarban-abducted-bgb-member-civilians-rescue-latest-knf/",
@@ -1356,20 +1198,20 @@
       "alertEventId": "28ec9c6d04ae6aa488d4951f9f4d78ba"
     },
     {
-      "title": "চাঁদা না দেওয়ায় ইটভাটার চুল্লির আগুন নিভিয়ে দিল মুখোশধারীরা",
-      "summary": "লক্ষ্মীপুরে ১০ লাখ টাকা চাঁদার দাবিতে এইচ বি ব্রিকস নামে একটি ইটভাটায় হামলা ও ভাঙচুর চালিয়েছে ১৫-২০ জন মুখোশধারী। এ সময় তারা ইটভাটার চুল্লির আগুন নিভিয়ে দেয় এবং ককটেল বিস্ফোরণ ঘটায়। মঙ্গলবার (৮ ডিসেম্বর) রাত সাড়ে ১২টার দিকে সদর উপজেলার তেওয়ারীগঞ্জ ইউনিয়নের আন্ধারমানিক এলাকায় এ ঘটনা ঘটে। ইটভাটার স্বত্বাধিকারী রুবেল হাওলাদার এ তথ্য নিশ্চিত করেছেন। রুবেল হাওলাদার জানান, রাত সাড়ে ১২টার দিকে ১৫... বিস্তারিত",
-      "link": "https://www.banglatribune.com/country/chitagong/986224/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A6%BE-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%87%E0%A6%9F%E0%A6%AD%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%81%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%B2",
-      "publisherUrl": "https://www.banglatribune.com/country/chitagong/986224/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A6%BE-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%87%E0%A6%9F%E0%A6%AD%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%81%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%B2",
-      "publishedAt": "2026-12-09T06:57:15+00:00",
-      "source": "Bangla Tribune",
-      "publisherName": "Bangla Tribune",
+      "title": "বগুড়ায় পরিত্যক্ত নির্মাণাধীন স্থান থেকে ৩ ককটেল ও ২ পেট্রোল বোমা উদ্ধার - dhakapost.com",
+      "summary": "বগুড়ায় পরিত্যক্ত নির্মাণাধীন স্থান থেকে ৩ ককটেল ও ২ পেট্রোল বোমা উদ্ধার dhakapost.com",
+      "link": "https://www.dhakapost.com/country/504088",
+      "publisherUrl": "https://www.dhakapost.com/country/504088",
+      "publishedAt": "2026-12-09T07:04:39+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
       "sourceEvidence": [
-        "Bangla Tribune"
+        "dhakapost.com"
       ],
       "sourceLinks": [
         {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/country/chitagong/986224/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A6%BE-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%87%E0%A6%9F%E0%A6%AD%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%81%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%B2"
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/country/504088"
         }
       ],
       "category": "Bangladesh",
@@ -1377,21 +1219,21 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Bangla Tribune",
-          "title": "চাঁদা না দেওয়ায় ইটভাটার চুল্লির আগুন নিভিয়ে দিল মুখোশধারীরা",
-          "summary": "লক্ষ্মীপুরে ১০ লাখ টাকা চাঁদার দাবিতে এইচ বি ব্রিকস নামে একটি ইটভাটায় হামলা ও ভাঙচুর চালিয়েছে ১৫-২০ জন মুখোশধারী। এ সময় তারা ইটভাটার চুল্লির আগুন নিভিয়ে দেয় এবং ককটেল বিস্ফোরণ ঘটায়। মঙ্গলবার (৮ ডিসেম্বর) রাত সাড়ে ১২টার দিকে সদর উপজেলার তেওয়ারীগঞ্জ ইউনিয়নের আন্ধারমানিক এলাকায় এ ঘটনা ঘটে। ইটভাটার স্বত্বাধিকারী রুবেল হাওলাদার এ তথ্য নিশ্চিত করেছেন। রুবেল হাওলাদার জানান, রাত সাড়ে ১২টার দিকে ১৫... বিস্তারিত",
-          "url": "https://www.banglatribune.com/country/chitagong/986224/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A6%BE-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%87%E0%A6%9F%E0%A6%AD%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%81%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%B2"
+          "name": "dhakapost.com",
+          "title": "বগুড়ায় পরিত্যক্ত নির্মাণাধীন স্থান থেকে ৩ ককটেল ও ২ পেট্রোল বোমা উদ্ধার - dhakapost.com",
+          "summary": "বগুড়ায় পরিত্যক্ত নির্মাণাধীন স্থান থেকে ৩ ককটেল ও ২ পেট্রোল বোমা উদ্ধার dhakapost.com",
+          "url": "https://www.dhakapost.com/country/504088"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "a98a9f44c14129204620266632119250"
+      "alertEventId": "8cee1611882721d34c1121a2d8104a55"
     },
     {
-      "title": "বাংলাদেশ পেট্রোলিয়াম করপোরেশনের কার্যালয়ে পেট্রোল বোমা নিক্ষেপ",
-      "summary": "বাংলাদেশ পেট্রোলিয়াম করপোরেশনের (বিপিসি) প্রধান কার্যালয়ের প্রধান ফটকে পেট্রোল বোমা নিক্ষেপ করেছে দুর্বৃত্তরা। বুধবার (৯ ডিসেম্বর) ভোরে এ ঘটনা ঘটে। আনসার ও গ্রাম প্রতিরক্ষা বাহিনীর সহকারী পরিচালক ও গণসংযোগ কর্মকর্তা মো. নাজমুস সাকিব জানান, ঘটনার সময় ঘন কুয়াশার মধ্যে বিপিসির প্রধান ফটকে দায়িত্ব পালন করছিলেন আনসার সদস্যরা। ওই সময় একটি মোটরসাইকেল ফটকের সামনে এসে থামলে তিনি সতর্কতামূলক বাঁশি... বিস্তারিত",
+      "title": "বাংলাদেশ পেট্রোলিয়াম করপোরেশনের কার্যালয়ে পেট্রোল বোমা নিক্ষেপ - Bangla Tribune",
+      "summary": "বাংলাদেশ পেট্রোলিয়াম করপোরেশনের কার্যালয়ে পেট্রোল বোমা নিক্ষেপ Bangla Tribune",
       "link": "https://www.banglatribune.com/law-and-crime/986221/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%AE-%E0%A6%95%E0%A6%B0%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%87%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2",
       "publisherUrl": "https://www.banglatribune.com/law-and-crime/986221/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%AE-%E0%A6%95%E0%A6%B0%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%87%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2",
-      "publishedAt": "2026-12-09T06:48:37+00:00",
+      "publishedAt": "2026-12-09T06:46:51+00:00",
       "source": "Bangla Tribune",
       "publisherName": "Bangla Tribune",
       "sourceEvidence": [
@@ -1409,8 +1251,8 @@
       "sourceStories": [
         {
           "name": "Bangla Tribune",
-          "title": "বাংলাদেশ পেট্রোলিয়াম করপোরেশনের কার্যালয়ে পেট্রোল বোমা নিক্ষেপ",
-          "summary": "বাংলাদেশ পেট্রোলিয়াম করপোরেশনের (বিপিসি) প্রধান কার্যালয়ের প্রধান ফটকে পেট্রোল বোমা নিক্ষেপ করেছে দুর্বৃত্তরা। বুধবার (৯ ডিসেম্বর) ভোরে এ ঘটনা ঘটে। আনসার ও গ্রাম প্রতিরক্ষা বাহিনীর সহকারী পরিচালক ও গণসংযোগ কর্মকর্তা মো. নাজমুস সাকিব জানান, ঘটনার সময় ঘন কুয়াশার মধ্যে বিপিসির প্রধান ফটকে দায়িত্ব পালন করছিলেন আনসার সদস্যরা। ওই সময় একটি মোটরসাইকেল ফটকের সামনে এসে থামলে তিনি সতর্কতামূলক বাঁশি... বিস্তারিত",
+          "title": "বাংলাদেশ পেট্রোলিয়াম করপোরেশনের কার্যালয়ে পেট্রোল বোমা নিক্ষেপ - Bangla Tribune",
+          "summary": "বাংলাদেশ পেট্রোলিয়াম করপোরেশনের কার্যালয়ে পেট্রোল বোমা নিক্ষেপ Bangla Tribune",
           "url": "https://www.banglatribune.com/law-and-crime/986221/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%AE-%E0%A6%95%E0%A6%B0%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%87%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2"
         }
       ],
@@ -1539,6 +1381,37 @@
       "alertEventId": "6e74a3f5f9ba9fb63bb32695dcdb8043"
     },
     {
+      "title": "ঢাকা-চট্টগ্রাম মহাসড়কে স্লিপার বাসে আগুন - Jamuna Television",
+      "summary": "ঢাকা-চট্টগ্রাম মহাসড়কে স্লিপার বাসে আগুন Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/669438",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669438",
+      "publishedAt": "2026-12-08T13:43:27+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669438"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "ঢাকা-চট্টগ্রাম মহাসড়কে স্লিপার বাসে আগুন - Jamuna Television",
+          "summary": "ঢাকা-চট্টগ্রাম মহাসড়কে স্লিপার বাসে আগুন Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669438"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "cb5ffc7674f196085afc7ea8b41ef677"
+    },
+    {
       "title": "পার্বত্য চট্টগ্রামে সন্ত্রাসী হামলা প্রসঙ্গে যা বলছে ভারত - Channel 24",
       "summary": "পার্বত্য চট্টগ্রামে সন্ত্রাসী হামলা প্রসঙ্গে যা বলছে ভারত Channel 24",
       "link": "https://www.channel24bd.tv/international/article/363821/%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A7%8D%E0%A6%AF-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%AF%E0%A6%BE-%E0%A6%AC%E0%A6%B2%E0%A6%9B%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4",
@@ -1568,37 +1441,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "3e12d88419201dd512ab3ce382712d00"
-    },
-    {
-      "title": "লক্ষ্মীপুরে আগুনে দগ্ধ হয়ে গৃহবধূর মৃত্যু, তিন দিন পর দাফন - Risingbd.com",
-      "summary": "লক্ষ্মীপুরে আগুনে দগ্ধ হয়ে গৃহবধূর মৃত্যু, তিন দিন পর দাফন Risingbd.com",
-      "link": "https://www.risingbd.com/bangladesh/news/674651",
-      "publisherUrl": "https://www.risingbd.com/bangladesh/news/674651",
-      "publishedAt": "2026-12-08T12:16:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
-      "sourceEvidence": [
-        "Risingbd.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/674651"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Risingbd.com",
-          "title": "লক্ষ্মীপুরে আগুনে দগ্ধ হয়ে গৃহবধূর মৃত্যু, তিন দিন পর দাফন - Risingbd.com",
-          "summary": "লক্ষ্মীপুরে আগুনে দগ্ধ হয়ে গৃহবধূর মৃত্যু, তিন দিন পর দাফন Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/674651"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "67d44e21a1a15986b79e8b9d49b3c2d1"
     }
   ]
 }
