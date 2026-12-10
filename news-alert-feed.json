@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-10T06:30:42.916495+00:00",
-  "updatedAt": "2026-12-10T06:30:42.916495+00:00",
+  "generatedAt": "2026-12-10T06:45:29.450393+00:00",
+  "updatedAt": "2026-12-10T06:45:29.450393+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
+  "fallbackHealthySourceCount": 34,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 26,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jugantor",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 4,
+      "fallbackItems": 5,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 23,
+      "fallbackItems": 22,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 21,
+  "candidateCount": 23,
   "alertItems": [
     {
       "title": "চট্টগ্রামে দুর্বৃত্তদের গু/লিতে স্বেচ্ছাসেবক দল নেতা নি/হত | Chattogram | Private Car Shooting - United News of Bangladesh",
@@ -903,6 +903,41 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "5ebca5b707bedd49055ab261d1cef51a"
+    },
+    {
+      "title": "লালবাগে গ্যাস সিলিন্ডারের লিকেজ থেকে আগুনে চারজন দগ্ধ - dhakapost.com",
+      "summary": "লালবাগে গ্যাস সিলিন্ডারের লিকেজ থেকে আগুনে চারজন দগ্ধ dhakapost.com",
+      "link": "https://www.dhakapost.com/national/504282",
+      "publisherUrl": "https://www.dhakapost.com/national/504282",
+      "publishedAt": "2026-12-10T05:10:34+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/national/504282"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "লালবাগে গ্যাস সিলিন্ডারের লিকেজ থেকে আগুনে চারজন দগ্ধ - dhakapost.com",
+          "summary": "লালবাগে গ্যাস সিলিন্ডারের লিকেজ থেকে আগুনে চারজন দগ্ধ dhakapost.com",
+          "url": "https://www.dhakapost.com/national/504282",
+          "incidentDateText": "বৃহস্পতিবার (১০ ডিসেম্বর)",
+          "incidentTimeText": "সকাল ৮টার দিকে",
+          "incidentTimeSource": "dhakapost.com",
+          "locationText": "রাজধানীর লালবাগের ইসলামবাগ এলাকায়"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1e4658b5173064e96ed3767cdb0fdda9"
     },
     {
       "title": "চট্টগ্রামের মুরাদপুরে গুলিতে নিহত স্বেচ্ছাসেবক দলের নেতা | Chittagong | Volunteer | Somoy TV",
@@ -1147,31 +1182,27 @@
           "name": "Jamuna Television",
           "title": "চট্টগ্রামে দুর্বৃত্তের গুলিতে স্বেচ্ছাসেবক দল নেতা নিহত - Jamuna Television",
           "summary": "চট্টগ্রামে দুর্বৃত্তের গুলিতে স্বেচ্ছাসেবক দল নেতা নিহত Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669498",
-          "incidentDateText": "বুধবার (৯ ডিসেম্বর)",
-          "incidentTimeText": "সন্ধ্যা ৭টার দিকে",
-          "incidentTimeSource": "Jamuna Television",
-          "locationText": "নগরীর মুরাদপুরের হামজারবাগ এলাকায়, নিহত আজাদ পাঁচলাইশ থানা"
+          "url": "https://www.jamuna.tv/all-bangladesh/669498"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "e79bb35bc6a47f32ea21d9bd078e1ea3"
     },
     {
-      "title": "রাজশাহীতে জিয়া পরিষদের কার্যালয়ের সামনে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
-      "summary": "রাজশাহীতে জিয়া পরিষদের কার্যালয়ের সামনে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114634/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B7%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114634/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B7%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2",
-      "publishedAt": "2026-12-09T13:37:11+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
+      "title": "চট্টগ্রামে দুর্বৃত্তদের এলোপাতাড়ি গুলিতে স্বেচ্ছাসেবক দলের নেতা নিহত - Channel 24",
+      "summary": "চট্টগ্রামে দুর্বৃত্তদের এলোপাতাড়ি গুলিতে স্বেচ্ছাসেবক দলের নেতা নিহত Channel 24",
+      "link": "https://www.channel24bd.tv/politics/article/364056/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%B2%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A7%9C%E0%A6%BF-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A7%87%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A6%95-%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
+      "publisherUrl": "https://www.channel24bd.tv/politics/article/364056/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%B2%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A7%9C%E0%A6%BF-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A7%87%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A6%95-%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
+      "publishedAt": "2026-12-09T14:47:00+00:00",
+      "source": "Channel 24",
+      "publisherName": "Channel 24",
       "sourceEvidence": [
-        "Dhaka Tribune Bangla"
+        "Channel 24"
       ],
       "sourceLinks": [
         {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114634/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B7%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2"
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/politics/article/364056/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%B2%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A7%9C%E0%A6%BF-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A7%87%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A6%95-%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
         }
       ],
       "category": "Bangladesh",
@@ -1179,14 +1210,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Dhaka Tribune Bangla",
-          "title": "রাজশাহীতে জিয়া পরিষদের কার্যালয়ের সামনে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
-          "summary": "রাজশাহীতে জিয়া পরিষদের কার্যালয়ের সামনে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114634/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B7%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2"
+          "name": "Channel 24",
+          "title": "চট্টগ্রামে দুর্বৃত্তদের এলোপাতাড়ি গুলিতে স্বেচ্ছাসেবক দলের নেতা নিহত - Channel 24",
+          "summary": "চট্টগ্রামে দুর্বৃত্তদের এলোপাতাড়ি গুলিতে স্বেচ্ছাসেবক দলের নেতা নিহত Channel 24",
+          "url": "https://www.channel24bd.tv/politics/article/364056/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%B2%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A7%9C%E0%A6%BF-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A7%87%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A6%95-%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "e60739cc635f6a92c4498b85a4e18387"
+      "alertEventId": "39d02956b360af9a43deae54b0edba93"
     },
     {
       "title": "সুনামগঞ্জে সিএনজি-ট্রলির মুখোমুখি সংঘর্ষে যুবক নিহত, আহত ৪ - Dhaka Tribune Bangla",
@@ -1218,6 +1249,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "026db22a64cd7cef0bb9250e2f8872de"
+    },
+    {
+      "title": "সড়ক দুর্ঘটনায় নিরাপত্তাকর্মীর মৃত্যু, বাংলাদেশি নারী শিক্ষার্থীর বিরুদ্ধে অভিযোগ গঠন - Channel 24",
+      "summary": "সড়ক দুর্ঘটনায় নিরাপত্তাকর্মীর মৃত্যু, বাংলাদেশি নারী শিক্ষার্থীর বিরুদ্ধে অভিযোগ গঠন Channel 24",
+      "link": "https://www.channel24bd.tv/abroad/article/364024/%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%97%E0%A6%A0%E0%A6%A8",
+      "publisherUrl": "https://www.channel24bd.tv/abroad/article/364024/%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%97%E0%A6%A0%E0%A6%A8",
+      "publishedAt": "2026-12-09T12:34:00+00:00",
+      "source": "Channel 24",
+      "publisherName": "Channel 24",
+      "sourceEvidence": [
+        "Channel 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/abroad/article/364024/%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%97%E0%A6%A0%E0%A6%A8"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Channel 24",
+          "title": "সড়ক দুর্ঘটনায় নিরাপত্তাকর্মীর মৃত্যু, বাংলাদেশি নারী শিক্ষার্থীর বিরুদ্ধে অভিযোগ গঠন - Channel 24",
+          "summary": "সড়ক দুর্ঘটনায় নিরাপত্তাকর্মীর মৃত্যু, বাংলাদেশি নারী শিক্ষার্থীর বিরুদ্ধে অভিযোগ গঠন Channel 24",
+          "url": "https://www.channel24bd.tv/abroad/article/364024/%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%97%E0%A6%A0%E0%A6%A8"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "af861b87d136752e5c88f5d36f8b7ab5"
     },
     {
       "title": "বগুড়ায় পরিত্যক্ত ভবন থেকে ৩ ককটেল ও ২ পেট্রোল বোমা উদ্ধার - Risingbd.com",
@@ -1280,6 +1342,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "a07d877f9e278bdc112a143e9ebeb975"
+    },
+    {
+      "title": "প্রাণঘাতী হামলার দাবি আফগানিস্তানের, পাকিস্তান বলল কেউ হতাহত হয়নি - dhakapost.com",
+      "summary": "প্রাণঘাতী হামলার দাবি আফগানিস্তানের, পাকিস্তান বলল কেউ হতাহত হয়নি dhakapost.com",
+      "link": "https://www.dhakapost.com/international/504126",
+      "publisherUrl": "https://www.dhakapost.com/international/504126",
+      "publishedAt": "2026-12-09T09:49:10+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/international/504126"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "প্রাণঘাতী হামলার দাবি আফগানিস্তানের, পাকিস্তান বলল কেউ হতাহত হয়নি - dhakapost.com",
+          "summary": "প্রাণঘাতী হামলার দাবি আফগানিস্তানের, পাকিস্তান বলল কেউ হতাহত হয়নি dhakapost.com",
+          "url": "https://www.dhakapost.com/international/504126"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "c72d31080d930f80e63ca63bb12fbb09"
     },
     {
       "title": "পাকিস্তানে শ্রমিক ক্যাম্পে হামলার নিন্দা জানাল বাংলাদেশ - কালের কণ্ঠ",
@@ -1373,37 +1466,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "467c7dab6d8236f29ea20a1238f5399a"
-    },
-    {
-      "title": "‘কানি’ রূপ নিতে পারে প্রবল ঘূর্ণিঝড়ে, ২ দেশে বাংলাদেশিদের জন্য সতর্কবার্তা - কালের কণ্ঠ",
-      "summary": "‘কানি’ রূপ নিতে পারে প্রবল ঘূর্ণিঝড়ে, ২ দেশে বাংলাদেশিদের জন্য সতর্কবার্তা কালের কণ্ঠ",
-      "link": "https://www.kalerkantho.com/online/national/2026/12/09/1778453",
-      "publisherUrl": "https://www.kalerkantho.com/online/national/2026/12/09/1778453",
-      "publishedAt": "2026-12-09T08:36:48+00:00",
-      "source": "কালের কণ্ঠ",
-      "publisherName": "কালের কণ্ঠ",
-      "sourceEvidence": [
-        "কালের কণ্ঠ"
-      ],
-      "sourceLinks": [
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/09/1778453"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "‘কানি’ রূপ নিতে পারে প্রবল ঘূর্ণিঝড়ে, ২ দেশে বাংলাদেশিদের জন্য সতর্কবার্তা - কালের কণ্ঠ",
-          "summary": "‘কানি’ রূপ নিতে পারে প্রবল ঘূর্ণিঝড়ে, ২ দেশে বাংলাদেশিদের জন্য সতর্কবার্তা কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/09/1778453"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "39cd575408d4ecb8c1d38790849d12bd"
     },
     {
       "title": "মিরসরাইয়ে দুর্বৃত্তের আগুনে পুড়ল কৃষকের চার একর জমির ধান",
