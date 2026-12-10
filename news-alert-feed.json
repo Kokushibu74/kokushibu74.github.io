@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-10T16:05:42.654431+00:00",
-  "updatedAt": "2026-12-10T16:05:42.654431+00:00",
+  "generatedAt": "2026-12-10T16:20:42.983818+00:00",
+  "updatedAt": "2026-12-10T16:20:42.983818+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 19,
   "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
+  "directFailedSourceCount": 36,
   "fallbackOnlySourceCount": 35,
   "fallbackWithItemsSourceCount": 27,
   "fallbackZeroItemsSourceCount": 8,
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Observer",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -307,12 +307,12 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 2,
+      "fallbackItems": 0,
       "directHealthy": false,
       "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Somoy News",
@@ -633,16 +633,16 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 22,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "GDACS",
@@ -843,6 +843,37 @@
   "candidateCount": 12,
   "alertItems": [
     {
+      "title": "পাবনায় জামায়াতের ৪ নেতার বাড়িতে আগুন - Risingbd.com",
+      "summary": "পাবনায় জামায়াতের ৪ নেতার বাড়িতে আগুন Risingbd.com",
+      "link": "https://www.risingbd.com/bangladesh/news/675010",
+      "publisherUrl": "https://www.risingbd.com/bangladesh/news/675010",
+      "publishedAt": "2026-12-10T16:02:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
+      "sourceEvidence": [
+        "Risingbd.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/675010"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Risingbd.com",
+          "title": "পাবনায় জামায়াতের ৪ নেতার বাড়িতে আগুন - Risingbd.com",
+          "summary": "পাবনায় জামায়াতের ৪ নেতার বাড়িতে আগুন Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/675010"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b5aa8f8e72d90ec7589b647a225b12a3"
+    },
+    {
       "title": "বালু ব্যবসা নিয়ে সংঘর্ষে যুবদল নেতা নিহত, ৩ জামায়াত নেতার বাড়িতে আগুন",
       "summary": "পাবনার ঈশ্বরদীতে বালু ব্যবসার নিয়ন্ত্রণ নিয়ে সংঘর্ষে গুলিবিদ্ধ হয়ে যুবদল নেতা আসাদুল ইসলাম নিহতের পর তিন জামায়াত নেতার বাড়িতে অগ্নিসংযোগের ঘটনা ঘটেছে...",
       "link": "https://www.jagonews24.com/country/news/1189075",
@@ -918,39 +949,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "f3dbccdae39b1366df2828695d565e6f"
-    },
-    {
-      "title": "হাইমচরে ক্ষতিগ্রস্ত দু’পরিবারকে ইউপি চেয়ারম্যান প্রার্থীর আর্থিক সহায়তা",
-      "summary": "চাঁদপুরের হাইমচর উপজেলায় অগ্নিকাণ্ডে ক্ষতিগ্রস্ত দুই পরিবারের পাশে দাঁড়িয়েছেন ৩ নম্বর আলগী দুর্গাপুর দক্ষিণ ইউনিয়ন পরিষদের (ইউপি) চেয়ারম্যান পদপ্রার্থী মাছুম বিল্লাহ। জন্মদিনের নির্ধারিত আয়োজন বাতিল করে সেই অর্থের সঙ্গে নিজস্ব তহবিল যুক্ত করে ক্ষতিগ্রস্তদের হাতে ১ লাখ টাকার চেক তুলে দিয়েছেন তিনি। গত মঙ্গলবার (৮ ডিসেম্বর) সকালে উপজেলার ৩ নম্বর আলগী দুর্গাপুর দক্ষিণ ইউনিয়নের ২ ...",
-      "link": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%87%e0%a6%ae%e0%a6%9a%e0%a6%b0%e0%a7%87-%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%a4%e0%a6%bf%e0%a6%97%e0%a7%8d%e0%a6%b0%e0%a6%b8%e0%a7%8d%e0%a6%a4-%e0%a6%a6%e0%a7%81%e0%a6%aa/",
-      "publisherUrl": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%87%e0%a6%ae%e0%a6%9a%e0%a6%b0%e0%a7%87-%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%a4%e0%a6%bf%e0%a6%97%e0%a7%8d%e0%a6%b0%e0%a6%b8%e0%a7%8d%e0%a6%a4-%e0%a6%a6%e0%a7%81%e0%a6%aa/",
-      "publishedAt": "2026-12-10T14:47:31+00:00",
-      "source": "Chandpur Times",
-      "publisherName": "Chandpur Times",
-      "sourceEvidence": [
-        "Chandpur Times"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chandpur Times",
-          "url": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%87%e0%a6%ae%e0%a6%9a%e0%a6%b0%e0%a7%87-%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%a4%e0%a6%bf%e0%a6%97%e0%a7%8d%e0%a6%b0%e0%a6%b8%e0%a7%8d%e0%a6%a4-%e0%a6%a6%e0%a7%81%e0%a6%aa/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chandpur Times",
-          "title": "হাইমচরে ক্ষতিগ্রস্ত দু’পরিবারকে ইউপি চেয়ারম্যান প্রার্থীর আর্থিক সহায়তা",
-          "summary": "চাঁদপুরের হাইমচর উপজেলায় অগ্নিকাণ্ডে ক্ষতিগ্রস্ত দুই পরিবারের পাশে দাঁড়িয়েছেন ৩ নম্বর আলগী দুর্গাপুর দক্ষিণ ইউনিয়ন পরিষদের (ইউপি) চেয়ারম্যান পদপ্রার্থী মাছুম বিল্লাহ। জন্মদিনের নির্ধারিত আয়োজন বাতিল করে সেই অর্থের সঙ্গে নিজস্ব তহবিল যুক্ত করে ক্ষতিগ্রস্তদের হাতে ১ লাখ টাকার চেক তুলে দিয়েছেন তিনি। গত মঙ্গলবার (৮ ডিসেম্বর) সকালে উপজেলার ৩ নম্বর আলগী দুর্গাপুর দক্ষিণ ইউনিয়নের ২ ...",
-          "url": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%87%e0%a6%ae%e0%a6%9a%e0%a6%b0%e0%a7%87-%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%a4%e0%a6%bf%e0%a6%97%e0%a7%8d%e0%a6%b0%e0%a6%b8%e0%a7%8d%e0%a6%a4-%e0%a6%a6%e0%a7%81%e0%a6%aa/",
-          "incidentDateText": "মঙ্গলবার (৮ ডিসেম্বর)",
-          "locationText": "হাইমচর চাঁদপুরের হাইমচর উপজেলা, চাঁদপুর, ওয়ার্ডের পশ্চিম চরকৃষ্ণপুর গ্রামে"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "10a50b392ec1e82a8d5dd2481c520e46"
     },
     {
       "title": "ঢাকা-ভাঙ্গা হাইওয়ে এক্সপ্রেসওয়েতে টোল প্লাজার ওপর উঠে গেলো যাত্রীবাহী বাস #busaccident #jamunatv",
