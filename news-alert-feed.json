@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-10T15:20:43.201344+00:00",
-  "updatedAt": "2026-12-10T15:20:43.201344+00:00",
+  "generatedAt": "2026-12-10T15:35:53.092669+00:00",
+  "updatedAt": "2026-12-10T15:35:53.092669+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
+  "fallbackHealthySourceCount": 33,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 24,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 20,
+      "fallbackItems": 19,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -212,17 +212,17 @@
     {
       "name": "BSS",
       "domain": "bssnews.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "UNB",
@@ -307,12 +307,12 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 1,
+      "fallbackItems": 0,
       "directHealthy": false,
       "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Somoy News",
@@ -467,17 +467,17 @@
     {
       "name": "Ajker Patrika",
       "domain": "ajkerpatrika.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Manab Zamin",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 9,
+  "candidateCount": 10,
   "alertItems": [
+    {
+      "title": "বালু ব্যবসার নিয়ন্ত্রণ নিয়ে ঈশ্বরদীতে গো/লা/গু/লি #Ishwardi #PabnaNews #Gunfire #CrimeNews",
+      "summary": "",
+      "link": "https://www.youtube.com/shorts/gjHZlmwuqX0",
+      "publisherUrl": "https://www.youtube.com/shorts/gjHZlmwuqX0",
+      "publishedAt": "2026-12-10T15:24:29+00:00",
+      "source": "RTV News",
+      "publisherName": "RTV News",
+      "sourceEvidence": [
+        "RTV News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "RTV News · YouTube",
+          "url": "https://www.youtube.com/shorts/gjHZlmwuqX0"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "RTV News",
+          "title": "বালু ব্যবসার নিয়ন্ত্রণ নিয়ে ঈশ্বরদীতে গো/লা/গু/লি #Ishwardi #PabnaNews #Gunfire #CrimeNews",
+          "summary": "",
+          "url": "https://www.youtube.com/shorts/gjHZlmwuqX0"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "326745f19590c62bd07966e0df16967d"
+    },
     {
       "title": "হাইমচরে ক্ষতিগ্রস্ত দু’পরিবারকে ইউপি চেয়ারম্যান প্রার্থীর আর্থিক সহায়তা",
       "summary": "চাঁদপুরের হাইমচর উপজেলায় অগ্নিকাণ্ডে ক্ষতিগ্রস্ত দুই পরিবারের পাশে দাঁড়িয়েছেন ৩ নম্বর আলগী দুর্গাপুর দক্ষিণ ইউনিয়ন পরিষদের (ইউপি) চেয়ারম্যান পদপ্রার্থী মাছুম বিল্লাহ। জন্মদিনের নির্ধারিত আয়োজন বাতিল করে সেই অর্থের সঙ্গে নিজস্ব তহবিল যুক্ত করে ক্ষতিগ্রস্তদের হাতে ১ লাখ টাকার চেক তুলে দিয়েছেন তিনি। গত মঙ্গলবার (৮ ডিসেম্বর) সকালে উপজেলার ৩ নম্বর আলগী দুর্গাপুর দক্ষিণ ইউনিয়নের ২ ...",
