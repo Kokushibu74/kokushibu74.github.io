@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-11T14:05:29.195876+00:00",
-  "updatedAt": "2026-12-11T14:05:29.195876+00:00",
+  "generatedAt": "2026-12-11T14:20:38.832054+00:00",
+  "updatedAt": "2026-12-11T14:20:38.832054+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
   "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 34,
+  "fallbackHealthySourceCount": 36,
   "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 28,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 8,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "New Age",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 15,
+      "fallbackItems": 16,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -287,17 +287,17 @@
     {
       "name": "Bangladesh Pratidin",
       "domain": "bd-pratidin.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Sun",
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 25,
+      "fallbackItems": 26,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 19,
+      "fallbackItems": 24,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -693,21 +693,6 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 1,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Daily Purbanchal",
-      "domain": "purbanchal.com",
-      "status": "healthy",
       "directStatus": "healthy",
       "directError": null,
       "fallbackStatus": "not_needed",
@@ -718,6 +703,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "direct_healthy"
+    },
+    {
+      "name": "Daily Purbanchal",
+      "domain": "purbanchal.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 2,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,8 +840,41 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 27,
+  "candidateCount": 29,
   "alertItems": [
+    {
+      "title": "চট্টগ্রামের সাতকানিয়ায় ডাম্পার-সিএনজি সংঘর্ষে নিহত ৩",
+      "summary": "চট্টগ্রামের সাতকানিয়ায় ডাম্পার ট্রাকের সঙ্গে যাত্রীবাহী সিএনজির সংঘর্ষে তিনজন নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও তিনজন। নিহতদের মধ্যে দুজনের মৃত্যু হয়েছে ঘটনাস্থলে এবং গুরুতর আহত অবস্থায় হাসপাতালে নেওয়ার পর মারা যান পাখি আক্তার (৩৮) নামে এক নারী। শুক্রবার (১১ ডিসেম্বর) বিকেল সাড়ে ৪টার দিকে সাতকানিয়া-বাঁশখালী সড়কের খলিফাপাড়া এলাকার হাজী রহমত বেগের টেক এলাকায় এ […] The post চট্টগ্রামের সাতকানিয়ায় ডাম্পার-সিএনজি সংঘর্ষে নিহত ৩ appeared first on চট্টগ্রাম নিউজ .",
+      "link": "https://chattogramnews.com/archives/162239",
+      "publisherUrl": "https://chattogramnews.com/archives/162239",
+      "publishedAt": "2026-12-11T14:12:07+00:00",
+      "source": "Chattogram News",
+      "publisherName": "Chattogram News",
+      "sourceEvidence": [
+        "Chattogram News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chattogram News",
+          "url": "https://chattogramnews.com/archives/162239"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chattogram News",
+          "title": "চট্টগ্রামের সাতকানিয়ায় ডাম্পার-সিএনজি সংঘর্ষে নিহত ৩",
+          "summary": "চট্টগ্রামের সাতকানিয়ায় ডাম্পার ট্রাকের সঙ্গে যাত্রীবাহী সিএনজির সংঘর্ষে তিনজন নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও তিনজন। নিহতদের মধ্যে দুজনের মৃত্যু হয়েছে ঘটনাস্থলে এবং গুরুতর আহত অবস্থায় হাসপাতালে নেওয়ার পর মারা যান পাখি আক্তার (৩৮) নামে এক নারী। শুক্রবার (১১ ডিসেম্বর) বিকেল সাড়ে ৪টার দিকে সাতকানিয়া-বাঁশখালী সড়কের খলিফাপাড়া এলাকার হাজী রহমত বেগের টেক এলাকায় এ […] The post চট্টগ্রামের সাতকানিয়ায় ডাম্পার-সিএনজি সংঘর্ষে নিহত ৩ appeared first on চট্টগ্রাম নিউজ .",
+          "url": "https://chattogramnews.com/archives/162239",
+          "incidentDateText": "১১ ডিসেম্বর ২০২৬",
+          "locationText": "রহমত বেগের টেক এলাকায়, খবর পেয়ে সাতকানিয়া থানা, সাতকানিয়া থানার, নগরীর সিটি গেট এলাকায়, চট্টগ্রাম"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "7fd4a4e276ac297502a61d1681309d20"
+    },
     {
       "title": "বিয়ের দাওয়াতে গিয়ে আর ফেরা হলো না আব্বাসের, এতিম দুই অবুঝ শিশু",
       "summary": "বিয়ের দাওয়াতে অংশ নিতে বাড়ি থেকে বের হয়েছিলেন আলী আকবর ওরফে আলী আব্বাস (৩৮)। কিন্তু আনন্দঘন সেই অনুষ্ঠানে যাওয়ার পথে মর্মান্তিক সড়ক দুর্ঘটনা কেড়ে নিল তাঁর প্রাণ। এই আকস্মিক মৃত্যুতে বাবাকে হারিয়ে এতিম হয়ে গেল তাঁর তিন বছরের ছেলে ও এক বছরের মেয়ে। শুক্রবার (১১ ডিসেম্বর) দুপুরে চট্টগ্রামের সীতাকুণ্ড থানাধীন সিটি গেটের পাকার মাথা এলাকায় […] The post বিয়ের দাওয়াতে গিয়ে আর ফেরা হলো না আব্বাসের, এতিম দুই অবুঝ শিশু appeared first on চট্টগ্রাম নিউজ .",
@@ -1171,37 +1204,6 @@
       "alertEventId": "9eb78d0bccb8f7d745035d8dc1393895"
     },
     {
-      "title": "‘ককটেল বিস্ফোরণে ২৫ হাজার, বাসে আগুন দিলে ১ লাখ টাকা’ - Dhaka Tribune Bangla",
-      "summary": "‘ককটেল বিস্ফোরণে ২৫ হাজার, বাসে আগুন দিলে ১ লাখ টাকা’ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114744/%E2%80%98%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A8%E0%A7%AB-%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A7%A7-%E0%A6%B2%E0%A6%BE%E0%A6%96",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114744/%E2%80%98%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A8%E0%A7%AB-%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A7%A7-%E0%A6%B2%E0%A6%BE%E0%A6%96",
-      "publishedAt": "2026-12-11T10:14:00+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114744/%E2%80%98%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A8%E0%A7%AB-%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A7%A7-%E0%A6%B2%E0%A6%BE%E0%A6%96"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "‘ককটেল বিস্ফোরণে ২৫ হাজার, বাসে আগুন দিলে ১ লাখ টাকা’ - Dhaka Tribune Bangla",
-          "summary": "‘ককটেল বিস্ফোরণে ২৫ হাজার, বাসে আগুন দিলে ১ লাখ টাকা’ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114744/%E2%80%98%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A8%E0%A7%AB-%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A7%A7-%E0%A6%B2%E0%A6%BE%E0%A6%96"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "4994853748c01e650c3a96ce8aa17cbd"
-    },
-    {
       "title": "গোপালগঞ্জে ট্রাক-পিকআপ সংঘর্ষে নিহত ১ - Dhaka Tribune Bangla",
       "summary": "গোপালগঞ্জে ট্রাক-পিকআপ সংঘর্ষে নিহত ১ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/114737/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%AA%E0%A6%BF%E0%A6%95%E0%A6%86%E0%A6%AA-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7",
@@ -1357,6 +1359,37 @@
       "alertEventId": "b1f29a0392cdf9be124f15cf8a04a702"
     },
     {
+      "title": "চট্টগ্রামে তল্লাশির সময় পুলিশের ওপর হামলা, এএসআইসহ আহত ৪ - dhakapost.com",
+      "summary": "চট্টগ্রামে তল্লাশির সময় পুলিশের ওপর হামলা, এএসআইসহ আহত ৪ dhakapost.com",
+      "link": "https://www.dhakapost.com/national/504519",
+      "publisherUrl": "https://www.dhakapost.com/national/504519",
+      "publishedAt": "2026-12-11T04:28:14+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/national/504519"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "চট্টগ্রামে তল্লাশির সময় পুলিশের ওপর হামলা, এএসআইসহ আহত ৪ - dhakapost.com",
+          "summary": "চট্টগ্রামে তল্লাশির সময় পুলিশের ওপর হামলা, এএসআইসহ আহত ৪ dhakapost.com",
+          "url": "https://www.dhakapost.com/national/504519"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "72df49ec73240377a0ceb3382056a1fa"
+    },
+    {
       "title": "যুক্তরাজ্যে গুলিতে ব্রিটিশ বংশোদ্ভূত বাংলাদেশি যুবক নিহত - Channel 24",
       "summary": "যুক্তরাজ্যে গুলিতে ব্রিটিশ বংশোদ্ভূত বাংলাদেশি যুবক নিহত Channel 24",
       "link": "https://www.channel24bd.tv/countries/article/364358/%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%B6-%E0%A6%AC%E0%A6%82%E0%A6%B6%E0%A7%8B%E0%A6%A6%E0%A7%8D%E0%A6%AD%E0%A7%82%E0%A6%A4-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
@@ -1448,6 +1481,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "2db83493417da637d68c2838bff1f2fb"
+    },
+    {
+      "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩, দুজনের অবস্থা আশঙ্কাজনক - Bonik Barta",
+      "summary": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩, দুজনের অবস্থা আশঙ্কাজনক Bonik Barta",
+      "link": "https://bonikbarta.com/bangladesh/FmbVKDend5gaNoE5",
+      "publisherUrl": "https://bonikbarta.com/bangladesh/FmbVKDend5gaNoE5",
+      "publishedAt": "2026-12-10T22:32:00+00:00",
+      "source": "Bonik Barta",
+      "publisherName": "Bonik Barta",
+      "sourceEvidence": [
+        "Bonik Barta"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/FmbVKDend5gaNoE5"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Bonik Barta",
+          "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩, দুজনের অবস্থা আশঙ্কাজনক - Bonik Barta",
+          "summary": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩, দুজনের অবস্থা আশঙ্কাজনক Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/FmbVKDend5gaNoE5"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "c3da4d47d14f61f16ed78a2c513ba188"
     },
     {
       "title": "পাবনায় সংঘর্ষে যুবদল নেতা নিহত, ৪ জামায়াত নেতার বাড়িতে আগুন - Jamuna Television",
