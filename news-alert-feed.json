@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-11T16:35:44.086692+00:00",
-  "updatedAt": "2026-12-11T16:35:44.086692+00:00",
+  "generatedAt": "2026-12-11T16:50:44.593160+00:00",
+  "updatedAt": "2026-12-11T16:50:44.593160+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
   "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
+  "fallbackHealthySourceCount": 35,
   "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
+  "fallbackOnlySourceCount": 35,
   "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 9,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 11,
+      "fallbackItems": 10,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 2,
+      "fallbackItems": 1,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 23,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -559,7 +559,7 @@
       "domain": "sangbad.net.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "feed redirected outside its publisher domain",
+      "directError": "<urlopen error timed out>",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 2,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 32,
+  "candidateCount": 30,
   "alertItems": [
     {
       "title": "চট্টগ্রামে দুই টেম্পোর সংঘর্ষে প্রাণ গেলো তরুণের",
@@ -1015,17 +1015,12 @@
       "source": "Banglanews24",
       "publisherName": "Banglanews24",
       "sourceEvidence": [
-        "Banglanews24",
-        "কালের কণ্ঠ"
+        "Banglanews24"
       ],
       "sourceLinks": [
         {
           "name": "Banglanews24",
           "url": "https://www.banglanews24.com/saradesh/news/bd/1699311.details"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779308"
         }
       ],
       "category": "Bangladesh",
@@ -1037,15 +1032,9 @@
           "title": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত - Banglanews24",
           "summary": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত Banglanews24",
           "url": "https://www.banglanews24.com/saradesh/news/bd/1699311.details"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত - কালের কণ্ঠ",
-          "summary": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779308"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "alertEventId": "becee394bbeed3ee7974d2429ee24970"
     },
     {
@@ -1089,7 +1078,9 @@
           "name": "Dainik Azadi",
           "title": "সাতকানিয়ায় ডাম্পার ও সিএনজির মুখোমুখি সংঘর্ষে নিহত ৩",
           "summary": "চট্টগ্রামের সাতকানিয়ায় ডাম্পার ও সিএনজিচালিত অটোরিকশার মুখোমুখি সংঘর্ষে তিনজন নিহত হয়েছেন। আজ শুক্রবার (১১ ডিসেম্বর) বিকেল সাড়ে চারটার দিকে কেরানীহাট-বাঁশখালী সড়কের আনু ফকিরের দোকানের আগে হাজী রহমতের টেক এলাকায় এ দুর্ঘটনা ঘটে। স্থানীয় বাসিন্দা কালাম মাঝি ও প্রত্যক্ষদর্শী আবুল হাসান জানান, ঘটনাস্থলেই একজন পুরুষ ও একজন নারীসহ তিনজনের মৃত্যু হয়েছে। নিহত ব্যক্তিদের পরিচয় এখনো শনাক্ত […] The post সাতকানিয়ায় ডাম্পার ও সিএনজির মুখোমুখি সংঘর্ষে নিহত ৩ appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/satkania-dumper-cng-collision-three-killed/"
+          "url": "https://dainikazadi.net/satkania-dumper-cng-collision-three-killed/",
+          "incidentDateText": "শুক্রবার (১১ ডিসেম্বর)",
+          "locationText": "হাজী রহমতের টেক এলাকা, সাতকানিয়া থানার"
         },
         {
           "name": "Chattogram News",
@@ -1100,37 +1091,6 @@
       ],
       "corroborationCount": 3,
       "alertEventId": "0b9170a97e4584f4343491003cd3958c"
-    },
-    {
-      "title": "সৌদি আরবে হুতিদের হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত - Dhaka Tribune Bangla",
-      "summary": "সৌদি আরবে হুতিদের হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114756/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114756/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80",
-      "publishedAt": "2026-12-11T15:04:38+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114756/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "সৌদি আরবে হুতিদের হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত - Dhaka Tribune Bangla",
-          "summary": "সৌদি আরবে হুতিদের হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114756/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "cb8b6703be6d33ae682dfdb6a9b4eda8"
     },
     {
       "title": "‘বালু ব্যবসা শুরুর পরথেন এহন প্রতিদিনই গুলাগুলি হয়’",
@@ -1268,37 +1228,6 @@
       "alertEventId": "385b344256a86106f76976a1349c0786"
     },
     {
-      "title": "সিলেটের কানাইঘাট সীমান্ত থেকে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকদ্রব্য উদ্ধার | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-      "summary": "সিলেটের কানাইঘাট সীমান্ত থেকে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকদ্রব্য উদ্ধার | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
-      "link": "https://www.bssnews.net/bangla/news/369068",
-      "publisherUrl": "https://www.bssnews.net/bangla/news/369068",
-      "publishedAt": "2026-12-11T11:50:00+00:00",
-      "source": "BSS",
-      "publisherName": "BSS",
-      "sourceEvidence": [
-        "BSS"
-      ],
-      "sourceLinks": [
-        {
-          "name": "BSS",
-          "url": "https://www.bssnews.net/bangla/news/369068"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "BSS",
-          "title": "সিলেটের কানাইঘাট সীমান্ত থেকে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকদ্রব্য উদ্ধার | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-          "summary": "সিলেটের কানাইঘাট সীমান্ত থেকে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকদ্রব্য উদ্ধার | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
-          "url": "https://www.bssnews.net/bangla/news/369068"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "570a715adfc64ddf63fda3429b38c631"
-    },
-    {
       "title": "ভারতে নারীকে মারধরের ভিডিও বাংলাদেশে আ.লীগ পরিবারের ওপর হামলা বলে প্রচার - Ajker Patrika",
       "summary": "ভারতে নারীকে মারধরের ভিডিও বাংলাদেশে আ.লীগ পরিবারের ওপর হামলা বলে প্রচার Ajker Patrika",
       "link": "https://www.ajkerpatrika.com/fact-check/fact-check-national/ajpj0aoooe195",
@@ -1328,6 +1257,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "9eb78d0bccb8f7d745035d8dc1393895"
+    },
+    {
+      "title": "‘ককটেল বিস্ফোরণে ২৫ হাজার, বাসে আগুন দিলে ১ লাখ টাকা’ - Dhaka Tribune Bangla",
+      "summary": "‘ককটেল বিস্ফোরণে ২৫ হাজার, বাসে আগুন দিলে ১ লাখ টাকা’ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/114744/%E2%80%98%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A8%E0%A7%AB-%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A7%A7-%E0%A6%B2%E0%A6%BE%E0%A6%96",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114744/%E2%80%98%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A8%E0%A7%AB-%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A7%A7-%E0%A6%B2%E0%A6%BE%E0%A6%96",
+      "publishedAt": "2026-12-11T10:14:00+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114744/%E2%80%98%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A8%E0%A7%AB-%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A7%A7-%E0%A6%B2%E0%A6%BE%E0%A6%96"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "‘ককটেল বিস্ফোরণে ২৫ হাজার, বাসে আগুন দিলে ১ লাখ টাকা’ - Dhaka Tribune Bangla",
+          "summary": "‘ককটেল বিস্ফোরণে ২৫ হাজার, বাসে আগুন দিলে ১ লাখ টাকা’ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114744/%E2%80%98%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A8%E0%A7%AB-%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A7%A7-%E0%A6%B2%E0%A6%BE%E0%A6%96"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "4994853748c01e650c3a96ce8aa17cbd"
     },
     {
       "title": "গোপালগঞ্জে ট্রাক-পিকআপ সংঘর্ষে নিহত ১ - Dhaka Tribune Bangla",
@@ -1516,37 +1476,6 @@
       "alertEventId": "f40cf907bb4de565c074aa0661f2ec5f"
     },
     {
-      "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় মা-মেয়েসহ ৪ জন নিহত - Dhaka Tribune Bangla",
-      "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় মা-মেয়েসহ ৪ জন নিহত Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114721/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE-%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%B8%E0%A6%B9-%E0%A7%AA-%E0%A6%9C%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114721/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE-%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%B8%E0%A6%B9-%E0%A7%AA-%E0%A6%9C%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publishedAt": "2026-12-11T04:16:52+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114721/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE-%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%B8%E0%A6%B9-%E0%A7%AA-%E0%A6%9C%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় মা-মেয়েসহ ৪ জন নিহত - Dhaka Tribune Bangla",
-          "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় মা-মেয়েসহ ৪ জন নিহত Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114721/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE-%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%B8%E0%A6%B9-%E0%A7%AA-%E0%A6%9C%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "efdc8c2dd2f2d69f13af1eb849a289a1"
-    },
-    {
       "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় প্রাণ গেলো ৪ জনের - Jamuna Television",
       "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় প্রাণ গেলো ৪ জনের Jamuna Television",
       "link": "https://www.jamuna.tv/all-bangladesh/669569",
@@ -1576,6 +1505,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "2db83493417da637d68c2838bff1f2fb"
+    },
+    {
+      "title": "ঢাকা-মাওয়া এক্সপ্রেসওয়েতে কয়েক ঘণ্টার ব্যবধানে দুই দুর্ঘটনা, আহত ১৭ - Dhaka Tribune Bangla",
+      "summary": "ঢাকা-মাওয়া এক্সপ্রেসওয়েতে কয়েক ঘণ্টার ব্যবধানে দুই দুর্ঘটনা, আহত ১৭ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/114715/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8%E0%A6%93%E0%A7%9F%E0%A7%87%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A7%9F%E0%A7%87%E0%A6%95-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114715/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8%E0%A6%93%E0%A7%9F%E0%A7%87%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A7%9F%E0%A7%87%E0%A6%95-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87",
+      "publishedAt": "2026-12-11T03:03:04+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114715/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8%E0%A6%93%E0%A7%9F%E0%A7%87%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A7%9F%E0%A7%87%E0%A6%95-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "ঢাকা-মাওয়া এক্সপ্রেসওয়েতে কয়েক ঘণ্টার ব্যবধানে দুই দুর্ঘটনা, আহত ১৭ - Dhaka Tribune Bangla",
+          "summary": "ঢাকা-মাওয়া এক্সপ্রেসওয়েতে কয়েক ঘণ্টার ব্যবধানে দুই দুর্ঘটনা, আহত ১৭ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114715/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8%E0%A6%93%E0%A7%9F%E0%A7%87%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A7%9F%E0%A7%87%E0%A6%95-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "58dc0e24642a2124d85b7de08d346050"
     },
     {
       "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩, দুজনের অবস্থা আশঙ্কাজনক - Bonik Barta",
