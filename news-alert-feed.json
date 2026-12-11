@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-11T05:25:36.263160+00:00",
-  "updatedAt": "2026-12-11T05:25:36.263160+00:00",
+  "generatedAt": "2026-12-11T05:40:55.929820+00:00",
+  "updatedAt": "2026-12-11T05:40:55.929820+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 27,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 33,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -48,16 +48,16 @@
       "name": "Jago News 24",
       "domain": "jagonews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "HTTP 502",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "bdnews24.com",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Kaler Kantho",
@@ -137,17 +137,17 @@
     {
       "name": "Dhaka Tribune",
       "domain": "dhakatribune.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "The Business Standard",
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ajker Patrika",
@@ -843,6 +843,70 @@
   "candidateCount": 11,
   "alertItems": [
     {
+      "title": "হাজীগঞ্জে বিএনপির কার্যালয়ে অগ্নিসংযোগ",
+      "summary": "চাঁদপুরের হাজীগঞ্জ পশ্চিম বাজারের বিশ্বরোডে উপজেলা বিএনপির দলীয় কার্যালয়ে আগুন দিয়েছে দুর্বৃত্তরা। বৃহস্পতিবার (১১ ডিসেম্বর) গভীর রাতে এ ঘটনা ঘটে। খবর পেয়ে রাত ফোনে ২টায় হাজীগঞ্জ দমকল বাহিনীর দুটি ইউনিট গিয়ে আগুন নিয়ন্ত্রণ আনে। খোঁজ নিয়ে জানা যায়, হাজীগঞ্জ পশ্চিম বাজারস্থ উপজেলা বিএনপির দলীয় কার্যালয়। এখান থেকেই গত ১৭ বছর দলীয় কর্মকাণ্ড পরিচালনা করেছে। কার্যক্রম ...",
+      "link": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a7%80%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a8%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%af%e0%a6%be/",
+      "publisherUrl": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a7%80%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a8%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%af%e0%a6%be/",
+      "publishedAt": "2026-12-11T05:38:26+00:00",
+      "source": "Chandpur Times",
+      "publisherName": "Chandpur Times",
+      "sourceEvidence": [
+        "Chandpur Times"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chandpur Times",
+          "url": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a7%80%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a8%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%af%e0%a6%be/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chandpur Times",
+          "title": "হাজীগঞ্জে বিএনপির কার্যালয়ে অগ্নিসংযোগ",
+          "summary": "চাঁদপুরের হাজীগঞ্জ পশ্চিম বাজারের বিশ্বরোডে উপজেলা বিএনপির দলীয় কার্যালয়ে আগুন দিয়েছে দুর্বৃত্তরা। বৃহস্পতিবার (১১ ডিসেম্বর) গভীর রাতে এ ঘটনা ঘটে। খবর পেয়ে রাত ফোনে ২টায় হাজীগঞ্জ দমকল বাহিনীর দুটি ইউনিট গিয়ে আগুন নিয়ন্ত্রণ আনে। খোঁজ নিয়ে জানা যায়, হাজীগঞ্জ পশ্চিম বাজারস্থ উপজেলা বিএনপির দলীয় কার্যালয়। এখান থেকেই গত ১৭ বছর দলীয় কর্মকাণ্ড পরিচালনা করেছে। কার্যক্রম ...",
+          "url": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a7%80%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a8%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%af%e0%a6%be/",
+          "incidentDateText": "বৃহস্পতিবার (১১ ডিসেম্বর)",
+          "locationText": "চাঁদপুরের হাজীগঞ্জ পশ্চিম বাজারে, চাঁদপুর, বিশ্বরোডে উপজেলা, হাজীগঞ্জ উপজেলা, হাজীগঞ্জ থানার"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "18c55ab6116b4cec9e2da2654d46a662"
+    },
+    {
+      "title": "সিলেট সীমান্তে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকের চালান জব্দ - Daily Observer",
+      "summary": "সিলেট সীমান্তে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকের চালান জব্দ Daily Observer",
+      "link": "https://bn.observerbd.com/news/153345",
+      "publisherUrl": "https://bn.observerbd.com/news/153345",
+      "publishedAt": "2026-12-11T05:25:00+00:00",
+      "source": "Daily Observer",
+      "publisherName": "Daily Observer",
+      "sourceEvidence": [
+        "Daily Observer"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Daily Observer",
+          "url": "https://bn.observerbd.com/news/153345"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Daily Observer",
+          "title": "সিলেট সীমান্তে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকের চালান জব্দ - Daily Observer",
+          "summary": "সিলেট সীমান্তে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকের চালান জব্দ Daily Observer",
+          "url": "https://bn.observerbd.com/news/153345"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b1f29a0392cdf9be124f15cf8a04a702"
+    },
+    {
       "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪, আহত বেশ কয়েকজন | Gazipur | Accident | Jamuna TV",
       "summary": "গাজীপুরে সড়ক দুর্ঘটনায় প্রাণ গেলো ৪ জনের Jamuna Television",
       "link": "https://www.youtube.com/watch?v=v8FMLzzVni4",
@@ -852,8 +916,7 @@
       "publisherName": "Jamuna TV",
       "sourceEvidence": [
         "Jamuna TV",
-        "Jamuna Television",
-        "Jago News 24"
+        "Jamuna Television"
       ],
       "sourceLinks": [
         {
@@ -863,10 +926,6 @@
         {
           "name": "Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/669569"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1189116"
         }
       ],
       "category": "Bangladesh",
@@ -887,16 +946,10 @@
           "incidentDateText": "শুক্রবার (১১ ডিসেম্বর)",
           "incidentTimeText": "রাত ৩টার দিকে",
           "incidentTimeSource": "Jamuna Television"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪",
-          "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪",
-          "url": "https://www.jagonews24.com/country/news/1189116"
         }
       ],
-      "corroborationCount": 3,
-      "alertEventId": "dd20c59ec0778d67ffd4f33c3d72e954"
+      "corroborationCount": 2,
+      "alertEventId": "02b07a712fc5d1eafb50e8aaad71e804"
     },
     {
       "title": "চুয়াডাঙ্গায় পুলিশের গুলিতে পুলিশ নিহতের ঘটনা; ১৭ বছরেও হয়নি বিচার | Chuadanga | News | Jamuna TV",
@@ -965,37 +1018,6 @@
       "alertEventId": "ccbe40d1e4a07ce97e97687f0c85013c"
     },
     {
-      "title": "যুক্তরাজ্যে গুলিতে ব্রিটিশ বংশোদ্ভূত বাংলাদেশি যুবক নিহত - Channel 24",
-      "summary": "যুক্তরাজ্যে গুলিতে ব্রিটিশ বংশোদ্ভূত বাংলাদেশি যুবক নিহত Channel 24",
-      "link": "https://www.channel24bd.tv/countries/article/364358/%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%B6-%E0%A6%AC%E0%A6%82%E0%A6%B6%E0%A7%8B%E0%A6%A6%E0%A7%8D%E0%A6%AD%E0%A7%82%E0%A6%A4-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publisherUrl": "https://www.channel24bd.tv/countries/article/364358/%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%B6-%E0%A6%AC%E0%A6%82%E0%A6%B6%E0%A7%8B%E0%A6%A6%E0%A7%8D%E0%A6%AD%E0%A7%82%E0%A6%A4-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publishedAt": "2026-12-11T04:22:00+00:00",
-      "source": "Channel 24",
-      "publisherName": "Channel 24",
-      "sourceEvidence": [
-        "Channel 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/364358/%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%B6-%E0%A6%AC%E0%A6%82%E0%A6%B6%E0%A7%8B%E0%A6%A6%E0%A7%8D%E0%A6%AD%E0%A7%82%E0%A6%A4-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Channel 24",
-          "title": "যুক্তরাজ্যে গুলিতে ব্রিটিশ বংশোদ্ভূত বাংলাদেশি যুবক নিহত - Channel 24",
-          "summary": "যুক্তরাজ্যে গুলিতে ব্রিটিশ বংশোদ্ভূত বাংলাদেশি যুবক নিহত Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/364358/%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%B6-%E0%A6%AC%E0%A6%82%E0%A6%B6%E0%A7%8B%E0%A6%A6%E0%A7%8D%E0%A6%AD%E0%A7%82%E0%A6%A4-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f40cf907bb4de565c074aa0661f2ec5f"
-    },
-    {
       "title": "এক্সপ্রেসওয়ের একই স্থানে দেড় ঘণ্টার ব্যবধানে দুই দুর্ঘটনা, আহত ১৭",
       "summary": "ঢাকা-মাওয়া এক্সপ্রেসওয়ের মুন্সিগঞ্জের শ্রীনগরে একই স্থানে প্রায় দেড় ঘণ্টার ব্যবধানে দুটি সড়ক দুর্ঘটনায় ১৭ জন আহত হয়েছেন। গতকাল বৃহস্পতিবার দিবাগত রাতে উপজেলার ষোলঘর এলাকায় দুর্ঘটনা দুটি ঘটে।",
       "link": "https://www.prothomalo.com/bangladesh/district/ahej8cmncq",
@@ -1031,38 +1053,6 @@
       "alertEventId": "d4c40a47b6221c76a6e7c2a60570ab6f"
     },
     {
-      "title": "পাবনায় সংঘর্ষে যুবদল নেতা নিহত, ৪ জামায়াত নেতার বাড়িতে আগুন - Jamuna Television",
-      "summary": "পাবনায় সংঘর্ষে যুবদল নেতা নিহত, ৪ জামায়াত নেতার বাড়িতে আগুন Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/669558",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669558",
-      "publishedAt": "2026-12-10T18:01:48+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669558"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "পাবনায় সংঘর্ষে যুবদল নেতা নিহত, ৪ জামায়াত নেতার বাড়িতে আগুন - Jamuna Television",
-          "summary": "পাবনায় সংঘর্ষে যুবদল নেতা নিহত, ৪ জামায়াত নেতার বাড়িতে আগুন Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669558",
-          "incidentDateText": "১১ ডিসেম্বর ২০২৬"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "cb7ed438809cf915de5189ecde86053b"
-    },
-    {
       "title": "ঈশ্বরদীতে যুবদল নেতা নিহতের পর জামায়াত নেতাসহ ৪ জনের বাড়িতে আগুন - dhakapost.com",
       "summary": "ঈশ্বরদীতে যুবদল নেতা নিহতের পর জামায়াত নেতাসহ ৪ জনের বাড়িতে আগুন dhakapost.com",
       "link": "https://www.dhakapost.com/country/504456",
@@ -1096,20 +1086,20 @@
       "alertEventId": "1e02b86754ea92c75908c0f2dedc5292"
     },
     {
-      "title": "জামালপুর প্রযুক্তি বিশ্ববিদ্যালয়ের সিনিয়র-জুনিয়রদের বাসে বসা নিয়ে সংঘর্ষ - Dhaka Tribune Bangla",
-      "summary": "জামালপুর প্রযুক্তি বিশ্ববিদ্যালয়ের সিনিয়র-জুনিয়রদের বাসে বসা নিয়ে সংঘর্ষ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114693/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87%E0%A6%B0",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114693/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2026-12-10T13:03:22+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
+      "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪ - Barta 24",
+      "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪ Barta 24",
+      "link": "https://barta24.com/details/national/352020",
+      "publisherUrl": "https://barta24.com/details/national/352020",
+      "publishedAt": "2026-12-10T14:39:00+00:00",
+      "source": "Barta 24",
+      "publisherName": "Barta 24",
       "sourceEvidence": [
-        "Dhaka Tribune Bangla"
+        "Barta 24"
       ],
       "sourceLinks": [
         {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114693/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87%E0%A6%B0"
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/national/352020"
         }
       ],
       "category": "Bangladesh",
@@ -1117,14 +1107,45 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Dhaka Tribune Bangla",
-          "title": "জামালপুর প্রযুক্তি বিশ্ববিদ্যালয়ের সিনিয়র-জুনিয়রদের বাসে বসা নিয়ে সংঘর্ষ - Dhaka Tribune Bangla",
-          "summary": "জামালপুর প্রযুক্তি বিশ্ববিদ্যালয়ের সিনিয়র-জুনিয়রদের বাসে বসা নিয়ে সংঘর্ষ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114693/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87%E0%A6%B0"
+          "name": "Barta 24",
+          "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪ - Barta 24",
+          "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪ Barta 24",
+          "url": "https://barta24.com/details/national/352020"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "3b332deecf88886f8445321cae8bffcd"
+      "alertEventId": "a127eea5e1b1a1506c3863d7b55ec15a"
+    },
+    {
+      "title": "ভয়াবহ দুর্ঘটনার কবলে বাংলাদেশ দখল করতে চাওয়া ভারতের সেই শিক্ষক - Jagonews24",
+      "summary": "ভয়াবহ দুর্ঘটনার কবলে বাংলাদেশ দখল করতে চাওয়া ভারতের সেই শিক্ষক Jagonews24",
+      "link": "https://www.jagonews24.com/international/news/1188924",
+      "publisherUrl": "https://www.jagonews24.com/international/news/1188924",
+      "publishedAt": "2026-12-10T09:57:50+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/international/news/1188924"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "ভয়াবহ দুর্ঘটনার কবলে বাংলাদেশ দখল করতে চাওয়া ভারতের সেই শিক্ষক - Jagonews24",
+          "summary": "ভয়াবহ দুর্ঘটনার কবলে বাংলাদেশ দখল করতে চাওয়া ভারতের সেই শিক্ষক Jagonews24",
+          "url": "https://www.jagonews24.com/international/news/1188924"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "d6c74ffe4873f3d1bf6826e9092186aa"
     },
     {
       "title": "চট্টগ্রামে দুর্বৃত্তদের গু/লিতে স্বেচ্ছাসেবক দল নেতা নি/হত | Chattogram | Private Car Shooting | UNB - United News of Bangladesh",
