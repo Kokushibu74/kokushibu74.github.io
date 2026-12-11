@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-11T20:00:57.181906+00:00",
-  "updatedAt": "2026-12-11T20:00:57.181906+00:00",
+  "generatedAt": "2026-12-11T20:15:51.054431+00:00",
+  "updatedAt": "2026-12-11T20:15:51.054431+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
-  "directHealthySourceCount": 19,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 20,
   "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 36,
+  "directFailedSourceCount": 35,
   "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 7,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bangla Tribune",
@@ -137,17 +137,17 @@
     {
       "name": "Dhaka Tribune",
       "domain": "dhakatribune.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "The Business Standard",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 10,
+      "fallbackItems": 8,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 22,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -617,32 +617,32 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 11,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "GDACS",
@@ -993,19 +993,24 @@
     },
     {
       "title": "সৌদি আরবে হুতিদের ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের ২ প্রবাসী নিহত | Tangail | Jamuna TV",
-      "summary": "",
+      "summary": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত কালের কণ্ঠ",
       "link": "https://www.youtube.com/watch?v=FI2LjnMOLqY",
       "publisherUrl": "https://www.youtube.com/watch?v=FI2LjnMOLqY",
       "publishedAt": "2026-12-11T18:27:49+00:00",
       "source": "Jamuna TV",
       "publisherName": "Jamuna TV",
       "sourceEvidence": [
-        "Jamuna TV"
+        "Jamuna TV",
+        "কালের কণ্ঠ"
       ],
       "sourceLinks": [
         {
           "name": "Jamuna TV · YouTube",
           "url": "https://www.youtube.com/watch?v=FI2LjnMOLqY"
+        },
+        {
+          "name": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779308"
         }
       ],
       "category": "Bangladesh",
@@ -1017,10 +1022,16 @@
           "title": "সৌদি আরবে হুতিদের ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের ২ প্রবাসী নিহত | Tangail | Jamuna TV",
           "summary": "",
           "url": "https://www.youtube.com/watch?v=FI2LjnMOLqY"
+        },
+        {
+          "name": "কালের কণ্ঠ",
+          "title": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত - কালের কণ্ঠ",
+          "summary": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779308"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "983857a65666d0caff272501dc0a0d1b"
+      "corroborationCount": 2,
+      "alertEventId": "becee394bbeed3ee7974d2429ee24970"
     },
     {
       "title": "হালুয়াঘাট সীমান্তে আবারও বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত",
@@ -1113,9 +1124,7 @@
           "name": "BD24Live",
           "title": "Two Bangladeshis killed in Houthi missile attack in Saudi Arabia",
           "summary": "Two Bangladeshi expatriates were killed in a missile attack by Yemen’s Houthi rebels in the Jizan city of Saudi Arabia. Both of them hailed from Sakhipur upazila of Tangail. The… The post Two Bangladeshis killed in Houthi missile attack in Saudi Arabia appeared first on Bangla Online News Portal .",
-          "url": "https://www.bd24live.com/two-bangladeshis-killed-in-houthi-missile-attack-in-saudi-arabia/",
-          "incidentTimeText": "around 11:00 am",
-          "incidentTimeSource": "BD24Live"
+          "url": "https://www.bd24live.com/two-bangladeshis-killed-in-houthi-missile-attack-in-saudi-arabia/"
         }
       ],
       "corroborationCount": 1,
@@ -1246,6 +1255,37 @@
       "alertEventId": "cd4deb01c796d1ec60cae051972bbe9c"
     },
     {
+      "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - কালের কণ্ঠ",
+      "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত কালের কণ্ঠ",
+      "link": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779368",
+      "publisherUrl": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779368",
+      "publishedAt": "2026-12-11T16:49:40+00:00",
+      "source": "কালের কণ্ঠ",
+      "publisherName": "কালের কণ্ঠ",
+      "sourceEvidence": [
+        "কালের কণ্ঠ"
+      ],
+      "sourceLinks": [
+        {
+          "name": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779368"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "কালের কণ্ঠ",
+          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - কালের কণ্ঠ",
+          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779368"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b8a3dc5400401458192b06fd51d4ec85"
+    },
+    {
       "title": "চট্টগ্রামে দুই টেম্পোর সংঘর্ষে প্রাণ গেলো তরুণের",
       "summary": "চট্টগ্রামের বোয়ালখালীতে সিএনজিচালিত টেম্পোর মুখোমুখি সংঘর্ষে সুমিত ভট্টাচার্য (২২) নামের এক তরুণ নিহত হয়েছেন। এ সময় আহত হয়েছেন আরও ৮ যাত্রী। শুক্রবার (১১ ডিসেম্বর) সন্ধ্যা ৬টার দিকে উপজেলার কানুনগোপাড়া সড়কের ছিপাতল এলাকায়...",
       "link": "https://www.jagonews24.com/national/news/1189327",
@@ -1330,37 +1370,6 @@
       "alertEventId": "1bad56b79fa53016b5654166520d2076"
     },
     {
-      "title": "সৌদি আরবে ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত - Dhaka Tribune Bangla",
-      "summary": "সৌদি আরবে ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114760/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114760/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publishedAt": "2026-12-11T15:51:00+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114760/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "সৌদি আরবে ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত - Dhaka Tribune Bangla",
-          "summary": "সৌদি আরবে ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114760/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "943bcc8a8be638fcc9804f87119d7452"
-    },
-    {
       "title": "সাতকানিয়ায় সড়ক দুর্ঘ/টনায় নি/হত তিনজন #SatkaniaAccident #ChattogramNews",
       "summary": "চট্টগ্রামের সাতকানিয়ায় ডাম্পার ও সিএনজিচালিত অটোরিকশার মুখোমুখি সংঘর্ষে তিনজন নিহত হয়েছেন। আজ শুক্রবার (১১ ডিসেম্বর) বিকেল সাড়ে চারটার দিকে কেরানীহাট-বাঁশখালী সড়কের আনু ফকিরের দোকানের আগে হাজী রহমতের টেক এলাকায় এ দুর্ঘটনা ঘটে। স্থানীয় বাসিন্দা কালাম মাঝি ও প্রত্যক্ষদর্শী আবুল হাসান জানান, ঘটনাস্থলেই একজন পুরুষ ও একজন নারীসহ তিনজনের মৃত্যু হয়েছে। নিহত ব্যক্তিদের পরিচয় এখনো শনাক্ত […] The post সাতকানিয়ায় ডাম্পার ও সিএনজির মুখোমুখি সংঘর্ষে নিহত ৩ appeared first on দৈনিক আজাদী .",
       "link": "https://www.youtube.com/shorts/u90HGnSGdeQ",
@@ -1401,37 +1410,6 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "b95bcb6230c2edfb5e2d9210dd4d450a"
-    },
-    {
-      "title": "সৌদি আরবে হুতিদের হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত - Dhaka Tribune Bangla",
-      "summary": "সৌদি আরবে হুতিদের হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114756/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114756/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80",
-      "publishedAt": "2026-12-11T15:04:38+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114756/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "সৌদি আরবে হুতিদের হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত - Dhaka Tribune Bangla",
-          "summary": "সৌদি আরবে হুতিদের হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114756/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "cb8b6703be6d33ae682dfdb6a9b4eda8"
     },
     {
       "title": "বিয়ের দাওয়াতে গিয়ে আর ফেরা হলো না আব্বাসের, এতিম দুই অবুঝ শিশু",
@@ -1476,10 +1454,10 @@
       "alertEventId": "59080404b726b075df7f73c0b78a9f92"
     },
     {
-      "title": "ফরিদগঞ্জে মোটরসাইকেল দুর্ঘটনায় যুবকের মৃত্যু - Chandpur Times",
-      "summary": "ফরিদগঞ্জে মোটরসাইকেল দুর্ঘটনায় যুবকের মৃত্যু Chandpur Times",
-      "link": "https://chandpurtimes.com/%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AE%E0%A7%8B%E0%A6%9F%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2-2/",
-      "publisherUrl": "https://chandpurtimes.com/%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AE%E0%A7%8B%E0%A6%9F%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2-2/",
+      "title": "ফরিদগঞ্জে মোটরসাইকেল দুর্ঘটনায় যুবকের মৃত্যু",
+      "summary": "​চাঁদপুরের ফরিদগঞ্জে মোটরসাইকেল দুর্ঘটনায় আরিফ হোসেন (২৮) নামের এক যুবকের মর্মান্তিক মৃত্যু হয়েছে। শুক্রবার (১১ ডিসেম্বর) বিকেলে গুরুতর আহত অবস্থায় উন্নত চিকিৎসার জন্য ঢাকায় নেওয়ার পথে তাঁর মৃত্যু হয়। ​নিহত আরিফ হোসেন উপজেলার রূপসা উত্তর ইউনিয়নের উত্তর গাব্দেরগাঁও গ্রামের ফয়েজ বক্স বেপারি বাড়ির হারিছ বেপারির ছেলে। সে পেশায় সিএনজিচালিত অটোরিকশা চালক আরিফ দুই কন্যাসন্তানের জনক ...",
+      "link": "https://chandpurtimes.com/%e0%a6%ab%e0%a6%b0%e0%a6%bf%e0%a6%a6%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%ae%e0%a7%8b%e0%a6%9f%e0%a6%b0%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%95%e0%a7%87%e0%a6%b2-2/",
+      "publisherUrl": "https://chandpurtimes.com/%e0%a6%ab%e0%a6%b0%e0%a6%bf%e0%a6%a6%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%ae%e0%a7%8b%e0%a6%9f%e0%a6%b0%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%95%e0%a7%87%e0%a6%b2-2/",
       "publishedAt": "2026-12-11T13:05:20+00:00",
       "source": "Chandpur Times",
       "publisherName": "Chandpur Times",
@@ -1489,7 +1467,7 @@
       "sourceLinks": [
         {
           "name": "Chandpur Times",
-          "url": "https://chandpurtimes.com/%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AE%E0%A7%8B%E0%A6%9F%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2-2/"
+          "url": "https://chandpurtimes.com/%e0%a6%ab%e0%a6%b0%e0%a6%bf%e0%a6%a6%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%ae%e0%a7%8b%e0%a6%9f%e0%a6%b0%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%95%e0%a7%87%e0%a6%b2-2/"
         }
       ],
       "category": "Bangladesh",
@@ -1498,13 +1476,44 @@
       "sourceStories": [
         {
           "name": "Chandpur Times",
-          "title": "ফরিদগঞ্জে মোটরসাইকেল দুর্ঘটনায় যুবকের মৃত্যু - Chandpur Times",
-          "summary": "ফরিদগঞ্জে মোটরসাইকেল দুর্ঘটনায় যুবকের মৃত্যু Chandpur Times",
-          "url": "https://chandpurtimes.com/%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AE%E0%A7%8B%E0%A6%9F%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2-2/"
+          "title": "ফরিদগঞ্জে মোটরসাইকেল দুর্ঘটনায় যুবকের মৃত্যু",
+          "summary": "​চাঁদপুরের ফরিদগঞ্জে মোটরসাইকেল দুর্ঘটনায় আরিফ হোসেন (২৮) নামের এক যুবকের মর্মান্তিক মৃত্যু হয়েছে। শুক্রবার (১১ ডিসেম্বর) বিকেলে গুরুতর আহত অবস্থায় উন্নত চিকিৎসার জন্য ঢাকায় নেওয়ার পথে তাঁর মৃত্যু হয়। ​নিহত আরিফ হোসেন উপজেলার রূপসা উত্তর ইউনিয়নের উত্তর গাব্দেরগাঁও গ্রামের ফয়েজ বক্স বেপারি বাড়ির হারিছ বেপারির ছেলে। সে পেশায় সিএনজিচালিত অটোরিকশা চালক আরিফ দুই কন্যাসন্তানের জনক ...",
+          "url": "https://chandpurtimes.com/%e0%a6%ab%e0%a6%b0%e0%a6%bf%e0%a6%a6%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%ae%e0%a7%8b%e0%a6%9f%e0%a6%b0%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%95%e0%a7%87%e0%a6%b2-2/"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "78b3277ecdefff154ced0120d42aee82"
+      "alertEventId": "ebc15b9ae8d61227161fa6c3c898b45d"
+    },
+    {
+      "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩, দুজনের অবস্থা আশঙ্কাজনক - dhakapost.com",
+      "summary": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩, দুজনের অবস্থা আশঙ্কাজনক dhakapost.com",
+      "link": "https://www.dhakapost.com/national/504596",
+      "publisherUrl": "https://www.dhakapost.com/national/504596",
+      "publishedAt": "2026-12-11T11:58:38+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/national/504596"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩, দুজনের অবস্থা আশঙ্কাজনক - dhakapost.com",
+          "summary": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩, দুজনের অবস্থা আশঙ্কাজনক dhakapost.com",
+          "url": "https://www.dhakapost.com/national/504596"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "c3da4d47d14f61f16ed78a2c513ba188"
     },
     {
       "title": "সিলেটের কানাইঘাট সীমান্ত থেকে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকদ্রব্য উদ্ধার | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
@@ -1611,37 +1620,6 @@
       "alertEventId": "9eb78d0bccb8f7d745035d8dc1393895"
     },
     {
-      "title": "গোপালগঞ্জে ট্রাক-পিকআপ সংঘর্ষে নিহত ১ - Dhaka Tribune Bangla",
-      "summary": "গোপালগঞ্জে ট্রাক-পিকআপ সংঘর্ষে নিহত ১ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114737/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%AA%E0%A6%BF%E0%A6%95%E0%A6%86%E0%A6%AA-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114737/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%AA%E0%A6%BF%E0%A6%95%E0%A6%86%E0%A6%AA-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7",
-      "publishedAt": "2026-12-11T08:34:37+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114737/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%AA%E0%A6%BF%E0%A6%95%E0%A6%86%E0%A6%AA-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "গোপালগঞ্জে ট্রাক-পিকআপ সংঘর্ষে নিহত ১ - Dhaka Tribune Bangla",
-          "summary": "গোপালগঞ্জে ট্রাক-পিকআপ সংঘর্ষে নিহত ১ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114737/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%AA%E0%A6%BF%E0%A6%95%E0%A6%86%E0%A6%AA-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "d4db3a82abfe2ae842b7b721459857fa"
-    },
-    {
       "title": "আজাদ হত্যাকাণ্ড : ১৫ সেকেন্ডে পর পর গুলিতে হত্যাকাণ্ড, অংশ নেয় একাধিক ব্যক্তি",
       "summary": "চট্টগ্রাম নগরের মুরাদপুরে স্বেচ্ছাসেবক দলের নেতা আজাদুল হক চৌধুরীকে হত্যার পুরো ঘটনা ঘটেছে মাত্র ১৫ সেকেন্ডে। সিসিটিভি ক্যামেরার ফুটেজে দেখা যায়, প্রথমে একজনের সঙ্গে আজাদের কথা-কাটাকাটি হয়। এর মধ্যেই পাশে থাকা অপর যুবক কাছ থেকে তাঁকে পরপর তিনটি গুলি করেন। গুলিবিদ্ধ হয়ে আজাদ একটি গাড়ির আড়ালে যাওয়ার চেষ্টা করেন, কিন্তু কয়েক সেকেন্ডের মধ্যেই সড়কে লুটিয়ে […] The post আজাদ হত্যাকাণ্ড : ১৫ সেকেন্ডে পর পর গুলিতে হত্যাকাণ্ড, অংশ নেয় একাধিক ব্যক্তি appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/azad-murder-muradpur-cctv-15-seconds/",
@@ -1704,10 +1682,10 @@
       "alertEventId": "ec0d2301e0f5df529b4e5073098918f3"
     },
     {
-      "title": "হাজীগঞ্জে বিএনপির কার্যালয়ে অগ্নিসংযোগ - Chandpur Times",
-      "summary": "হাজীগঞ্জে বিএনপির কার্যালয়ে অগ্নিসংযোগ Chandpur Times",
-      "link": "https://chandpurtimes.com/%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE/",
-      "publisherUrl": "https://chandpurtimes.com/%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE/",
+      "title": "হাজীগঞ্জে বিএনপির কার্যালয়ে অগ্নিসংযোগ",
+      "summary": "চাঁদপুরের হাজীগঞ্জ পশ্চিম বাজারের বিশ্বরোডে উপজেলা বিএনপির দলীয় কার্যালয়ে আগুন দিয়েছে দুর্বৃত্তরা। বৃহস্পতিবার (১১ ডিসেম্বর) গভীর রাতে এ ঘটনা ঘটে। খবর পেয়ে রাত ফোনে ২টায় হাজীগঞ্জ দমকল বাহিনীর দুটি ইউনিট গিয়ে আগুন নিয়ন্ত্রণ আনে। খোঁজ নিয়ে জানা যায়, হাজীগঞ্জ পশ্চিম বাজারস্থ উপজেলা বিএনপির দলীয় কার্যালয়। এখান থেকেই গত ১৭ বছর দলীয় কর্মকাণ্ড পরিচালনা করেছে। কার্যক্রম ...",
+      "link": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a7%80%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a8%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%af%e0%a6%be/",
+      "publisherUrl": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a7%80%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a8%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%af%e0%a6%be/",
       "publishedAt": "2026-12-11T05:38:26+00:00",
       "source": "Chandpur Times",
       "publisherName": "Chandpur Times",
@@ -1717,7 +1695,7 @@
       "sourceLinks": [
         {
           "name": "Chandpur Times",
-          "url": "https://chandpurtimes.com/%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE/"
+          "url": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a7%80%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a8%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%af%e0%a6%be/"
         }
       ],
       "category": "Bangladesh",
@@ -1726,13 +1704,44 @@
       "sourceStories": [
         {
           "name": "Chandpur Times",
-          "title": "হাজীগঞ্জে বিএনপির কার্যালয়ে অগ্নিসংযোগ - Chandpur Times",
-          "summary": "হাজীগঞ্জে বিএনপির কার্যালয়ে অগ্নিসংযোগ Chandpur Times",
-          "url": "https://chandpurtimes.com/%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE/"
+          "title": "হাজীগঞ্জে বিএনপির কার্যালয়ে অগ্নিসংযোগ",
+          "summary": "চাঁদপুরের হাজীগঞ্জ পশ্চিম বাজারের বিশ্বরোডে উপজেলা বিএনপির দলীয় কার্যালয়ে আগুন দিয়েছে দুর্বৃত্তরা। বৃহস্পতিবার (১১ ডিসেম্বর) গভীর রাতে এ ঘটনা ঘটে। খবর পেয়ে রাত ফোনে ২টায় হাজীগঞ্জ দমকল বাহিনীর দুটি ইউনিট গিয়ে আগুন নিয়ন্ত্রণ আনে। খোঁজ নিয়ে জানা যায়, হাজীগঞ্জ পশ্চিম বাজারস্থ উপজেলা বিএনপির দলীয় কার্যালয়। এখান থেকেই গত ১৭ বছর দলীয় কর্মকাণ্ড পরিচালনা করেছে। কার্যক্রম ...",
+          "url": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a7%80%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a8%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%af%e0%a6%be/"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "18c55ab6116b4cec9e2da2654d46a662"
+    },
+    {
+      "title": "সিলেট সীমান্তে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকের চালান জব্দ - Daily Observer",
+      "summary": "সিলেট সীমান্তে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকের চালান জব্দ Daily Observer",
+      "link": "https://bn.observerbd.com/news/153345",
+      "publisherUrl": "https://bn.observerbd.com/news/153345",
+      "publishedAt": "2026-12-11T05:25:00+00:00",
+      "source": "Daily Observer",
+      "publisherName": "Daily Observer",
+      "sourceEvidence": [
+        "Daily Observer"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Daily Observer",
+          "url": "https://bn.observerbd.com/news/153345"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Daily Observer",
+          "title": "সিলেট সীমান্তে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকের চালান জব্দ - Daily Observer",
+          "summary": "সিলেট সীমান্তে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকের চালান জব্দ Daily Observer",
+          "url": "https://bn.observerbd.com/news/153345"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b1f29a0392cdf9be124f15cf8a04a702"
     },
     {
       "title": "যুক্তরাজ্যে গুলিতে ব্রিটিশ বংশোদ্ভূত বাংলাদেশি যুবক নিহত - Channel 24",
@@ -1764,37 +1773,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "f40cf907bb4de565c074aa0661f2ec5f"
-    },
-    {
-      "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় মা-মেয়েসহ ৪ জন নিহত - Dhaka Tribune Bangla",
-      "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় মা-মেয়েসহ ৪ জন নিহত Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114721/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE-%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%B8%E0%A6%B9-%E0%A7%AA-%E0%A6%9C%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114721/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE-%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%B8%E0%A6%B9-%E0%A7%AA-%E0%A6%9C%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publishedAt": "2026-12-11T04:16:52+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114721/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE-%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%B8%E0%A6%B9-%E0%A7%AA-%E0%A6%9C%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় মা-মেয়েসহ ৪ জন নিহত - Dhaka Tribune Bangla",
-          "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় মা-মেয়েসহ ৪ জন নিহত Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114721/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE-%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%B8%E0%A6%B9-%E0%A7%AA-%E0%A6%9C%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "efdc8c2dd2f2d69f13af1eb849a289a1"
     },
     {
       "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩, দুজনের অবস্থা আশঙ্কাজনক - Bonik Barta",
