@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-11T10:25:27.787970+00:00",
-  "updatedAt": "2026-12-11T10:25:27.787970+00:00",
+  "generatedAt": "2026-12-11T10:35:37.287207+00:00",
+  "updatedAt": "2026-12-11T10:35:37.287207+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
   "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
+  "fallbackHealthySourceCount": 34,
   "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 11,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 24,
+  "fallbackZeroItemsSourceCount": 10,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -197,17 +197,17 @@
     {
       "name": "Daily Observer",
       "domain": "observerbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "BSS",
@@ -347,17 +347,17 @@
     {
       "name": "Jamuna TV",
       "domain": "jamuna.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 27,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV",
@@ -633,6 +633,21 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 19,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "GDACS",
+      "domain": "gdacs.org",
+      "status": "healthy",
       "directStatus": "healthy",
       "directError": null,
       "fallbackStatus": "not_needed",
@@ -643,21 +658,6 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "direct_healthy"
-    },
-    {
-      "name": "GDACS",
-      "domain": "gdacs.org",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "[Errno 104] Connection reset by peer",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -840,8 +840,41 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 20,
+  "candidateCount": 18,
   "alertItems": [
+    {
+      "title": "ভারতে নারীকে মারধরের ভিডিও বাংলাদেশে আ.লীগ পরিবারের ওপর হামলা বলে প্রচার - Ajker Patrika",
+      "summary": "ভারতে নারীকে মারধরের ভিডিও বাংলাদেশে আ.লীগ পরিবারের ওপর হামলা বলে প্রচার Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/fact-check/fact-check-national/ajpj0aoooe195",
+      "publisherUrl": "https://www.ajkerpatrika.com/fact-check/fact-check-national/ajpj0aoooe195",
+      "publishedAt": "2026-12-11T10:27:37+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/fact-check/fact-check-national/ajpj0aoooe195"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "ভারতে নারীকে মারধরের ভিডিও বাংলাদেশে আ.লীগ পরিবারের ওপর হামলা বলে প্রচার - Ajker Patrika",
+          "summary": "ভারতে নারীকে মারধরের ভিডিও বাংলাদেশে আ.লীগ পরিবারের ওপর হামলা বলে প্রচার Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/fact-check/fact-check-national/ajpj0aoooe195",
+          "incidentDateText": "১১ ডিসেম্বর ২০২৬",
+          "locationText": "দুজনের বিরুদ্ধে কোতোয়ালি থানায়, শ্বশুরবাড়ির সদস্যদের বিরুদ্ধে থানায়"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9eb78d0bccb8f7d745035d8dc1393895"
+    },
     {
       "title": "বিয়ের দাওয়াতে যাওয়ার পথে বাসের ধাক্কা, প্রাণ গেলো আলী আকবরের",
       "summary": "চট্টগ্রাম নগরীর সিটি গেট এলাকায় বাস দুর্ঘটনায় আলী আকবর (৩৮) নামে এক ব্যক্তি নিহত হয়েছেন...",
@@ -930,7 +963,7 @@
         },
         {
           "name": "Chandpur Times",
-          "url": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a7%80%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a8%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%af%e0%a6%be/"
+          "url": "https://chandpurtimes.com/%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE/"
         }
       ],
       "category": "Bangladesh",
@@ -953,9 +986,9 @@
         },
         {
           "name": "Chandpur Times",
-          "title": "হাজীগঞ্জে বিএনপির কার্যালয়ে অগ্নিসংযোগ",
-          "summary": "চাঁদপুরের হাজীগঞ্জ পশ্চিম বাজারের বিশ্বরোডে উপজেলা বিএনপির দলীয় কার্যালয়ে আগুন দিয়েছে দুর্বৃত্তরা। বৃহস্পতিবার (১১ ডিসেম্বর) গভীর রাতে এ ঘটনা ঘটে। খবর পেয়ে রাত ফোনে ২টায় হাজীগঞ্জ দমকল বাহিনীর দুটি ইউনিট গিয়ে আগুন নিয়ন্ত্রণ আনে। খোঁজ নিয়ে জানা যায়, হাজীগঞ্জ পশ্চিম বাজারস্থ উপজেলা বিএনপির দলীয় কার্যালয়। এখান থেকেই গত ১৭ বছর দলীয় কর্মকাণ্ড পরিচালনা করেছে। কার্যক্রম ...",
-          "url": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a7%80%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a8%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%af%e0%a6%be/"
+          "title": "হাজীগঞ্জে বিএনপির কার্যালয়ে অগ্নিসংযোগ - Chandpur Times",
+          "summary": "হাজীগঞ্জে বিএনপির কার্যালয়ে অগ্নিসংযোগ Chandpur Times",
+          "url": "https://chandpurtimes.com/%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE/"
         }
       ],
       "corroborationCount": 3,
@@ -1116,44 +1149,11 @@
           "name": "Prothom Alo",
           "title": "গুলিতে যুবদল নেতা নিহত : ঈশ্বরদীতে জামায়াতের চার নেতা-কর্মীর বাড়িতে অগ্নিসংযোগ",
           "summary": "পাবনার ঈশ্বরদীতে বালুর ব্যবসার নিয়ন্ত্রণ নিয়ে বিরোধে যুবদল নেতা নিহত হওয়ার জেরে জামায়াতের চার নেতা-কর্মীর বাড়িতে অগ্নিসংযোগ করা হয়েছে। এ সময় কয়েকটি মোটরসাইকেল আগুনে পুড়ে গেছে।",
-          "url": "https://www.prothomalo.com/bangladesh/district/685y2exfo8",
-          "incidentDateText": "১১ ডিসেম্বর ২০২৬",
-          "locationText": "সাঁড়া ইউনিয়নের মাজদিয়া এলাকায়, জামায়াত মনোনীত ইউনিয়ন, সাঁড়া ইউনিয়নে, ঘণ্টা আগে ঈশ্বরদী থানার"
+          "url": "https://www.prothomalo.com/bangladesh/district/685y2exfo8"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "2254696fae5f674eb948dfedb809d251"
-    },
-    {
-      "title": "সিলেট সীমান্তে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকের চালান জব্দ - Daily Observer",
-      "summary": "সিলেট সীমান্তে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকের চালান জব্দ Daily Observer",
-      "link": "https://bn.observerbd.com/news/153345",
-      "publisherUrl": "https://bn.observerbd.com/news/153345",
-      "publishedAt": "2026-12-11T05:25:00+00:00",
-      "source": "Daily Observer",
-      "publisherName": "Daily Observer",
-      "sourceEvidence": [
-        "Daily Observer"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Daily Observer",
-          "url": "https://bn.observerbd.com/news/153345"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Daily Observer",
-          "title": "সিলেট সীমান্তে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকের চালান জব্দ - Daily Observer",
-          "summary": "সিলেট সীমান্তে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকের চালান জব্দ Daily Observer",
-          "url": "https://bn.observerbd.com/news/153345"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b1f29a0392cdf9be124f15cf8a04a702"
     },
     {
       "title": "সড়কে পিছলে পড়ে মোটরসাইকেল, ট্রাকের চাকায় পিষ্ট হয়ে মা-মেয়ে নিহত",
@@ -1249,22 +1249,17 @@
       "alertEventId": "efdc8c2dd2f2d69f13af1eb849a289a1"
     },
     {
-      "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় প্রাণ গেলো ৪ জনের - Jamuna Television",
-      "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় প্রাণ গেলো ৪ জনের Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/669569",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669569",
-      "publishedAt": "2026-12-11T03:46:33+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
+      "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪",
+      "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪",
+      "link": "https://www.jagonews24.com/country/news/1189116",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1189116",
+      "publishedAt": "2026-12-11T02:52:34+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
       "sourceEvidence": [
-        "Jamuna Television",
         "Jago News 24"
       ],
       "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669569"
-        },
         {
           "name": "Jago News 24",
           "url": "https://www.jagonews24.com/country/news/1189116"
@@ -1274,12 +1269,6 @@
       "alertScope": "bangladesh",
       "isBreaking": true,
       "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় প্রাণ গেলো ৪ জনের - Jamuna Television",
-          "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় প্রাণ গেলো ৪ জনের Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669569"
-        },
         {
           "name": "Jago News 24",
           "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪",
@@ -1287,29 +1276,24 @@
           "url": "https://www.jagonews24.com/country/news/1189116"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "alertEventId": "dd20c59ec0778d67ffd4f33c3d72e954"
     },
     {
-      "title": "পাবনায় সংঘর্ষে যুবদল নেতা নিহত, ৪ জামায়াত নেতার বাড়িতে আগুন - Jamuna Television",
-      "summary": "পাবনায় সংঘর্ষে যুবদল নেতা নিহত, ৪ জামায়াত নেতার বাড়িতে আগুন Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/669558",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669558",
-      "publishedAt": "2026-12-10T18:01:48+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
+      "title": "চাঁদপুরের হাজীগঞ্জে উপজেলা বিএনপির কার্যালয়ে দুর্বৃত্তদের আগুন - Barta 24",
+      "summary": "চাঁদপুরের হাজীগঞ্জে উপজেলা বিএনপির কার্যালয়ে দুর্বৃত্তদের আগুন Barta 24",
+      "link": "https://barta24.com/details/politics/352037",
+      "publisherUrl": "https://barta24.com/details/politics/352037",
+      "publishedAt": "2026-12-10T16:57:00+00:00",
+      "source": "Barta 24",
+      "publisherName": "Barta 24",
       "sourceEvidence": [
-        "Jamuna Television",
-        "Risingbd.com"
+        "Barta 24"
       ],
       "sourceLinks": [
         {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669558"
-        },
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/675010"
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/politics/352037"
         }
       ],
       "category": "Bangladesh",
@@ -1317,20 +1301,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Jamuna Television",
-          "title": "পাবনায় সংঘর্ষে যুবদল নেতা নিহত, ৪ জামায়াত নেতার বাড়িতে আগুন - Jamuna Television",
-          "summary": "পাবনায় সংঘর্ষে যুবদল নেতা নিহত, ৪ জামায়াত নেতার বাড়িতে আগুন Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669558"
-        },
-        {
-          "name": "Risingbd.com",
-          "title": "পাবনায় জামায়াতের ৪ নেতার বাড়িতে আগুন - Risingbd.com",
-          "summary": "পাবনায় জামায়াতের ৪ নেতার বাড়িতে আগুন Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/675010"
+          "name": "Barta 24",
+          "title": "চাঁদপুরের হাজীগঞ্জে উপজেলা বিএনপির কার্যালয়ে দুর্বৃত্তদের আগুন - Barta 24",
+          "summary": "চাঁদপুরের হাজীগঞ্জে উপজেলা বিএনপির কার্যালয়ে দুর্বৃত্তদের আগুন Barta 24",
+          "url": "https://barta24.com/details/politics/352037"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "b5aa8f8e72d90ec7589b647a225b12a3"
+      "corroborationCount": 1,
+      "alertEventId": "568a34fac794d93bb2475114338867e2"
     },
     {
       "title": "ঈশ্বরদীতে যুবদল নেতা নিহতের পর জামায়াত নেতাসহ ৪ জনের বাড়িতে আগুন - dhakapost.com",
@@ -1364,20 +1342,20 @@
       "alertEventId": "1e02b86754ea92c75908c0f2dedc5292"
     },
     {
-      "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪ - Barta 24",
-      "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪ Barta 24",
-      "link": "https://barta24.com/details/national/352020",
-      "publisherUrl": "https://barta24.com/details/national/352020",
-      "publishedAt": "2026-12-10T14:39:00+00:00",
-      "source": "Barta 24",
-      "publisherName": "Barta 24",
+      "title": "পাবনায় জামায়াতের ৪ নেতার বাড়িতে আগুন - Risingbd.com",
+      "summary": "পাবনায় জামায়াতের ৪ নেতার বাড়িতে আগুন Risingbd.com",
+      "link": "https://www.risingbd.com/bangladesh/news/675010",
+      "publisherUrl": "https://www.risingbd.com/bangladesh/news/675010",
+      "publishedAt": "2026-12-10T16:02:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
       "sourceEvidence": [
-        "Barta 24"
+        "Risingbd.com"
       ],
       "sourceLinks": [
         {
-          "name": "Barta 24",
-          "url": "https://barta24.com/details/national/352020"
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/675010"
         }
       ],
       "category": "Bangladesh",
@@ -1385,14 +1363,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Barta 24",
-          "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪ - Barta 24",
-          "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪ Barta 24",
-          "url": "https://barta24.com/details/national/352020"
+          "name": "Risingbd.com",
+          "title": "পাবনায় জামায়াতের ৪ নেতার বাড়িতে আগুন - Risingbd.com",
+          "summary": "পাবনায় জামায়াতের ৪ নেতার বাড়িতে আগুন Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/675010"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "a127eea5e1b1a1506c3863d7b55ec15a"
+      "alertEventId": "b5aa8f8e72d90ec7589b647a225b12a3"
     }
   ]
 }
