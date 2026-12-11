@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-11T18:35:40.124965+00:00",
-  "updatedAt": "2026-12-11T18:35:40.124965+00:00",
+  "generatedAt": "2026-12-11T18:45:58.502355+00:00",
+  "updatedAt": "2026-12-11T18:45:58.502355+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 19,
   "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
+  "directFailedSourceCount": 36,
   "fallbackOnlySourceCount": 35,
   "fallbackWithItemsSourceCount": 27,
   "fallbackZeroItemsSourceCount": 8,
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -272,17 +272,17 @@
     {
       "name": "Dhaka Post",
       "domain": "dhakapost.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangladesh Pratidin",
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 23,
+      "fallbackItems": 22,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 26,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 2,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 39,
+  "candidateCount": 34,
   "alertItems": [
     {
       "title": "সৌদি আরবে হুতিদের ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের ২ প্রবাসী নিহত | Tangail | Jamuna TV",
@@ -1122,17 +1122,12 @@
       "publisherName": "Jago News 24",
       "sourceEvidence": [
         "Jago News 24",
-        "Prothom Alo",
         "Chattogram News"
       ],
       "sourceLinks": [
         {
           "name": "Jago News 24",
           "url": "https://www.jagonews24.com/national/news/1189327"
-        },
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/y4jdi8zab8"
         },
         {
           "name": "Chattogram News",
@@ -1150,19 +1145,13 @@
           "url": "https://www.jagonews24.com/national/news/1189327"
         },
         {
-          "name": "Prothom Alo",
-          "title": "কানে কম শুনতেন বাবা, চিকিৎসা করাতে গিয়ে প্রাণ গেল বাবা–মেয়ে ও ভাতিজির",
-          "summary": "চট্টগ্রামের সাতকানিয়ায় ইটবোঝাই মিনি ট্রাকের সঙ্গে সিএনজিচালিত অটোরিকশার মুখোমুখি সংঘর্ষে একই পরিবারের তিনজন নিহত হয়েছেন।",
-          "url": "https://www.prothomalo.com/bangladesh/district/y4jdi8zab8"
-        },
-        {
           "name": "Chattogram News",
           "title": "চট্টগ্রামের সাতকানিয়ায় ডাম্পার-সিএনজি সংঘর্ষে নিহত ৩",
           "summary": "চট্টগ্রামের সাতকানিয়ায় ডাম্পার ট্রাকের সঙ্গে যাত্রীবাহী সিএনজির মুখোমুখি সংঘর্ষে তিনজন নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও চারজন। তাদের মধ্যে একজনের অবস্থা আশঙ্কাজনক। নিহতদের মধ্যে দুজনের মৃত্যু হয়েছে ঘটনাস্থলে এবং গুরুতর আহত অবস্থায় হাসপাতালে নেওয়ার পর মারা যান পাখি আক্তার (৩৮) নামে এক নারী। শুক্রবার (১১ ডিসেম্বর) বিকেল সাড়ে ৪টার দিকে সাতকানিয়া-বাঁশখালী সড়কের খলিফাপাড়া এলাকার […] The post চট্টগ্রামের সাতকানিয়ায় ডাম্পার-সিএনজি সংঘর্ষে নিহত ৩ appeared first on চট্টগ্রাম নিউজ .",
           "url": "https://chattogramnews.com/archives/162239"
         }
       ],
-      "corroborationCount": 3,
+      "corroborationCount": 2,
       "alertEventId": "7fd4a4e276ac297502a61d1681309d20"
     },
     {
@@ -1175,17 +1164,12 @@
       "publisherName": "Prothom Alo",
       "sourceEvidence": [
         "Prothom Alo",
-        "Ekattor Television",
         "Jago News 24"
       ],
       "sourceLinks": [
         {
           "name": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/crime/kkpm6ecfow"
-        },
-        {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/news/352622"
         },
         {
           "name": "Jago News 24",
@@ -1203,19 +1187,13 @@
           "url": "https://www.prothomalo.com/bangladesh/crime/kkpm6ecfow"
         },
         {
-          "name": "Ekattor Television",
-          "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ তিনজন, দুজনের অবস্থা আশঙ্কাজনক - Ekattor Television",
-          "summary": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ তিনজন, দুজনের অবস্থা আশঙ্কাজনক Ekattor Television",
-          "url": "https://ekattor.tv/news/352622"
-        },
-        {
           "name": "Jago News 24",
           "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩ জন, দুজনের অবস্থা আশঙ্কাজনক",
           "summary": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩ জন, দুজনের অবস্থা আশঙ্কাজনক",
           "url": "https://www.jagonews24.com/national/news/1189248"
         }
       ],
-      "corroborationCount": 3,
+      "corroborationCount": 2,
       "alertEventId": "1bad56b79fa53016b5654166520d2076"
     },
     {
@@ -1374,37 +1352,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "cb8b6703be6d33ae682dfdb6a9b4eda8"
-    },
-    {
-      "title": "‘বালু ব্যবসা শুরুর পরথেন এহন প্রতিদিনই গুলাগুলি হয়’",
-      "summary": "পাবনার ঈশ্বরদীতে বালু ব্যবসার নিয়ন্ত্রণ ও এলাকায় আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের মধ্যে বৃহস্পতিবার দফায় দফায় সংঘর্ষ হয়। এতে গুলিতে নিহত হয়েছেন যুবদলের এক নেতা।",
-      "link": "https://www.prothomalo.com/bangladesh/district/t2en0ohnny",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/t2en0ohnny",
-      "publishedAt": "2026-12-11T14:37:04+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
-      "sourceEvidence": [
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/t2en0ohnny"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "‘বালু ব্যবসা শুরুর পরথেন এহন প্রতিদিনই গুলাগুলি হয়’",
-          "summary": "পাবনার ঈশ্বরদীতে বালু ব্যবসার নিয়ন্ত্রণ ও এলাকায় আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের মধ্যে বৃহস্পতিবার দফায় দফায় সংঘর্ষ হয়। এতে গুলিতে নিহত হয়েছেন যুবদলের এক নেতা।",
-          "url": "https://www.prothomalo.com/bangladesh/district/t2en0ohnny"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "07e5d90ef2593c0a0cca4e4aab8cc545"
     },
     {
       "title": "বিয়ের দাওয়াতে গিয়ে আর ফেরা হলো না আব্বাসের, এতিম দুই অবুঝ শিশু",
@@ -1646,37 +1593,6 @@
       "alertEventId": "c315986bd946f1786b0096e34bbbf519"
     },
     {
-      "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় মা-মেয়েসহ নিহত ৪ - dhakapost.com",
-      "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় মা-মেয়েসহ নিহত ৪ dhakapost.com",
-      "link": "https://www.dhakapost.com/country/504540",
-      "publisherUrl": "https://www.dhakapost.com/country/504540",
-      "publishedAt": "2026-12-11T06:37:29+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/504540"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় মা-মেয়েসহ নিহত ৪ - dhakapost.com",
-          "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় মা-মেয়েসহ নিহত ৪ dhakapost.com",
-          "url": "https://www.dhakapost.com/country/504540"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ec0d2301e0f5df529b4e5073098918f3"
-    },
-    {
       "title": "হাজীগঞ্জে বিএনপির কার্যালয়ে অগ্নিসংযোগ",
       "summary": "চাঁদপুরের হাজীগঞ্জ পশ্চিম বাজারের বিশ্বরোডে উপজেলা বিএনপির দলীয় কার্যালয়ে আগুন দিয়েছে দুর্বৃত্তরা। বৃহস্পতিবার (১১ ডিসেম্বর) গভীর রাতে এ ঘটনা ঘটে। খবর পেয়ে রাত ফোনে ২টায় হাজীগঞ্জ দমকল বাহিনীর দুটি ইউনিট গিয়ে আগুন নিয়ন্ত্রণ আনে। খোঁজ নিয়ে জানা যায়, হাজীগঞ্জ পশ্চিম বাজারস্থ উপজেলা বিএনপির দলীয় কার্যালয়। এখান থেকেই গত ১৭ বছর দলীয় কর্মকাণ্ড পরিচালনা করেছে। কার্যক্রম ...",
       "link": "https://chandpurtimes.com/%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a7%80%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a8%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%af%e0%a6%be/",
@@ -1799,37 +1715,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "efdc8c2dd2f2d69f13af1eb849a289a1"
-    },
-    {
-      "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪ - Risingbd.com",
-      "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪ Risingbd.com",
-      "link": "https://www.risingbd.com/bangladesh/news/675056",
-      "publisherUrl": "https://www.risingbd.com/bangladesh/news/675056",
-      "publishedAt": "2026-12-11T03:35:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
-      "sourceEvidence": [
-        "Risingbd.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/675056"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Risingbd.com",
-          "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪ - Risingbd.com",
-          "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪ Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/675056"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "dd20c59ec0778d67ffd4f33c3d72e954"
     },
     {
       "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩, দুজনের অবস্থা আশঙ্কাজনক - Bonik Barta",
