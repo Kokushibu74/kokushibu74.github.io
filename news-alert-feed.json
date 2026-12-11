@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-11T23:35:37.363152+00:00",
-  "updatedAt": "2026-12-11T23:35:37.363152+00:00",
+  "generatedAt": "2026-12-11T23:45:52.392409+00:00",
+  "updatedAt": "2026-12-11T23:45:52.392409+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 51,
+  "failedSourceCount": 4,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
+  "fallbackHealthySourceCount": 31,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 9,
+  "fallbackOnlySourceCount": 31,
+  "fallbackWithItemsSourceCount": 23,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "New Age",
@@ -197,17 +197,17 @@
     {
       "name": "Daily Observer",
       "domain": "observerbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "BSS",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 6,
+      "fallbackItems": 5,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -497,17 +497,17 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Naya Diganta",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 40,
+  "candidateCount": 31,
   "alertItems": [
     {
       "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - SAMAKAL",
@@ -851,17 +851,12 @@
       "source": "SAMAKAL",
       "publisherName": "SAMAKAL",
       "sourceEvidence": [
-        "SAMAKAL",
-        "কালের কণ্ঠ"
+        "SAMAKAL"
       ],
       "sourceLinks": [
         {
           "name": "SAMAKAL",
           "url": "https://samakal.com/whole-country/article/387794/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%86%E0%A6%B9%E0%A6%A4"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779368"
         }
       ],
       "category": "Bangladesh",
@@ -873,47 +868,10 @@
           "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - SAMAKAL",
           "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত SAMAKAL",
           "url": "https://samakal.com/whole-country/article/387794/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%86%E0%A6%B9%E0%A6%A4"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - কালের কণ্ঠ",
-          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779368"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "b8a3dc5400401458192b06fd51d4ec85"
-    },
-    {
-      "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি কৃষক আহত - Daily Observer",
-      "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি কৃষক আহত Daily Observer",
-      "link": "https://bn.observerbd.com/news/153417",
-      "publisherUrl": "https://bn.observerbd.com/news/153417",
-      "publishedAt": "2026-12-11T19:49:00+00:00",
-      "source": "Daily Observer",
-      "publisherName": "Daily Observer",
-      "sourceEvidence": [
-        "Daily Observer"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Daily Observer",
-          "url": "https://bn.observerbd.com/news/153417"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Daily Observer",
-          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি কৃষক আহত - Daily Observer",
-          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি কৃষক আহত Daily Observer",
-          "url": "https://bn.observerbd.com/news/153417"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "bf10f75cbb0121982ba4dfe2c4ce5a64"
+      "alertEventId": "b8a3dc5400401458192b06fd51d4ec85"
     },
     {
       "title": "চট্টগ্রামের সাতকানিয়া ও সীতাকুণ্ডে সড়ক দুর্ঘটনায় নি/হ/ত ৪ | Chattogram | Ekattor TV",
@@ -1022,37 +980,6 @@
       "alertEventId": "736976d34fbe855c383ad63ea08a6f7b"
     },
     {
-      "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত - Channel 24",
-      "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত Channel 24",
-      "link": "https://www.channel24bd.tv/countries/article/364504/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3-%E0%A6%86%E0%A6%B9%E0%A6%A4",
-      "publisherUrl": "https://www.channel24bd.tv/countries/article/364504/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3-%E0%A6%86%E0%A6%B9%E0%A6%A4",
-      "publishedAt": "2026-12-11T18:39:00+00:00",
-      "source": "Channel 24",
-      "publisherName": "Channel 24",
-      "sourceEvidence": [
-        "Channel 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/364504/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3-%E0%A6%86%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Channel 24",
-          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত - Channel 24",
-          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/364504/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3-%E0%A6%86%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b553cd08ba3bb89c6b667e58f208a590"
-    },
-    {
       "title": "সৌদি আরবে হুতিদের ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের ২ প্রবাসী নিহত | Tangail | Jamuna TV",
       "summary": "সৌদিতে ‘ক্ষেপণাস্ত্র’ হামলায় ২ বাংলাদেশী নিহত Daily Naya Diganta",
       "link": "https://www.youtube.com/watch?v=FI2LjnMOLqY",
@@ -1123,70 +1050,13 @@
           "name": "bdnews24.com",
           "title": "ময়মনসিংহে বিএসএফের গুলিতে বাংলাদেশি কৃষক আহত - bdnews24.com",
           "summary": "ময়মনসিংহে বিএসএফের গুলিতে বাংলাদেশি কৃষক আহত bdnews24.com",
-          "url": "https://bangla.bdnews24.com/samagrabangladesh/ncvjbdefqk"
+          "url": "https://bangla.bdnews24.com/samagrabangladesh/ncvjbdefqk",
+          "incidentTimeText": "সন্ধ্যা ৭টার দিকে",
+          "incidentTimeSource": "bdnews24.com"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "4d4891eee709bb2df359c262686fe9c6"
-    },
-    {
-      "title": "সৌদিতে হুতিদের হামলায় ২ বাংলাদেশি নিহত - কালের কণ্ঠ",
-      "summary": "সৌদিতে হুতিদের হামলায় ২ বাংলাদেশি নিহত কালের কণ্ঠ",
-      "link": "https://www.kalerkantho.com/print-edition/last-page/2026/12/12/1779413",
-      "publisherUrl": "https://www.kalerkantho.com/print-edition/last-page/2026/12/12/1779413",
-      "publishedAt": "2026-12-11T18:00:00+00:00",
-      "source": "কালের কণ্ঠ",
-      "publisherName": "কালের কণ্ঠ",
-      "sourceEvidence": [
-        "কালের কণ্ঠ",
-        "dhakapost.com",
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/print-edition/last-page/2026/12/12/1779413"
-        },
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/504648"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114760/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "সৌদিতে হুতিদের হামলায় ২ বাংলাদেশি নিহত - কালের কণ্ঠ",
-          "summary": "সৌদিতে হুতিদের হামলায় ২ বাংলাদেশি নিহত কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/print-edition/last-page/2026/12/12/1779413"
-        },
-        {
-          "name": "dhakapost.com",
-          "title": "সৌদিতে ‘ক্ষেপণাস্ত্র’ হামলায় ২ বাংলাদেশি নিহত - dhakapost.com",
-          "summary": "সৌদিতে ‘ক্ষেপণাস্ত্র’ হামলায় ২ বাংলাদেশি নিহত dhakapost.com",
-          "url": "https://www.dhakapost.com/country/504648"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "সৌদি আরবে ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত - Dhaka Tribune Bangla",
-          "summary": "সৌদি আরবে ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114760/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত - কালের কণ্ঠ",
-          "summary": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779308"
-        }
-      ],
-      "corroborationCount": 3,
-      "alertEventId": "becee394bbeed3ee7974d2429ee24970"
     },
     {
       "title": "Two Bangladeshis killed in Houthi missile attack in Saudi Arabia",
@@ -1213,11 +1083,59 @@
           "name": "BD24Live",
           "title": "Two Bangladeshis killed in Houthi missile attack in Saudi Arabia",
           "summary": "Two Bangladeshi expatriates were killed in a missile attack by Yemen’s Houthi rebels in the Jizan city of Saudi Arabia. Both of them hailed from Sakhipur upazila of Tangail. The… The post Two Bangladeshis killed in Houthi missile attack in Saudi Arabia appeared first on Bangla Online News Portal .",
-          "url": "https://www.bd24live.com/two-bangladeshis-killed-in-houthi-missile-attack-in-saudi-arabia/"
+          "url": "https://www.bd24live.com/two-bangladeshis-killed-in-houthi-missile-attack-in-saudi-arabia/",
+          "incidentTimeText": "around 11:00 am",
+          "incidentTimeSource": "BD24Live"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "88da6c211a78276533473ef33e517f88"
+    },
+    {
+      "title": "সৌদিতে ‘ক্ষেপণাস্ত্র’ হামলায় ২ বাংলাদেশি নিহত - dhakapost.com",
+      "summary": "সৌদিতে ‘ক্ষেপণাস্ত্র’ হামলায় ২ বাংলাদেশি নিহত dhakapost.com",
+      "link": "https://www.dhakapost.com/country/504648",
+      "publisherUrl": "https://www.dhakapost.com/country/504648",
+      "publishedAt": "2026-12-11T17:30:50+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com",
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/country/504648"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114760/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "সৌদিতে ‘ক্ষেপণাস্ত্র’ হামলায় ২ বাংলাদেশি নিহত - dhakapost.com",
+          "summary": "সৌদিতে ‘ক্ষেপণাস্ত্র’ হামলায় ২ বাংলাদেশি নিহত dhakapost.com",
+          "url": "https://www.dhakapost.com/country/504648",
+          "incidentDateText": "শুক্রবার (১১ ডিসেম্বর)",
+          "incidentTimeText": "সকাল ৯টার দিকে",
+          "incidentTimeSource": "dhakapost.com",
+          "locationText": "হামলায় টাঙ্গাইলের সখীপুর উপজেলার, বাংলাদেশ, টাঙ্গাইল, নিহতরা হলেন সখীপুর উপজেলার, দাড়িয়াপুর ইউনিয়নের খোলাঘাটা গ্রামে, একই গ্রামে"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "সৌদি আরবে ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত - Dhaka Tribune Bangla",
+          "summary": "সৌদি আরবে ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114760/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "943bcc8a8be638fcc9804f87119d7452"
     },
     {
       "title": "সৌদিতে হুতিদের ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত - Channel 24",
@@ -1280,37 +1198,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "cd4deb01c796d1ec60cae051972bbe9c"
-    },
-    {
-      "title": "সৌদি আরবে হুতিদের হামলায় প্রাণ গেল দুই বাংলাদেশির|1337769 - bd-pratidin.com",
-      "summary": "সৌদি আরবে হুতিদের হামলায় প্রাণ গেল দুই বাংলাদেশির|1337769 bd-pratidin.com",
-      "link": "https://www.bd-pratidin.com/printnews/1337769",
-      "publisherUrl": "https://www.bd-pratidin.com/printnews/1337769",
-      "publishedAt": "2026-12-11T16:33:00+00:00",
-      "source": "bd-pratidin.com",
-      "publisherName": "bd-pratidin.com",
-      "sourceEvidence": [
-        "bd-pratidin.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1337769"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "bd-pratidin.com",
-          "title": "সৌদি আরবে হুতিদের হামলায় প্রাণ গেল দুই বাংলাদেশির|1337769 - bd-pratidin.com",
-          "summary": "সৌদি আরবে হুতিদের হামলায় প্রাণ গেল দুই বাংলাদেশির|1337769 bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1337769"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "eb5f9f05fc65b2e4a776eb05d16d802c"
     },
     {
       "title": "চট্টগ্রামে দুই টেম্পোর সংঘর্ষে প্রাণ গেলো তরুণের",
@@ -1532,37 +1419,6 @@
       "alertEventId": "c3da4d47d14f61f16ed78a2c513ba188"
     },
     {
-      "title": "সিলেটের কানাইঘাট সীমান্ত থেকে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকদ্রব্য উদ্ধার | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-      "summary": "সিলেটের কানাইঘাট সীমান্ত থেকে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকদ্রব্য উদ্ধার | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
-      "link": "https://www.bssnews.net/bangla/news/369068",
-      "publisherUrl": "https://www.bssnews.net/bangla/news/369068",
-      "publishedAt": "2026-12-11T11:50:00+00:00",
-      "source": "BSS",
-      "publisherName": "BSS",
-      "sourceEvidence": [
-        "BSS"
-      ],
-      "sourceLinks": [
-        {
-          "name": "BSS",
-          "url": "https://www.bssnews.net/bangla/news/369068"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "BSS",
-          "title": "সিলেটের কানাইঘাট সীমান্ত থেকে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকদ্রব্য উদ্ধার | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-          "summary": "সিলেটের কানাইঘাট সীমান্ত থেকে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকদ্রব্য উদ্ধার | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
-          "url": "https://www.bssnews.net/bangla/news/369068"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "570a715adfc64ddf63fda3429b38c631"
-    },
-    {
       "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩ জন, দুজনের অবস্থা আশঙ্কাজনক",
       "summary": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩ জন, দুজনের অবস্থা আশঙ্কাজনক",
       "link": "https://www.jagonews24.com/national/news/1189248",
@@ -1592,48 +1448,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "1bad56b79fa53016b5654166520d2076"
-    },
-    {
-      "title": "গাজীপুরে আড়াই ঘণ্টার ব্যবধানে দুই সড়ক দুর্ঘটনায় মা-মেয়েসহ নি/হ/ত ৪ | Gazipur Accident | UNB - United News of Bangladesh",
-      "summary": "গাজীপুরে আড়াই ঘণ্টার ব্যবধানে দুই সড়ক দুর্ঘটনায় মা-মেয়েসহ নি/হ/ত ৪ | Gazipur Accident | UNB United News of Bangladesh",
-      "link": "https://unb.com.bd/video/10257/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A7%9C%E0%A6%BE%E0%A6%87-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE-%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%B8%E0%A6%B9-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4-%E0%A7%AA---Gazipur-Accident---UNB",
-      "publisherUrl": "https://unb.com.bd/video/10257/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A7%9C%E0%A6%BE%E0%A6%87-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE-%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%B8%E0%A6%B9-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4-%E0%A7%AA---Gazipur-Accident---UNB",
-      "publishedAt": "2026-12-11T11:12:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB",
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/video/10257/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A7%9C%E0%A6%BE%E0%A6%87-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE-%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%B8%E0%A6%B9-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4-%E0%A7%AA---Gazipur-Accident---UNB"
-        },
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669569"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "গাজীপুরে আড়াই ঘণ্টার ব্যবধানে দুই সড়ক দুর্ঘটনায় মা-মেয়েসহ নি/হ/ত ৪ | Gazipur Accident | UNB - United News of Bangladesh",
-          "summary": "গাজীপুরে আড়াই ঘণ্টার ব্যবধানে দুই সড়ক দুর্ঘটনায় মা-মেয়েসহ নি/হ/ত ৪ | Gazipur Accident | UNB United News of Bangladesh",
-          "url": "https://unb.com.bd/video/10257/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A7%9C%E0%A6%BE%E0%A6%87-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE-%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%B8%E0%A6%B9-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4-%E0%A7%AA---Gazipur-Accident---UNB"
-        },
-        {
-          "name": "Jamuna Television",
-          "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় প্রাণ গেলো ৪ জনের - Jamuna Television",
-          "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় প্রাণ গেলো ৪ জনের Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669569"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "2db83493417da637d68c2838bff1f2fb"
     },
     {
       "title": "ভারতে নারীকে মারধরের ভিডিও বাংলাদেশে আ.লীগ পরিবারের ওপর হামলা বলে প্রচার - Ajker Patrika",
@@ -1791,37 +1605,6 @@
       "alertEventId": "18c55ab6116b4cec9e2da2654d46a662"
     },
     {
-      "title": "সিলেট সীমান্তে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকের চালান জব্দ - Daily Observer",
-      "summary": "সিলেট সীমান্তে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকের চালান জব্দ Daily Observer",
-      "link": "https://bn.observerbd.com/news/153345",
-      "publisherUrl": "https://bn.observerbd.com/news/153345",
-      "publishedAt": "2026-12-11T05:25:00+00:00",
-      "source": "Daily Observer",
-      "publisherName": "Daily Observer",
-      "sourceEvidence": [
-        "Daily Observer"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Daily Observer",
-          "url": "https://bn.observerbd.com/news/153345"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Daily Observer",
-          "title": "সিলেট সীমান্তে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকের চালান জব্দ - Daily Observer",
-          "summary": "সিলেট সীমান্তে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকের চালান জব্দ Daily Observer",
-          "url": "https://bn.observerbd.com/news/153345"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b1f29a0392cdf9be124f15cf8a04a702"
-    },
-    {
       "title": "যুক্তরাজ্যে গুলিতে ব্রিটিশ বংশোদ্ভূত বাংলাদেশি যুবক নিহত - Channel 24",
       "summary": "যুক্তরাজ্যে গুলিতে ব্রিটিশ বংশোদ্ভূত বাংলাদেশি যুবক নিহত Channel 24",
       "link": "https://www.channel24bd.tv/countries/article/364358/%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%B6-%E0%A6%AC%E0%A6%82%E0%A6%B6%E0%A7%8B%E0%A6%A6%E0%A7%8D%E0%A6%AD%E0%A7%82%E0%A6%A4-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
@@ -1882,6 +1665,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "efdc8c2dd2f2d69f13af1eb849a289a1"
+    },
+    {
+      "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় প্রাণ গেলো ৪ জনের - Jamuna Television",
+      "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় প্রাণ গেলো ৪ জনের Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/669569",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669569",
+      "publishedAt": "2026-12-11T03:46:33+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669569"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় প্রাণ গেলো ৪ জনের - Jamuna Television",
+          "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় প্রাণ গেলো ৪ জনের Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669569"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "2db83493417da637d68c2838bff1f2fb"
     }
   ]
 }
