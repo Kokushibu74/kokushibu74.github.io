@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-12T11:10:53.107994+00:00",
-  "updatedAt": "2026-12-12T11:10:53.107994+00:00",
+  "generatedAt": "2026-12-12T11:25:40.754848+00:00",
+  "updatedAt": "2026-12-12T11:25:40.754848+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 51,
-  "failedSourceCount": 4,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 31,
+  "fallbackHealthySourceCount": 33,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 31,
-  "fallbackWithItemsSourceCount": 24,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 26,
   "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bangla Tribune",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 13,
+      "fallbackItems": 14,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 15,
+      "fallbackItems": 14,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 8,
+      "fallbackItems": 7,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 22,
+      "fallbackItems": 23,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -377,24 +377,39 @@
     {
       "name": "Daily Inqilab",
       "domain": "dailyinqilab.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Bhorer Kagoj",
+      "domain": "bhorerkagoj.com",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -403,21 +418,6 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
-    },
-    {
-      "name": "Bhorer Kagoj",
-      "domain": "bhorerkagoj.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Bonik Barta",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 13,
+      "fallbackItems": 14,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dainik Azadi",
@@ -840,11 +840,42 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 27,
+  "candidateCount": 31,
   "alertItems": [
     {
+      "title": "কর্মস্থলে ভাঙলো কোমরের হাড়, প্রবাসীকে দেশে পাঠাল হাইকমিশন",
+      "summary": "মালদ্বীপে কর্মস্থলে দুর্ঘটনায় গুরুতর আহত প্রবাসী বাংলাদেশি মো. শামিনুল ইসলামকে উন্নত চিকিৎসার জন্য দেশে পাঠানোর ব্যবস্থা করেছে বাংলাদেশ হাইকমিশন...",
+      "link": "https://www.jagonews24.com/probash/news/1189555",
+      "publisherUrl": "https://www.jagonews24.com/probash/news/1189555",
+      "publishedAt": "2026-12-12T11:23:57+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/probash/news/1189555"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "কর্মস্থলে ভাঙলো কোমরের হাড়, প্রবাসীকে দেশে পাঠাল হাইকমিশন",
+          "summary": "মালদ্বীপে কর্মস্থলে দুর্ঘটনায় গুরুতর আহত প্রবাসী বাংলাদেশি মো. শামিনুল ইসলামকে উন্নত চিকিৎসার জন্য দেশে পাঠানোর ব্যবস্থা করেছে বাংলাদেশ হাইকমিশন...",
+          "url": "https://www.jagonews24.com/probash/news/1189555"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "c08484b2dd1e2fc83dc714da280eb937"
+    },
+    {
       "title": "টাঙ্গাইলে ২ বাসে অগ্নিসংযোগ, প্রাণে বাঁচলেন চালক-হেলপার",
-      "summary": "টাঙ্গাইলের নাগরপুর উপজেলার ধুবরিয়া ও পাকুটিয়া বাসস্ট্যান্ডে এক রাতে দুটি বাসে অগ্নিসংযোগের করেছে দুর্বৃত্তরা। শুক্রবার (১২ ডিসেম্বর) দিবাগত রাত ...",
+      "summary": "টাঙ্গাইলে ২ বাসে অগ্নিসংযোগ, প্রাণে বাঁচলেন চালক-হেলপার",
       "link": "https://www.jagonews24.com/country/news/1189537",
       "publisherUrl": "https://www.jagonews24.com/country/news/1189537",
       "publishedAt": "2026-12-12T11:02:18+00:00",
@@ -866,7 +897,7 @@
         {
           "name": "Jago News 24",
           "title": "টাঙ্গাইলে ২ বাসে অগ্নিসংযোগ, প্রাণে বাঁচলেন চালক-হেলপার",
-          "summary": "টাঙ্গাইলের নাগরপুর উপজেলার ধুবরিয়া ও পাকুটিয়া বাসস্ট্যান্ডে এক রাতে দুটি বাসে অগ্নিসংযোগের করেছে দুর্বৃত্তরা। শুক্রবার (১২ ডিসেম্বর) দিবাগত রাত ...",
+          "summary": "টাঙ্গাইলে ২ বাসে অগ্নিসংযোগ, প্রাণে বাঁচলেন চালক-হেলপার",
           "url": "https://www.jagonews24.com/country/news/1189537"
         }
       ],
@@ -977,37 +1008,6 @@
       "alertEventId": "fdfa1f605a8a1ed31515e058d83079ba"
     },
     {
-      "title": "নড়াইলে আধিপত্য বিস্তার নিয়ে সংঘর্ষে একজনকে কুপিয়ে হত্যা",
-      "summary": "নড়াইলে আধিপত্য বিস্তার নিয়ে সংঘর্ষে একজনকে কুপিয়ে হত্যা",
-      "link": "https://www.jagonews24.com/country/news/1189428",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1189428",
-      "publishedAt": "2026-12-12T06:45:16+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1189428"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "নড়াইলে আধিপত্য বিস্তার নিয়ে সংঘর্ষে একজনকে কুপিয়ে হত্যা",
-          "summary": "নড়াইলে আধিপত্য বিস্তার নিয়ে সংঘর্ষে একজনকে কুপিয়ে হত্যা",
-          "url": "https://www.jagonews24.com/country/news/1189428"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "2bcd8a4ac5658847e042d2431cb9b98b"
-    },
-    {
       "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩ - Dhaka Tribune Bangla",
       "summary": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/114771/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%A9",
@@ -1079,7 +1079,8 @@
       "publisherName": "Daily Naya Diganta",
       "sourceEvidence": [
         "Daily Naya Diganta",
-        "SAMAKAL"
+        "SAMAKAL",
+        "কালের কণ্ঠ"
       ],
       "sourceLinks": [
         {
@@ -1089,6 +1090,10 @@
         {
           "name": "SAMAKAL",
           "url": "https://samakal.com/whole-country/article/387794/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%86%E0%A6%B9%E0%A6%A4"
+        },
+        {
+          "name": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779368"
         }
       ],
       "category": "Bangladesh",
@@ -1110,9 +1115,15 @@
           "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - SAMAKAL",
           "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত SAMAKAL",
           "url": "https://samakal.com/whole-country/article/387794/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%86%E0%A6%B9%E0%A6%A4"
+        },
+        {
+          "name": "কালের কণ্ঠ",
+          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - কালের কণ্ঠ",
+          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779368"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 3,
       "alertEventId": "b8a3dc5400401458192b06fd51d4ec85"
     },
     {
@@ -1187,7 +1198,8 @@
       "publisherName": "dhakapost.com",
       "sourceEvidence": [
         "dhakapost.com",
-        "Daily Naya Diganta"
+        "Daily Naya Diganta",
+        "কালের কণ্ঠ"
       ],
       "sourceLinks": [
         {
@@ -1197,6 +1209,10 @@
         {
           "name": "Daily Naya Diganta",
           "url": "https://dailynayadiganta.com/post/country/1077797"
+        },
+        {
+          "name": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/print-edition/last-page/2026/12/12/1779413"
         }
       ],
       "category": "Bangladesh",
@@ -1216,13 +1232,19 @@
           "url": "https://dailynayadiganta.com/post/country/1077797"
         },
         {
+          "name": "কালের কণ্ঠ",
+          "title": "সৌদিতে হুতিদের হামলায় ২ বাংলাদেশি নিহত - কালের কণ্ঠ",
+          "summary": "সৌদিতে হুতিদের হামলায় ২ বাংলাদেশি নিহত কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/print-edition/last-page/2026/12/12/1779413"
+        },
+        {
           "name": "dhakapost.com",
           "title": "সৌদিতে ‘ক্ষেপণাস্ত্র’ হামলায় ২ বাংলাদেশি নিহত - dhakapost.com",
           "summary": "সৌদিতে ‘ক্ষেপণাস্ত্র’ হামলায় ২ বাংলাদেশি নিহত dhakapost.com",
           "url": "https://www.dhakapost.com/country/504648"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 3,
       "alertEventId": "9a4c0e075bc0576fe497ede6377ea76f"
     },
     {
@@ -1296,12 +1318,17 @@
       "source": "Channel 24",
       "publisherName": "Channel 24",
       "sourceEvidence": [
-        "Channel 24"
+        "Channel 24",
+        "Barta 24"
       ],
       "sourceLinks": [
         {
           "name": "Channel 24",
           "url": "https://www.channel24bd.tv/countries/article/364504/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3-%E0%A6%86%E0%A6%B9%E0%A6%A4"
+        },
+        {
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/national/352135"
         }
       ],
       "category": "Bangladesh",
@@ -1313,9 +1340,15 @@
           "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত - Channel 24",
           "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত Channel 24",
           "url": "https://www.channel24bd.tv/countries/article/364504/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3-%E0%A6%86%E0%A6%B9%E0%A6%A4"
+        },
+        {
+          "name": "Barta 24",
+          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত - Barta 24",
+          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত Barta 24",
+          "url": "https://barta24.com/details/national/352135"
         }
       ],
-      "corroborationCount": 1,
+      "corroborationCount": 2,
       "alertEventId": "b553cd08ba3bb89c6b667e58f208a590"
     },
     {
@@ -1390,7 +1423,8 @@
       "publisherName": "Channel 24",
       "sourceEvidence": [
         "Channel 24",
-        "Banglanews24"
+        "Banglanews24",
+        "কালের কণ্ঠ"
       ],
       "sourceLinks": [
         {
@@ -1400,6 +1434,10 @@
         {
           "name": "Banglanews24",
           "url": "https://www.banglanews24.com/saradesh/news/bd/1699311.details"
+        },
+        {
+          "name": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779308"
         }
       ],
       "category": "Bangladesh",
@@ -1417,9 +1455,15 @@
           "title": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত - Banglanews24",
           "summary": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত Banglanews24",
           "url": "https://www.banglanews24.com/saradesh/news/bd/1699311.details"
+        },
+        {
+          "name": "কালের কণ্ঠ",
+          "title": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত - কালের কণ্ঠ",
+          "summary": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779308"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 3,
       "alertEventId": "becee394bbeed3ee7974d2429ee24970"
     },
     {
