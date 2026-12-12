@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-12T09:00:42.288587+00:00",
-  "updatedAt": "2026-12-12T09:00:42.288587+00:00",
+  "generatedAt": "2026-12-12T09:15:49.737796+00:00",
+  "updatedAt": "2026-12-12T09:15:49.737796+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 51,
+  "failedSourceCount": 4,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -92,47 +92,47 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
       "domain": "banglatribune.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Tribune",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 8,
+      "fallbackItems": 9,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 10,
+      "fallbackItems": 11,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 10,
+      "fallbackItems": 13,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -559,7 +559,7 @@
       "domain": "sangbad.net.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "feed redirected outside its publisher domain",
+      "directError": "<urlopen error timed out>",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "BD24Live",
@@ -678,16 +678,16 @@
       "name": "Chattogram News",
       "domain": "chattogramnews.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 14,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Sylhet News",
@@ -840,39 +840,8 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 28,
+  "candidateCount": 24,
   "alertItems": [
-    {
-      "title": "পিরোজপুরে ভয়াবহ অগ্নিকাণ্ডে পুড়ে গেছে ১০ টি গোডাউন | Pirojpur | Independent TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=ZFzGWjYJVfA",
-      "publisherUrl": "https://www.youtube.com/watch?v=ZFzGWjYJVfA",
-      "publishedAt": "2026-12-12T07:22:18+00:00",
-      "source": "Independent Television",
-      "publisherName": "Independent Television",
-      "sourceEvidence": [
-        "Independent Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Independent Television · YouTube",
-          "url": "https://www.youtube.com/watch?v=ZFzGWjYJVfA"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Independent Television",
-          "title": "পিরোজপুরে ভয়াবহ অগ্নিকাণ্ডে পুড়ে গেছে ১০ টি গোডাউন | Pirojpur | Independent TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=ZFzGWjYJVfA"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "24f661eeb0f1021d58f0eaf869163970"
-    },
     {
       "title": "নড়াইলে আধিপত্য বিস্তার নিয়ে সংঘর্ষে একজনকে কুপিয়ে হত্যা",
       "summary": "নড়াইলে আধিপত্য বিস্তার নিয়ে সংঘর্ষে একজনকে কুপিয়ে হত্যা",
@@ -905,6 +874,37 @@
       "alertEventId": "2bcd8a4ac5658847e042d2431cb9b98b"
     },
     {
+      "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩ - Dhaka Tribune Bangla",
+      "summary": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/114771/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%A9",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114771/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%A9",
+      "publishedAt": "2026-12-12T05:24:42+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114771/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%A9"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩ - Dhaka Tribune Bangla",
+          "summary": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114771/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%A9"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "4ab665de325bec3a42c5ed8b47597fec"
+    },
+    {
       "title": "সৌদিতে ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি প্রবাসীর মৃত্যু",
       "summary": "সৌদি আরবের জিজান শহরে ইয়েমেনের হুথি বিদ্রোহীদের ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের সখীপুর উপজেলার দুই প্রবাসী যুবক নিহত হয়েছেন। বৃহস্পতিবার (১০ ডিসেম্বর) সৌদি আরবের স্থানীয় সময় সকাল ৯টার দিকে এ হামলার ঘটনা ঘটে। শুক্রবার (১১ ডিসেম্বর) সকালে তাদের মৃত্যুর খবর গ্রামের বাড়িতে পৌঁছালে স্বজনদের মধ্যে শোকের ছায়া নেমে আসে। নিহতরা হলেন সখীপুর উপজেলার দাড়িয়াপুর ইউনিয়নের খোলাঘাটা গ্রামের ...",
       "link": "https://chandpurtimes.com/%e0%a6%b8%e0%a7%8c%e0%a6%a6%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a6%bf-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%b8%e0%a7%80/",
@@ -934,6 +934,52 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "87087582c64fc6af281a9d347b510d97"
+    },
+    {
+      "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশী যুবক আহত - Daily Naya Diganta",
+      "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশী যুবক আহত Daily Naya Diganta",
+      "link": "https://dailynayadiganta.com/post/country/1077821",
+      "publisherUrl": "https://dailynayadiganta.com/post/country/1077821",
+      "publishedAt": "2026-12-12T04:41:00+00:00",
+      "source": "Daily Naya Diganta",
+      "publisherName": "Daily Naya Diganta",
+      "sourceEvidence": [
+        "Daily Naya Diganta",
+        "SAMAKAL"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/country/1077821"
+        },
+        {
+          "name": "SAMAKAL",
+          "url": "https://samakal.com/whole-country/article/387794/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%86%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Daily Naya Diganta",
+          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশী যুবক আহত - Daily Naya Diganta",
+          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশী যুবক আহত Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/country/1077821",
+          "incidentDateText": "শনিবার (১২ ডিসেম্বর)",
+          "incidentTimeText": "সন্ধ্যা ৭টার দিকে",
+          "incidentTimeSource": "Daily Naya Diganta",
+          "locationText": "নিশ্চিত করে হালুয়াঘাট থানার, গাজীরভিটা ইউনিয়নে, ডোমনিকোনা সীমান্ত এলাকায়, আহত নয়ন উপজেলার, কাতলমারি গ্রামে"
+        },
+        {
+          "name": "SAMAKAL",
+          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - SAMAKAL",
+          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত SAMAKAL",
+          "url": "https://samakal.com/whole-country/article/387794/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%86%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "b8a3dc5400401458192b06fd51d4ec85"
     },
     {
       "title": "সৌদিতে ক্ষেপণাস্ত্র হামলায় প্রাণ গেল দুই বাংলাদেশি প্রবাসীর - The Daily Ittefaq",
@@ -1007,8 +1053,7 @@
       "publisherName": "dhakapost.com",
       "sourceEvidence": [
         "dhakapost.com",
-        "Daily Naya Diganta",
-        "কালের কণ্ঠ"
+        "Daily Naya Diganta"
       ],
       "sourceLinks": [
         {
@@ -1018,10 +1063,6 @@
         {
           "name": "Daily Naya Diganta",
           "url": "https://dailynayadiganta.com/post/country/1077797"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/print-edition/last-page/2026/12/12/1779413"
         }
       ],
       "category": "Bangladesh",
@@ -1046,12 +1087,6 @@
           "locationText": "হামলায় টাঙ্গাইলের সখীপুর উপজেলার, টাঙ্গাইল, নিহতরা হলেন সখীপুর উপজেলার, দাড়িয়াপুর ইউনিয়নের খোলাঘাটা গ্রামে, একই গ্রামে"
         },
         {
-          "name": "কালের কণ্ঠ",
-          "title": "সৌদিতে হুতিদের হামলায় ২ বাংলাদেশি নিহত - কালের কণ্ঠ",
-          "summary": "সৌদিতে হুতিদের হামলায় ২ বাংলাদেশি নিহত কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/print-edition/last-page/2026/12/12/1779413"
-        },
-        {
           "name": "dhakapost.com",
           "title": "সৌদিতে ‘ক্ষেপণাস্ত্র’ হামলায় ২ বাংলাদেশি নিহত - dhakapost.com",
           "summary": "সৌদিতে ‘ক্ষেপণাস্ত্র’ হামলায় ২ বাংলাদেশি নিহত dhakapost.com",
@@ -1062,50 +1097,8 @@
           "locationText": "হামলায় টাঙ্গাইলের সখীপুর উপজেলার, বাংলাদেশ, টাঙ্গাইল, নিহতরা হলেন সখীপুর উপজেলার, দাড়িয়াপুর ইউনিয়নের খোলাঘাটা গ্রামে, একই গ্রামে"
         }
       ],
-      "corroborationCount": 3,
-      "alertEventId": "9a4c0e075bc0576fe497ede6377ea76f"
-    },
-    {
-      "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - SAMAKAL",
-      "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত SAMAKAL",
-      "link": "https://samakal.com/whole-country/article/387794/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%86%E0%A6%B9%E0%A6%A4",
-      "publisherUrl": "https://samakal.com/whole-country/article/387794/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%86%E0%A6%B9%E0%A6%A4",
-      "publishedAt": "2026-12-11T20:18:27+00:00",
-      "source": "SAMAKAL",
-      "publisherName": "SAMAKAL",
-      "sourceEvidence": [
-        "SAMAKAL",
-        "কালের কণ্ঠ"
-      ],
-      "sourceLinks": [
-        {
-          "name": "SAMAKAL",
-          "url": "https://samakal.com/whole-country/article/387794/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%86%E0%A6%B9%E0%A6%A4"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779368"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "SAMAKAL",
-          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - SAMAKAL",
-          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত SAMAKAL",
-          "url": "https://samakal.com/whole-country/article/387794/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%86%E0%A6%B9%E0%A6%A4"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - কালের কণ্ঠ",
-          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779368"
-        }
-      ],
       "corroborationCount": 2,
-      "alertEventId": "b8a3dc5400401458192b06fd51d4ec85"
+      "alertEventId": "9a4c0e075bc0576fe497ede6377ea76f"
     },
     {
       "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি কৃষক আহত - Daily Observer",
@@ -1137,6 +1130,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "bf10f75cbb0121982ba4dfe2c4ce5a64"
+    },
+    {
+      "title": "চট্টগ্রামের সাতকানিয়ায় ডাম্পার-সিএনজি সংঘর্ষে নিহত ৩ - চট্টগ্রাম নিউজ",
+      "summary": "চট্টগ্রামের সাতকানিয়ায় ডাম্পার-সিএনজি সংঘর্ষে নিহত ৩ চট্টগ্রাম নিউজ",
+      "link": "https://chattogramnews.com/archives/162239",
+      "publisherUrl": "https://chattogramnews.com/archives/162239",
+      "publishedAt": "2026-12-11T19:38:57+00:00",
+      "source": "চট্টগ্রাম নিউজ",
+      "publisherName": "চট্টগ্রাম নিউজ",
+      "sourceEvidence": [
+        "চট্টগ্রাম নিউজ"
+      ],
+      "sourceLinks": [
+        {
+          "name": "চট্টগ্রাম নিউজ",
+          "url": "https://chattogramnews.com/archives/162239"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "চট্টগ্রাম নিউজ",
+          "title": "চট্টগ্রামের সাতকানিয়ায় ডাম্পার-সিএনজি সংঘর্ষে নিহত ৩ - চট্টগ্রাম নিউজ",
+          "summary": "চট্টগ্রামের সাতকানিয়ায় ডাম্পার-সিএনজি সংঘর্ষে নিহত ৩ চট্টগ্রাম নিউজ",
+          "url": "https://chattogramnews.com/archives/162239"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "56be58810d0d753fcb21b613715a810a"
     },
     {
       "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত - Channel 24",
@@ -1179,37 +1203,6 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "b553cd08ba3bb89c6b667e58f208a590"
-    },
-    {
-      "title": "নারায়ণগঞ্জ যুবদলের সদস্য সচিবের কার্যালয়ে আগুন - দৈনিক ইনকিলাব",
-      "summary": "নারায়ণগঞ্জ যুবদলের সদস্য সচিবের কার্যালয়ে আগুন দৈনিক ইনকিলাব",
-      "link": "https://dailyinqilab.com/bangladesh/news/973677",
-      "publisherUrl": "https://dailyinqilab.com/bangladesh/news/973677",
-      "publishedAt": "2026-12-11T18:14:12+00:00",
-      "source": "দৈনিক ইনকিলাব",
-      "publisherName": "দৈনিক ইনকিলাব",
-      "sourceEvidence": [
-        "দৈনিক ইনকিলাব"
-      ],
-      "sourceLinks": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/news/973677"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "নারায়ণগঞ্জ যুবদলের সদস্য সচিবের কার্যালয়ে আগুন - দৈনিক ইনকিলাব",
-          "summary": "নারায়ণগঞ্জ যুবদলের সদস্য সচিবের কার্যালয়ে আগুন দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/news/973677"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "659a7d233c69b0e5b542c8ecdd412913"
     },
     {
       "title": "ময়মনসিংহে বিএসএফের গুলিতে বাংলাদেশি কৃষক আহত - bdnews24.com",
@@ -1274,48 +1267,6 @@
       "alertEventId": "88da6c211a78276533473ef33e517f88"
     },
     {
-      "title": "সৌদিতে হুতিদের ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত - Channel 24",
-      "summary": "সৌদিতে হুতিদের ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত Channel 24",
-      "link": "https://www.channel24bd.tv/countries/article/364498/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publisherUrl": "https://www.channel24bd.tv/countries/article/364498/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publishedAt": "2026-12-11T17:30:00+00:00",
-      "source": "Channel 24",
-      "publisherName": "Channel 24",
-      "sourceEvidence": [
-        "Channel 24",
-        "কালের কণ্ঠ"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/364498/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779308"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Channel 24",
-          "title": "সৌদিতে হুতিদের ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত - Channel 24",
-          "summary": "সৌদিতে হুতিদের ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/364498/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত - কালের কণ্ঠ",
-          "summary": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779308"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "becee394bbeed3ee7974d2429ee24970"
-    },
-    {
       "title": "কাগজপত্র হলেই স্ত্রী–সন্তানদের ওমরাহ করাতে নেবেন বলেছিলেন শাহীনুর",
       "summary": "স্ত্রী–সন্তানদের ওমরাহ করাতে নেবেন বলেছিলেন, সৌদিতে হুতিদের হামলায় প্রাণ গেল শাহীনুরসহ দুই বাংলাদেশির।",
       "link": "https://www.prothomalo.com/bangladesh/district/wv5xlleppo",
@@ -1345,6 +1296,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "dbcb64883759c42e60edb5262af62e89"
+    },
+    {
+      "title": "সৌদি আরবে হুতিদের হামলায় প্রাণ গেল দুই বাংলাদেশির|1337769 - bd-pratidin.com",
+      "summary": "সৌদি আরবে হুতিদের হামলায় প্রাণ গেল দুই বাংলাদেশির|1337769 bd-pratidin.com",
+      "link": "https://www.bd-pratidin.com/printnews/1337769",
+      "publisherUrl": "https://www.bd-pratidin.com/printnews/1337769",
+      "publishedAt": "2026-12-11T16:33:00+00:00",
+      "source": "bd-pratidin.com",
+      "publisherName": "bd-pratidin.com",
+      "sourceEvidence": [
+        "bd-pratidin.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/printnews/1337769"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "bd-pratidin.com",
+          "title": "সৌদি আরবে হুতিদের হামলায় প্রাণ গেল দুই বাংলাদেশির|1337769 - bd-pratidin.com",
+          "summary": "সৌদি আরবে হুতিদের হামলায় প্রাণ গেল দুই বাংলাদেশির|1337769 bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/printnews/1337769"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "eb5f9f05fc65b2e4a776eb05d16d802c"
     },
     {
       "title": "সৌদি আরবে ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত - Dhaka Tribune Bangla",
@@ -1415,81 +1397,19 @@
       "alertEventId": "cb8b6703be6d33ae682dfdb6a9b4eda8"
     },
     {
-      "title": "চট্টগ্রামের সাতকানিয়ায় ডাম্পার-সিএনজি সংঘর্ষে নিহত ৩",
-      "summary": "চট্টগ্রামের সাতকানিয়ায় ডাম্পার ট্রাকের সঙ্গে যাত্রীবাহী সিএনজির মুখোমুখি সংঘর্ষে তিনজন নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও চারজন। তাদের মধ্যে একজনের অবস্থা আশঙ্কাজনক। নিহতদের মধ্যে দুজনের মৃত্যু হয়েছে ঘটনাস্থলে এবং গুরুতর আহত অবস্থায় হাসপাতালে নেওয়ার পর মারা যান পাখি আক্তার (৩৮) নামে এক নারী। শুক্রবার (১১ ডিসেম্বর) বিকেল সাড়ে ৪টার দিকে সাতকানিয়া-বাঁশখালী সড়কের খলিফাপাড়া এলাকার […] The post চট্টগ্রামের সাতকানিয়ায় ডাম্পার-সিএনজি সংঘর্ষে নিহত ৩ appeared first on চট্টগ্রাম নিউজ .",
-      "link": "https://chattogramnews.com/archives/162239",
-      "publisherUrl": "https://chattogramnews.com/archives/162239",
-      "publishedAt": "2026-12-11T14:12:07+00:00",
-      "source": "Chattogram News",
-      "publisherName": "Chattogram News",
-      "sourceEvidence": [
-        "Chattogram News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chattogram News",
-          "url": "https://chattogramnews.com/archives/162239"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chattogram News",
-          "title": "চট্টগ্রামের সাতকানিয়ায় ডাম্পার-সিএনজি সংঘর্ষে নিহত ৩",
-          "summary": "চট্টগ্রামের সাতকানিয়ায় ডাম্পার ট্রাকের সঙ্গে যাত্রীবাহী সিএনজির মুখোমুখি সংঘর্ষে তিনজন নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও চারজন। তাদের মধ্যে একজনের অবস্থা আশঙ্কাজনক। নিহতদের মধ্যে দুজনের মৃত্যু হয়েছে ঘটনাস্থলে এবং গুরুতর আহত অবস্থায় হাসপাতালে নেওয়ার পর মারা যান পাখি আক্তার (৩৮) নামে এক নারী। শুক্রবার (১১ ডিসেম্বর) বিকেল সাড়ে ৪টার দিকে সাতকানিয়া-বাঁশখালী সড়কের খলিফাপাড়া এলাকার […] The post চট্টগ্রামের সাতকানিয়ায় ডাম্পার-সিএনজি সংঘর্ষে নিহত ৩ appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/162239"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "7fd4a4e276ac297502a61d1681309d20"
-    },
-    {
-      "title": "বিয়ের দাওয়াতে গিয়ে আর ফেরা হলো না আব্বাসের, এতিম দুই অবুঝ শিশু",
-      "summary": "বিয়ের দাওয়াতে অংশ নিতে বাড়ি থেকে বের হয়েছিলেন আলী আকবর ওরফে আলী আব্বাস (৩৮)। কিন্তু আনন্দঘন সেই অনুষ্ঠানে যাওয়ার পথে মর্মান্তিক সড়ক দুর্ঘটনা কেড়ে নিল তাঁর প্রাণ। এই আকস্মিক মৃত্যুতে বাবাকে হারিয়ে এতিম হয়ে গেল তাঁর তিন বছরের ছেলে ও এক বছরের মেয়ে। শুক্রবার (১১ ডিসেম্বর) দুপুরে চট্টগ্রামের সীতাকুণ্ড থানাধীন সিটি গেটের পাকার মাথা এলাকায় […] The post বিয়ের দাওয়াতে গিয়ে আর ফেরা হলো না আব্বাসের, এতিম দুই অবুঝ শিশু appeared first on চট্টগ্রাম নিউজ .",
-      "link": "https://chattogramnews.com/archives/162233",
-      "publisherUrl": "https://chattogramnews.com/archives/162233",
-      "publishedAt": "2026-12-11T13:41:39+00:00",
-      "source": "Chattogram News",
-      "publisherName": "Chattogram News",
-      "sourceEvidence": [
-        "Chattogram News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chattogram News",
-          "url": "https://chattogramnews.com/archives/162233"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chattogram News",
-          "title": "বিয়ের দাওয়াতে গিয়ে আর ফেরা হলো না আব্বাসের, এতিম দুই অবুঝ শিশু",
-          "summary": "বিয়ের দাওয়াতে অংশ নিতে বাড়ি থেকে বের হয়েছিলেন আলী আকবর ওরফে আলী আব্বাস (৩৮)। কিন্তু আনন্দঘন সেই অনুষ্ঠানে যাওয়ার পথে মর্মান্তিক সড়ক দুর্ঘটনা কেড়ে নিল তাঁর প্রাণ। এই আকস্মিক মৃত্যুতে বাবাকে হারিয়ে এতিম হয়ে গেল তাঁর তিন বছরের ছেলে ও এক বছরের মেয়ে। শুক্রবার (১১ ডিসেম্বর) দুপুরে চট্টগ্রামের সীতাকুণ্ড থানাধীন সিটি গেটের পাকার মাথা এলাকায় […] The post বিয়ের দাওয়াতে গিয়ে আর ফেরা হলো না আব্বাসের, এতিম দুই অবুঝ শিশু appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/162233"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "13968474bf13d5f7983f6b6873402f6a"
-    },
-    {
-      "title": "চট্টগ্রামে সিটি গেটে সড়ক দুর্ঘটনায় যুবক নিহত",
-      "summary": "চট্টগ্রাম নগরীর সিটি গেট এলাকায় বাস দুর্ঘটনায় আলী আকবর প্রকাশ আলী আব্বাস নামে এক যুবক নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও দু’জন। শুক্রবার (১১ ডিসেম্বর) দুপুরে এ দুর্ঘটনা ঘটে। নিহত আলী আকবর চট্টগ্রামের কর্ণফুলি উপজেলার খোয়াজনগর এলাকার বাসিন্দা। দুর্ঘটনার কারণ ও আহত অপর দুজনের পরিচয় সম্পর্কে বিস্তারিত তথ্য তাৎক্ষণিকভাবে জানা যায়নি। চট্টগ্রাম মেডিকেল কলেজ […] The post চট্টগ্রামে সিটি গেটে সড়ক দুর্ঘটনায় যুবক নিহত appeared first on চট্টগ্রাম নিউজ .",
+      "title": "চট্টগ্রামে সিটি গেটে সড়ক দুর্ঘটনায় যুবক নিহত - চট্টগ্রাম নিউজ",
+      "summary": "চট্টগ্রামে সিটি গেটে সড়ক দুর্ঘটনায় যুবক নিহত চট্টগ্রাম নিউজ",
       "link": "https://chattogramnews.com/archives/162221",
       "publisherUrl": "https://chattogramnews.com/archives/162221",
-      "publishedAt": "2026-12-11T13:01:25+00:00",
-      "source": "Chattogram News",
-      "publisherName": "Chattogram News",
+      "publishedAt": "2026-12-11T14:12:11+00:00",
+      "source": "চট্টগ্রাম নিউজ",
+      "publisherName": "চট্টগ্রাম নিউজ",
       "sourceEvidence": [
-        "Chattogram News"
+        "চট্টগ্রাম নিউজ"
       ],
       "sourceLinks": [
         {
-          "name": "Chattogram News",
+          "name": "চট্টগ্রাম নিউজ",
           "url": "https://chattogramnews.com/archives/162221"
         }
       ],
@@ -1498,14 +1418,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Chattogram News",
-          "title": "চট্টগ্রামে সিটি গেটে সড়ক দুর্ঘটনায় যুবক নিহত",
-          "summary": "চট্টগ্রাম নগরীর সিটি গেট এলাকায় বাস দুর্ঘটনায় আলী আকবর প্রকাশ আলী আব্বাস নামে এক যুবক নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও দু’জন। শুক্রবার (১১ ডিসেম্বর) দুপুরে এ দুর্ঘটনা ঘটে। নিহত আলী আকবর চট্টগ্রামের কর্ণফুলি উপজেলার খোয়াজনগর এলাকার বাসিন্দা। দুর্ঘটনার কারণ ও আহত অপর দুজনের পরিচয় সম্পর্কে বিস্তারিত তথ্য তাৎক্ষণিকভাবে জানা যায়নি। চট্টগ্রাম মেডিকেল কলেজ […] The post চট্টগ্রামে সিটি গেটে সড়ক দুর্ঘটনায় যুবক নিহত appeared first on চট্টগ্রাম নিউজ .",
+          "name": "চট্টগ্রাম নিউজ",
+          "title": "চট্টগ্রামে সিটি গেটে সড়ক দুর্ঘটনায় যুবক নিহত - চট্টগ্রাম নিউজ",
+          "summary": "চট্টগ্রামে সিটি গেটে সড়ক দুর্ঘটনায় যুবক নিহত চট্টগ্রাম নিউজ",
           "url": "https://chattogramnews.com/archives/162221"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "0b9170a97e4584f4343491003cd3958c"
+      "alertEventId": "9a4653f9e755df4ac7ff9b2d2cfc0f87"
     },
     {
       "title": "সিলেটের কানাইঘাট সীমান্ত থেকে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকদ্রব্য উদ্ধার | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
