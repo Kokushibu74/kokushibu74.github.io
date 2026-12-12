@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-12T10:15:50.395582+00:00",
-  "updatedAt": "2026-12-12T10:15:50.395582+00:00",
+  "generatedAt": "2026-12-12T10:31:00.698286+00:00",
+  "updatedAt": "2026-12-12T10:31:00.698286+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 27,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 26,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 11,
+      "fallbackItems": 12,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 20,
+      "fallbackItems": 22,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -377,17 +377,17 @@
     {
       "name": "Daily Inqilab",
       "domain": "dailyinqilab.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Barta24",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 13,
+      "fallbackItems": 11,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 1,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 30,
+  "candidateCount": 29,
   "alertItems": [
     {
       "title": "নড়াইলে আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে একজন নিহত",
@@ -1013,8 +1013,7 @@
       "publisherName": "Daily Naya Diganta",
       "sourceEvidence": [
         "Daily Naya Diganta",
-        "SAMAKAL",
-        "কালের কণ্ঠ"
+        "SAMAKAL"
       ],
       "sourceLinks": [
         {
@@ -1024,10 +1023,6 @@
         {
           "name": "SAMAKAL",
           "url": "https://samakal.com/whole-country/article/387794/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%86%E0%A6%B9%E0%A6%A4"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779368"
         }
       ],
       "category": "Bangladesh",
@@ -1049,15 +1044,9 @@
           "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - SAMAKAL",
           "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত SAMAKAL",
           "url": "https://samakal.com/whole-country/article/387794/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%86%E0%A6%B9%E0%A6%A4"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - কালের কণ্ঠ",
-          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779368"
         }
       ],
-      "corroborationCount": 3,
+      "corroborationCount": 2,
       "alertEventId": "b8a3dc5400401458192b06fd51d4ec85"
     },
     {
@@ -1132,8 +1121,7 @@
       "publisherName": "dhakapost.com",
       "sourceEvidence": [
         "dhakapost.com",
-        "Daily Naya Diganta",
-        "কালের কণ্ঠ"
+        "Daily Naya Diganta"
       ],
       "sourceLinks": [
         {
@@ -1143,10 +1131,6 @@
         {
           "name": "Daily Naya Diganta",
           "url": "https://dailynayadiganta.com/post/country/1077797"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/print-edition/last-page/2026/12/12/1779413"
         }
       ],
       "category": "Bangladesh",
@@ -1164,13 +1148,11 @@
           "name": "Daily Naya Diganta",
           "title": "সৌদিতে ‘ক্ষেপণাস্ত্র’ হামলায় ২ বাংলাদেশী নিহত - Daily Naya Diganta",
           "summary": "সৌদিতে ‘ক্ষেপণাস্ত্র’ হামলায় ২ বাংলাদেশী নিহত Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/country/1077797"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "সৌদিতে হুতিদের হামলায় ২ বাংলাদেশি নিহত - কালের কণ্ঠ",
-          "summary": "সৌদিতে হুতিদের হামলায় ২ বাংলাদেশি নিহত কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/print-edition/last-page/2026/12/12/1779413"
+          "url": "https://dailynayadiganta.com/post/country/1077797",
+          "incidentDateText": "শুক্রবার (১১ ডিসেম্বর)",
+          "incidentTimeText": "সকাল ৯টার দিকে",
+          "incidentTimeSource": "Daily Naya Diganta",
+          "locationText": "হামলায় টাঙ্গাইলের সখীপুর উপজেলার, টাঙ্গাইল, নিহতরা হলেন সখীপুর উপজেলার, দাড়িয়াপুর ইউনিয়নের খোলাঘাটা গ্রামে, একই গ্রামে"
         },
         {
           "name": "dhakapost.com",
@@ -1179,8 +1161,39 @@
           "url": "https://www.dhakapost.com/country/504648"
         }
       ],
-      "corroborationCount": 3,
+      "corroborationCount": 2,
       "alertEventId": "9a4c0e075bc0576fe497ede6377ea76f"
+    },
+    {
+      "title": "কুড়িগ্রামের চিলমারীতে ব্রহ্মপুত্রের ডান তীর রক্ষা বাঁধে আবারও ধস, আতঙ্কে বাসিন্দারা - The Financial Express",
+      "summary": "কুড়িগ্রামের চিলমারীতে ব্রহ্মপুত্রের ডান তীর রক্ষা বাঁধে আবারও ধস, আতঙ্কে বাসিন্দারা The Financial Express",
+      "link": "https://bangla.thefinancialexpress.com.bd/national/kurigramer-cilmareete-brhmputrer-dan-teer-rksha-banndhe-abaroo-dhs-atnke-basindara",
+      "publisherUrl": "https://bangla.thefinancialexpress.com.bd/national/kurigramer-cilmareete-brhmputrer-dan-teer-rksha-banndhe-abaroo-dhs-atnke-basindara",
+      "publishedAt": "2026-12-11T20:18:00+00:00",
+      "source": "The Financial Express",
+      "publisherName": "The Financial Express",
+      "sourceEvidence": [
+        "The Financial Express"
+      ],
+      "sourceLinks": [
+        {
+          "name": "The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/national/kurigramer-cilmareete-brhmputrer-dan-teer-rksha-banndhe-abaroo-dhs-atnke-basindara"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "The Financial Express",
+          "title": "কুড়িগ্রামের চিলমারীতে ব্রহ্মপুত্রের ডান তীর রক্ষা বাঁধে আবারও ধস, আতঙ্কে বাসিন্দারা - The Financial Express",
+          "summary": "কুড়িগ্রামের চিলমারীতে ব্রহ্মপুত্রের ডান তীর রক্ষা বাঁধে আবারও ধস, আতঙ্কে বাসিন্দারা The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/national/kurigramer-cilmareete-brhmputrer-dan-teer-rksha-banndhe-abaroo-dhs-atnke-basindara"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "25f313aa7d69c54b7048e8f9173c1338"
     },
     {
       "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি কৃষক আহত - Daily Observer",
@@ -1287,6 +1300,59 @@
       "alertEventId": "4d4891eee709bb2df359c262686fe9c6"
     },
     {
+      "title": "সৌদি আরবে ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত - Daily Observer",
+      "summary": "সৌদি আরবে ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত Daily Observer",
+      "link": "https://bn.observerbd.com/news/153412",
+      "publisherUrl": "https://bn.observerbd.com/news/153412",
+      "publishedAt": "2026-12-11T17:50:00+00:00",
+      "source": "Daily Observer",
+      "publisherName": "Daily Observer",
+      "sourceEvidence": [
+        "Daily Observer",
+        "Channel 24",
+        "Banglanews24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Daily Observer",
+          "url": "https://bn.observerbd.com/news/153412"
+        },
+        {
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/countries/article/364498/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        },
+        {
+          "name": "Banglanews24",
+          "url": "https://www.banglanews24.com/saradesh/news/bd/1699311.details"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Daily Observer",
+          "title": "সৌদি আরবে ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত - Daily Observer",
+          "summary": "সৌদি আরবে ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত Daily Observer",
+          "url": "https://bn.observerbd.com/news/153412"
+        },
+        {
+          "name": "Channel 24",
+          "title": "সৌদিতে হুতিদের ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত - Channel 24",
+          "summary": "সৌদিতে হুতিদের ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত Channel 24",
+          "url": "https://www.channel24bd.tv/countries/article/364498/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        },
+        {
+          "name": "Banglanews24",
+          "title": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত - Banglanews24",
+          "summary": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত Banglanews24",
+          "url": "https://www.banglanews24.com/saradesh/news/bd/1699311.details"
+        }
+      ],
+      "corroborationCount": 3,
+      "alertEventId": "becee394bbeed3ee7974d2429ee24970"
+    },
+    {
       "title": "Two Bangladeshis killed in Houthi missile attack in Saudi Arabia",
       "summary": "Two Bangladeshi expatriates were killed in a missile attack by Yemen’s Houthi rebels in the Jizan city of Saudi Arabia. Both of them hailed from Sakhipur upazila of Tangail. The… The post Two Bangladeshis killed in Houthi missile attack in Saudi Arabia appeared first on Bangla Online News Portal .",
       "link": "https://www.bd24live.com/two-bangladeshis-killed-in-houthi-missile-attack-in-saudi-arabia/",
@@ -1316,59 +1382,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "88da6c211a78276533473ef33e517f88"
-    },
-    {
-      "title": "সৌদিতে হুতিদের ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত - Channel 24",
-      "summary": "সৌদিতে হুতিদের ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত Channel 24",
-      "link": "https://www.channel24bd.tv/countries/article/364498/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publisherUrl": "https://www.channel24bd.tv/countries/article/364498/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publishedAt": "2026-12-11T17:30:00+00:00",
-      "source": "Channel 24",
-      "publisherName": "Channel 24",
-      "sourceEvidence": [
-        "Channel 24",
-        "Banglanews24",
-        "কালের কণ্ঠ"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/364498/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        },
-        {
-          "name": "Banglanews24",
-          "url": "https://www.banglanews24.com/saradesh/news/bd/1699311.details"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779308"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Channel 24",
-          "title": "সৌদিতে হুতিদের ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত - Channel 24",
-          "summary": "সৌদিতে হুতিদের ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/364498/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        },
-        {
-          "name": "Banglanews24",
-          "title": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত - Banglanews24",
-          "summary": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত Banglanews24",
-          "url": "https://www.banglanews24.com/saradesh/news/bd/1699311.details"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত - কালের কণ্ঠ",
-          "summary": "সৌদি আরবে হুতিদের হামলায় দুই বাংলাদেশি নিহত কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/11/1779308"
-        }
-      ],
-      "corroborationCount": 3,
-      "alertEventId": "becee394bbeed3ee7974d2429ee24970"
     },
     {
       "title": "সৌদি আরবে হুতিদের হামলায় প্রাণ গেল দুই বাংলাদেশির|1337769 - bd-pratidin.com",
@@ -1557,6 +1570,37 @@
       "alertEventId": "0b9170a97e4584f4343491003cd3958c"
     },
     {
+      "title": "সাতক্ষীরায় সড়ক দুর্ঘটনায় নিহত ১ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+      "summary": "সাতক্ষীরায় সড়ক দুর্ঘটনায় নিহত ১ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
+      "link": "https://www.bssnews.net/bangla/national/369077",
+      "publisherUrl": "https://www.bssnews.net/bangla/national/369077",
+      "publishedAt": "2026-12-11T12:05:00+00:00",
+      "source": "BSS",
+      "publisherName": "BSS",
+      "sourceEvidence": [
+        "BSS"
+      ],
+      "sourceLinks": [
+        {
+          "name": "BSS",
+          "url": "https://www.bssnews.net/bangla/national/369077"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "BSS",
+          "title": "সাতক্ষীরায় সড়ক দুর্ঘটনায় নিহত ১ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+          "summary": "সাতক্ষীরায় সড়ক দুর্ঘটনায় নিহত ১ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
+          "url": "https://www.bssnews.net/bangla/national/369077"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "fd682492323b813735f928070cb2d255"
+    },
+    {
       "title": "সিলেটের কানাইঘাট সীমান্ত থেকে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকদ্রব্য উদ্ধার | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
       "summary": "সিলেটের কানাইঘাট সীমান্ত থেকে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকদ্রব্য উদ্ধার | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
       "link": "https://www.bssnews.net/bangla/news/369068",
@@ -1586,37 +1630,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "570a715adfc64ddf63fda3429b38c631"
-    },
-    {
-      "title": "ভারতে নারীকে মারধরের ভিডিও বাংলাদেশে আ.লীগ পরিবারের ওপর হামলা বলে প্রচার - Ajker Patrika",
-      "summary": "ভারতে নারীকে মারধরের ভিডিও বাংলাদেশে আ.লীগ পরিবারের ওপর হামলা বলে প্রচার Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/fact-check/fact-check-national/ajpj0aoooe195",
-      "publisherUrl": "https://www.ajkerpatrika.com/fact-check/fact-check-national/ajpj0aoooe195",
-      "publishedAt": "2026-12-11T10:27:37+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/fact-check/fact-check-national/ajpj0aoooe195"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "ভারতে নারীকে মারধরের ভিডিও বাংলাদেশে আ.লীগ পরিবারের ওপর হামলা বলে প্রচার - Ajker Patrika",
-          "summary": "ভারতে নারীকে মারধরের ভিডিও বাংলাদেশে আ.লীগ পরিবারের ওপর হামলা বলে প্রচার Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/fact-check/fact-check-national/ajpj0aoooe195"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "9eb78d0bccb8f7d745035d8dc1393895"
     }
   ]
 }
