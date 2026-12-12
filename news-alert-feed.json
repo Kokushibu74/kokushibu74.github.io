@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-12T17:40:43.557673+00:00",
-  "updatedAt": "2026-12-12T17:40:43.557673+00:00",
+  "generatedAt": "2026-12-12T17:55:27.031391+00:00",
+  "updatedAt": "2026-12-12T17:55:27.031391+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 36,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 28,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -197,17 +197,17 @@
     {
       "name": "Daily Observer",
       "domain": "observerbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "BSS",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 5,
+      "fallbackItems": 4,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 29,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 1,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -842,6 +842,38 @@
   ],
   "candidateCount": 22,
   "alertItems": [
+    {
+      "title": "হত্যার বদলে হত্যা, আগুনের বদলে আগুন দেওয়ার হুমকি দিলেন পটুয়াখালীর যুবদল নেতা",
+      "summary": "",
+      "link": "https://www.prothomalo.com/bangladesh/district/84809zxfvo",
+      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/84809zxfvo",
+      "publishedAt": "2026-12-12T17:25:25+00:00",
+      "source": "Prothom Alo",
+      "publisherName": "Prothom Alo",
+      "sourceEvidence": [
+        "Prothom Alo"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/84809zxfvo"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Prothom Alo",
+          "title": "হত্যার বদলে হত্যা, আগুনের বদলে আগুন দেওয়ার হুমকি দিলেন পটুয়াখালীর যুবদল নেতা",
+          "summary": "",
+          "url": "https://www.prothomalo.com/bangladesh/district/84809zxfvo",
+          "incidentDateText": "১২ ডিসেম্বর ২০২৬"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "d48da46bc4bdc1c8866bac9deb000728"
+    },
     {
       "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশী যুবক আহত - Daily Naya Diganta",
       "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশী যুবক আহত Daily Naya Diganta",
@@ -987,37 +1019,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "7a21e5ce908dfd677f86ca4d35092533"
-    },
-    {
-      "title": "‘হেলিকপ্টার থেকে ফেলা’ বোমাসদৃশ বস্তুর বিস্ফোরণে আহত শিশুর মৃত্যু - Dhaka Tribune Bangla",
-      "summary": "‘হেলিকপ্টার থেকে ফেলা’ বোমাসদৃশ বস্তুর বিস্ফোরণে আহত শিশুর মৃত্যু Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114801/%E2%80%98%E0%A6%B9%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%AA%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%AB%E0%A7%87%E0%A6%B2%E0%A6%BE%E2%80%99-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A6%A6%E0%A7%83%E0%A6%B6-%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114801/%E2%80%98%E0%A6%B9%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%AA%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%AB%E0%A7%87%E0%A6%B2%E0%A6%BE%E2%80%99-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A6%A6%E0%A7%83%E0%A6%B6-%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87",
-      "publishedAt": "2026-12-12T14:18:44+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114801/%E2%80%98%E0%A6%B9%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%AA%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%AB%E0%A7%87%E0%A6%B2%E0%A6%BE%E2%80%99-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A6%A6%E0%A7%83%E0%A6%B6-%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "‘হেলিকপ্টার থেকে ফেলা’ বোমাসদৃশ বস্তুর বিস্ফোরণে আহত শিশুর মৃত্যু - Dhaka Tribune Bangla",
-          "summary": "‘হেলিকপ্টার থেকে ফেলা’ বোমাসদৃশ বস্তুর বিস্ফোরণে আহত শিশুর মৃত্যু Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114801/%E2%80%98%E0%A6%B9%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%AA%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%AB%E0%A7%87%E0%A6%B2%E0%A6%BE%E2%80%99-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A6%A6%E0%A7%83%E0%A6%B6-%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "3b8f0ca2f6c3addd0c4dcc2e3c1d14ed"
     },
     {
       "title": "পিরোজপুরে লেপ-তোষকের দোকানে ভয়াবহ আ/গু/ন, পুড়েছে সব মালামাল | Pirojpur | Fire Incident - United News of Bangladesh",
@@ -1352,6 +1353,37 @@
       "alertEventId": "25f313aa7d69c54b7048e8f9173c1338"
     },
     {
+      "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি কৃষক আহত - Daily Observer",
+      "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি কৃষক আহত Daily Observer",
+      "link": "https://bn.observerbd.com/news/153417",
+      "publisherUrl": "https://bn.observerbd.com/news/153417",
+      "publishedAt": "2026-12-11T19:49:00+00:00",
+      "source": "Daily Observer",
+      "publisherName": "Daily Observer",
+      "sourceEvidence": [
+        "Daily Observer"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Daily Observer",
+          "url": "https://bn.observerbd.com/news/153417"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Daily Observer",
+          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি কৃষক আহত - Daily Observer",
+          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি কৃষক আহত Daily Observer",
+          "url": "https://bn.observerbd.com/news/153417"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "bf10f75cbb0121982ba4dfe2c4ce5a64"
+    },
+    {
       "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত - Channel 24",
       "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি তরুণ আহত Channel 24",
       "link": "https://www.channel24bd.tv/countries/article/364504/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3-%E0%A6%86%E0%A6%B9%E0%A6%A4",
@@ -1412,37 +1444,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "4d4891eee709bb2df359c262686fe9c6"
-    },
-    {
-      "title": "Two Bangladeshis killed in Houthi missile attack in Saudi Arabia",
-      "summary": "Two Bangladeshi expatriates were killed in a missile attack by Yemen’s Houthi rebels in the Jizan city of Saudi Arabia. Both of them hailed from Sakhipur upazila of Tangail. The… The post Two Bangladeshis killed in Houthi missile attack in Saudi Arabia appeared first on Bangla Online News Portal .",
-      "link": "https://www.bd24live.com/two-bangladeshis-killed-in-houthi-missile-attack-in-saudi-arabia/",
-      "publisherUrl": "https://www.bd24live.com/two-bangladeshis-killed-in-houthi-missile-attack-in-saudi-arabia/",
-      "publishedAt": "2026-12-11T17:45:12+00:00",
-      "source": "BD24Live",
-      "publisherName": "BD24Live",
-      "sourceEvidence": [
-        "BD24Live"
-      ],
-      "sourceLinks": [
-        {
-          "name": "BD24Live",
-          "url": "https://www.bd24live.com/two-bangladeshis-killed-in-houthi-missile-attack-in-saudi-arabia/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "BD24Live",
-          "title": "Two Bangladeshis killed in Houthi missile attack in Saudi Arabia",
-          "summary": "Two Bangladeshi expatriates were killed in a missile attack by Yemen’s Houthi rebels in the Jizan city of Saudi Arabia. Both of them hailed from Sakhipur upazila of Tangail. The… The post Two Bangladeshis killed in Houthi missile attack in Saudi Arabia appeared first on Bangla Online News Portal .",
-          "url": "https://www.bd24live.com/two-bangladeshis-killed-in-houthi-missile-attack-in-saudi-arabia/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "88da6c211a78276533473ef33e517f88"
     }
   ]
 }
