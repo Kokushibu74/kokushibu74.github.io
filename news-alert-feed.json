@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-12T23:15:26.946240+00:00",
-  "updatedAt": "2026-12-12T23:15:26.946240+00:00",
+  "generatedAt": "2026-12-12T23:30:50.180067+00:00",
+  "updatedAt": "2026-12-12T23:30:50.180067+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 51,
+  "failedSourceCount": 4,
+  "directHealthySourceCount": 18,
+  "fallbackHealthySourceCount": 33,
+  "directFailedSourceCount": 37,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Observer",
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -392,17 +392,17 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bhorer Kagoj",
@@ -512,17 +512,17 @@
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Janakantha",
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Post",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error timed out>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 1,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 21,
+  "candidateCount": 15,
   "alertItems": [
     {
       "title": "কালীগঞ্জে পৃথক সড়ক ও রেল দুর্ঘটনায় প্রাণ গেলো দুজনের",
@@ -1033,48 +1033,6 @@
       "alertEventId": "4d888796ce6db43076a18e69a8f527b8"
     },
     {
-      "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশী যুবক আহত - Daily Naya Diganta",
-      "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশী যুবক আহত Daily Naya Diganta",
-      "link": "https://dailynayadiganta.com/post/other/1078054",
-      "publisherUrl": "https://dailynayadiganta.com/post/other/1078054",
-      "publishedAt": "2026-12-12T17:22:51+00:00",
-      "source": "Daily Naya Diganta",
-      "publisherName": "Daily Naya Diganta",
-      "sourceEvidence": [
-        "Daily Naya Diganta"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/other/1078054"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Daily Naya Diganta",
-          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশী যুবক আহত - Daily Naya Diganta",
-          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশী যুবক আহত Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/other/1078054",
-          "locationText": "গাজীরভিটা ইউনিয়নে, ডোমনিকোনা সীমান্ত এলাকায়, নয়ন মিয়া হালুয়াঘাট উপজেলার, কাতলমারি গ্রামে"
-        },
-        {
-          "name": "Daily Naya Diganta",
-          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশী যুবক আহত - Daily Naya Diganta",
-          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশী যুবক আহত Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/country/1077821",
-          "incidentDateText": "শনিবার (১২ ডিসেম্বর)",
-          "incidentTimeText": "সন্ধ্যা ৭টার দিকে",
-          "incidentTimeSource": "Daily Naya Diganta",
-          "locationText": "নিশ্চিত করে হালুয়াঘাট থানার, গাজীরভিটা ইউনিয়নে, ডোমনিকোনা সীমান্ত এলাকায়, আহত নয়ন উপজেলার, কাতলমারি গ্রামে"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b8a3dc5400401458192b06fd51d4ec85"
-    },
-    {
       "title": "মানিকগঞ্জে ব্যস্ত সড়কে পরপর দুই ককটেল বিস্ফোরণ, আহত ৩",
       "summary": "মানিকগঞ্জে ব্যস্ত সড়কে পরপর দুই ককটেল বিস্ফোরণ, আহত ৩",
       "link": "https://www.jagonews24.com/country/news/1189665",
@@ -1168,37 +1126,6 @@
       "alertEventId": "7a21e5ce908dfd677f86ca4d35092533"
     },
     {
-      "title": "পিরোজপুরে লেপ-তোষকের দোকানে ভয়াবহ আ/গু/ন, পুড়েছে সব মালামাল | Pirojpur | Fire Incident - United News of Bangladesh",
-      "summary": "পিরোজপুরে লেপ-তোষকের দোকানে ভয়াবহ আ/গু/ন, পুড়েছে সব মালামাল | Pirojpur | Fire Incident United News of Bangladesh",
-      "link": "https://unb.com.bd/video/10264/%E0%A6%AA%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B2%E0%A7%87%E0%A6%AA-%E0%A6%A4%E0%A7%8B%E0%A6%B7%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8,-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%AC-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2---Pirojpur---Fire-Incident---UNB",
-      "publisherUrl": "https://unb.com.bd/video/10264/%E0%A6%AA%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B2%E0%A7%87%E0%A6%AA-%E0%A6%A4%E0%A7%8B%E0%A6%B7%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8,-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%AC-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2---Pirojpur---Fire-Incident---UNB",
-      "publishedAt": "2026-12-12T13:12:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/video/10264/%E0%A6%AA%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B2%E0%A7%87%E0%A6%AA-%E0%A6%A4%E0%A7%8B%E0%A6%B7%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8,-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%AC-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2---Pirojpur---Fire-Incident---UNB"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "পিরোজপুরে লেপ-তোষকের দোকানে ভয়াবহ আ/গু/ন, পুড়েছে সব মালামাল | Pirojpur | Fire Incident - United News of Bangladesh",
-          "summary": "পিরোজপুরে লেপ-তোষকের দোকানে ভয়াবহ আ/গু/ন, পুড়েছে সব মালামাল | Pirojpur | Fire Incident United News of Bangladesh",
-          "url": "https://unb.com.bd/video/10264/%E0%A6%AA%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B2%E0%A7%87%E0%A6%AA-%E0%A6%A4%E0%A7%8B%E0%A6%B7%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8,-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%AC-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2---Pirojpur---Fire-Incident---UNB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "73a3bc6525a22c91e55523dc3c35d504"
-    },
-    {
       "title": "কুষ্টিয়ায় এলজিইডি ভবনের সামনে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
       "summary": "কুষ্টিয়ায় এলজিইডি ভবনের সামনে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/114789/%E0%A6%95%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%8F%E0%A6%B2%E0%A6%9C%E0%A6%BF%E0%A6%87%E0%A6%A1%E0%A6%BF-%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
@@ -1261,74 +1188,6 @@
       "alertEventId": "e4b3b9ba8fab366726519bfd051aa6fe"
     },
     {
-      "title": "ময়মনসিংহ সীমান্তে বিএসএফের গুলিতে যুবক গুলিবিদ্ধ - Daily Naya Diganta",
-      "summary": "ময়মনসিংহ সীমান্তে বিএসএফের গুলিতে যুবক গুলিবিদ্ধ Daily Naya Diganta",
-      "link": "https://dailynayadiganta.com/post/country/1077867",
-      "publisherUrl": "https://dailynayadiganta.com/post/country/1077867",
-      "publishedAt": "2026-12-12T09:20:00+00:00",
-      "source": "Daily Naya Diganta",
-      "publisherName": "Daily Naya Diganta",
-      "sourceEvidence": [
-        "Daily Naya Diganta"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/country/1077867"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Daily Naya Diganta",
-          "title": "ময়মনসিংহ সীমান্তে বিএসএফের গুলিতে যুবক গুলিবিদ্ধ - Daily Naya Diganta",
-          "summary": "ময়মনসিংহ সীমান্তে বিএসএফের গুলিতে যুবক গুলিবিদ্ধ Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/country/1077867"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "a1744d43b889ab8c9b90b7ee8bab7594"
-    },
-    {
-      "title": "ইসরায়েলের হামলায় প্রাণ গেল আন্তর্জাতিক বাস্কেটবল তারকার - dhakapost.com",
-      "summary": "ইসরায়েলের হামলায় প্রাণ গেল আন্তর্জাতিক বাস্কেটবল তারকার dhakapost.com",
-      "link": "https://www.dhakapost.com/sports/504740",
-      "publisherUrl": "https://www.dhakapost.com/sports/504740",
-      "publishedAt": "2026-12-12T08:16:44+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/sports/504740"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "ইসরায়েলের হামলায় প্রাণ গেল আন্তর্জাতিক বাস্কেটবল তারকার - dhakapost.com",
-          "summary": "ইসরায়েলের হামলায় প্রাণ গেল আন্তর্জাতিক বাস্কেটবল তারকার dhakapost.com",
-          "url": "https://www.dhakapost.com/sports/504740"
-        },
-        {
-          "name": "dhakapost.com",
-          "title": "আইজেনকোট প্রধানমন্ত্রী হওয়ার পর গাজায় হামলা, ১০ জন নিহত - dhakapost.com",
-          "summary": "আইজেনকোট প্রধানমন্ত্রী হওয়ার পর গাজায় হামলা, ১০ জন নিহত dhakapost.com",
-          "url": "https://www.dhakapost.com/international/504681"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "a2a727c9b20f561f9b36f9b1759af35a"
-    },
-    {
       "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩ - Dhaka Tribune Bangla",
       "summary": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/114771/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%A9",
@@ -1358,6 +1217,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "4ab665de325bec3a42c5ed8b47597fec"
+    },
+    {
+      "title": "আইজেনকোট প্রধানমন্ত্রী হওয়ার পর গাজায় হামলা, ১০ জন নিহত - dhakapost.com",
+      "summary": "আইজেনকোট প্রধানমন্ত্রী হওয়ার পর গাজায় হামলা, ১০ জন নিহত dhakapost.com",
+      "link": "https://www.dhakapost.com/international/504681",
+      "publisherUrl": "https://www.dhakapost.com/international/504681",
+      "publishedAt": "2026-12-12T03:35:37+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/international/504681"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "আইজেনকোট প্রধানমন্ত্রী হওয়ার পর গাজায় হামলা, ১০ জন নিহত - dhakapost.com",
+          "summary": "আইজেনকোট প্রধানমন্ত্রী হওয়ার পর গাজায় হামলা, ১০ জন নিহত dhakapost.com",
+          "url": "https://www.dhakapost.com/international/504681"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "a2a727c9b20f561f9b36f9b1759af35a"
     },
     {
       "title": "সৌদিতে ক্ষেপণাস্ত্র হামলায় প্রাণ গেল দুই বাংলাদেশি প্রবাসীর - The Daily Ittefaq",
@@ -1420,37 +1310,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "70ece6927a04840f74e7c2742a368c0b"
-    },
-    {
-      "title": "যুক্তরাষ্ট্রে মসজিদে বন্দুকধারীর হামলা, নিহত ২ - dhakapost.com",
-      "summary": "যুক্তরাষ্ট্রে মসজিদে বন্দুকধারীর হামলা, নিহত ২ dhakapost.com",
-      "link": "https://www.dhakapost.com/international/504662",
-      "publisherUrl": "https://www.dhakapost.com/international/504662",
-      "publishedAt": "2026-12-11T23:55:11+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/international/504662"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "যুক্তরাষ্ট্রে মসজিদে বন্দুকধারীর হামলা, নিহত ২ - dhakapost.com",
-          "summary": "যুক্তরাষ্ট্রে মসজিদে বন্দুকধারীর হামলা, নিহত ২ dhakapost.com",
-          "url": "https://www.dhakapost.com/international/504662"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "42567b09986396f26822746e4961e13b"
     }
   ]
 }
