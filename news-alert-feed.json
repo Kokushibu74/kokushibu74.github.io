@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-12T00:25:43.071757+00:00",
-  "updatedAt": "2026-12-12T00:25:43.071757+00:00",
+  "generatedAt": "2026-12-12T00:40:44.821269+00:00",
+  "updatedAt": "2026-12-12T00:40:44.821269+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
+  "fallbackHealthySourceCount": 34,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 26,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
@@ -437,17 +437,17 @@
     {
       "name": "Desh Rupantor",
       "domain": "deshrupantor.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "The Daily Ittefaq",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 40,
+  "candidateCount": 38,
   "alertItems": [
     {
       "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক আহত - SAMAKAL",
@@ -961,24 +961,19 @@
     },
     {
       "title": "গোপালগঞ্জের মুকসুদপুরে ব্যবসায়ীর বাড়িতে ককটেল হা/ম/লা | Channel 24",
-      "summary": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩, দুজনের অবস্থা আশঙ্কাজনক Banglanews24",
+      "summary": "",
       "link": "https://www.youtube.com/watch?v=S1AUcpo5dDw",
       "publisherUrl": "https://www.youtube.com/watch?v=S1AUcpo5dDw",
       "publishedAt": "2026-12-11T19:09:10+00:00",
       "source": "Channel 24",
       "publisherName": "Channel 24",
       "sourceEvidence": [
-        "Channel 24",
-        "Banglanews24"
+        "Channel 24"
       ],
       "sourceLinks": [
         {
           "name": "Channel 24 · YouTube",
           "url": "https://www.youtube.com/watch?v=S1AUcpo5dDw"
-        },
-        {
-          "name": "Banglanews24",
-          "url": "https://www.banglanews24.com/national/news/bd/1699276.details"
         }
       ],
       "category": "Bangladesh",
@@ -990,16 +985,10 @@
           "title": "গোপালগঞ্জের মুকসুদপুরে ব্যবসায়ীর বাড়িতে ককটেল হা/ম/লা | Channel 24",
           "summary": "",
           "url": "https://www.youtube.com/watch?v=S1AUcpo5dDw"
-        },
-        {
-          "name": "Banglanews24",
-          "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩, দুজনের অবস্থা আশঙ্কাজনক - Banglanews24",
-          "summary": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩, দুজনের অবস্থা আশঙ্কাজনক Banglanews24",
-          "url": "https://www.banglanews24.com/national/news/bd/1699276.details"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "c3da4d47d14f61f16ed78a2c513ba188"
+      "corroborationCount": 1,
+      "alertEventId": "97fb206bf7b80b2e3355ff089d3f90a5"
     },
     {
       "title": "গরু চরানো শেষে বাড়ি ফেরার পথে বিএসএফের গুলিতে বাংলাদেশি কৃষক আহত",
@@ -1042,7 +1031,8 @@
       "publisherName": "Jamuna TV",
       "sourceEvidence": [
         "Jamuna TV",
-        "Daily Naya Diganta"
+        "Daily Naya Diganta",
+        "Daily Observer"
       ],
       "sourceLinks": [
         {
@@ -1052,6 +1042,10 @@
         {
           "name": "Daily Naya Diganta",
           "url": "https://dailynayadiganta.com/post/country/1077797"
+        },
+        {
+          "name": "Daily Observer",
+          "url": "https://bn.observerbd.com/news/153412"
         }
       ],
       "category": "Bangladesh",
@@ -1073,10 +1067,16 @@
           "incidentTimeText": "সকাল ৯টার দিকে",
           "incidentTimeSource": "Daily Naya Diganta",
           "locationText": "হামলায় টাঙ্গাইলের সখীপুর উপজেলার, টাঙ্গাইল, নিহতরা হলেন সখীপুর উপজেলার, দাড়িয়াপুর ইউনিয়নের খোলাঘাটা গ্রামে, একই গ্রামে"
+        },
+        {
+          "name": "Daily Observer",
+          "title": "সৌদি আরবে ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত - Daily Observer",
+          "summary": "সৌদি আরবে ক্ষেপণাস্ত্র হামলায় টাঙ্গাইলের দুই প্রবাসী নিহত Daily Observer",
+          "url": "https://bn.observerbd.com/news/153412"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "9a4c0e075bc0576fe497ede6377ea76f"
+      "corroborationCount": 3,
+      "alertEventId": "6388c1d29f527b71a5c66bdb9be47922"
     },
     {
       "title": "ময়মনসিংহে বিএসএফের গুলিতে বাংলাদেশি কৃষক আহত - bdnews24.com",
@@ -1512,37 +1512,6 @@
       "alertEventId": "c3da4d47d14f61f16ed78a2c513ba188"
     },
     {
-      "title": "সিলেটের কানাইঘাট সীমান্ত থেকে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকদ্রব্য উদ্ধার | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-      "summary": "সিলেটের কানাইঘাট সীমান্ত থেকে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকদ্রব্য উদ্ধার | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
-      "link": "https://www.bssnews.net/bangla/news/369068",
-      "publisherUrl": "https://www.bssnews.net/bangla/news/369068",
-      "publishedAt": "2026-12-11T11:50:00+00:00",
-      "source": "BSS",
-      "publisherName": "BSS",
-      "sourceEvidence": [
-        "BSS"
-      ],
-      "sourceLinks": [
-        {
-          "name": "BSS",
-          "url": "https://www.bssnews.net/bangla/news/369068"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "BSS",
-          "title": "সিলেটের কানাইঘাট সীমান্ত থেকে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকদ্রব্য উদ্ধার | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-          "summary": "সিলেটের কানাইঘাট সীমান্ত থেকে উচ্চ ক্ষমতাসম্পন্ন বিস্ফোরকদ্রব্য উদ্ধার | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
-          "url": "https://www.bssnews.net/bangla/news/369068"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "570a715adfc64ddf63fda3429b38c631"
-    },
-    {
       "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩ জন, দুজনের অবস্থা আশঙ্কাজনক",
       "summary": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ ৩ জন, দুজনের অবস্থা আশঙ্কাজনক",
       "link": "https://www.jagonews24.com/national/news/1189248",
@@ -1830,17 +1799,12 @@
       "source": "Jamuna Television",
       "publisherName": "Jamuna Television",
       "sourceEvidence": [
-        "Jamuna Television",
-        "Risingbd.com"
+        "Jamuna Television"
       ],
       "sourceLinks": [
         {
           "name": "Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/669569"
-        },
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/675056"
         }
       ],
       "category": "Bangladesh",
@@ -1852,16 +1816,10 @@
           "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় প্রাণ গেলো ৪ জনের - Jamuna Television",
           "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় প্রাণ গেলো ৪ জনের Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/669569"
-        },
-        {
-          "name": "Risingbd.com",
-          "title": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪ - Risingbd.com",
-          "summary": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ৪ Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/675056"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "dd20c59ec0778d67ffd4f33c3d72e954"
+      "corroborationCount": 1,
+      "alertEventId": "2db83493417da637d68c2838bff1f2fb"
     }
   ]
 }
