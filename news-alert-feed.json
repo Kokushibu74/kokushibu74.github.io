@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-13T06:35:28.449068+00:00",
-  "updatedAt": "2026-12-13T06:35:28.449068+00:00",
+  "generatedAt": "2026-12-13T06:50:38.280404+00:00",
+  "updatedAt": "2026-12-13T06:50:38.280404+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 49,
-  "failedSourceCount": 6,
-  "directHealthySourceCount": 14,
+  "healthySourceCount": 50,
+  "failedSourceCount": 5,
+  "directHealthySourceCount": 15,
   "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 41,
+  "directFailedSourceCount": 40,
   "fallbackOnlySourceCount": 35,
   "fallbackWithItemsSourceCount": 26,
   "fallbackZeroItemsSourceCount": 9,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 29,
+      "fallbackItems": 30,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -782,17 +782,17 @@
     {
       "name": "DBC News YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Independent Television YouTube",
@@ -812,36 +812,78 @@
     {
       "name": "News24 YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "RTV News YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 30,
+  "candidateCount": 29,
   "alertItems": [
+    {
+      "title": "এসআইকে কুপিয়ে ছিনিয়ে নেওয়া পিস্তল উদ্ধার করল পুলিশ",
+      "summary": "বরগুনার বেতাগীতে মাদকবিরোধী অভিযানে গিয়ে দুর্বৃত্তদের হামলার শিকার হয়েছেন পুলিশের এক উপপরিদর্শক...",
+      "link": "https://www.jagonews24.com/country/news/1189769",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1189769",
+      "publishedAt": "2026-12-13T06:44:44+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24",
+        "RTV News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1189769"
+        },
+        {
+          "name": "RTV News ·",
+          "url": "https://www.youtube.com/shorts/CCzgwavLaKk"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "এসআইকে কুপিয়ে ছিনিয়ে নেওয়া পিস্তল উদ্ধার করল পুলিশ",
+          "summary": "বরগুনার বেতাগীতে মাদকবিরোধী অভিযানে গিয়ে দুর্বৃত্তদের হামলার শিকার হয়েছেন পুলিশের এক উপপরিদর্শক...",
+          "url": "https://www.jagonews24.com/country/news/1189769"
+        },
+        {
+          "name": "RTV News",
+          "title": "বরগুনার বেতাগীতে পুলিশের ওপর হামলা! #BargunaNews #BetagiNews #AttackOnPolice",
+          "summary": "",
+          "url": "https://www.youtube.com/shorts/CCzgwavLaKk"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "5174a03a29f89eebe1d4fc9479fe3c30"
+    },
     {
       "title": "ঘন কুয়াশায় পদ্মা-মেঘনায় দুই দফা সংঘর্ষ, লঞ্চে আহত ২৫ যাত্রী",
       "summary": "‎পটুয়াখালীর রাঙ্গাবালীগামী যাত্রীবাহী লঞ্চ পূবালী-৯ ঘন কুয়াশার কারণে নিয়ন্ত্রণ হারিয়ে পদ্মা-মেঘনা নদীপথে দুই দফা সংঘর্ষের শিকার হয়েছে। প্রথমে অন্য একটি যাত্রীবাহী লঞ্চের সঙ্গে এবং পরে একটি কার্গো জাহাজের সঙ্গে ধাক্কা লাগে। এতে আনুমানিক ১৮ থেকে ২০ বছর বয়সী এক তরুণসহ অন্তত ২৫ থেকে ৩০ জন যাত্রী আহত হয়েছেন বলে প্রাথমিকভাবে জানা গেছে। আহতদের মধ্যে ওই ...",
@@ -962,37 +1004,6 @@
       "alertEventId": "35b7f9604986780b72f02e7a7572c5d6"
     },
     {
-      "title": "বরগুনায় পুলিশের ওপর হামলা ও অস্ত্র ছিনিয়ে নেওয়ার অভিযোগ | DBC NEWS",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=RKfZf1nEZ9Q",
-      "publisherUrl": "https://www.youtube.com/watch?v=RKfZf1nEZ9Q",
-      "publishedAt": "2026-12-13T05:13:34+00:00",
-      "source": "DBC News",
-      "publisherName": "DBC News",
-      "sourceEvidence": [
-        "DBC News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "DBC News · YouTube",
-          "url": "https://www.youtube.com/watch?v=RKfZf1nEZ9Q"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "DBC News",
-          "title": "বরগুনায় পুলিশের ওপর হামলা ও অস্ত্র ছিনিয়ে নেওয়ার অভিযোগ | DBC NEWS",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=RKfZf1nEZ9Q"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "1a3c6a30263f07dd8bafe51d6f0321b9"
-    },
-    {
       "title": "পটিয়ায় আইকনিক এক্সপ্রেসের বাস উল্টে আহত ১২",
       "summary": "চট্টগ্রাম-কক্সবাজার মহাসড়কের পটিয়ায় সিএনজিচালিত অটোরিকশাকে ওভারটেক করতে গিয়ে আইকনিক এক্সপ্রেসের একটি যাত্রীবাহী বাস উল্টে ১২ জন আহত হয়েছেন। আজ রোববার সকাল ৮টার দিকে পটিয়া পৌরসভার কাগজীপাড়া এলাকায় এ দুর্ঘটনা ঘটে। আহতরা হলেন কামরুল (২৮), আহমদ নবী (৫৫), রাব্বি (২০), শামীম (৩৩), জিন্নাত (২০), বিশাল, ফাহিম (৪), জান্নাত (২৩), জেরিন (১৩), সাদেক (২৭), সিফাত (৫) ও […] The post পটিয়ায় আইকনিক এক্সপ্রেসের বাস উল্টে আহত ১২ appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/patiya-iconic-express-bus-accident-12-injured/",
@@ -1025,37 +1036,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "3e9abdef522aac86da95b7d9a9015d06"
-    },
-    {
-      "title": "রাঙামাটিতে আগুনে পুড়ল অর্ধশত দোকান ও বসতঘর | DBC NEWS",
-      "summary": "",
-      "link": "https://www.youtube.com/shorts/_4FC7f14m1g",
-      "publisherUrl": "https://www.youtube.com/shorts/_4FC7f14m1g",
-      "publishedAt": "2026-12-13T04:56:52+00:00",
-      "source": "DBC News",
-      "publisherName": "DBC News",
-      "sourceEvidence": [
-        "DBC News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "DBC News · YouTube",
-          "url": "https://www.youtube.com/shorts/_4FC7f14m1g"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "DBC News",
-          "title": "রাঙামাটিতে আগুনে পুড়ল অর্ধশত দোকান ও বসতঘর | DBC NEWS",
-          "summary": "",
-          "url": "https://www.youtube.com/shorts/_4FC7f14m1g"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "97587c67f701162b36f3ce08e85e578b"
     },
     {
       "title": "গাজীপুরে পার্ক করে রাখা বাসে আগুন, নামতে গিয়ে আহত চালকের সহকারী",
@@ -1241,37 +1221,6 @@
       "alertEventId": "1775618dfa2cc8459980618e59c6df69"
     },
     {
-      "title": "ঢাকাসহ ৫ বিভাগে ভারী বৃষ্টির সতর্কতা - Jamuna Television",
-      "summary": "ঢাকাসহ ৫ বিভাগে ভারী বৃষ্টির সতর্কতা Jamuna Television",
-      "link": "https://www.jamuna.tv/weather/669667",
-      "publisherUrl": "https://www.jamuna.tv/weather/669667",
-      "publishedAt": "2026-12-13T03:53:15+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/weather/669667"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "ঢাকাসহ ৫ বিভাগে ভারী বৃষ্টির সতর্কতা - Jamuna Television",
-          "summary": "ঢাকাসহ ৫ বিভাগে ভারী বৃষ্টির সতর্কতা Jamuna Television",
-          "url": "https://www.jamuna.tv/weather/669667"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "efb7c3b5db5e6d92f009d627ba42f525"
-    },
-    {
       "title": "সৌদিতে হুতিদের হামলায় ২ প্রবাসী নিহতের ঘটনায় বাংলাদেশের নিন্দা - Banglanews24",
       "summary": "সৌদিতে হুতিদের হামলায় ২ প্রবাসী নিহতের ঘটনায় বাংলাদেশের নিন্দা Banglanews24",
       "link": "https://www.banglanews24.com/national/news/bd/1699551.details",
@@ -1435,12 +1384,17 @@
       "source": "dhakapost.com",
       "publisherName": "dhakapost.com",
       "sourceEvidence": [
-        "dhakapost.com"
+        "dhakapost.com",
+        "Bonik Barta"
       ],
       "sourceLinks": [
         {
           "name": "dhakapost.com",
           "url": "https://www.dhakapost.com/international/504863"
+        },
+        {
+          "name": "Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/uLlDFT84RCOyw863"
         }
       ],
       "category": "Bangladesh",
@@ -1452,10 +1406,16 @@
           "title": "ইয়েমেনে কারাগারে সৌদির হামলায় নিহত বেড়ে ৫৫ - dhakapost.com",
           "summary": "ইয়েমেনে কারাগারে সৌদির হামলায় নিহত বেড়ে ৫৫ dhakapost.com",
           "url": "https://www.dhakapost.com/international/504863"
+        },
+        {
+          "name": "Bonik Barta",
+          "title": "সৌদি আরবে হুথিদের হামলায় দুই বাংলাদেশী নিহতের ঘটনায় তীব্র নিন্দা ঢাকার - Bonik Barta",
+          "summary": "সৌদি আরবে হুথিদের হামলায় দুই বাংলাদেশী নিহতের ঘটনায় তীব্র নিন্দা ঢাকার Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/uLlDFT84RCOyw863"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "4c4846e44eff51d33f84d7a8f1a4d0b6"
+      "corroborationCount": 2,
+      "alertEventId": "09f36fd70ed177a06b558189aa933f5c"
     },
     {
       "title": "মানিকগঞ্জে বিএনপি কার্যালয়ের পাশে ২ ককটেল বিস্ফোরণ, নারীসহ আহত ৩ - dhakapost.com",
@@ -1555,37 +1515,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "b1420d564566c9f42a68bfe992e529f4"
-    },
-    {
-      "title": "পিরোজপুরে লেপ-তোষকের দোকানে ভয়াবহ আ/গু/ন, পুড়েছে সব মালামাল | Pirojpur | Fire Incident - United News of Bangladesh",
-      "summary": "পিরোজপুরে লেপ-তোষকের দোকানে ভয়াবহ আ/গু/ন, পুড়েছে সব মালামাল | Pirojpur | Fire Incident United News of Bangladesh",
-      "link": "https://unb.com.bd/video/10264/%E0%A6%AA%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B2%E0%A7%87%E0%A6%AA-%E0%A6%A4%E0%A7%8B%E0%A6%B7%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8,-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%AC-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2---Pirojpur---Fire-Incident---UNB",
-      "publisherUrl": "https://unb.com.bd/video/10264/%E0%A6%AA%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B2%E0%A7%87%E0%A6%AA-%E0%A6%A4%E0%A7%8B%E0%A6%B7%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8,-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%AC-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2---Pirojpur---Fire-Incident---UNB",
-      "publishedAt": "2026-12-12T13:12:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/video/10264/%E0%A6%AA%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B2%E0%A7%87%E0%A6%AA-%E0%A6%A4%E0%A7%8B%E0%A6%B7%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8,-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%AC-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2---Pirojpur---Fire-Incident---UNB"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "পিরোজপুরে লেপ-তোষকের দোকানে ভয়াবহ আ/গু/ন, পুড়েছে সব মালামাল | Pirojpur | Fire Incident - United News of Bangladesh",
-          "summary": "পিরোজপুরে লেপ-তোষকের দোকানে ভয়াবহ আ/গু/ন, পুড়েছে সব মালামাল | Pirojpur | Fire Incident United News of Bangladesh",
-          "url": "https://unb.com.bd/video/10264/%E0%A6%AA%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B2%E0%A7%87%E0%A6%AA-%E0%A6%A4%E0%A7%8B%E0%A6%B7%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AD%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8,-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%AC-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2---Pirojpur---Fire-Incident---UNB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "73a3bc6525a22c91e55523dc3c35d504"
     },
     {
       "title": "কুষ্টিয়ায় এলজিইডি ভবনের সামনে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
