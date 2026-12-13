@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-13T02:50:40.874380+00:00",
-  "updatedAt": "2026-12-13T02:50:40.874380+00:00",
+  "generatedAt": "2026-12-13T03:00:41.825115+00:00",
+  "updatedAt": "2026-12-13T03:00:41.825115+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 19,
   "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
+  "directFailedSourceCount": 36,
   "fallbackOnlySourceCount": 35,
   "fallbackWithItemsSourceCount": 27,
   "fallbackZeroItemsSourceCount": 8,
@@ -48,16 +48,16 @@
       "name": "Jago News 24",
       "domain": "jagonews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "bdnews24.com",
@@ -197,17 +197,17 @@
     {
       "name": "Daily Observer",
       "domain": "observerbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "BSS",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 13,
+      "fallbackItems": 14,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -840,39 +840,8 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 20,
+  "candidateCount": 14,
   "alertItems": [
-    {
-      "title": "ঘন কুয়াশায় শরীয়তপুর-চাঁদপুর রুটে ফেরি চলাচল বন্ধ",
-      "summary": "ঘন কুয়াশার কারণে নৌপথে দুর্ঘটনা এড়াতে শরীয়তপুর-চাঁদপুর নৌরুটে ফেরি চলাচল সাময়িকভাবে বন্ধ রাখা হয়েছে...",
-      "link": "https://www.jagonews24.com/country/news/1189691",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1189691",
-      "publishedAt": "2026-12-13T02:31:15+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1189691"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "ঘন কুয়াশায় শরীয়তপুর-চাঁদপুর রুটে ফেরি চলাচল বন্ধ",
-          "summary": "ঘন কুয়াশার কারণে নৌপথে দুর্ঘটনা এড়াতে শরীয়তপুর-চাঁদপুর নৌরুটে ফেরি চলাচল সাময়িকভাবে বন্ধ রাখা হয়েছে...",
-          "url": "https://www.jagonews24.com/country/news/1189691"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "a063b320f9a26b5062ab878cc8b8d474"
-    },
     {
       "title": "ভোলায় জমির ধান কাটা নিয়ে সং/ঘ/র্ষ, ছয়জন গু/লি/বি/দ্ধ/স/হ আহত ১০ | Bhola Clash | Channel 24",
       "summary": "",
@@ -914,130 +883,6 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "65d1f133100012f3c08b452115b74c71"
-    },
-    {
-      "title": "নবীগঞ্জে আধিপত্য বিস্তার নিয়ে দুপক্ষের সংঘর্ষে যুবক নিহত, আহত ১৪",
-      "summary": "হবিগঞ্জের নবীগঞ্জে মসজিদ নিয়ে দীর্ঘদিনের বিরোধ ও আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের সংঘর্ষের ঘটনা ঘটেছে। এতে সুমন মিয়া (২৮) নামের এক যুবক নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন অন্তত ১৪ জন...",
-      "link": "https://www.jagonews24.com/country/news/1189687",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1189687",
-      "publishedAt": "2026-12-13T00:37:35+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1189687"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "নবীগঞ্জে আধিপত্য বিস্তার নিয়ে দুপক্ষের সংঘর্ষে যুবক নিহত, আহত ১৪",
-          "summary": "হবিগঞ্জের নবীগঞ্জে মসজিদ নিয়ে দীর্ঘদিনের বিরোধ ও আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের সংঘর্ষের ঘটনা ঘটেছে। এতে সুমন মিয়া (২৮) নামের এক যুবক নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন অন্তত ১৪ জন...",
-          "url": "https://www.jagonews24.com/country/news/1189687"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "c361ff56ccbd193076db6e919f63c772"
-    },
-    {
-      "title": "কালীগঞ্জে পৃথক সড়ক ও রেল দুর্ঘটনায় প্রাণ গেলো দুজনের",
-      "summary": "গাজীপুরের কালীগঞ্জে কয়েক ঘণ্টার ব্যবধানে পৃথক দুটি দুর্ঘটনায় এক মোটরসাইকেল আরোহী ও এক গার্মেন্টস শ্রমিক নিহত হয়েছেন। শনিবার (১২ ডিসেম্বর) সন্ধ্যা ও রাতে উপজেলার নাওটানা এবং দেওপাড়া এলাকায় এই দুটি দুর্ঘটনা ঘটে...",
-      "link": "https://www.jagonews24.com/country/news/1189685",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1189685",
-      "publishedAt": "2026-12-12T23:04:53+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1189685"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "কালীগঞ্জে পৃথক সড়ক ও রেল দুর্ঘটনায় প্রাণ গেলো দুজনের",
-          "summary": "গাজীপুরের কালীগঞ্জে কয়েক ঘণ্টার ব্যবধানে পৃথক দুটি দুর্ঘটনায় এক মোটরসাইকেল আরোহী ও এক গার্মেন্টস শ্রমিক নিহত হয়েছেন। শনিবার (১২ ডিসেম্বর) সন্ধ্যা ও রাতে উপজেলার নাওটানা এবং দেওপাড়া এলাকায় এই দুটি দুর্ঘটনা ঘটে...",
-          "url": "https://www.jagonews24.com/country/news/1189685"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ff10dbd1e00683f5d6023060f300c171"
-    },
-    {
-      "title": "মাদকসেবী-কারবারিদের হামলায় আহত ৫ পুলিশ, এসআইয়ের পিস্তল ছিনতাই",
-      "summary": "বরগুনার বেতাগীতে পুলিশের টহল দলের ওপর হামলা চালিয়ে এক উপপরিদর্শকের (এসআই) পিস্তল ছিনিয়ে নেওয়ার ঘটনা ঘটেছে। এ সময় পাঁচ পুলিশ সদস্য আহত হয়েছেন। তাদের মধ্যে এসআই শাখাওয়াত হোসেনকে বরগুনা সদর হাসপাতালে ভর্তি করানো হয়েছে...",
-      "link": "https://www.jagonews24.com/country/news/1189682",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1189682",
-      "publishedAt": "2026-12-12T21:55:20+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1189682"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "মাদকসেবী-কারবারিদের হামলায় আহত ৫ পুলিশ, এসআইয়ের পিস্তল ছিনতাই",
-          "summary": "বরগুনার বেতাগীতে পুলিশের টহল দলের ওপর হামলা চালিয়ে এক উপপরিদর্শকের (এসআই) পিস্তল ছিনিয়ে নেওয়ার ঘটনা ঘটেছে। এ সময় পাঁচ পুলিশ সদস্য আহত হয়েছেন। তাদের মধ্যে এসআই শাখাওয়াত হোসেনকে বরগুনা সদর হাসপাতালে ভর্তি করানো হয়েছে...",
-          "url": "https://www.jagonews24.com/country/news/1189682"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "2ed680454d28824ce6eeb6b97cd0cdbe"
-    },
-    {
-      "title": "রাঙামাটির লংগদু বাজারে আগুন, নিয়ন্ত্রণে কাজ করছে সেনাবাহিনী ও ফায়ার সার্ভিস | Ekattor TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=kjnq8lxQB4w",
-      "publisherUrl": "https://www.youtube.com/watch?v=kjnq8lxQB4w",
-      "publishedAt": "2026-12-12T18:06:03+00:00",
-      "source": "Ekattor TV",
-      "publisherName": "Ekattor TV",
-      "sourceEvidence": [
-        "Ekattor TV"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ekattor TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=kjnq8lxQB4w"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ekattor TV",
-          "title": "রাঙামাটির লংগদু বাজারে আগুন, নিয়ন্ত্রণে কাজ করছে সেনাবাহিনী ও ফায়ার সার্ভিস | Ekattor TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=kjnq8lxQB4w"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "133f21d8d74aeb2dbded683337092631"
     },
     {
       "title": "চন্দনাইশে ঈগল বাসের ধাক্কায় প্রাণ গেল মাদ্রাসাশিক্ষকের",
@@ -1113,37 +958,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "b8a3dc5400401458192b06fd51d4ec85"
-    },
-    {
-      "title": "মানিকগঞ্জে ব্যস্ত সড়কে পরপর দুই ককটেল বিস্ফোরণ, আহত ৩",
-      "summary": "মানিকগঞ্জে ব্যস্ত সড়কে পরপর দুই ককটেল বিস্ফোরণ, আহত ৩",
-      "link": "https://www.jagonews24.com/country/news/1189665",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1189665",
-      "publishedAt": "2026-12-12T17:10:54+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1189665"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "মানিকগঞ্জে ব্যস্ত সড়কে পরপর দুই ককটেল বিস্ফোরণ, আহত ৩",
-          "summary": "মানিকগঞ্জে ব্যস্ত সড়কে পরপর দুই ককটেল বিস্ফোরণ, আহত ৩",
-          "url": "https://www.jagonews24.com/country/news/1189665"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ab989140fe8952c8f946ae79ed8eeb7c"
     },
     {
       "title": "ফিল্মি স্টাইলে গানম্যান নিয়ে অগ্নিকাণ্ডে ক্ষতিগ্রস্ত শপিং সিটি পরিদর্শনে শিল্পপতি ফাহিম #sylhetnews",
