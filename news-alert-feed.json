@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-13T14:26:03.662758+00:00",
-  "updatedAt": "2026-12-13T14:26:03.662758+00:00",
+  "generatedAt": "2026-12-13T14:41:00.320294+00:00",
+  "updatedAt": "2026-12-13T14:41:00.320294+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 32,
+  "fallbackHealthySourceCount": 33,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 32,
-  "fallbackWithItemsSourceCount": 24,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -62,17 +62,17 @@
     {
       "name": "bdnews24.com",
       "domain": "bdnews24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "not well-formed (invalid token): line 8, column 46",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Banglanews24",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 28,
+      "fallbackItems": 27,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -242,17 +242,17 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Samakal",
@@ -512,24 +512,9 @@
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Daily Janakantha",
-      "domain": "dailyjanakantha.com",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -538,6 +523,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Daily Janakantha",
+      "domain": "dailyjanakantha.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dainik Azadi",
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "BD24Live",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 47,
+  "candidateCount": 46,
   "alertItems": [
+    {
+      "title": "গোপালগঞ্জ চক্ষু হাসপাতালে হামলার ঘটনা নিয়ে যা বললেন স্বাস্থ্যমন্ত্রী | Health Minister | Jamuna TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=BY60DF54Vr4",
+      "publisherUrl": "https://www.youtube.com/watch?v=BY60DF54Vr4",
+      "publishedAt": "2026-12-13T14:23:55+00:00",
+      "source": "Jamuna TV",
+      "publisherName": "Jamuna TV",
+      "sourceEvidence": [
+        "Jamuna TV"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=BY60DF54Vr4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna TV",
+          "title": "গোপালগঞ্জ চক্ষু হাসপাতালে হামলার ঘটনা নিয়ে যা বললেন স্বাস্থ্যমন্ত্রী | Health Minister | Jamuna TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=BY60DF54Vr4"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "bdbe3e49ac636778df3f4cdb48a0a5f8"
+    },
     {
       "title": "মুন্সীগঞ্জে বসতবাড়িতে আগুন, দুই ইউনিটের চেষ্টায় নিয়ন্ত্রণে | Munshiganj | Ekattor TV",
       "summary": "",
@@ -872,37 +903,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "645595148a26ad245b097ac07c2875d1"
-    },
-    {
-      "title": "ফুচকার দোকানে চেয়ারে পা তুলে বসা নিয়ে সংঘর্ষ, বেরোবির ৮ শিক্ষার্থী আহত",
-      "summary": "ফুটপাতে অবৈধভাবে বসানো ফুচকার দোকানে চেয়ারে পা তুলে বসাকে কেন্দ্র করে রংপুর মহানগরীর লালবাগে ব্যবসায়ীদের সঙ্গে বেগম রোকেয়া...",
-      "link": "https://www.jagonews24.com/campus/news/1189979",
-      "publisherUrl": "https://www.jagonews24.com/campus/news/1189979",
-      "publishedAt": "2026-12-13T13:54:54+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/campus/news/1189979"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "ফুচকার দোকানে চেয়ারে পা তুলে বসা নিয়ে সংঘর্ষ, বেরোবির ৮ শিক্ষার্থী আহত",
-          "summary": "ফুটপাতে অবৈধভাবে বসানো ফুচকার দোকানে চেয়ারে পা তুলে বসাকে কেন্দ্র করে রংপুর মহানগরীর লালবাগে ব্যবসায়ীদের সঙ্গে বেগম রোকেয়া...",
-          "url": "https://www.jagonews24.com/campus/news/1189979"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "7185c402d7a66f584bb5ff473957f95f"
     },
     {
       "title": "মেঘনায় লঞ্চ-ট্রলারের সংঘর্ষে ডুবল আলুবাহী ট্রলার",
@@ -1114,7 +1114,7 @@
         "কালের কণ্ঠ",
         "BSS",
         "Dhaka Tribune Bangla",
-        "dhakapost.com",
+        "bdnews24.com",
         "Banglanews24"
       ],
       "sourceLinks": [
@@ -1135,8 +1135,8 @@
           "url": "https://bangla.dhakatribune.com/bangladesh/114848/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A7-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C"
         },
         {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/national/505007"
+          "name": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/bangladesh/929bh1vzux"
         },
         {
           "name": "Banglanews24",
@@ -1172,10 +1172,10 @@
           "url": "https://bangla.dhakatribune.com/bangladesh/114848/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A7-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C"
         },
         {
-          "name": "dhakapost.com",
-          "title": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশি নিখোঁজ, আহত কয়েকজন - dhakapost.com",
-          "summary": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশি নিখোঁজ, আহত কয়েকজন dhakapost.com",
-          "url": "https://www.dhakapost.com/national/505007"
+          "name": "bdnews24.com",
+          "title": "সার্বিয়ায় কারখানায় বিস্ফোরণ: ১ বাংলাদেশি নিখোঁজ, আহত কয়েকজন - bdnews24.com",
+          "summary": "সার্বিয়ায় কারখানায় বিস্ফোরণ: ১ বাংলাদেশি নিখোঁজ, আহত কয়েকজন bdnews24.com",
+          "url": "https://bangla.bdnews24.com/bangladesh/929bh1vzux"
         },
         {
           "name": "Banglanews24",
@@ -1354,20 +1354,20 @@
       "alertEventId": "74aeb42210193b383c3f96f97d20b403"
     },
     {
-      "title": "গোপালগঞ্জ চক্ষু হাসপাতালে সন্ত্রাসী হামলায় স্বাস্থ্যমন্ত্রীর নিন্দা",
-      "summary": "গোপালগঞ্জ চক্ষু হাসপাতালে সন্ত্রাসী হামলায় স্বাস্থ্যমন্ত্রীর নিন্দা",
-      "link": "https://www.jagonews24.com/national/news/1189885",
-      "publisherUrl": "https://www.jagonews24.com/national/news/1189885",
-      "publishedAt": "2026-12-13T11:01:55+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
+      "title": "ঘন কুয়াশায় মেঘনায় লঞ্চ-ট্রলারের সংঘর্ষ, ডুবল আলুবাহী ট্রলার - Dhaka Tribune Bangla",
+      "summary": "ঘন কুয়াশায় মেঘনায় লঞ্চ-ট্রলারের সংঘর্ষ, ডুবল আলুবাহী ট্রলার Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/114851/%E0%A6%98%E0%A6%A8-%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B6%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%98%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%B2%E0%A6%9E%E0%A7%8D%E0%A6%9A-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A1%E0%A7%81%E0%A6%AC%E0%A6%B2",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114851/%E0%A6%98%E0%A6%A8-%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B6%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%98%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%B2%E0%A6%9E%E0%A7%8D%E0%A6%9A-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A1%E0%A7%81%E0%A6%AC%E0%A6%B2",
+      "publishedAt": "2026-12-13T11:05:40+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
       "sourceEvidence": [
-        "Jago News 24"
+        "Dhaka Tribune Bangla"
       ],
       "sourceLinks": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1189885"
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114851/%E0%A6%98%E0%A6%A8-%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B6%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%98%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%B2%E0%A6%9E%E0%A7%8D%E0%A6%9A-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A1%E0%A7%81%E0%A6%AC%E0%A6%B2"
         }
       ],
       "category": "Bangladesh",
@@ -1375,14 +1375,45 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Jago News 24",
-          "title": "গোপালগঞ্জ চক্ষু হাসপাতালে সন্ত্রাসী হামলায় স্বাস্থ্যমন্ত্রীর নিন্দা",
-          "summary": "গোপালগঞ্জ চক্ষু হাসপাতালে সন্ত্রাসী হামলায় স্বাস্থ্যমন্ত্রীর নিন্দা",
-          "url": "https://www.jagonews24.com/national/news/1189885"
+          "name": "Dhaka Tribune Bangla",
+          "title": "ঘন কুয়াশায় মেঘনায় লঞ্চ-ট্রলারের সংঘর্ষ, ডুবল আলুবাহী ট্রলার - Dhaka Tribune Bangla",
+          "summary": "ঘন কুয়াশায় মেঘনায় লঞ্চ-ট্রলারের সংঘর্ষ, ডুবল আলুবাহী ট্রলার Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114851/%E0%A6%98%E0%A6%A8-%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B6%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%98%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%B2%E0%A6%9E%E0%A7%8D%E0%A6%9A-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A1%E0%A7%81%E0%A6%AC%E0%A6%B2"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "c69c38f875feecf626d48de238aea778"
+      "alertEventId": "dafcf0ad1b25a8e157d30ed54f88ecad"
+    },
+    {
+      "title": "আ. লীগ মানে সাতটি ককটেল, গোপালগঞ্জ লিমিটেড: স্বরাষ্ট্রমন্ত্রী - Risingbd.com",
+      "summary": "আ. লীগ মানে সাতটি ককটেল, গোপালগঞ্জ লিমিটেড: স্বরাষ্ট্রমন্ত্রী Risingbd.com",
+      "link": "https://www.risingbd.com/bangladesh/news/675364",
+      "publisherUrl": "https://www.risingbd.com/bangladesh/news/675364",
+      "publishedAt": "2026-12-13T10:46:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
+      "sourceEvidence": [
+        "Risingbd.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/675364"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Risingbd.com",
+          "title": "আ. লীগ মানে সাতটি ককটেল, গোপালগঞ্জ লিমিটেড: স্বরাষ্ট্রমন্ত্রী - Risingbd.com",
+          "summary": "আ. লীগ মানে সাতটি ককটেল, গোপালগঞ্জ লিমিটেড: স্বরাষ্ট্রমন্ত্রী Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/675364"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "56d0b4b377a327cfcc396699a677faf0"
     },
     {
       "title": "সচিবালয়ে ককটেল বিস্ফোরণের ঘটনায় যা বললেন ডিএমপি কমিশনার - Dhaka Tribune Bangla",
@@ -1760,22 +1791,17 @@
       "alertEventId": "bf3542112f508cde64070a94fff19f4a"
     },
     {
-      "title": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা - bd-pratidin.com",
-      "summary": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা bd-pratidin.com",
-      "link": "https://www.bd-pratidin.com/national/2026/12/13/1338296",
-      "publisherUrl": "https://www.bd-pratidin.com/national/2026/12/13/1338296",
-      "publishedAt": "2026-12-13T04:10:40+00:00",
-      "source": "bd-pratidin.com",
-      "publisherName": "bd-pratidin.com",
+      "title": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা - কালের কণ্ঠ",
+      "summary": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা কালের কণ্ঠ",
+      "link": "https://www.kalerkantho.com/online/national/2026/12/13/1779782",
+      "publisherUrl": "https://www.kalerkantho.com/online/national/2026/12/13/1779782",
+      "publishedAt": "2026-12-13T03:31:39+00:00",
+      "source": "কালের কণ্ঠ",
+      "publisherName": "কালের কণ্ঠ",
       "sourceEvidence": [
-        "bd-pratidin.com",
         "কালের কণ্ঠ"
       ],
       "sourceLinks": [
-        {
-          "name": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/national/2026/12/13/1338296"
-        },
         {
           "name": "কালের কণ্ঠ",
           "url": "https://www.kalerkantho.com/online/national/2026/12/13/1779782"
@@ -1785,12 +1811,6 @@
       "alertScope": "bangladesh",
       "isBreaking": true,
       "sourceStories": [
-        {
-          "name": "bd-pratidin.com",
-          "title": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা - bd-pratidin.com",
-          "summary": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/national/2026/12/13/1338296"
-        },
         {
           "name": "কালের কণ্ঠ",
           "title": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা - কালের কণ্ঠ",
@@ -1804,7 +1824,7 @@
           "url": "https://www.kalerkantho.com/print-edition/last-page/2026/12/12/1779413"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "alertEventId": "e4a883740896d41dc7fd2fcfbfee7bca"
     },
     {
@@ -1930,37 +1950,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "4c4846e44eff51d33f84d7a8f1a4d0b6"
-    },
-    {
-      "title": "মানিকগঞ্জে বিএনপি কার্যালয়ের পাশে ২ ককটেল বিস্ফোরণ, নারীসহ আহত ৩ - dhakapost.com",
-      "summary": "মানিকগঞ্জে বিএনপি কার্যালয়ের পাশে ২ ককটেল বিস্ফোরণ, নারীসহ আহত ৩ dhakapost.com",
-      "link": "https://www.dhakapost.com/country/504855",
-      "publisherUrl": "https://www.dhakapost.com/country/504855",
-      "publishedAt": "2026-12-12T16:03:25+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/504855"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "মানিকগঞ্জে বিএনপি কার্যালয়ের পাশে ২ ককটেল বিস্ফোরণ, নারীসহ আহত ৩ - dhakapost.com",
-          "summary": "মানিকগঞ্জে বিএনপি কার্যালয়ের পাশে ২ ককটেল বিস্ফোরণ, নারীসহ আহত ৩ dhakapost.com",
-          "url": "https://www.dhakapost.com/country/504855"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "4d628a82250b749f142f7f5932027fa2"
     },
     {
       "title": "ঢাকা-বগুড়া মহাসড়কে দুর্ঘটনায় পিকআপ চালক ও হেলপার নিহত - The Financial Express",
