@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-13T01:40:43.163316+00:00",
-  "updatedAt": "2026-12-13T01:40:43.163316+00:00",
+  "generatedAt": "2026-12-13T01:55:47.574994+00:00",
+  "updatedAt": "2026-12-13T01:55:47.574994+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 36,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 28,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -272,17 +272,17 @@
     {
       "name": "Dhaka Post",
       "domain": "dhakapost.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bangladesh Pratidin",
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 1,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 18,
+  "candidateCount": 19,
   "alertItems": [
     {
       "title": "নবীগঞ্জে আধিপত্য বিস্তার নিয়ে দুপক্ষের সংঘর্ষে যুবক নিহত, আহত ১৪",
@@ -1319,6 +1319,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "4ab665de325bec3a42c5ed8b47597fec"
+    },
+    {
+      "title": "আইজেনকোট প্রধানমন্ত্রী হওয়ার পর গাজায় হামলা, ১০ জন নিহত - dhakapost.com",
+      "summary": "আইজেনকোট প্রধানমন্ত্রী হওয়ার পর গাজায় হামলা, ১০ জন নিহত dhakapost.com",
+      "link": "https://www.dhakapost.com/international/504681",
+      "publisherUrl": "https://www.dhakapost.com/international/504681",
+      "publishedAt": "2026-12-12T03:35:37+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/international/504681"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "আইজেনকোট প্রধানমন্ত্রী হওয়ার পর গাজায় হামলা, ১০ জন নিহত - dhakapost.com",
+          "summary": "আইজেনকোট প্রধানমন্ত্রী হওয়ার পর গাজায় হামলা, ১০ জন নিহত dhakapost.com",
+          "url": "https://www.dhakapost.com/international/504681"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "a2a727c9b20f561f9b36f9b1759af35a"
     },
     {
       "title": "সৌদিতে ক্ষেপণাস্ত্র হামলায় প্রাণ গেল দুই বাংলাদেশি প্রবাসীর - The Daily Ittefaq",
