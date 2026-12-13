@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-13T18:25:41.275895+00:00",
-  "updatedAt": "2026-12-13T18:25:41.275895+00:00",
+  "generatedAt": "2026-12-13T18:35:50.259694+00:00",
+  "updatedAt": "2026-12-13T18:35:50.259694+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
-  "directHealthySourceCount": 19,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 20,
   "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 36,
+  "directFailedSourceCount": 35,
   "fallbackOnlySourceCount": 35,
   "fallbackWithItemsSourceCount": 27,
   "fallbackZeroItemsSourceCount": 8,
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jugantor",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "mismatched tag: line 100, column 6",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 2,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
@@ -962,7 +962,8 @@
         "SAMAKAL",
         "BSS",
         "Dhaka Tribune Bangla",
-        "bdnews24.com"
+        "bdnews24.com",
+        "Banglanews24"
       ],
       "sourceLinks": [
         {
@@ -984,6 +985,10 @@
         {
           "name": "bdnews24.com",
           "url": "https://bangla.bdnews24.com/bangladesh/929bh1vzux"
+        },
+        {
+          "name": "Banglanews24",
+          "url": "https://www.banglanews24.com/national/news/bd/1699609.details"
         }
       ],
       "category": "Bangladesh",
@@ -1021,10 +1026,16 @@
           "summary": "সার্বিয়ায় কারখানায় বিস্ফোরণ: ১ বাংলাদেশি নিখোঁজ, আহত কয়েকজন bdnews24.com",
           "url": "https://bangla.bdnews24.com/bangladesh/929bh1vzux",
           "locationText": "কিলোমিটার দূরে বারিচ এলাকায়"
+        },
+        {
+          "name": "Banglanews24",
+          "title": "সার্বিয়ায় বিস্ফোরণে ১ বাংলাদেশি নিখোঁজ, আহত কয়েকজন - Banglanews24",
+          "summary": "সার্বিয়ায় বিস্ফোরণে ১ বাংলাদেশি নিখোঁজ, আহত কয়েকজন Banglanews24",
+          "url": "https://www.banglanews24.com/national/news/bd/1699609.details"
         }
       ],
-      "corroborationCount": 5,
-      "alertEventId": "8b779ea7eacfdb3b8273e295a13aea21"
+      "corroborationCount": 6,
+      "alertEventId": "b055ab4425f5bf1ab98c76884c71d98f"
     },
     {
       "title": "আওয়ামী লীগ মানে সাতটি ককটেল : স্বরাষ্ট্রমন্ত্রী",
@@ -1323,6 +1334,12 @@
           "title": "সচিবালয়ে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
           "summary": "সচিবালয়ে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
           "url": "https://bangla.dhakatribune.com/bangladesh/114833/%E0%A6%B8%E0%A6%9A%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "মুন্সিগঞ্জে সিমেন্ট কারখানায় আগুন - Dhaka Tribune Bangla",
+          "summary": "মুন্সিগঞ্জে সিমেন্ট কারখানায় আগুন Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114826/%E0%A6%AE%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
         },
         {
           "name": "Bangla Tribune",
@@ -1633,12 +1650,17 @@
       "source": "BSS",
       "publisherName": "BSS",
       "sourceEvidence": [
-        "BSS"
+        "BSS",
+        "Banglanews24"
       ],
       "sourceLinks": [
         {
           "name": "BSS",
           "url": "https://www.bssnews.net/bangla/news-flash/369533"
+        },
+        {
+          "name": "Banglanews24",
+          "url": "https://www.banglanews24.com/national/news/bd/1699551.details"
         }
       ],
       "category": "Bangladesh",
@@ -1650,10 +1672,16 @@
           "title": "সৌদিতে হুতিদের হামলায় দুই বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
           "summary": "সৌদিতে হুতিদের হামলায় দুই বাংলাদেশি নিহতের ঘটনায় তীব্র নিন্দা ঢাকার | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
           "url": "https://www.bssnews.net/bangla/news-flash/369533"
+        },
+        {
+          "name": "Banglanews24",
+          "title": "সৌদিতে হুতিদের হামলায় ২ প্রবাসী নিহতের ঘটনায় বাংলাদেশের নিন্দা - Banglanews24",
+          "summary": "সৌদিতে হুতিদের হামলায় ২ প্রবাসী নিহতের ঘটনায় বাংলাদেশের নিন্দা Banglanews24",
+          "url": "https://www.banglanews24.com/national/news/bd/1699551.details"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "615b09c5ea19eb6b77485c3b8728d5c2"
+      "corroborationCount": 2,
+      "alertEventId": "5ef6ad437f1df7af391732417f828f42"
     },
     {
       "title": "ফরিদপুরে বি/স্ফো/র/ণে স্কুলছাত্র ইয়ামিনের মৃ/ত্যু; দ্রুত তদন্ত চান স্বজনেরা | Faridpur Blast - United News of Bangladesh",
@@ -1687,20 +1715,20 @@
       "alertEventId": "a54c92044156dab70cf3d24faad60650"
     },
     {
-      "title": "যশোরে ট্রাক-মোটরসাইকেলের মুখোমুখি সংঘর্ষ, নিহত ৩ - Dhaka Tribune Bangla",
-      "summary": "যশোরে ট্রাক-মোটরসাইকেলের মুখোমুখি সংঘর্ষ, নিহত ৩ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114824/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%AE%E0%A7%8B%E0%A6%9F%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114824/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%AE%E0%A7%8B%E0%A6%9F%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9",
-      "publishedAt": "2026-12-13T06:40:57+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
+      "title": "মাদারীপুরে ককটেল বিস্ফোরণে আনসার সদস্য গুরুতর আহত - Banglanews24",
+      "summary": "মাদারীপুরে ককটেল বিস্ফোরণে আনসার সদস্য গুরুতর আহত Banglanews24",
+      "link": "https://www.banglanews24.com/national/news/bd/1699590.details",
+      "publisherUrl": "https://www.banglanews24.com/national/news/bd/1699590.details",
+      "publishedAt": "2026-12-13T07:10:34+00:00",
+      "source": "Banglanews24",
+      "publisherName": "Banglanews24",
       "sourceEvidence": [
-        "Dhaka Tribune Bangla"
+        "Banglanews24"
       ],
       "sourceLinks": [
         {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114824/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%AE%E0%A7%8B%E0%A6%9F%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9"
+          "name": "Banglanews24",
+          "url": "https://www.banglanews24.com/national/news/bd/1699590.details"
         }
       ],
       "category": "Bangladesh",
@@ -1708,14 +1736,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Dhaka Tribune Bangla",
-          "title": "যশোরে ট্রাক-মোটরসাইকেলের মুখোমুখি সংঘর্ষ, নিহত ৩ - Dhaka Tribune Bangla",
-          "summary": "যশোরে ট্রাক-মোটরসাইকেলের মুখোমুখি সংঘর্ষ, নিহত ৩ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114824/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%AE%E0%A7%8B%E0%A6%9F%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9"
+          "name": "Banglanews24",
+          "title": "মাদারীপুরে ককটেল বিস্ফোরণে আনসার সদস্য গুরুতর আহত - Banglanews24",
+          "summary": "মাদারীপুরে ককটেল বিস্ফোরণে আনসার সদস্য গুরুতর আহত Banglanews24",
+          "url": "https://www.banglanews24.com/national/news/bd/1699590.details"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "f1802ed9b79b25688aebba8c21cc4709"
+      "alertEventId": "390196e64879768f3aac505cec5341a3"
     },
     {
       "title": "আসিফ মাহমুদের গাড়ি লক্ষ্য করে পেট্রোলবোমা নিক্ষেপ, নাহিদ ইসলামের নিন্দা - dhakapost.com",
@@ -1791,22 +1819,17 @@
       "alertEventId": "40f4bd391b3a3baf34e7bd6fb6152fac"
     },
     {
-      "title": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা - bd-pratidin.com",
-      "summary": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা bd-pratidin.com",
-      "link": "https://www.bd-pratidin.com/national/2026/12/13/1338296",
-      "publisherUrl": "https://www.bd-pratidin.com/national/2026/12/13/1338296",
-      "publishedAt": "2026-12-13T04:10:40+00:00",
-      "source": "bd-pratidin.com",
-      "publisherName": "bd-pratidin.com",
+      "title": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা - কালের কণ্ঠ",
+      "summary": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা কালের কণ্ঠ",
+      "link": "https://www.kalerkantho.com/online/national/2026/12/13/1779782",
+      "publisherUrl": "https://www.kalerkantho.com/online/national/2026/12/13/1779782",
+      "publishedAt": "2026-12-13T03:31:39+00:00",
+      "source": "কালের কণ্ঠ",
+      "publisherName": "কালের কণ্ঠ",
       "sourceEvidence": [
-        "bd-pratidin.com",
         "কালের কণ্ঠ"
       ],
       "sourceLinks": [
-        {
-          "name": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/national/2026/12/13/1338296"
-        },
         {
           "name": "কালের কণ্ঠ",
           "url": "https://www.kalerkantho.com/online/national/2026/12/13/1779782"
@@ -1816,12 +1839,6 @@
       "alertScope": "bangladesh",
       "isBreaking": true,
       "sourceStories": [
-        {
-          "name": "bd-pratidin.com",
-          "title": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা - bd-pratidin.com",
-          "summary": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/national/2026/12/13/1338296"
-        },
         {
           "name": "কালের কণ্ঠ",
           "title": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা - কালের কণ্ঠ",
@@ -1835,39 +1852,8 @@
           "url": "https://www.kalerkantho.com/print-edition/last-page/2026/12/12/1779413"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "e4a883740896d41dc7fd2fcfbfee7bca"
-    },
-    {
-      "title": "ঢাকাসহ ৫ বিভাগে ভারী বৃষ্টির সতর্কতা - Jamuna Television",
-      "summary": "ঢাকাসহ ৫ বিভাগে ভারী বৃষ্টির সতর্কতা Jamuna Television",
-      "link": "https://www.jamuna.tv/weather/669667",
-      "publisherUrl": "https://www.jamuna.tv/weather/669667",
-      "publishedAt": "2026-12-13T03:53:15+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/weather/669667"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "ঢাকাসহ ৫ বিভাগে ভারী বৃষ্টির সতর্কতা - Jamuna Television",
-          "summary": "ঢাকাসহ ৫ বিভাগে ভারী বৃষ্টির সতর্কতা Jamuna Television",
-          "url": "https://www.jamuna.tv/weather/669667"
-        }
-      ],
       "corroborationCount": 1,
-      "alertEventId": "efb7c3b5db5e6d92f009d627ba42f525"
+      "alertEventId": "e4a883740896d41dc7fd2fcfbfee7bca"
     },
     {
       "title": "সার্বিয়ায় ভয়াবহ বিস্ফোরণ, এক বাংলাদেশি নিখোঁজ - The Financial Express",
@@ -1899,37 +1885,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "463f75495a244325789afd401783628f"
-    },
-    {
-      "title": "রাঙামাটিতে আগুনে পুড়ল অর্ধশত দোকান ও বসতঘর - Channel 24",
-      "summary": "রাঙামাটিতে আগুনে পুড়ল অর্ধশত দোকান ও বসতঘর Channel 24",
-      "link": "https://www.channel24bd.tv/countries/article/364679/%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%B6%E0%A6%A4-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%93-%E0%A6%AC%E0%A6%B8%E0%A6%A4%E0%A6%98%E0%A6%B0",
-      "publisherUrl": "https://www.channel24bd.tv/countries/article/364679/%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%B6%E0%A6%A4-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%93-%E0%A6%AC%E0%A6%B8%E0%A6%A4%E0%A6%98%E0%A6%B0",
-      "publishedAt": "2026-12-12T18:55:00+00:00",
-      "source": "Channel 24",
-      "publisherName": "Channel 24",
-      "sourceEvidence": [
-        "Channel 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/364679/%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%B6%E0%A6%A4-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%93-%E0%A6%AC%E0%A6%B8%E0%A6%A4%E0%A6%98%E0%A6%B0"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Channel 24",
-          "title": "রাঙামাটিতে আগুনে পুড়ল অর্ধশত দোকান ও বসতঘর - Channel 24",
-          "summary": "রাঙামাটিতে আগুনে পুড়ল অর্ধশত দোকান ও বসতঘর Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/364679/%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%B6%E0%A6%A4-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%93-%E0%A6%AC%E0%A6%B8%E0%A6%A4%E0%A6%98%E0%A6%B0"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "75f1d418c668a075a298c3c2f8231d3d"
     }
   ]
 }
