@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-13T13:50:42.655353+00:00",
-  "updatedAt": "2026-12-13T13:50:42.655353+00:00",
+  "generatedAt": "2026-12-13T14:05:36.322669+00:00",
+  "updatedAt": "2026-12-13T14:05:36.322669+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 26,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Kaler Kantho",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 27,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 2,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 48,
+  "candidateCount": 47,
   "alertItems": [
+    {
+      "title": "ফুচকার দোকানে চেয়ারে পা তুলে বসা নিয়ে সংঘর্ষ, বেরোবির ৮ শিক্ষার্থী আহত",
+      "summary": "ফুটপাতে অবৈধভাবে বসানো ফুচকার দোকানে চেয়ারে পা তুলে বসাকে কেন্দ্র করে রংপুর মহানগরীর লালবাগে ব্যবসায়ীদের সঙ্গে বেগম রোকেয়া...",
+      "link": "https://www.jagonews24.com/campus/news/1189979",
+      "publisherUrl": "https://www.jagonews24.com/campus/news/1189979",
+      "publishedAt": "2026-12-13T13:54:54+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/campus/news/1189979"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "ফুচকার দোকানে চেয়ারে পা তুলে বসা নিয়ে সংঘর্ষ, বেরোবির ৮ শিক্ষার্থী আহত",
+          "summary": "ফুটপাতে অবৈধভাবে বসানো ফুচকার দোকানে চেয়ারে পা তুলে বসাকে কেন্দ্র করে রংপুর মহানগরীর লালবাগে ব্যবসায়ীদের সঙ্গে বেগম রোকেয়া...",
+          "url": "https://www.jagonews24.com/campus/news/1189979"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "7185c402d7a66f584bb5ff473957f95f"
+    },
     {
       "title": "মেঘনায় লঞ্চ-ট্রলারের সংঘর্ষে ডুবল আলুবাহী ট্রলার",
       "summary": "ঘন কুয়াশার কারণে মেঘনা নদীতে শরীয়তপুরের সুরেশ্বর নড়িয়া থেকে ছেড়ে আসা নারায়ণগঞ্জগামী ‘নড়িয়া-৭’ লঞ্চের সঙ্গে একটি আলুবাহী ট্রলারের সংঘর্ষের ঘটনা ঘটেছে। এতে ট্রলারটি নদীতে ডুবে গেছে। তবে বড় ধরনের দুর্ঘটনা থেকে অল্পের জন্য রক্ষা পেয়েছেন লঞ্চে থাকা দুই শতাধিক যাত্রী। এ ঘটনায় লঞ্চের কোনো যাত্রী হতাহত হননি। রোববার (১৩ ডিসেম্বর) বেলা ১১টার দিকে চাঁদপুরের মতলব ...",
@@ -877,24 +908,19 @@
     },
     {
       "title": "রাঙামাটি শহরের কেরানি পাহাড় এলাকায় ভয়াবহ আগুন | DBC NEWS",
-      "summary": "সার্বিয়ায় ভয়াবহ বিস্ফোরণে বাংলাদেশের একজন নিখোঁজ",
+      "summary": "",
       "link": "https://www.youtube.com/shorts/66n5Qmvkxtg",
       "publisherUrl": "https://www.youtube.com/shorts/66n5Qmvkxtg",
       "publishedAt": "2026-12-13T13:13:20+00:00",
       "source": "DBC News",
       "publisherName": "DBC News",
       "sourceEvidence": [
-        "DBC News",
-        "Jago News 24"
+        "DBC News"
       ],
       "sourceLinks": [
         {
           "name": "DBC News · YouTube",
           "url": "https://www.youtube.com/shorts/66n5Qmvkxtg"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1189864"
         }
       ],
       "category": "Bangladesh",
@@ -906,16 +932,10 @@
           "title": "রাঙামাটি শহরের কেরানি পাহাড় এলাকায় ভয়াবহ আগুন | DBC NEWS",
           "summary": "",
           "url": "https://www.youtube.com/shorts/66n5Qmvkxtg"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "সার্বিয়ায় ভয়াবহ বিস্ফোরণে বাংলাদেশের একজন নিখোঁজ",
-          "summary": "সার্বিয়ায় ভয়াবহ বিস্ফোরণে বাংলাদেশের একজন নিখোঁজ",
-          "url": "https://www.jagonews24.com/national/news/1189864"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "1254098863d0afddd1d425823920c6a7"
+      "corroborationCount": 1,
+      "alertEventId": "3614d27e91d7a74f275586d7c1859cac"
     },
     {
       "title": "মাদারীপুরে বিএনপি-আ’লীগের সংঘর্ষে দুই শতাধিক ককটেল বিস্ফোরণ, আহত ১২ | Madaripur - United News of Bangladesh",
@@ -973,37 +993,6 @@
       ],
       "corroborationCount": 3,
       "alertEventId": "f7b4fe51cd63894e0f56d31fffb6c877"
-    },
-    {
-      "title": "তিন জেলায় সড়ক দুর্ঘ/টনা, প্রা/ণ গেল ৫ জনের #RoadAccident #Jessore #Bogura",
-      "summary": "",
-      "link": "https://www.youtube.com/shorts/7p5ab4tz4aM",
-      "publisherUrl": "https://www.youtube.com/shorts/7p5ab4tz4aM",
-      "publishedAt": "2026-12-13T13:00:09+00:00",
-      "source": "RTV News",
-      "publisherName": "RTV News",
-      "sourceEvidence": [
-        "RTV News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "RTV News · YouTube",
-          "url": "https://www.youtube.com/shorts/7p5ab4tz4aM"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "RTV News",
-          "title": "তিন জেলায় সড়ক দুর্ঘ/টনা, প্রা/ণ গেল ৫ জনের #RoadAccident #Jessore #Bogura",
-          "summary": "",
-          "url": "https://www.youtube.com/shorts/7p5ab4tz4aM"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f279743a154388328a637608b7a2d53b"
     },
     {
       "title": "ফ্যাসিবাদ ও আগুনের রাজনীতির বিরুদ্ধে ‘উই রিভোল্ট’: প্রধানমন্ত্রী",
@@ -1325,68 +1314,6 @@
       "alertEventId": "a76a347d448e2c7c6d8d3e376e39a42c"
     },
     {
-      "title": "ভারতকে বাংলাদেশে হামলার আমন্ত্রণ জানাচ্ছে আওয়ামী লীগ - Jugantor",
-      "summary": "ভারতকে বাংলাদেশে হামলার আমন্ত্রণ জানাচ্ছে আওয়ামী লীগ Jugantor",
-      "link": "https://www.jugantor.com/bnp/1198421",
-      "publisherUrl": "https://www.jugantor.com/bnp/1198421",
-      "publishedAt": "2026-12-13T11:10:36+00:00",
-      "source": "Jugantor",
-      "publisherName": "Jugantor",
-      "sourceEvidence": [
-        "Jugantor"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jugantor",
-          "url": "https://www.jugantor.com/bnp/1198421"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jugantor",
-          "title": "ভারতকে বাংলাদেশে হামলার আমন্ত্রণ জানাচ্ছে আওয়ামী লীগ - Jugantor",
-          "summary": "ভারতকে বাংলাদেশে হামলার আমন্ত্রণ জানাচ্ছে আওয়ামী লীগ Jugantor",
-          "url": "https://www.jugantor.com/bnp/1198421"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "74aeb42210193b383c3f96f97d20b403"
-    },
-    {
-      "title": "ঘন কুয়াশায় মেঘনায় লঞ্চ-ট্রলারের সংঘর্ষ, ডুবল আলুবাহী ট্রলার - Dhaka Tribune Bangla",
-      "summary": "ঘন কুয়াশায় মেঘনায় লঞ্চ-ট্রলারের সংঘর্ষ, ডুবল আলুবাহী ট্রলার Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114851/%E0%A6%98%E0%A6%A8-%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B6%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%98%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%B2%E0%A6%9E%E0%A7%8D%E0%A6%9A-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A1%E0%A7%81%E0%A6%AC%E0%A6%B2",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114851/%E0%A6%98%E0%A6%A8-%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B6%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%98%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%B2%E0%A6%9E%E0%A7%8D%E0%A6%9A-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A1%E0%A7%81%E0%A6%AC%E0%A6%B2",
-      "publishedAt": "2026-12-13T11:05:40+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114851/%E0%A6%98%E0%A6%A8-%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B6%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%98%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%B2%E0%A6%9E%E0%A7%8D%E0%A6%9A-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A1%E0%A7%81%E0%A6%AC%E0%A6%B2"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "ঘন কুয়াশায় মেঘনায় লঞ্চ-ট্রলারের সংঘর্ষ, ডুবল আলুবাহী ট্রলার - Dhaka Tribune Bangla",
-          "summary": "ঘন কুয়াশায় মেঘনায় লঞ্চ-ট্রলারের সংঘর্ষ, ডুবল আলুবাহী ট্রলার Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114851/%E0%A6%98%E0%A6%A8-%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B6%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%98%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%B2%E0%A6%9E%E0%A7%8D%E0%A6%9A-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A1%E0%A7%81%E0%A6%AC%E0%A6%B2"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "dafcf0ad1b25a8e157d30ed54f88ecad"
-    },
-    {
       "title": "আ. লীগ মানে সাতটি ককটেল, গোপালগঞ্জ লিমিটেড: স্বরাষ্ট্রমন্ত্রী - Risingbd.com",
       "summary": "আ. লীগ মানে সাতটি ককটেল, গোপালগঞ্জ লিমিটেড: স্বরাষ্ট্রমন্ত্রী Risingbd.com",
       "link": "https://www.risingbd.com/bangladesh/news/675364",
@@ -1416,6 +1343,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "56d0b4b377a327cfcc396699a677faf0"
+    },
+    {
+      "title": "সচিবালয়ে ককটেল বিস্ফোরণের ঘটনায় যা বললেন ডিএমপি কমিশনার - Dhaka Tribune Bangla",
+      "summary": "সচিবালয়ে ককটেল বিস্ফোরণের ঘটনায় যা বললেন ডিএমপি কমিশনার Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/114845/%E0%A6%B8%E0%A6%9A%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A6%BE-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%A1%E0%A6%BF%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114845/%E0%A6%B8%E0%A6%9A%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A6%BE-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%A1%E0%A6%BF%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF",
+      "publishedAt": "2026-12-13T10:38:38+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114845/%E0%A6%B8%E0%A6%9A%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A6%BE-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%A1%E0%A6%BF%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "সচিবালয়ে ককটেল বিস্ফোরণের ঘটনায় যা বললেন ডিএমপি কমিশনার - Dhaka Tribune Bangla",
+          "summary": "সচিবালয়ে ককটেল বিস্ফোরণের ঘটনায় যা বললেন ডিএমপি কমিশনার Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114845/%E0%A6%B8%E0%A6%9A%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A6%BE-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%A1%E0%A6%BF%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "db05f7dfd8245d483f63429308ca4c8a"
     },
     {
       "title": "কুতুবদিয়ায় দুই ট্রলারের সংঘর্ষে ডুবল মাছ ধরার ট্রলার, নিহত ১, নিখোঁজ ৮",
@@ -1762,17 +1720,22 @@
       "alertEventId": "bf3542112f508cde64070a94fff19f4a"
     },
     {
-      "title": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা - কালের কণ্ঠ",
-      "summary": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা কালের কণ্ঠ",
-      "link": "https://www.kalerkantho.com/online/national/2026/12/13/1779782",
-      "publisherUrl": "https://www.kalerkantho.com/online/national/2026/12/13/1779782",
-      "publishedAt": "2026-12-13T03:31:39+00:00",
-      "source": "কালের কণ্ঠ",
-      "publisherName": "কালের কণ্ঠ",
+      "title": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা - bd-pratidin.com",
+      "summary": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা bd-pratidin.com",
+      "link": "https://www.bd-pratidin.com/national/2026/12/13/1338296",
+      "publisherUrl": "https://www.bd-pratidin.com/national/2026/12/13/1338296",
+      "publishedAt": "2026-12-13T04:10:40+00:00",
+      "source": "bd-pratidin.com",
+      "publisherName": "bd-pratidin.com",
       "sourceEvidence": [
+        "bd-pratidin.com",
         "কালের কণ্ঠ"
       ],
       "sourceLinks": [
+        {
+          "name": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/national/2026/12/13/1338296"
+        },
         {
           "name": "কালের কণ্ঠ",
           "url": "https://www.kalerkantho.com/online/national/2026/12/13/1779782"
@@ -1782,6 +1745,12 @@
       "alertScope": "bangladesh",
       "isBreaking": true,
       "sourceStories": [
+        {
+          "name": "bd-pratidin.com",
+          "title": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা - bd-pratidin.com",
+          "summary": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/national/2026/12/13/1338296"
+        },
         {
           "name": "কালের কণ্ঠ",
           "title": "সৌদিতে হুতি হামলায় ২ বাংলাদেশি নিহত, পররাষ্ট্র মন্ত্রণালয়ের নিন্দা - কালের কণ্ঠ",
@@ -1795,7 +1764,7 @@
           "url": "https://www.kalerkantho.com/print-edition/last-page/2026/12/12/1779413"
         }
       ],
-      "corroborationCount": 1,
+      "corroborationCount": 2,
       "alertEventId": "e4a883740896d41dc7fd2fcfbfee7bca"
     },
     {
