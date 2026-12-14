@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-14T11:35:58.481352+00:00",
-  "updatedAt": "2026-12-14T11:35:58.481352+00:00",
+  "generatedAt": "2026-12-14T11:50:43.973317+00:00",
+  "updatedAt": "2026-12-14T11:50:43.973317+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 33,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 7,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 35,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 27,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bangla Tribune",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 17,
+      "fallbackItems": 18,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 23,
+      "fallbackItems": 24,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -257,17 +257,17 @@
     {
       "name": "Samakal",
       "domain": "samakal.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Dhaka Post",
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 17,
+      "fallbackItems": 16,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Chandpur Times",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 1,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,8 +840,43 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 30,
+  "candidateCount": 31,
   "alertItems": [
+    {
+      "title": "সোনাদিয়ায় সাগরে গোসলে নেমে বিশ্ববিদ্যালয় শিক্ষার্থীর মৃত্যু, উদ্ধার আরেকজন",
+      "summary": "কক্সবাজারের মহেশখালীর সোনাদিয়া দ্বীপে সমুদ্রে গোসল করতে নেমে প্রবল ঢেউয়ের তোড়ে ভেসে গিয়ে প্রাণ হারিয়েছেন রাজধানীর বাংলাদেশ ইউনিভার্সিটির শিক্ষার্থী সাদমান আহমেদ সেভাজ (২৬)। এ ঘটনায় হাদী নামের আরেক পর্যটককে মুমূর্ষু অবস্থায় উদ্ধার করা হয়েছে। সোমবার (১৪ ডিসেম্বর) দুপুর ১টার দিকে সোনাদিয়া দ্বীপের সমুদ্রসৈকতে এ দুর্ঘটনা ঘটে। মহেশখালী থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) আব্দুস সোলতান ঘটনার সত্যতা […] The post সোনাদিয়ায় সাগরে গোসলে নেমে বিশ্ববিদ্যালয় শিক্ষার্থীর মৃত্যু, উদ্ধার আরেকজন appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/sonadia-sea-beach-university-student-death/",
+      "publisherUrl": "https://dainikazadi.net/sonadia-sea-beach-university-student-death/",
+      "publishedAt": "2026-12-14T11:35:41+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/sonadia-sea-beach-university-student-death/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "সোনাদিয়ায় সাগরে গোসলে নেমে বিশ্ববিদ্যালয় শিক্ষার্থীর মৃত্যু, উদ্ধার আরেকজন",
+          "summary": "কক্সবাজারের মহেশখালীর সোনাদিয়া দ্বীপে সমুদ্রে গোসল করতে নেমে প্রবল ঢেউয়ের তোড়ে ভেসে গিয়ে প্রাণ হারিয়েছেন রাজধানীর বাংলাদেশ ইউনিভার্সিটির শিক্ষার্থী সাদমান আহমেদ সেভাজ (২৬)। এ ঘটনায় হাদী নামের আরেক পর্যটককে মুমূর্ষু অবস্থায় উদ্ধার করা হয়েছে। সোমবার (১৪ ডিসেম্বর) দুপুর ১টার দিকে সোনাদিয়া দ্বীপের সমুদ্রসৈকতে এ দুর্ঘটনা ঘটে। মহেশখালী থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) আব্দুস সোলতান ঘটনার সত্যতা […] The post সোনাদিয়ায় সাগরে গোসলে নেমে বিশ্ববিদ্যালয় শিক্ষার্থীর মৃত্যু, উদ্ধার আরেকজন appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/sonadia-sea-beach-university-student-death/",
+          "incidentDateText": "সোমবার (১৪ ডিসেম্বর)",
+          "incidentTimeText": "দুপুর ১টার দিকে",
+          "incidentTimeSource": "Dainik Azadi",
+          "locationText": "মহেশখালী থানার"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "5f35ba0f0ee6bdec01748d0dc55b334a"
+    },
     {
       "title": "রাউজানে এমপি গিয়াসউদ্দিন কাদের চৌধুরীর বাড়িতে দুর্বৃত্তদের গু/লিবর্ষণ | Gunfire - United News of Bangladesh",
       "summary": "রাউজানে এমপি গিয়াসউদ্দিন কাদের চৌধুরীর বাড়িতে দুর্বৃত্তদের গু/লিবর্ষণ | Gunfire United News of Bangladesh",
@@ -872,6 +907,54 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "747107338fddaf3514e321cbdc4626a2"
+    },
+    {
+      "title": "সার্বিয়ায় কারখানায় বিস্ফোরণ, প্রাণ গেল বাংলাদেশি প্রবাসীর - কালের কণ্ঠ",
+      "summary": "সার্বিয়ায় কারখানায় বিস্ফোরণ, প্রাণ গেল বাংলাদেশি প্রবাসীর কালের কণ্ঠ",
+      "link": "https://www.kalerkantho.com/online/world/2026/12/14/1780366",
+      "publisherUrl": "https://www.kalerkantho.com/online/world/2026/12/14/1780366",
+      "publishedAt": "2026-12-14T09:54:16+00:00",
+      "source": "কালের কণ্ঠ",
+      "publisherName": "কালের কণ্ঠ",
+      "sourceEvidence": [
+        "কালের কণ্ঠ",
+        "The Daily Ittefaq"
+      ],
+      "sourceLinks": [
+        {
+          "name": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/world/2026/12/14/1780366"
+        },
+        {
+          "name": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/826262/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A7-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E2%80%99%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "কালের কণ্ঠ",
+          "title": "সার্বিয়ায় কারখানায় বিস্ফোরণ, প্রাণ গেল বাংলাদেশি প্রবাসীর - কালের কণ্ঠ",
+          "summary": "সার্বিয়ায় কারখানায় বিস্ফোরণ, প্রাণ গেল বাংলাদেশি প্রবাসীর কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/world/2026/12/14/1780366"
+        },
+        {
+          "name": "The Daily Ittefaq",
+          "title": "সার্বিয়ায় বিস্ফোরণে ১ প্রবাসী বাংলাদেশি নি’হত - The Daily Ittefaq",
+          "summary": "সার্বিয়ায় বিস্ফোরণে ১ প্রবাসী বাংলাদেশি নি’হত The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/826262/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A7-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E2%80%99%E0%A6%B9%E0%A6%A4"
+        },
+        {
+          "name": "কালের কণ্ঠ",
+          "title": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ বাংলাদেশি মারা গেছেন - কালের কণ্ঠ",
+          "summary": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ বাংলাদেশি মারা গেছেন কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/nrb/2026/12/14/1780302"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "e121b9f0b3b0f76fa9a7803b084a3f8b"
     },
     {
       "title": "ফটিকছড়িতে আগুনে পুড়ে বৃদ্ধের মৃত্যু, মারা গেছে ৪ গরু",
@@ -975,37 +1058,6 @@
       "alertEventId": "f59bd2aac5cbce207a1b3d6443ff80ba"
     },
     {
-      "title": "সার্বিয়ায় বিস্ফোরণে ১ প্রবাসী বাংলাদেশি নি’হত - The Daily Ittefaq",
-      "summary": "সার্বিয়ায় বিস্ফোরণে ১ প্রবাসী বাংলাদেশি নি’হত The Daily Ittefaq",
-      "link": "https://www.ittefaq.com.bd/826262/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A7-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E2%80%99%E0%A6%B9%E0%A6%A4",
-      "publisherUrl": "https://www.ittefaq.com.bd/826262/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A7-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E2%80%99%E0%A6%B9%E0%A6%A4",
-      "publishedAt": "2026-12-14T07:17:45+00:00",
-      "source": "The Daily Ittefaq",
-      "publisherName": "The Daily Ittefaq",
-      "sourceEvidence": [
-        "The Daily Ittefaq"
-      ],
-      "sourceLinks": [
-        {
-          "name": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/826262/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A7-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E2%80%99%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "The Daily Ittefaq",
-          "title": "সার্বিয়ায় বিস্ফোরণে ১ প্রবাসী বাংলাদেশি নি’হত - The Daily Ittefaq",
-          "summary": "সার্বিয়ায় বিস্ফোরণে ১ প্রবাসী বাংলাদেশি নি’হত The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/826262/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A7%A7-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E2%80%99%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "3a3c50e412be7555383752329385912d"
-    },
-    {
       "title": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ এক বাংলাদেশি, আহত কয়েকজন - Manab Zamin",
       "summary": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ এক বাংলাদেশি, আহত কয়েকজন Manab Zamin",
       "link": "https://www.mzamin.com/article/69794",
@@ -1074,8 +1126,7 @@
           "name": "Banglanews24",
           "title": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশি নিহত - Banglanews24",
           "summary": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশি নিহত Banglanews24",
-          "url": "https://www.banglanews24.com/national/news/bd/1699795.details",
-          "incidentDateText": "১৪ ডিসেম্বর"
+          "url": "https://www.banglanews24.com/national/news/bd/1699795.details"
         }
       ],
       "corroborationCount": 2,
@@ -1142,37 +1193,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "587ca97476baefbccce2747235fdeda2"
-    },
-    {
-      "title": "কুমিল্লায় সড়ক দুর্ঘটনায় নিহত ১ - Jamuna Television",
-      "summary": "কুমিল্লায় সড়ক দুর্ঘটনায় নিহত ১ Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/669728",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669728",
-      "publishedAt": "2026-12-14T03:47:30+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669728"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "কুমিল্লায় সড়ক দুর্ঘটনায় নিহত ১ - Jamuna Television",
-          "summary": "কুমিল্লায় সড়ক দুর্ঘটনায় নিহত ১ Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669728"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f28be9839d786178672bd30c4ba0c9d6"
     },
     {
       "title": "বাংলাদেশের ব্যাটিং ধসের পর বজ্রবৃষ্টির জয় - bdnews24.com",
@@ -1247,7 +1267,8 @@
       "sourceEvidence": [
         "দৈনিক ইনকিলাব",
         "Daily Naya Diganta",
-        "The Daily Ittefaq"
+        "The Daily Ittefaq",
+        "SAMAKAL"
       ],
       "sourceLinks": [
         {
@@ -1261,6 +1282,10 @@
         {
           "name": "The Daily Ittefaq",
           "url": "https://www.ittefaq.com.bd/826165/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A6%86%E0%A6%B9%E0%A6%A4"
+        },
+        {
+          "name": "SAMAKAL",
+          "url": "https://samakal.com/bangladesh/article/388089/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%87%E0%A6%BE%E0%A6%81%E0%A6%9C-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%95%E0%A7%9F%E0%A7%87%E0%A6%95%E0%A6%9C%E0%A6%A8"
         }
       ],
       "category": "Bangladesh",
@@ -1286,14 +1311,14 @@
           "url": "https://www.ittefaq.com.bd/826165/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A6%86%E0%A6%B9%E0%A6%A4"
         },
         {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "মাদারীপুরে ককটেল বিস্ফোরণে আনসার ব্যাটালিয়ন সদস্য আহত - দৈনিক ইনকিলাব",
-          "summary": "মাদারীপুরে ককটেল বিস্ফোরণে আনসার ব্যাটালিয়ন সদস্য আহত দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/news/974244"
+          "name": "SAMAKAL",
+          "title": "সার্বিয়ায় কারখানায় বিস্ফোরণে এক বাংলাদেশি নিখোঁজ, আহত কয়েকজন - SAMAKAL",
+          "summary": "সার্বিয়ায় কারখানায় বিস্ফোরণে এক বাংলাদেশি নিখোঁজ, আহত কয়েকজন SAMAKAL",
+          "url": "https://samakal.com/bangladesh/article/388089/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%87%E0%A6%BE%E0%A6%81%E0%A6%9C-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%95%E0%A7%9F%E0%A7%87%E0%A6%95%E0%A6%9C%E0%A6%A8"
         }
       ],
-      "corroborationCount": 3,
-      "alertEventId": "17743ee0a2568b82e7d2e9098fd4d830"
+      "corroborationCount": 4,
+      "alertEventId": "e0857d5755d539cd9e2a95bc65e35c6e"
     },
     {
       "title": "সউদী আরবে হুথিদের ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত হওয়ায় ঢাকার নিন্দা - দৈনিক ইনকিলাব",
@@ -1530,37 +1555,6 @@
       "alertEventId": "783f9ac214f3e00af76b5b3f76f00480"
     },
     {
-      "title": "ফুচকার দোকানে বসা নিয়ে শিক্ষার্থী-ব্যবসায়ীদের সংঘর্ষ, আহত ১০ - dhakapost.com",
-      "summary": "ফুচকার দোকানে বসা নিয়ে শিক্ষার্থী-ব্যবসায়ীদের সংঘর্ষ, আহত ১০ dhakapost.com",
-      "link": "https://www.dhakapost.com/campus/505115",
-      "publisherUrl": "https://www.dhakapost.com/campus/505115",
-      "publishedAt": "2026-12-13T13:59:25+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/campus/505115"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "ফুচকার দোকানে বসা নিয়ে শিক্ষার্থী-ব্যবসায়ীদের সংঘর্ষ, আহত ১০ - dhakapost.com",
-          "summary": "ফুচকার দোকানে বসা নিয়ে শিক্ষার্থী-ব্যবসায়ীদের সংঘর্ষ, আহত ১০ dhakapost.com",
-          "url": "https://www.dhakapost.com/campus/505115"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b3a9407607dcc433b3eb61b9a224f7d4"
-    },
-    {
       "title": "দুই বস্তা ককটেল উদ্ধার, ছাত্রলীগের তিন নেতা-কর্মী কারাগারে - Dhaka Tribune Bangla",
       "summary": "দুই বস্তা ককটেল উদ্ধার, ছাত্রলীগের তিন নেতা-কর্মী কারাগারে Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/114865/%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80",
@@ -1623,20 +1617,20 @@
       "alertEventId": "4bd63d774f04440146dd02252ed71cad"
     },
     {
-      "title": "সার্বিয়ায় বিস্ফোরণে নিহতদের প্রতি বাংলাদেশের শোক, এক বাংলাদেশি নিখোঁজ - Daily Observer",
-      "summary": "সার্বিয়ায় বিস্ফোরণে নিহতদের প্রতি বাংলাদেশের শোক, এক বাংলাদেশি নিখোঁজ Daily Observer",
-      "link": "https://bn.observerbd.com/news/153632",
-      "publisherUrl": "https://bn.observerbd.com/news/153632",
-      "publishedAt": "2026-12-13T11:46:00+00:00",
-      "source": "Daily Observer",
-      "publisherName": "Daily Observer",
+      "title": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাড়ছে প্রাণহানি, নিখোঁজ এক বাংলাদেশি - কালের কণ্ঠ",
+      "summary": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাড়ছে প্রাণহানি, নিখোঁজ এক বাংলাদেশি কালের কণ্ঠ",
+      "link": "https://www.kalerkantho.com/online/world/2026/12/13/1779963",
+      "publisherUrl": "https://www.kalerkantho.com/online/world/2026/12/13/1779963",
+      "publishedAt": "2026-12-13T11:51:13+00:00",
+      "source": "কালের কণ্ঠ",
+      "publisherName": "কালের কণ্ঠ",
       "sourceEvidence": [
-        "Daily Observer"
+        "কালের কণ্ঠ"
       ],
       "sourceLinks": [
         {
-          "name": "Daily Observer",
-          "url": "https://bn.observerbd.com/news/153632"
+          "name": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/world/2026/12/13/1779963"
         }
       ],
       "category": "Bangladesh",
@@ -1644,14 +1638,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Daily Observer",
-          "title": "সার্বিয়ায় বিস্ফোরণে নিহতদের প্রতি বাংলাদেশের শোক, এক বাংলাদেশি নিখোঁজ - Daily Observer",
-          "summary": "সার্বিয়ায় বিস্ফোরণে নিহতদের প্রতি বাংলাদেশের শোক, এক বাংলাদেশি নিখোঁজ Daily Observer",
-          "url": "https://bn.observerbd.com/news/153632"
+          "name": "কালের কণ্ঠ",
+          "title": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাড়ছে প্রাণহানি, নিখোঁজ এক বাংলাদেশি - কালের কণ্ঠ",
+          "summary": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাড়ছে প্রাণহানি, নিখোঁজ এক বাংলাদেশি কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/world/2026/12/13/1779963"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "64a7edf174c8a9108ffcb51c40dfeffb"
+      "alertEventId": "40a9a6be6b84b5fb1f3ff26ebbb62da8"
     }
   ]
 }
