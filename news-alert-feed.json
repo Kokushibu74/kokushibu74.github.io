@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-14T15:50:33.958245+00:00",
-  "updatedAt": "2026-12-14T15:50:33.958245+00:00",
+  "generatedAt": "2026-12-14T16:05:35.434262+00:00",
+  "updatedAt": "2026-12-14T16:05:35.434262+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 9,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 33,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 22,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 8,
+      "fallbackItems": 7,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -347,17 +347,17 @@
     {
       "name": "Jamuna TV",
       "domain": "jamuna.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV",
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "BD24Live",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 30,
+  "candidateCount": 29,
   "alertItems": [
+    {
+      "title": "রামেক হাসপাতালে আনসার-রাবি শিক্ষার্থীদের সংঘর্ষ, ভাঙচুর",
+      "summary": "রাজশাহী মেডিকেল কলেজ (রামেক) হাসপাতালে পাঁচ মাস বয়সী এক শিশুর স্বজনদের সঙ্গে দায়িত্বরত আনসার সদস্যদের বাগবিতণ্ডাকে...",
+      "link": "https://www.jagonews24.com/country/news/1190378",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1190378",
+      "publishedAt": "2026-12-14T15:55:53+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1190378"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "রামেক হাসপাতালে আনসার-রাবি শিক্ষার্থীদের সংঘর্ষ, ভাঙচুর",
+          "summary": "রাজশাহী মেডিকেল কলেজ (রামেক) হাসপাতালে পাঁচ মাস বয়সী এক শিশুর স্বজনদের সঙ্গে দায়িত্বরত আনসার সদস্যদের বাগবিতণ্ডাকে...",
+          "url": "https://www.jagonews24.com/country/news/1190378"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "e7237508c5075fc9dffd63f3280b2d52"
+    },
     {
       "title": "সোনাদিয়ায় গোসলে নেমে ভেসে গেলেন শিক্ষার্থী, দুই ঘণ্টা পর মরদেহ উদ্ধার",
       "summary": "কক্সবাজারের মহেশখালীর সোনাদিয়া দ্বীপে সমুদ্রে গোসল করতে নেমে ঢেউ ও স্রোতের তোড়ে ভেসে গিয়ে সাদমান আহমেদ সেভাজ নামে এক বিশ্ববিদ্যালয় শিক্ষার্থীর মৃত্যু হয়েছে । এ ঘটনায় মোহাম্মদ হাদি নামে আরও এক তরুণকে জীবিত উদ্ধার করা হয়েছে। সোমবার (১৪ ডিসেম্বর) দুপুর ১টার দিকে সোনাদিয়া দ্বীপের সমুদ্রসৈকতে এ দুর্ঘটনা ঘটে। নিহত সাদমান আহমেদ সেভাজ বাংলাদেশ ইউনিভার্সিটি অব […] The post সোনাদিয়ায় গোসলে নেমে ভেসে গেলেন শিক্ষার্থী, দুই ঘণ্টা পর মরদেহ উদ্ধার appeared first on চট্টগ্রাম নিউজ .",
@@ -871,7 +902,7 @@
           "incidentDateText": "সোমবার (১৪ ডিসেম্বর)",
           "incidentTimeText": "দুপুর ১টার দিকে",
           "incidentTimeSource": "Chattogram News",
-          "locationText": "স্থানীয় পর্যটন এলাকায়"
+          "locationText": "স্থানীয় পর্যটন এলাকায়, কলেজ গেইট এলাকায়"
         }
       ],
       "corroborationCount": 1,
@@ -940,37 +971,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "a61c0257c36733279a952cb1f726f3eb"
-    },
-    {
-      "title": "চাঁদা না পেয়ে হাউজিং কোম্পানির প্রজেক্টে হামলার অভিযোগ",
-      "summary": "নোয়াখালীতে চাঁদার দাবিতে স্থানীয় একটি হাউজিং কোম্পানির প্রজেক্টে হামলার অভিযোগ উঠেছে জেলা মৎস্যজীবী দলের আহ্বায়ক আলা উদ্দিনের বিরুদ্ধে...",
-      "link": "https://www.jagonews24.com/country/news/1190364",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1190364",
-      "publishedAt": "2026-12-14T15:24:41+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1190364"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "চাঁদা না পেয়ে হাউজিং কোম্পানির প্রজেক্টে হামলার অভিযোগ",
-          "summary": "নোয়াখালীতে চাঁদার দাবিতে স্থানীয় একটি হাউজিং কোম্পানির প্রজেক্টে হামলার অভিযোগ উঠেছে জেলা মৎস্যজীবী দলের আহ্বায়ক আলা উদ্দিনের বিরুদ্ধে...",
-          "url": "https://www.jagonews24.com/country/news/1190364"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f7551db71c8613ad343eabd1a1f5ad0b"
     },
     {
       "title": "কচুয়ায় নানাবাড়িতে বেড়াতে গিয়ে বালুভর্তি ট্রাকের চাপায় প্রাণ গেল শিশুর",
@@ -1095,8 +1095,6 @@
           "summary": "খাগড়াছড়ির পানছড়িতে দুর্বৃত্তের গুলিতে একজন নিহত ও আরেকজন আহত হয়েছে। সোমবার রাত পৌনে ৭ টার দিকে পানছড়ি উপজেলা কলেজ গেইট এলাকায় এ ঘটনা ঘটে। নিহত বিনয় বিকাশ চাকমা কলেজ গেইট এলাকার বাসিন্দা ও চায়ের দোকান করতেন। তিনি পার্বত্য চট্টগ্রাম জনসংহতি সমিতি পানছড়ি শাখার সভাপতি রন জীবন চাকমা বড় ভাই। আহত ব্যক্তির নাম সুশীল চাকমা ঝন্টু। […] The post খাগড়াছড়িতে দুর্বৃত্তের গুলিতে নিহত ১, আহত ১ appeared first on চট্টগ্রাম নিউজ .",
           "url": "https://chattogramnews.com/archives/162411",
           "incidentDateText": "১৪ ডিসেম্বর ২০২৬",
-          "incidentTimeText": "দুপুর ১২টা ৪০ মিনিটে",
-          "incidentTimeSource": "Chattogram News",
           "locationText": "কলেজ গেইট এলাকায়, পানছড়ি থানার"
         }
       ],
@@ -1389,37 +1387,6 @@
       ],
       "corroborationCount": 3,
       "alertEventId": "79722ebe39548ed1f265cd8edac0608b"
-    },
-    {
-      "title": "সার্বিয়ায় ভয়াবহ বিস্ফোরণে এক বাংলাদেশি নিহত - Channel 24",
-      "summary": "সার্বিয়ায় ভয়াবহ বিস্ফোরণে এক বাংলাদেশি নিহত Channel 24",
-      "link": "https://www.channel24bd.tv/national/article/364935/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publisherUrl": "https://www.channel24bd.tv/national/article/364935/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publishedAt": "2026-12-14T06:40:15+00:00",
-      "source": "Channel 24",
-      "publisherName": "Channel 24",
-      "sourceEvidence": [
-        "Channel 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/national/article/364935/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Channel 24",
-          "title": "সার্বিয়ায় ভয়াবহ বিস্ফোরণে এক বাংলাদেশি নিহত - Channel 24",
-          "summary": "সার্বিয়ায় ভয়াবহ বিস্ফোরণে এক বাংলাদেশি নিহত Channel 24",
-          "url": "https://www.channel24bd.tv/national/article/364935/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "3127dfda9007e830297f2f4112800205"
     },
     {
       "title": "কুমিল্লায় সড়ক দুর্ঘটনায় নিহত ১, আহত স্ত্রী-ছেলে - Dhaka Tribune Bangla",
