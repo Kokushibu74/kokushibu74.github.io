@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-14T07:45:45.197311+00:00",
-  "updatedAt": "2026-12-14T07:45:45.197311+00:00",
+  "generatedAt": "2026-12-14T07:55:54.841889+00:00",
+  "updatedAt": "2026-12-14T07:55:54.841889+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 48,
-  "failedSourceCount": 7,
-  "directHealthySourceCount": 13,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 42,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 27,
+  "healthySourceCount": 44,
+  "failedSourceCount": 11,
+  "directHealthySourceCount": 11,
+  "fallbackHealthySourceCount": 33,
+  "directFailedSourceCount": 44,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Observer",
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "The read operation timed out",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -392,17 +392,17 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bhorer Kagoj",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 17,
+      "fallbackItems": 16,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -827,20 +827,20 @@
     {
       "name": "RTV News YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     }
   ],
-  "candidateCount": 35,
+  "candidateCount": 34,
   "alertItems": [
     {
       "title": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাংলাদেশি নিহত, আহত কয়েকজন",
@@ -873,37 +873,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "f59bd2aac5cbce207a1b3d6443ff80ba"
-    },
-    {
-      "title": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ বাংলাদেশি মারা গেছেন - কালের কণ্ঠ",
-      "summary": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ বাংলাদেশি মারা গেছেন কালের কণ্ঠ",
-      "link": "https://www.kalerkantho.com/online/nrb/2026/12/14/1780302",
-      "publisherUrl": "https://www.kalerkantho.com/online/nrb/2026/12/14/1780302",
-      "publishedAt": "2026-12-14T06:54:22+00:00",
-      "source": "কালের কণ্ঠ",
-      "publisherName": "কালের কণ্ঠ",
-      "sourceEvidence": [
-        "কালের কণ্ঠ"
-      ],
-      "sourceLinks": [
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/nrb/2026/12/14/1780302"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ বাংলাদেশি মারা গেছেন - কালের কণ্ঠ",
-          "summary": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ বাংলাদেশি মারা গেছেন কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/nrb/2026/12/14/1780302"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "e121b9f0b3b0f76fa9a7803b084a3f8b"
     },
     {
       "title": "সার্বিয়ায় বিস্ফোরণে বাংলাদেশি নিহত, অনেকে আহত - Bangla Tribune",
@@ -946,38 +915,6 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "79722ebe39548ed1f265cd8edac0608b"
-    },
-    {
-      "title": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশির মৃত‌্যু - dhakapost.com",
-      "summary": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশির মৃত‌্যু dhakapost.com",
-      "link": "https://www.dhakapost.com/probash/505226",
-      "publisherUrl": "https://www.dhakapost.com/probash/505226",
-      "publishedAt": "2026-12-14T05:30:24+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/probash/505226"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশির মৃত‌্যু - dhakapost.com",
-          "summary": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশির মৃত‌্যু dhakapost.com",
-          "url": "https://www.dhakapost.com/probash/505226",
-          "incidentDateText": "১৪ ডিসেম্বর ২০২৬"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "425022ce0f212f7acfda0db74619fc7a"
     },
     {
       "title": "কুমিল্লায় সড়ক দুর্ঘটনায় নিহত ১ - Jamuna Television",
@@ -1138,11 +1075,43 @@
           "name": "bdnews24.com",
           "title": "সার্বিয়ায় কারখানায় বিস্ফোরণ: ১ বাংলাদেশি নিখোঁজ, আহত কয়েকজন - bdnews24.com",
           "summary": "সার্বিয়ায় কারখানায় বিস্ফোরণ: ১ বাংলাদেশি নিখোঁজ, আহত কয়েকজন bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/929bh1vzux"
+          "url": "https://bangla.bdnews24.com/bangladesh/929bh1vzux",
+          "locationText": "কিলোমিটার দূরে বারিচ এলাকায়"
         }
       ],
       "corroborationCount": 4,
       "alertEventId": "8b779ea7eacfdb3b8273e295a13aea21"
+    },
+    {
+      "title": "সউদী আরবে হুথিদের ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত হওয়ায় ঢাকার নিন্দা - দৈনিক ইনকিলাব",
+      "summary": "সউদী আরবে হুথিদের ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত হওয়ায় ঢাকার নিন্দা দৈনিক ইনকিলাব",
+      "link": "https://dailyinqilab.com/national/article/974450",
+      "publisherUrl": "https://dailyinqilab.com/national/article/974450",
+      "publishedAt": "2026-12-13T17:56:02+00:00",
+      "source": "দৈনিক ইনকিলাব",
+      "publisherName": "দৈনিক ইনকিলাব",
+      "sourceEvidence": [
+        "দৈনিক ইনকিলাব"
+      ],
+      "sourceLinks": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/article/974450"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "সউদী আরবে হুথিদের ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত হওয়ায় ঢাকার নিন্দা - দৈনিক ইনকিলাব",
+          "summary": "সউদী আরবে হুথিদের ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত হওয়ায় ঢাকার নিন্দা দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/article/974450"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9358083712a062c9aa54ac2db4ed4752"
     },
     {
       "title": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশি নিহত - The Financial Express",
@@ -1255,6 +1224,37 @@
       "alertEventId": "d500562bf75a733c10c0cf57b3353163"
     },
     {
+      "title": "নেত্রকোণায় রাতের আঁধারে ৪ ভোটকেন্দ্রে অগ্নিসংযোগ - Jamuna Television",
+      "summary": "নেত্রকোণায় রাতের আঁধারে ৪ ভোটকেন্দ্রে অগ্নিসংযোগ Jamuna Television",
+      "link": "https://www.jamuna.tv/index.php/all-bangladesh/651339",
+      "publisherUrl": "https://www.jamuna.tv/index.php/all-bangladesh/651339",
+      "publishedAt": "2026-12-13T15:42:49+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/index.php/all-bangladesh/651339"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "নেত্রকোণায় রাতের আঁধারে ৪ ভোটকেন্দ্রে অগ্নিসংযোগ - Jamuna Television",
+          "summary": "নেত্রকোণায় রাতের আঁধারে ৪ ভোটকেন্দ্রে অগ্নিসংযোগ Jamuna Television",
+          "url": "https://www.jamuna.tv/index.php/all-bangladesh/651339"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "341b66970e9e19199e099df628364ae1"
+    },
+    {
       "title": "মৌলভীবাজার সীমান্তে শটগান, গুলি ও চারটি ককটেল উদ্ধার - Dhaka Tribune Bangla",
       "summary": "মৌলভীবাজার সীমান্তে শটগান, গুলি ও চারটি ককটেল উদ্ধার Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/114876/%E0%A6%AE%E0%A7%8C%E0%A6%B2%E0%A6%AD%E0%A7%80%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%B6%E0%A6%9F%E0%A6%97%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF-%E0%A6%93-%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2",
@@ -1360,20 +1360,25 @@
       "alertEventId": "ed0f5735f8ea421a3cc1da83fc9a9a7e"
     },
     {
-      "title": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাড়ছে প্রাণহানি, নিখোঁজ এক বাংলাদেশি - কালের কণ্ঠ",
-      "summary": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাড়ছে প্রাণহানি, নিখোঁজ এক বাংলাদেশি কালের কণ্ঠ",
-      "link": "https://www.kalerkantho.com/online/world/2026/12/13/1779963",
-      "publisherUrl": "https://www.kalerkantho.com/online/world/2026/12/13/1779963",
-      "publishedAt": "2026-12-13T11:51:13+00:00",
-      "source": "কালের কণ্ঠ",
-      "publisherName": "কালের কণ্ঠ",
+      "title": "ভারতকে বাংলাদেশে হামলার আমন্ত্রণ জানাচ্ছে আওয়ামী লীগ: রিজভী - দৈনিক ইনকিলাব",
+      "summary": "ভারতকে বাংলাদেশে হামলার আমন্ত্রণ জানাচ্ছে আওয়ামী লীগ: রিজভী দৈনিক ইনকিলাব",
+      "link": "https://dailyinqilab.com/politics/news/974236",
+      "publisherUrl": "https://dailyinqilab.com/politics/news/974236",
+      "publishedAt": "2026-12-13T12:14:04+00:00",
+      "source": "দৈনিক ইনকিলাব",
+      "publisherName": "দৈনিক ইনকিলাব",
       "sourceEvidence": [
-        "কালের কণ্ঠ"
+        "দৈনিক ইনকিলাব",
+        "Jugantor"
       ],
       "sourceLinks": [
         {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/world/2026/12/13/1779963"
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/politics/news/974236"
+        },
+        {
+          "name": "Jugantor",
+          "url": "https://www.jugantor.com/bnp/1198421"
         }
       ],
       "category": "Bangladesh",
@@ -1381,14 +1386,20 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "কালের কণ্ঠ",
-          "title": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাড়ছে প্রাণহানি, নিখোঁজ এক বাংলাদেশি - কালের কণ্ঠ",
-          "summary": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাড়ছে প্রাণহানি, নিখোঁজ এক বাংলাদেশি কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/world/2026/12/13/1779963"
+          "name": "দৈনিক ইনকিলাব",
+          "title": "ভারতকে বাংলাদেশে হামলার আমন্ত্রণ জানাচ্ছে আওয়ামী লীগ: রিজভী - দৈনিক ইনকিলাব",
+          "summary": "ভারতকে বাংলাদেশে হামলার আমন্ত্রণ জানাচ্ছে আওয়ামী লীগ: রিজভী দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/politics/news/974236"
+        },
+        {
+          "name": "Jugantor",
+          "title": "ভারতকে বাংলাদেশে হামলার আমন্ত্রণ জানাচ্ছে আওয়ামী লীগ - Jugantor",
+          "summary": "ভারতকে বাংলাদেশে হামলার আমন্ত্রণ জানাচ্ছে আওয়ামী লীগ Jugantor",
+          "url": "https://www.jugantor.com/bnp/1198421"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "40a9a6be6b84b5fb1f3ff26ebbb62da8"
+      "corroborationCount": 2,
+      "alertEventId": "74aeb42210193b383c3f96f97d20b403"
     },
     {
       "title": "সার্বিয়ায় বিস্ফোরণে নিহতদের প্রতি বাংলাদেশের শোক, এক বাংলাদেশি নিখোঁজ - Daily Observer",
@@ -1464,37 +1475,6 @@
       "alertEventId": "ee3a37c41d71e82e6055736fdcbf0421"
     },
     {
-      "title": "ভারতকে বাংলাদেশে হামলার আমন্ত্রণ জানাচ্ছে আওয়ামী লীগ - Jugantor",
-      "summary": "ভারতকে বাংলাদেশে হামলার আমন্ত্রণ জানাচ্ছে আওয়ামী লীগ Jugantor",
-      "link": "https://www.jugantor.com/bnp/1198421",
-      "publisherUrl": "https://www.jugantor.com/bnp/1198421",
-      "publishedAt": "2026-12-13T11:10:36+00:00",
-      "source": "Jugantor",
-      "publisherName": "Jugantor",
-      "sourceEvidence": [
-        "Jugantor"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jugantor",
-          "url": "https://www.jugantor.com/bnp/1198421"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jugantor",
-          "title": "ভারতকে বাংলাদেশে হামলার আমন্ত্রণ জানাচ্ছে আওয়ামী লীগ - Jugantor",
-          "summary": "ভারতকে বাংলাদেশে হামলার আমন্ত্রণ জানাচ্ছে আওয়ামী লীগ Jugantor",
-          "url": "https://www.jugantor.com/bnp/1198421"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "74aeb42210193b383c3f96f97d20b403"
-    },
-    {
       "title": "আ. লীগ মানে সাতটি ককটেল, গোপালগঞ্জ লিমিটেড: স্বরাষ্ট্রমন্ত্রী - Risingbd.com",
       "summary": "আ. লীগ মানে সাতটি ককটেল, গোপালগঞ্জ লিমিটেড: স্বরাষ্ট্রমন্ত্রী Risingbd.com",
       "link": "https://www.risingbd.com/bangladesh/news/675364",
@@ -1557,26 +1537,26 @@
       "alertEventId": "db05f7dfd8245d483f63429308ca4c8a"
     },
     {
-      "title": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশি নিখোঁজ, আহত কয়েকজন - Ekattor Television",
-      "summary": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশি নিখোঁজ, আহত কয়েকজন Ekattor Television",
-      "link": "https://ekattor.tv/news/352754",
-      "publisherUrl": "https://ekattor.tv/news/352754",
-      "publishedAt": "2026-12-13T09:36:56+00:00",
-      "source": "Ekattor Television",
-      "publisherName": "Ekattor Television",
+      "title": "সার্বিয়ায় কারখানায় বিস্ফোরণ: নিখোঁজ এক বাংলাদেশি, আহত আরও কয়েকজন - Channel 24",
+      "summary": "সার্বিয়ায় কারখানায় বিস্ফোরণ: নিখোঁজ এক বাংলাদেশি, আহত আরও কয়েকজন Channel 24",
+      "link": "https://www.channel24bd.tv/national/article/364765/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3:-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%95%E0%A7%9F%E0%A7%87%E0%A6%95%E0%A6%9C%E0%A6%A8",
+      "publisherUrl": "https://www.channel24bd.tv/national/article/364765/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3:-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%95%E0%A7%9F%E0%A7%87%E0%A6%95%E0%A6%9C%E0%A6%A8",
+      "publishedAt": "2026-12-13T09:54:00+00:00",
+      "source": "Channel 24",
+      "publisherName": "Channel 24",
       "sourceEvidence": [
+        "Channel 24",
         "Ekattor Television",
-        "dhakapost.com",
         "Banglanews24"
       ],
       "sourceLinks": [
         {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/news/352754"
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/national/article/364765/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3:-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%95%E0%A7%9F%E0%A7%87%E0%A6%95%E0%A6%9C%E0%A6%A8"
         },
         {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/national/505007"
+          "name": "Ekattor Television",
+          "url": "https://ekattor.tv/news/352754"
         },
         {
           "name": "Banglanews24",
@@ -1588,16 +1568,16 @@
       "isBreaking": true,
       "sourceStories": [
         {
+          "name": "Channel 24",
+          "title": "সার্বিয়ায় কারখানায় বিস্ফোরণ: নিখোঁজ এক বাংলাদেশি, আহত আরও কয়েকজন - Channel 24",
+          "summary": "সার্বিয়ায় কারখানায় বিস্ফোরণ: নিখোঁজ এক বাংলাদেশি, আহত আরও কয়েকজন Channel 24",
+          "url": "https://www.channel24bd.tv/national/article/364765/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3:-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%95%E0%A7%9F%E0%A7%87%E0%A6%95%E0%A6%9C%E0%A6%A8"
+        },
+        {
           "name": "Ekattor Television",
           "title": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশি নিখোঁজ, আহত কয়েকজন - Ekattor Television",
           "summary": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশি নিখোঁজ, আহত কয়েকজন Ekattor Television",
           "url": "https://ekattor.tv/news/352754"
-        },
-        {
-          "name": "dhakapost.com",
-          "title": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশি নিখোঁজ, আহত কয়েকজন - dhakapost.com",
-          "summary": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশি নিখোঁজ, আহত কয়েকজন dhakapost.com",
-          "url": "https://www.dhakapost.com/national/505007"
         },
         {
           "name": "Banglanews24",
@@ -1670,37 +1650,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "459e765ecc5df0e5798f6cd23a764848"
-    },
-    {
-      "title": "সচিবালয়ের ভেতরে ককটেল বিস্ফোরণ - dhakapost.com",
-      "summary": "সচিবালয়ের ভেতরে ককটেল বিস্ফোরণ dhakapost.com",
-      "link": "https://www.dhakapost.com/national/504973",
-      "publisherUrl": "https://www.dhakapost.com/national/504973",
-      "publishedAt": "2026-12-13T07:49:08+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/national/504973"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "সচিবালয়ের ভেতরে ককটেল বিস্ফোরণ - dhakapost.com",
-          "summary": "সচিবালয়ের ভেতরে ককটেল বিস্ফোরণ dhakapost.com",
-          "url": "https://www.dhakapost.com/national/504973"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "cdf18d4207e416f0fa6b6b765407a02f"
     }
   ]
 }
