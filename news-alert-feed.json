@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-14T15:36:06.359058+00:00",
-  "updatedAt": "2026-12-14T15:36:06.359058+00:00",
+  "generatedAt": "2026-12-14T15:50:33.958245+00:00",
+  "updatedAt": "2026-12-14T15:50:33.958245+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
   "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 34,
+  "fallbackHealthySourceCount": 36,
   "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 34,
+  "fallbackOnlySourceCount": 36,
   "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 7,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 23,
+      "fallbackItems": 22,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -317,17 +317,17 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Channel 24",
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -512,17 +512,17 @@
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Janakantha",
@@ -693,6 +693,21 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
+    },
+    {
+      "name": "Daily Purbanchal",
+      "domain": "purbanchal.com",
+      "status": "healthy",
       "directStatus": "healthy",
       "directError": null,
       "fallbackStatus": "not_needed",
@@ -703,21 +718,6 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "direct_healthy"
-    },
-    {
-      "name": "Daily Purbanchal",
-      "domain": "purbanchal.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 1,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 35,
+  "candidateCount": 30,
   "alertItems": [
     {
       "title": "সোনাদিয়ায় গোসলে নেমে ভেসে গেলেন শিক্ষার্থী, দুই ঘণ্টা পর মরদেহ উদ্ধার",
@@ -942,39 +942,6 @@
       "alertEventId": "a61c0257c36733279a952cb1f726f3eb"
     },
     {
-      "title": "খাগড়াছড়িতে দুর্বৃত্তের গুলিতে নিহত ১, আহত ১",
-      "summary": "খাগড়াছড়ির পানছড়িতে দুর্বৃত্তের গুলিতে একজন নিহত ও আরেকজন আহত হয়েছে। সোমবার রাত পৌনে ৭ টার দিকে পানছড়ি উপজেলা কলেজ গেইট এলাকায় এ ঘটনা ঘটে। নিহত বিনয় বিকাশ চাকমা কলেজ গেইট এলাকার বাসিন্দা ও চায়ের দোকান করতেন। তিনি পার্বত্য চট্টগ্রাম জনসংহতি সমিতি পানছড়ি শাখার সভাপতি রন জীবন চাকমা বড় ভাই। আহত ব্যক্তির নাম সুশীল চাকমা ঝন্টু। […] The post খাগড়াছড়িতে দুর্বৃত্তের গুলিতে নিহত ১, আহত ১ appeared first on চট্টগ্রাম নিউজ .",
-      "link": "https://chattogramnews.com/archives/162414",
-      "publisherUrl": "https://chattogramnews.com/archives/162414",
-      "publishedAt": "2026-12-14T15:26:11+00:00",
-      "source": "Chattogram News",
-      "publisherName": "Chattogram News",
-      "sourceEvidence": [
-        "Chattogram News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chattogram News",
-          "url": "https://chattogramnews.com/archives/162414"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chattogram News",
-          "title": "খাগড়াছড়িতে দুর্বৃত্তের গুলিতে নিহত ১, আহত ১",
-          "summary": "খাগড়াছড়ির পানছড়িতে দুর্বৃত্তের গুলিতে একজন নিহত ও আরেকজন আহত হয়েছে। সোমবার রাত পৌনে ৭ টার দিকে পানছড়ি উপজেলা কলেজ গেইট এলাকায় এ ঘটনা ঘটে। নিহত বিনয় বিকাশ চাকমা কলেজ গেইট এলাকার বাসিন্দা ও চায়ের দোকান করতেন। তিনি পার্বত্য চট্টগ্রাম জনসংহতি সমিতি পানছড়ি শাখার সভাপতি রন জীবন চাকমা বড় ভাই। আহত ব্যক্তির নাম সুশীল চাকমা ঝন্টু। […] The post খাগড়াছড়িতে দুর্বৃত্তের গুলিতে নিহত ১, আহত ১ appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/162414",
-          "incidentDateText": "১৪ ডিসেম্বর ২০২৬",
-          "locationText": "কলেজ গেইট এলাকায়, পানছড়ি থানার"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b3a40127bad8912f2595f67dc612e4cd"
-    },
-    {
       "title": "চাঁদা না পেয়ে হাউজিং কোম্পানির প্রজেক্টে হামলার অভিযোগ",
       "summary": "নোয়াখালীতে চাঁদার দাবিতে স্থানীয় একটি হাউজিং কোম্পানির প্রজেক্টে হামলার অভিযোগ উঠেছে জেলা মৎস্যজীবী দলের আহ্বায়ক আলা উদ্দিনের বিরুদ্ধে...",
       "link": "https://www.jagonews24.com/country/news/1190364",
@@ -1033,18 +1000,41 @@
           "url": "https://chandpurtimes.com/%e0%a6%95%e0%a6%9a%e0%a7%81%e0%a7%9f%e0%a6%be%e0%a7%9f-%e0%a6%a8%e0%a6%be%e0%a6%a8%e0%a6%be%e0%a6%ac%e0%a6%be%e0%a7%9c%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%ac%e0%a7%87%e0%a7%9c%e0%a6%be%e0%a6%a4%e0%a7%87/",
           "incidentDateText": "সোমবার (১৪ ডিসেম্বর)",
           "locationText": "নিহত তাহসিন কচুয়া উপজেলার, কড়ইয়া ইউনিয়নের কালোচোঁ বাজার, খবর পেয়ে কচুয়া থানা"
-        },
-        {
-          "name": "Chandpur Times",
-          "title": "চাঁদপুর শহরে সিএনজির ধাক্কায় অজ্ঞাত পথচারী বৃদ্ধের মৃত্যু",
-          "summary": "চাঁদপুর শহরের চেয়ারম্যান ঘাট এলাকায় সড়ক দুর্ঘটনায় আনুমানিক ৬৫ বছর বয়সী এক অজ্ঞাতনামা পথচারী বৃদ্ধের মৃত্যু হয়েছে। সোমবার (১৪ ডিসেম্বর) দুপুর সাড়ে ১২টার দিকে চেয়ারম্যান ঘাট এলাকায় রাস্তা পার হওয়ার সময় একটি সিএনজি স্কুটারের সঙ্গে ধাক্কা লেগে গুরুতর আহত হন ওই বৃদ্ধ। প্রত্যক্ষদর্শীরা তাকে উদ্ধার করে চাঁদপুর সরকারি জেনারেল হাসপাতালে নিয়ে ভর্তি করেন। পরে হাসপাতালের ...",
-          "url": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b6%e0%a6%b9%e0%a6%b0%e0%a7%87-%e0%a6%b8%e0%a6%bf%e0%a6%8f%e0%a6%a8%e0%a6%9c%e0%a6%bf%e0%a6%b0-%e0%a6%a7%e0%a6%be%e0%a6%95/",
-          "incidentDateText": "সোমবার (১৪ ডিসেম্বর)",
-          "locationText": "শহরের চেয়ারম্যান ঘাট এলাকায়, চাঁদপুর"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "667c31434a794bb3aac5af8a219b407a"
+      "alertEventId": "5cc2860f0eb9b6fa20cbdaedc135f048"
+    },
+    {
+      "title": "গাজীপুরের টঙ্গীতে কাঠ মার্কেটে আ/গু/ন, পুড়েছে ফার্নিচারের ৮ দোকান | Market Fire | UNB - United News of Bangladesh",
+      "summary": "গাজীপুরের টঙ্গীতে কাঠ মার্কেটে আ/গু/ন, পুড়েছে ফার্নিচারের ৮ দোকান | Market Fire | UNB United News of Bangladesh",
+      "link": "https://unb.com.bd/video/10292/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%A0-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8,-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%AB%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A7%AE-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8---Market-Fire---UNB",
+      "publisherUrl": "https://unb.com.bd/video/10292/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%A0-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8,-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%AB%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A7%AE-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8---Market-Fire---UNB",
+      "publishedAt": "2026-12-14T15:12:00+00:00",
+      "source": "UNB",
+      "publisherName": "UNB",
+      "sourceEvidence": [
+        "UNB"
+      ],
+      "sourceLinks": [
+        {
+          "name": "UNB",
+          "url": "https://unb.com.bd/video/10292/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%A0-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8,-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%AB%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A7%AE-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8---Market-Fire---UNB"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "UNB",
+          "title": "গাজীপুরের টঙ্গীতে কাঠ মার্কেটে আ/গু/ন, পুড়েছে ফার্নিচারের ৮ দোকান | Market Fire | UNB - United News of Bangladesh",
+          "summary": "গাজীপুরের টঙ্গীতে কাঠ মার্কেটে আ/গু/ন, পুড়েছে ফার্নিচারের ৮ দোকান | Market Fire | UNB United News of Bangladesh",
+          "url": "https://unb.com.bd/video/10292/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%A0-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8,-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%AB%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A7%AE-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8---Market-Fire---UNB"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "cd195e2abce85369d3a2a4222ed3f869"
     },
     {
       "title": "মেয়াদোত্তীর্ণ ছয় টন গুঁড়া দুধ চট্টগ্রামে ধ্বংস",
@@ -1104,7 +1094,7 @@
           "title": "খাগড়াছড়িতে দুর্বৃত্তের গুলিতে নিহত ১, আহত ১",
           "summary": "খাগড়াছড়ির পানছড়িতে দুর্বৃত্তের গুলিতে একজন নিহত ও আরেকজন আহত হয়েছে। সোমবার রাত পৌনে ৭ টার দিকে পানছড়ি উপজেলা কলেজ গেইট এলাকায় এ ঘটনা ঘটে। নিহত বিনয় বিকাশ চাকমা কলেজ গেইট এলাকার বাসিন্দা ও চায়ের দোকান করতেন। তিনি পার্বত্য চট্টগ্রাম জনসংহতি সমিতি পানছড়ি শাখার সভাপতি রন জীবন চাকমা বড় ভাই। আহত ব্যক্তির নাম সুশীল চাকমা ঝন্টু। […] The post খাগড়াছড়িতে দুর্বৃত্তের গুলিতে নিহত ১, আহত ১ appeared first on চট্টগ্রাম নিউজ .",
           "url": "https://chattogramnews.com/archives/162411",
-          "incidentDateText": "১ ডিসেম্বর",
+          "incidentDateText": "১৪ ডিসেম্বর ২০২৬",
           "incidentTimeText": "দুপুর ১২টা ৪০ মিনিটে",
           "incidentTimeSource": "Chattogram News",
           "locationText": "কলেজ গেইট এলাকায়, পানছড়ি থানার"
@@ -1205,37 +1195,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "1ed1103e006c5d1adb6b98838594f4b9"
-    },
-    {
-      "title": "ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
-      "summary": "ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
-      "link": "https://www.jagonews24.com/country/news/1190269",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1190269",
-      "publishedAt": "2026-12-14T11:55:48+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1190269"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
-          "summary": "ঢাকা-চট্টগ্রাম মহাসড়কে পড়ে আছে লোহার যন্ত্রাংশ, বাড়ছে দুর্ঘটনার ঝুঁকি",
-          "url": "https://www.jagonews24.com/country/news/1190269"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "04cbd1cc9351e9f492ecef1618aa7027"
     },
     {
       "title": "সোনাদিয়ায় সাগরে গোসলে নেমে বিশ্ববিদ্যালয় শিক্ষার্থীর মৃত্যু, উদ্ধার আরেকজন",
@@ -1348,37 +1307,6 @@
       "alertEventId": "e121b9f0b3b0f76fa9a7803b084a3f8b"
     },
     {
-      "title": "ফটিকছড়িতে আগুনে পুড়ে বৃদ্ধের মৃত্যু, মারা গেছে ৪ গরু",
-      "summary": "চট্টগ্রামের ফটিকছড়িতে অগ্নিকাণ্ডে আব্দুস সবুর ফকির (৫৭) নামে এক ব্যক্তির মৃত্যু হয়েছে। এ ঘটনায় পাশের গোয়ালঘরে থাকা চারটি গরুও পুড়ে মারা গেছে। সোমবার (১৪ ডিসেম্বর) ভোররাত ৩টার দিকে উপজেলার জাফতনগর ইউনিয়নের ৯ নম্বর ওয়ার্ডের দক্ষিণ তেলপারই এলাকার মো. সিকদার বাড়িতে এ দুর্ঘটনা ঘটে। নিহত আব্দুস সবুর ওই এলাকার মৃত আব্দুল মোতালেবের ছেলে। স্থানীয় সূত্রে জানা […] The post ফটিকছড়িতে আগুনে পুড়ে বৃদ্ধের মৃত্যু, মারা গেছে ৪ গরু appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/fatikchhari-fire-man-killed-four-cattle-dead/",
-      "publisherUrl": "https://dainikazadi.net/fatikchhari-fire-man-killed-four-cattle-dead/",
-      "publishedAt": "2026-12-14T08:54:04+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/fatikchhari-fire-man-killed-four-cattle-dead/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "ফটিকছড়িতে আগুনে পুড়ে বৃদ্ধের মৃত্যু, মারা গেছে ৪ গরু",
-          "summary": "চট্টগ্রামের ফটিকছড়িতে অগ্নিকাণ্ডে আব্দুস সবুর ফকির (৫৭) নামে এক ব্যক্তির মৃত্যু হয়েছে। এ ঘটনায় পাশের গোয়ালঘরে থাকা চারটি গরুও পুড়ে মারা গেছে। সোমবার (১৪ ডিসেম্বর) ভোররাত ৩টার দিকে উপজেলার জাফতনগর ইউনিয়নের ৯ নম্বর ওয়ার্ডের দক্ষিণ তেলপারই এলাকার মো. সিকদার বাড়িতে এ দুর্ঘটনা ঘটে। নিহত আব্দুস সবুর ওই এলাকার মৃত আব্দুল মোতালেবের ছেলে। স্থানীয় সূত্রে জানা […] The post ফটিকছড়িতে আগুনে পুড়ে বৃদ্ধের মৃত্যু, মারা গেছে ৪ গরু appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/fatikchhari-fire-man-killed-four-cattle-dead/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "149bbf0a75a41774d8876b7dfe197a07"
-    },
-    {
       "title": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ এক বাংলাদেশি, আহত কয়েকজন - Manab Zamin",
       "summary": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ এক বাংলাদেশি, আহত কয়েকজন Manab Zamin",
       "link": "https://www.mzamin.com/article/69794",
@@ -1488,12 +1416,6 @@
           "title": "সার্বিয়ায় ভয়াবহ বিস্ফোরণে এক বাংলাদেশি নিহত - Channel 24",
           "summary": "সার্বিয়ায় ভয়াবহ বিস্ফোরণে এক বাংলাদেশি নিহত Channel 24",
           "url": "https://www.channel24bd.tv/national/article/364935/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        },
-        {
-          "name": "Channel 24",
-          "title": "সার্বিয়ায় ভয়াবহ বিস্ফোরণে এক বাংলাদেশি নিহত - Channel 24",
-          "summary": "সার্বিয়ায় ভয়াবহ বিস্ফোরণে এক বাংলাদেশি নিহত Channel 24",
-          "url": "https://www.channel24bd.tv/international/article/364935/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
         }
       ],
       "corroborationCount": 1,
@@ -1601,12 +1523,17 @@
       "source": "দৈনিক ইনকিলাব",
       "publisherName": "দৈনিক ইনকিলাব",
       "sourceEvidence": [
-        "দৈনিক ইনকিলাব"
+        "দৈনিক ইনকিলাব",
+        "Daily Naya Diganta"
       ],
       "sourceLinks": [
         {
           "name": "দৈনিক ইনকিলাব",
           "url": "https://dailyinqilab.com/bangladesh/news/974462"
+        },
+        {
+          "name": "Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/other/1078335"
         }
       ],
       "category": "Bangladesh",
@@ -1618,10 +1545,16 @@
           "title": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশি নিখোঁজ, হাসপাতালে কয়েকজন - দৈনিক ইনকিলাব",
           "summary": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশি নিখোঁজ, হাসপাতালে কয়েকজন দৈনিক ইনকিলাব",
           "url": "https://dailyinqilab.com/bangladesh/news/974462"
+        },
+        {
+          "name": "Daily Naya Diganta",
+          "title": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশী নিখোঁজ কয়েকজন আহত: Daily Naya Diganta (দৈনিক নয়া দিগন্ত) - Daily Naya Diganta",
+          "summary": "সার্বিয়ায় বিস্ফোরণে এক বাংলাদেশী নিখোঁজ কয়েকজন আহত: Daily Naya Diganta (দৈনিক নয়া দিগন্ত) Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/other/1078335"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "99a319c04adcde4797d2fe9017a5394c"
+      "corroborationCount": 2,
+      "alertEventId": "3bd701c9f88d331958a836b67aff0275"
     },
     {
       "title": "সউদী আরবে হুথিদের ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি নিহত হওয়ায় ঢাকার নিন্দা - দৈনিক ইনকিলাব",
@@ -1746,68 +1679,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "d500562bf75a733c10c0cf57b3353163"
-    },
-    {
-      "title": "নেত্রকোণায় রাতের আঁধারে ৪ ভোটকেন্দ্রে অগ্নিসংযোগ - Jamuna Television",
-      "summary": "নেত্রকোণায় রাতের আঁধারে ৪ ভোটকেন্দ্রে অগ্নিসংযোগ Jamuna Television",
-      "link": "https://www.jamuna.tv/index.php/all-bangladesh/651339",
-      "publisherUrl": "https://www.jamuna.tv/index.php/all-bangladesh/651339",
-      "publishedAt": "2026-12-13T15:42:49+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/index.php/all-bangladesh/651339"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "নেত্রকোণায় রাতের আঁধারে ৪ ভোটকেন্দ্রে অগ্নিসংযোগ - Jamuna Television",
-          "summary": "নেত্রকোণায় রাতের আঁধারে ৪ ভোটকেন্দ্রে অগ্নিসংযোগ Jamuna Television",
-          "url": "https://www.jamuna.tv/index.php/all-bangladesh/651339"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "341b66970e9e19199e099df628364ae1"
-    },
-    {
-      "title": "মৌলভীবাজার সীমান্তে শটগান, গুলি ও চারটি ককটেল উদ্ধার - Dhaka Tribune Bangla",
-      "summary": "মৌলভীবাজার সীমান্তে শটগান, গুলি ও চারটি ককটেল উদ্ধার Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114876/%E0%A6%AE%E0%A7%8C%E0%A6%B2%E0%A6%AD%E0%A7%80%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%B6%E0%A6%9F%E0%A6%97%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF-%E0%A6%93-%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114876/%E0%A6%AE%E0%A7%8C%E0%A6%B2%E0%A6%AD%E0%A7%80%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%B6%E0%A6%9F%E0%A6%97%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF-%E0%A6%93-%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2",
-      "publishedAt": "2026-12-13T15:42:02+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114876/%E0%A6%AE%E0%A7%8C%E0%A6%B2%E0%A6%AD%E0%A7%80%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%B6%E0%A6%9F%E0%A6%97%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF-%E0%A6%93-%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "মৌলভীবাজার সীমান্তে শটগান, গুলি ও চারটি ককটেল উদ্ধার - Dhaka Tribune Bangla",
-          "summary": "মৌলভীবাজার সীমান্তে শটগান, গুলি ও চারটি ককটেল উদ্ধার Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114876/%E0%A6%AE%E0%A7%8C%E0%A6%B2%E0%A6%AD%E0%A7%80%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%B6%E0%A6%9F%E0%A6%97%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF-%E0%A6%93-%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%9F%E0%A6%BF-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b76a2f58afacde05c9a8250eb2278cf7"
     }
   ]
 }
