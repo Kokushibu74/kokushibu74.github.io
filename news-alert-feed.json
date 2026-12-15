@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-15T17:50:56.502889+00:00",
-  "updatedAt": "2026-12-15T17:50:56.502889+00:00",
+  "generatedAt": "2026-12-15T18:05:50.475370+00:00",
+  "updatedAt": "2026-12-15T18:05:50.475370+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 50,
-  "failedSourceCount": 5,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 30,
+  "fallbackHealthySourceCount": 35,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 30,
-  "fallbackWithItemsSourceCount": 24,
-  "fallbackZeroItemsSourceCount": 6,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 27,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jugantor",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 23,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -334,7 +334,7 @@
       "domain": "channel24bd.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
+      "directError": "HTTP 502",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -377,32 +377,32 @@
     {
       "name": "Daily Inqilab",
       "domain": "dailyinqilab.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bhorer Kagoj",
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "The Business Post",
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Chandpur Times",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 25,
+  "candidateCount": 28,
   "alertItems": [
     {
       "title": "চাকরি পাচ্ছেন খুলনায় নিহত সেই যুবদল নেতার স্ত্রী",
@@ -949,6 +949,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "a8d8b191d1f2c277b99fd16b201bda22"
+    },
+    {
+      "title": "বান্দরবানে যৌথবাহিনীর সাথে গোলাগুলিতে একজন কেএনএফ সদস্য নিহত - দৈনিক ইনকিলাব",
+      "summary": "বান্দরবানে যৌথবাহিনীর সাথে গোলাগুলিতে একজন কেএনএফ সদস্য নিহত দৈনিক ইনকিলাব",
+      "link": "https://dailyinqilab.com/bangladesh/news/975158",
+      "publisherUrl": "https://dailyinqilab.com/bangladesh/news/975158",
+      "publishedAt": "2026-12-15T16:37:44+00:00",
+      "source": "দৈনিক ইনকিলাব",
+      "publisherName": "দৈনিক ইনকিলাব",
+      "sourceEvidence": [
+        "দৈনিক ইনকিলাব"
+      ],
+      "sourceLinks": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/975158"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "বান্দরবানে যৌথবাহিনীর সাথে গোলাগুলিতে একজন কেএনএফ সদস্য নিহত - দৈনিক ইনকিলাব",
+          "summary": "বান্দরবানে যৌথবাহিনীর সাথে গোলাগুলিতে একজন কেএনএফ সদস্য নিহত দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/975158"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "6518a641feebe9bc82fb4413a1599c90"
     },
     {
       "title": "কুষ্টিয়ার আমলা বাজারে ককটেল বিস্ফোরণ - Risingbd.com",
@@ -1437,12 +1468,17 @@
       "publisherName": "Risingbd.com",
       "sourceEvidence": [
         "Risingbd.com",
+        "bd-pratidin.com",
         "Jamuna Television"
       ],
       "sourceLinks": [
         {
           "name": "Risingbd.com",
           "url": "https://www.risingbd.com/bangladesh/news/675649"
+        },
+        {
+          "name": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/printnews/1339199"
         },
         {
           "name": "Jamuna Television",
@@ -1460,13 +1496,19 @@
           "url": "https://www.risingbd.com/bangladesh/news/675649"
         },
         {
+          "name": "bd-pratidin.com",
+          "title": "গাজীপুরে এমপির বাড়িতে পেট্রোল বোমা নিক্ষেপ|1339199 - bd-pratidin.com",
+          "summary": "গাজীপুরে এমপির বাড়িতে পেট্রোল বোমা নিক্ষেপ|1339199 bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/printnews/1339199"
+        },
+        {
           "name": "Jamuna Television",
           "title": "গাজীপুরে এমপির বাড়িতে পেট্রোল বোমা নিক্ষেপ - Jamuna Television",
           "summary": "গাজীপুরে এমপির বাড়িতে পেট্রোল বোমা নিক্ষেপ Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/669783"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 3,
       "alertEventId": "b7da509ac2664ceabf019d65abd7d42f"
     },
     {
@@ -1561,6 +1603,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "d47c93b4321b25964bba87f641d311f7"
+    },
+    {
+      "title": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাংলাদেশি নিহত, আহত কয়েকজন - দৈনিক ইনকিলাব",
+      "summary": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাংলাদেশি নিহত, আহত কয়েকজন দৈনিক ইনকিলাব",
+      "link": "https://dailyinqilab.com/bangladesh/news/974872",
+      "publisherUrl": "https://dailyinqilab.com/bangladesh/news/974872",
+      "publishedAt": "2026-12-14T18:08:15+00:00",
+      "source": "দৈনিক ইনকিলাব",
+      "publisherName": "দৈনিক ইনকিলাব",
+      "sourceEvidence": [
+        "দৈনিক ইনকিলাব"
+      ],
+      "sourceLinks": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/974872"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাংলাদেশি নিহত, আহত কয়েকজন - দৈনিক ইনকিলাব",
+          "summary": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাংলাদেশি নিহত, আহত কয়েকজন দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/974872"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1aa86ca1522e801be7ccaad3cc3b7227"
     }
   ]
 }
