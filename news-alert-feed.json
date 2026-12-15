@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-15T05:40:34.615904+00:00",
-  "updatedAt": "2026-12-15T05:40:34.615904+00:00",
+  "generatedAt": "2026-12-15T06:10:29.600645+00:00",
+  "updatedAt": "2026-12-15T06:10:29.600645+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 47,
   "failedSourceCount": 8,
-  "directHealthySourceCount": 15,
-  "fallbackHealthySourceCount": 32,
-  "directFailedSourceCount": 40,
-  "fallbackOnlySourceCount": 32,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 6,
+  "directHealthySourceCount": 12,
+  "fallbackHealthySourceCount": 35,
+  "directFailedSourceCount": 43,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 27,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Daily Observer",
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -377,32 +377,32 @@
     {
       "name": "Daily Inqilab",
       "domain": "dailyinqilab.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bhorer Kagoj",
@@ -467,17 +467,17 @@
     {
       "name": "Ajker Patrika",
       "domain": "ajkerpatrika.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Manab Zamin",
@@ -543,16 +543,16 @@
       "name": "Dainik Azadi",
       "domain": "dainikazadi.net",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Sangbad",
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "BD24Live",
@@ -708,46 +708,46 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 1,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Somoy TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24 YouTube",
@@ -767,17 +767,17 @@
     {
       "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "DBC News YouTube",
@@ -797,32 +797,32 @@
     {
       "name": "Independent Television YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "News24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "RTV News YouTube",
@@ -840,80 +840,24 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 25,
+  "candidateCount": 22,
   "alertItems": [
     {
-      "title": "পঞ্চগড়ে সারজিস আলমের বাড়িতে আগুন দেয়ার সিসিটিভি ফুটেজ | Sarjis | Fire | News | Jamuna TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=bG9yqp4CNQw",
-      "publisherUrl": "https://www.youtube.com/watch?v=bG9yqp4CNQw",
-      "publishedAt": "2026-12-15T05:12:47+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
+      "title": "গাজীপুরে এমপির বাড়িতে পেট্রোল বোমা নিক্ষেপের অভিযোগ - Risingbd.com",
+      "summary": "গাজীপুরে এমপির বাড়িতে পেট্রোল বোমা নিক্ষেপের অভিযোগ Risingbd.com",
+      "link": "https://www.risingbd.com/bangladesh/news/675649",
+      "publisherUrl": "https://www.risingbd.com/bangladesh/news/675649",
+      "publishedAt": "2026-12-15T05:59:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
       "sourceEvidence": [
-        "Jamuna TV",
-        "Somoy News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=bG9yqp4CNQw"
-        },
-        {
-          "name": "Somoy News ·",
-          "url": "https://www.youtube.com/watch?v=v_RjMQMlCko"
-        },
-        {
-          "name": "Jamuna TV ·",
-          "url": "https://www.youtube.com/watch?v=cPgxI4Ka-qc"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna TV",
-          "title": "পঞ্চগড়ে সারজিস আলমের বাড়িতে আগুন দেয়ার সিসিটিভি ফুটেজ | Sarjis | Fire | News | Jamuna TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=bG9yqp4CNQw"
-        },
-        {
-          "name": "Somoy News",
-          "title": "যেভাবে আগুন দেয়া হয় সারজিস আলমের বাড়িতে | Sarjis Alam | Panchagarh | Somoy TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=v_RjMQMlCko"
-        },
-        {
-          "name": "Jamuna TV",
-          "title": "পঞ্চগড়ে সারজিস আলমের বাড়িতে আগুন, তদন্ত করছে পুলিশ | Sarjis | House Fire | News | Jamuna TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=cPgxI4Ka-qc"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "49978b068e7e2b8492bee31191d33141"
-    },
-    {
-      "title": "গাজীপুর-৩ আসনের সংসদ সদস্যের বাড়িতে পেট্রোল বোমা নিক্ষেপ | Gazipur | Bomb Fire | Jamuna TV",
-      "summary": "গাজীপুরে এমপির বাড়িতে পেট্রোল বোমা নিক্ষেপ",
-      "link": "https://www.youtube.com/watch?v=LzbOFBGd8BQ",
-      "publisherUrl": "https://www.youtube.com/watch?v=LzbOFBGd8BQ",
-      "publishedAt": "2026-12-15T05:00:18+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
-      "sourceEvidence": [
-        "Jamuna TV",
+        "Risingbd.com",
         "Jago News 24"
       ],
       "sourceLinks": [
         {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=LzbOFBGd8BQ"
-        },
-        {
-          "name": "Jamuna TV ·",
-          "url": "https://www.youtube.com/watch?v=Fwgjut6SDOQ"
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/675649"
         },
         {
           "name": "Jago News 24",
@@ -925,16 +869,10 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Jamuna TV",
-          "title": "গাজীপুর-৩ আসনের সংসদ সদস্যের বাড়িতে পেট্রোল বোমা নিক্ষেপ | Gazipur | Bomb Fire | Jamuna TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=LzbOFBGd8BQ"
-        },
-        {
-          "name": "Jamuna TV",
-          "title": "গাজীপুরে এমপি রফিকুল ইসলাম বাচ্চুর বাড়িতে পেট্রোল বোমা হামলা | Gazipur | Jamuna TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=Fwgjut6SDOQ"
+          "name": "Risingbd.com",
+          "title": "গাজীপুরে এমপির বাড়িতে পেট্রোল বোমা নিক্ষেপের অভিযোগ - Risingbd.com",
+          "summary": "গাজীপুরে এমপির বাড়িতে পেট্রোল বোমা নিক্ষেপের অভিযোগ Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/675649"
         },
         {
           "name": "Jago News 24",
@@ -947,80 +885,8 @@
       "alertEventId": "319a9de9e11b46ec5968145753535c3b"
     },
     {
-      "title": "বাংলাদেশে কোনো ককটেলবাজ, চাঁদাবাজ ও সন্ত্রাসীর স্থান নাই: আইজিপি | IGP | Ali Hossain Fakir |Somoy TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=uwlVQ9CRyNo",
-      "publisherUrl": "https://www.youtube.com/watch?v=uwlVQ9CRyNo",
-      "publishedAt": "2026-12-15T04:54:25+00:00",
-      "source": "Somoy News",
-      "publisherName": "Somoy News",
-      "sourceEvidence": [
-        "Somoy News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Somoy News · YouTube",
-          "url": "https://www.youtube.com/watch?v=uwlVQ9CRyNo"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Somoy News",
-          "title": "বাংলাদেশে কোনো ককটেলবাজ, চাঁদাবাজ ও সন্ত্রাসীর স্থান নাই: আইজিপি | IGP | Ali Hossain Fakir |Somoy TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=uwlVQ9CRyNo"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "c7b8c33c31627f4117b0352b944d1222"
-    },
-    {
-      "title": "দীর্ঘদিন সংস্কার নেই, ভোলার সড়কে বাড়ছে দুর্ঘটনার ঝুঁকি | Road Safety | Ekattor TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=p3sQHvQZv0E",
-      "publisherUrl": "https://www.youtube.com/watch?v=p3sQHvQZv0E",
-      "publishedAt": "2026-12-15T04:54:19+00:00",
-      "source": "Ekattor TV",
-      "publisherName": "Ekattor TV",
-      "sourceEvidence": [
-        "Ekattor TV"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ekattor TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=p3sQHvQZv0E"
-        },
-        {
-          "name": "Ekattor TV ·",
-          "url": "https://www.youtube.com/watch?v=OtSbMjtxu44"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ekattor TV",
-          "title": "দীর্ঘদিন সংস্কার নেই, ভোলার সড়কে বাড়ছে দুর্ঘটনার ঝুঁকি | Road Safety | Ekattor TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=p3sQHvQZv0E"
-        },
-        {
-          "name": "Ekattor TV",
-          "title": "ভোলা পৌরসভার বেশিরভাগ সড়ক বেহাল, বাড়ছে দুর্ঘটনার ঝুঁকি | Bhola Roads | Ekattor TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=OtSbMjtxu44"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "bd01473bc079819b1a63fac85565692c"
-    },
-    {
       "title": "খুলনায় জাতীয় গৃহায়ন কর্তৃপক্ষের কার্যালয়ে আগুন",
-      "summary": "খুলনা মহানগরীর খালিশপুরে জাতীয় গৃহায়ন কর্তৃপক্ষের প্রশাসনিক কর্মকর্তার (এস্টেট) কার্যালয়ে ভয়াবহ অগ্নিকাণ্ড ঘটেছে। এতে কার্যালয়ের আসবাবপত্র,...",
+      "summary": "খুলনায় জাতীয় গৃহায়ন কর্তৃপক্ষের কার্যালয়ে আগুন",
       "link": "https://www.jagonews24.com/country/news/1190452",
       "publisherUrl": "https://www.jagonews24.com/country/news/1190452",
       "publishedAt": "2026-12-15T04:54:16+00:00",
@@ -1042,7 +908,7 @@
         {
           "name": "Jago News 24",
           "title": "খুলনায় জাতীয় গৃহায়ন কর্তৃপক্ষের কার্যালয়ে আগুন",
-          "summary": "খুলনা মহানগরীর খালিশপুরে জাতীয় গৃহায়ন কর্তৃপক্ষের প্রশাসনিক কর্মকর্তার (এস্টেট) কার্যালয়ে ভয়াবহ অগ্নিকাণ্ড ঘটেছে। এতে কার্যালয়ের আসবাবপত্র,...",
+          "summary": "খুলনায় জাতীয় গৃহায়ন কর্তৃপক্ষের কার্যালয়ে আগুন",
           "url": "https://www.jagonews24.com/country/news/1190452"
         }
       ],
@@ -1074,11 +940,81 @@
           "name": "Prothom Alo",
           "title": "সড়কের পাশে বাস রেখে খেতে যান চালক ও সহকারী, ফিরে দেখেন আগুন",
           "summary": "গাজীপুরের কালিয়াকৈরের চন্দ্রা ত্রিমোড় এলাকায় দাঁড় করে রাখা আজমেরী গ্লোরী পরিবহনের একটি বাসে আগুন দিয়েছে দুর্বৃত্তরা।",
-          "url": "https://www.prothomalo.com/bangladesh/district/6ynav4c08a"
+          "url": "https://www.prothomalo.com/bangladesh/district/6ynav4c08a",
+          "incidentDateText": "১৩ ডিসেম্বর ২০২৬",
+          "incidentTimeText": "গতকাল রাতে",
+          "incidentTimeSource": "Prothom Alo",
+          "locationText": "চন্দ্রা ত্রিমোড় এলাকায়, গাজীপুর, নিয়ে চন্দ্রা ত্রিমোড় এলাকায়, বলে জানিয়েছেন কালিয়াকৈর থানার"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "e47cda38987725e99b80b21d8e29eee9"
+    },
+    {
+      "title": "গভীর রাতে সারজিস আলমের বাড়িতে আগুন",
+      "summary": "পঞ্চগড়ের আটোয়ারীতে জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম সদস্যসচিব ও বৈষম্যবিরোধী ছাত্র আন্দোলনের অন্যতম সমন্বয়ক সারজিস আলমের বাড়িতে পেট্রোল বোমা নিক্ষেপ করে আগুন দেওয়ার অভিযোগ উঠেছে। এতে দলীয় নেতাকর্মীদের সঙ্গে বৈঠকের জন্য ব্যবহৃত একটি ঘর ও বাড়ির আরেকটি কক্ষ পুড়ে গেছে। সোমবার (১৪ ডিসেম্বর) দিবাগত রাত ৩টার পর আটোয়ারী উপজেলায় সারজিস আলমের নিজ বাড়িতে এ […] The post গভীর রাতে সারজিস আলমের বাড়িতে আগুন appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/sarjis-alam-home-fire-panchagarh-atwari/",
+      "publisherUrl": "https://dainikazadi.net/sarjis-alam-home-fire-panchagarh-atwari/",
+      "publishedAt": "2026-12-15T04:10:04+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/sarjis-alam-home-fire-panchagarh-atwari/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "গভীর রাতে সারজিস আলমের বাড়িতে আগুন",
+          "summary": "পঞ্চগড়ের আটোয়ারীতে জাতীয় নাগরিক পার্টির (এনসিপি) সিনিয়র যুগ্ম সদস্যসচিব ও বৈষম্যবিরোধী ছাত্র আন্দোলনের অন্যতম সমন্বয়ক সারজিস আলমের বাড়িতে পেট্রোল বোমা নিক্ষেপ করে আগুন দেওয়ার অভিযোগ উঠেছে। এতে দলীয় নেতাকর্মীদের সঙ্গে বৈঠকের জন্য ব্যবহৃত একটি ঘর ও বাড়ির আরেকটি কক্ষ পুড়ে গেছে। সোমবার (১৪ ডিসেম্বর) দিবাগত রাত ৩টার পর আটোয়ারী উপজেলায় সারজিস আলমের নিজ বাড়িতে এ […] The post গভীর রাতে সারজিস আলমের বাড়িতে আগুন appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/sarjis-alam-home-fire-panchagarh-atwari/",
+          "incidentDateText": "সোমবার (১৪ ডিসেম্বর)",
+          "incidentTimeText": "রাত ৩টার",
+          "incidentTimeSource": "Dainik Azadi",
+          "locationText": "৩টার পর আটোয়ারী উপজেলায়"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "dad880e134586aa3889e7cc1ef0eeceb"
+    },
+    {
+      "title": "আলোর দিশা ফাউন্ডেশনের সেবাদান বিষয়ক প্রশিক্ষণ",
+      "summary": "আলোর দিশা ফাউন্ডেশনের উদ্যোগে গতকাল সোমবার প্রাথমিক চিকিৎসা ও সেবাদান বিষয়ক এক প্রশিক্ষণ কর্মশালা চট্টগ্রাম জেনারেল হাসপাতালে সম্পন্ন হয়েছে। এতে ফাউন্ডেশনের সেবা কমিটির প্রধান হাজি লতিফ মোহাম্মদ সভাপতিত্ব করেন। উদ্বোধন করেন ফাউন্ডেশনের চেয়ারম্যান চবি অধ্যাপক ড. মুহাম্মদ নুর হোসাইন। প্রধান অতিথি ছিলেন ফাউন্ডেশনের উপদেষ্টা মুহাম্মদ শাহজাহান লিটন। বিশেষ অতিথি ছিলেন কোষাধ্যক্ষ সালেহ আহমদ। প্রশিক্ষণে অগ্নিকাণ্ড […] The post আলোর দিশা ফাউন্ডেশনের সেবাদান বিষয়ক প্রশিক্ষণ appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/%e0%a6%86%e0%a6%b2%e0%a7%8b%e0%a6%b0-%e0%a6%a6%e0%a6%bf%e0%a6%b6%e0%a6%be-%e0%a6%ab%e0%a6%be%e0%a6%89%e0%a6%a8%e0%a7%8d%e0%a6%a1%e0%a7%87%e0%a6%b6%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%b8%e0%a7%87/",
+      "publisherUrl": "https://dainikazadi.net/%e0%a6%86%e0%a6%b2%e0%a7%8b%e0%a6%b0-%e0%a6%a6%e0%a6%bf%e0%a6%b6%e0%a6%be-%e0%a6%ab%e0%a6%be%e0%a6%89%e0%a6%a8%e0%a7%8d%e0%a6%a1%e0%a7%87%e0%a6%b6%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%b8%e0%a7%87/",
+      "publishedAt": "2026-12-15T01:02:42+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/%e0%a6%86%e0%a6%b2%e0%a7%8b%e0%a6%b0-%e0%a6%a6%e0%a6%bf%e0%a6%b6%e0%a6%be-%e0%a6%ab%e0%a6%be%e0%a6%89%e0%a6%a8%e0%a7%8d%e0%a6%a1%e0%a7%87%e0%a6%b6%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%b8%e0%a7%87/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "আলোর দিশা ফাউন্ডেশনের সেবাদান বিষয়ক প্রশিক্ষণ",
+          "summary": "আলোর দিশা ফাউন্ডেশনের উদ্যোগে গতকাল সোমবার প্রাথমিক চিকিৎসা ও সেবাদান বিষয়ক এক প্রশিক্ষণ কর্মশালা চট্টগ্রাম জেনারেল হাসপাতালে সম্পন্ন হয়েছে। এতে ফাউন্ডেশনের সেবা কমিটির প্রধান হাজি লতিফ মোহাম্মদ সভাপতিত্ব করেন। উদ্বোধন করেন ফাউন্ডেশনের চেয়ারম্যান চবি অধ্যাপক ড. মুহাম্মদ নুর হোসাইন। প্রধান অতিথি ছিলেন ফাউন্ডেশনের উপদেষ্টা মুহাম্মদ শাহজাহান লিটন। বিশেষ অতিথি ছিলেন কোষাধ্যক্ষ সালেহ আহমদ। প্রশিক্ষণে অগ্নিকাণ্ড […] The post আলোর দিশা ফাউন্ডেশনের সেবাদান বিষয়ক প্রশিক্ষণ appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/%e0%a6%86%e0%a6%b2%e0%a7%8b%e0%a6%b0-%e0%a6%a6%e0%a6%bf%e0%a6%b6%e0%a6%be-%e0%a6%ab%e0%a6%be%e0%a6%89%e0%a6%a8%e0%a7%8d%e0%a6%a1%e0%a7%87%e0%a6%b6%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%b8%e0%a7%87/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "31b881f7d396fc0afec6a15c07810c35"
     },
     {
       "title": "প্রতিহিংসার আগুন নেভানোর ইসলামিক উপায়: হাফিজ মাছুম আহমদ দুধরচকী",
@@ -1112,6 +1048,37 @@
       "alertEventId": "d47c93b4321b25964bba87f641d311f7"
     },
     {
+      "title": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাংলাদেশি নিহত, আহত কয়েকজন - দৈনিক ইনকিলাব",
+      "summary": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাংলাদেশি নিহত, আহত কয়েকজন দৈনিক ইনকিলাব",
+      "link": "https://dailyinqilab.com/bangladesh/news/974872",
+      "publisherUrl": "https://dailyinqilab.com/bangladesh/news/974872",
+      "publishedAt": "2026-12-14T18:08:15+00:00",
+      "source": "দৈনিক ইনকিলাব",
+      "publisherName": "দৈনিক ইনকিলাব",
+      "sourceEvidence": [
+        "দৈনিক ইনকিলাব"
+      ],
+      "sourceLinks": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/974872"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাংলাদেশি নিহত, আহত কয়েকজন - দৈনিক ইনকিলাব",
+          "summary": "সার্বিয়ায় কারখানায় বিস্ফোরণে বাংলাদেশি নিহত, আহত কয়েকজন দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/974872"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1aa86ca1522e801be7ccaad3cc3b7227"
+    },
+    {
       "title": "কালিয়াকৈরে যাত্রীবাহী বাসে আগুন - dhakapost.com",
       "summary": "কালিয়াকৈরে যাত্রীবাহী বাসে আগুন dhakapost.com",
       "link": "https://www.dhakapost.com/country/505438",
@@ -1136,13 +1103,20 @@
           "name": "dhakapost.com",
           "title": "কালিয়াকৈরে যাত্রীবাহী বাসে আগুন - dhakapost.com",
           "summary": "কালিয়াকৈরে যাত্রীবাহী বাসে আগুন dhakapost.com",
-          "url": "https://www.dhakapost.com/country/505438"
+          "url": "https://www.dhakapost.com/country/505438",
+          "incidentDateText": "সোমবার (১৪ ডিসেম্বর)",
+          "incidentTimeText": "রাত ১১টায়",
+          "incidentTimeSource": "dhakapost.com",
+          "locationText": "কালিয়াকৈর থানার, চন্দ্রা এলাকায়"
         },
         {
           "name": "dhakapost.com",
           "title": "উত্তর বাড্ডায় যাত্রীবাহী বাসে আগুন - dhakapost.com",
           "summary": "উত্তর বাড্ডায় যাত্রীবাহী বাসে আগুন dhakapost.com",
-          "url": "https://www.dhakapost.com/national/505423"
+          "url": "https://www.dhakapost.com/national/505423",
+          "incidentDateText": "সোমবার (১৪ ডিসেম্বর)",
+          "incidentTimeText": "রাত ৮টা ৪০ মিনিটে",
+          "incidentTimeSource": "dhakapost.com"
         }
       ],
       "corroborationCount": 1,
@@ -1350,6 +1324,37 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "e121b9f0b3b0f76fa9a7803b084a3f8b"
+    },
+    {
+      "title": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ এক বাংলাদেশি, আহত কয়েকজন - Manab Zamin",
+      "summary": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ এক বাংলাদেশি, আহত কয়েকজন Manab Zamin",
+      "link": "https://www.mzamin.com/article/69794",
+      "publisherUrl": "https://www.mzamin.com/article/69794",
+      "publishedAt": "2026-12-14T06:55:08+00:00",
+      "source": "Manab Zamin",
+      "publisherName": "Manab Zamin",
+      "sourceEvidence": [
+        "Manab Zamin"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Manab Zamin",
+          "url": "https://www.mzamin.com/article/69794"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Manab Zamin",
+          "title": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ এক বাংলাদেশি, আহত কয়েকজন - Manab Zamin",
+          "summary": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ এক বাংলাদেশি, আহত কয়েকজন Manab Zamin",
+          "url": "https://www.mzamin.com/article/69794"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "2f9c57cac057807e7fe5c65757fc90f9"
     },
     {
       "title": "সার্বিয়ায় বিস্ফোরণে বাংলাদেশি নিহত, অনেকে আহত - Bangla Tribune",
