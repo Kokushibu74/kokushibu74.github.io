@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-15T23:40:48.713173+00:00",
-  "updatedAt": "2026-12-15T23:40:48.713173+00:00",
+  "generatedAt": "2026-12-15T23:55:44.614584+00:00",
+  "updatedAt": "2026-12-15T23:55:44.614584+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 51,
-  "failedSourceCount": 4,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 32,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 32,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 5,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 4,
+      "fallbackItems": 1,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -407,17 +407,17 @@
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Bonik Barta",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 28,
+      "fallbackItems": 27,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -482,21 +482,6 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Dainik Amader Shomoy",
-      "domain": "dainikamadershomoy.com",
       "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
@@ -508,6 +493,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Dainik Amader Shomoy",
+      "domain": "dainikamadershomoy.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Naya Diganta",
@@ -557,32 +557,32 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "The Business Post",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 4,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,8 +840,71 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 20,
+  "candidateCount": 22,
   "alertItems": [
+    {
+      "title": "রাউজানে মোটরসাইকেলের ওপর উল্টে পড়ল তেলবাহী ট্রাক, মামা-ভাগ্নেসহ আহত ৪",
+      "summary": "রাউজানে মোটরসাইকেলের ওপর তেলবাহী ট্রাক উল্টে পড়ে মামা–ভাগ্নেসহ চারজন আহত হয়েছেন। গতকাল মঙ্গলবার বিকেলে উপজেলার বাগোয়ান ইউনিয়নের ব্রাহ্মণ হাটসংলগ্ন মোতালেকের টেক এলাকায় চট্টগ্রাম–কাপ্তাই সড়কে এ দুর্ঘটনা ঘটে। আহত চারজনের মধ্যে দুজনের পরিচয় পাওয়া গেছে। তারা হলেন উপজেলার বাগোয়ান ইউনিয়নের মাঝিপাড়ার মীর বাড়ির এসকান্দরের ছেলে মো. ইরফাত (২৪) এবং নোয়াপাড়া ইউনিয়নের কচুখাইন গ্রামের পিয়ার মুহাম্মদের ছেলে […] The post রাউজানে মোটরসাইকেলের ওপর উল্টে পড়ল তেলবাহী ট্রাক, মামা-ভাগ্নেসহ আহত ৪ appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/%e0%a6%b0%e0%a6%be%e0%a6%89%e0%a6%9c%e0%a6%be%e0%a6%a8%e0%a7%87-%e0%a6%ae%e0%a7%8b%e0%a6%9f%e0%a6%b0%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%95%e0%a7%87%e0%a6%b2%e0%a7%87%e0%a6%b0-%e0%a6%93%e0%a6%aa/",
+      "publisherUrl": "https://dainikazadi.net/%e0%a6%b0%e0%a6%be%e0%a6%89%e0%a6%9c%e0%a6%be%e0%a6%a8%e0%a7%87-%e0%a6%ae%e0%a7%8b%e0%a6%9f%e0%a6%b0%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%95%e0%a7%87%e0%a6%b2%e0%a7%87%e0%a6%b0-%e0%a6%93%e0%a6%aa/",
+      "publishedAt": "2026-12-15T23:30:20+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/%e0%a6%b0%e0%a6%be%e0%a6%89%e0%a6%9c%e0%a6%be%e0%a6%a8%e0%a7%87-%e0%a6%ae%e0%a7%8b%e0%a6%9f%e0%a6%b0%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%95%e0%a7%87%e0%a6%b2%e0%a7%87%e0%a6%b0-%e0%a6%93%e0%a6%aa/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "রাউজানে মোটরসাইকেলের ওপর উল্টে পড়ল তেলবাহী ট্রাক, মামা-ভাগ্নেসহ আহত ৪",
+          "summary": "রাউজানে মোটরসাইকেলের ওপর তেলবাহী ট্রাক উল্টে পড়ে মামা–ভাগ্নেসহ চারজন আহত হয়েছেন। গতকাল মঙ্গলবার বিকেলে উপজেলার বাগোয়ান ইউনিয়নের ব্রাহ্মণ হাটসংলগ্ন মোতালেকের টেক এলাকায় চট্টগ্রাম–কাপ্তাই সড়কে এ দুর্ঘটনা ঘটে। আহত চারজনের মধ্যে দুজনের পরিচয় পাওয়া গেছে। তারা হলেন উপজেলার বাগোয়ান ইউনিয়নের মাঝিপাড়ার মীর বাড়ির এসকান্দরের ছেলে মো. ইরফাত (২৪) এবং নোয়াপাড়া ইউনিয়নের কচুখাইন গ্রামের পিয়ার মুহাম্মদের ছেলে […] The post রাউজানে মোটরসাইকেলের ওপর উল্টে পড়ল তেলবাহী ট্রাক, মামা-ভাগ্নেসহ আহত ৪ appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/%e0%a6%b0%e0%a6%be%e0%a6%89%e0%a6%9c%e0%a6%be%e0%a6%a8%e0%a7%87-%e0%a6%ae%e0%a7%8b%e0%a6%9f%e0%a6%b0%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%95%e0%a7%87%e0%a6%b2%e0%a7%87%e0%a6%b0-%e0%a6%93%e0%a6%aa/",
+          "locationText": "বাগোয়ান ইউনিয়নে, চট্টগ্রাম, হাটসংলগ্ন মোতালেকের টেক এলাকায়, নিশ্চিত করেছেন রাউজান থানার"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "455a51fe81b7cf855f90cdf051813120"
+    },
+    {
+      "title": "বাংলাদেশের সীমান্তের কাছে বিকট শব্দে বোমা বিস্ফোরণ, সতর্ক অবস্থানে বিজিবি - Channel 24",
+      "summary": "বাংলাদেশের সীমান্তের কাছে বিকট শব্দে বোমা বিস্ফোরণ, সতর্ক অবস্থানে বিজিবি Channel 24",
+      "link": "https://www.channel24bd.tv/countries/article/365324/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%9B%E0%A7%87-%E0%A7%A8-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95-%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF",
+      "publisherUrl": "https://www.channel24bd.tv/countries/article/365324/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%9B%E0%A7%87-%E0%A7%A8-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95-%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF",
+      "publishedAt": "2026-12-15T18:56:00+00:00",
+      "source": "Channel 24",
+      "publisherName": "Channel 24",
+      "sourceEvidence": [
+        "Channel 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/countries/article/365324/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%9B%E0%A7%87-%E0%A7%A8-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95-%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Channel 24",
+          "title": "বাংলাদেশের সীমান্তের কাছে বিকট শব্দে বোমা বিস্ফোরণ, সতর্ক অবস্থানে বিজিবি - Channel 24",
+          "summary": "বাংলাদেশের সীমান্তের কাছে বিকট শব্দে বোমা বিস্ফোরণ, সতর্ক অবস্থানে বিজিবি Channel 24",
+          "url": "https://www.channel24bd.tv/countries/article/365324/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%9B%E0%A7%87-%E0%A7%A8-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95-%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "91b444b9c2deb431ff2cac9090036d23"
+    },
     {
       "title": "বোমা বিস্ফোরণে কেঁপে উঠল টেকনাফ-উখিয়া সীমান্ত",
       "summary": "মিয়ানমারের রাখাইন রাজ্যে বোমা বিস্ফোরণের বিকট শব্দে কেঁপে উঠেছে কক্সবাজারের টেকনাফ ও উখিয়া সীমান্তের বাড়িঘর। এ ঘটনায় সীমান্তবর্তী এলাকায় মানুষের মধ্যে আতঙ্ক ছড়িয়ে পড়ে। শব্দ শুনে অনেকেই ঘর থেকে বেরিয়ে আসেন....",
@@ -1040,20 +1103,20 @@
       "alertEventId": "4975fb40db81fca71678a16ff7ffdfb3"
     },
     {
-      "title": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ এক বাংলাদেশি, আহত কয়েকজন - Manab Zamin",
-      "summary": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ এক বাংলাদেশি, আহত কয়েকজন Manab Zamin",
-      "link": "https://www.mzamin.com/article/69794",
-      "publisherUrl": "https://www.mzamin.com/article/69794",
-      "publishedAt": "2026-12-15T12:40:02+00:00",
-      "source": "Manab Zamin",
-      "publisherName": "Manab Zamin",
+      "title": "কেএনএফের সঙ্গে গোলাগুলিতে বিজিবি সদস্য গুলিবিদ্ধ - dhakapost.com",
+      "summary": "কেএনএফের সঙ্গে গোলাগুলিতে বিজিবি সদস্য গুলিবিদ্ধ dhakapost.com",
+      "link": "https://www.dhakapost.com/national/505635",
+      "publisherUrl": "https://www.dhakapost.com/national/505635",
+      "publishedAt": "2026-12-15T12:41:24+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
       "sourceEvidence": [
-        "Manab Zamin"
+        "dhakapost.com"
       ],
       "sourceLinks": [
         {
-          "name": "Manab Zamin",
-          "url": "https://www.mzamin.com/article/69794"
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/national/505635"
         }
       ],
       "category": "Bangladesh",
@@ -1061,16 +1124,58 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Manab Zamin",
-          "title": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ এক বাংলাদেশি, আহত কয়েকজন - Manab Zamin",
-          "summary": "সার্বিয়ায় বিস্ফোরণে নিখোঁজ এক বাংলাদেশি, আহত কয়েকজন Manab Zamin",
-          "url": "https://www.mzamin.com/article/69794",
-          "incidentDateText": "১৩ ডিসেম্বর",
-          "locationText": "কিলোমিটার দূরে বারিচ এলাকায়"
+          "name": "dhakapost.com",
+          "title": "কেএনএফের সঙ্গে গোলাগুলিতে বিজিবি সদস্য গুলিবিদ্ধ - dhakapost.com",
+          "summary": "কেএনএফের সঙ্গে গোলাগুলিতে বিজিবি সদস্য গুলিবিদ্ধ dhakapost.com",
+          "url": "https://www.dhakapost.com/national/505635",
+          "incidentDateText": "১ জানুয়ারি",
+          "locationText": "আটকের লক্ষ্যে সংশ্লিষ্ট এলাকায়, বাংলাদেশ"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "2f9c57cac057807e7fe5c65757fc90f9"
+      "alertEventId": "0d2601129ff21ffd6fdf132cbf2d88ac"
+    },
+    {
+      "title": "সারজিস আলমকে হত্যার উদ্দেশ্যে ঘরে পেট্রোল ছিটিয়ে আগুন দেওয়া হয়েছে - dhakapost.com",
+      "summary": "সারজিস আলমকে হত্যার উদ্দেশ্যে ঘরে পেট্রোল ছিটিয়ে আগুন দেওয়া হয়েছে dhakapost.com",
+      "link": "https://www.dhakapost.com/politics/505615",
+      "publisherUrl": "https://www.dhakapost.com/politics/505615",
+      "publishedAt": "2026-12-15T11:45:58+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com",
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/politics/505615"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114938/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%9C%E0%A6%BF%E0%A6%B8-%E0%A6%86%E0%A6%B2%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A7%87%E0%A6%B0"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "সারজিস আলমকে হত্যার উদ্দেশ্যে ঘরে পেট্রোল ছিটিয়ে আগুন দেওয়া হয়েছে - dhakapost.com",
+          "summary": "সারজিস আলমকে হত্যার উদ্দেশ্যে ঘরে পেট্রোল ছিটিয়ে আগুন দেওয়া হয়েছে dhakapost.com",
+          "url": "https://www.dhakapost.com/politics/505615"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "সারজিস আলমের বাড়িতে আগুন, পেট্রোল বোমা নিক্ষেপের অভিযোগ - Dhaka Tribune Bangla",
+          "summary": "সারজিস আলমের বাড়িতে আগুন, পেট্রোল বোমা নিক্ষেপের অভিযোগ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114938/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%9C%E0%A6%BF%E0%A6%B8-%E0%A6%86%E0%A6%B2%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A7%87%E0%A6%B0"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "46e0787cb172193a1b7d56bdec1d7668"
     },
     {
       "title": "বরিশাল-বরগুনা মহাসড়কে বাস-ট্রলির সংঘর্ষ, আহত ১৫ - Banglanews24",
@@ -1102,41 +1207,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "c6f280799f667ce8c924ec3549627af4"
-    },
-    {
-      "title": "দিনাজপুরে বাস-মিনি ট্রাকের মুখোমুখি সংঘর্ষ, নিহত ১ - dhakapost.com",
-      "summary": "দিনাজপুরে বাস-মিনি ট্রাকের মুখোমুখি সংঘর্ষ, নিহত ১ dhakapost.com",
-      "link": "https://www.dhakapost.com/country/505581",
-      "publisherUrl": "https://www.dhakapost.com/country/505581",
-      "publishedAt": "2026-12-15T10:03:01+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/505581"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "দিনাজপুরে বাস-মিনি ট্রাকের মুখোমুখি সংঘর্ষ, নিহত ১ - dhakapost.com",
-          "summary": "দিনাজপুরে বাস-মিনি ট্রাকের মুখোমুখি সংঘর্ষ, নিহত ১ dhakapost.com",
-          "url": "https://www.dhakapost.com/country/505581",
-          "incidentDateText": "মঙ্গলবার (১৫ ডিসেম্বর)",
-          "incidentTimeText": "সকাল ১০টার দিকে",
-          "incidentTimeSource": "dhakapost.com",
-          "locationText": "আঞ্চলিক মহাসড়কের বিরামপুর উপজেলার, দিনাজপুর, দুর্গাপুর এলাকায়, ইসলাম দিনাজপুর কোতোয়ালি থানার, মুরাদপুর সম্ভুপাড়া গ্রামে, উদ্ধার করে বিরামপুর উপজেলা"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "99f4d3026998b92779154ebc589514db"
     },
     {
       "title": "দিনাজপুরে সড়ক দুর্ঘটনায় পিকআপ চালক নিহত, আহত ২০ - Jamuna Television",
@@ -1263,37 +1333,6 @@
       "alertEventId": "e121b9f0b3b0f76fa9a7803b084a3f8b"
     },
     {
-      "title": "পটুয়াখালী নিউমার্কেটে আ/গু/ন, পুড়ে গেছে ৪টি ব্যবসাপ্রতিষ্ঠান | New Market Fire | UNB - United News of Bangladesh",
-      "summary": "পটুয়াখালী নিউমার্কেটে আ/গু/ন, পুড়ে গেছে ৪টি ব্যবসাপ্রতিষ্ঠান | New Market Fire | UNB United News of Bangladesh",
-      "link": "https://unb.com.bd/video/10300/%E0%A6%AA%E0%A6%9F%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8,-%E0%A6%AA%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A7%87-%E0%A6%97%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A7%AA%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A6%BE%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8---New-Market-Fire---UNB",
-      "publisherUrl": "https://unb.com.bd/video/10300/%E0%A6%AA%E0%A6%9F%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8,-%E0%A6%AA%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A7%87-%E0%A6%97%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A7%AA%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A6%BE%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8---New-Market-Fire---UNB",
-      "publishedAt": "2026-12-15T07:12:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/video/10300/%E0%A6%AA%E0%A6%9F%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8,-%E0%A6%AA%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A7%87-%E0%A6%97%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A7%AA%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A6%BE%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8---New-Market-Fire---UNB"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "পটুয়াখালী নিউমার্কেটে আ/গু/ন, পুড়ে গেছে ৪টি ব্যবসাপ্রতিষ্ঠান | New Market Fire | UNB - United News of Bangladesh",
-          "summary": "পটুয়াখালী নিউমার্কেটে আ/গু/ন, পুড়ে গেছে ৪টি ব্যবসাপ্রতিষ্ঠান | New Market Fire | UNB United News of Bangladesh",
-          "url": "https://unb.com.bd/video/10300/%E0%A6%AA%E0%A6%9F%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8,-%E0%A6%AA%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A7%87-%E0%A6%97%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A7%AA%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A6%BE%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8---New-Market-Fire---UNB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0f5f3d1969e30fa96f50da287adb3c36"
-    },
-    {
       "title": "খুলনায় জাতীয় গৃহায়ন কর্তৃপক্ষ কার্যালয়ে আগুন - Dhaka Tribune Bangla",
       "summary": "খুলনায় জাতীয় গৃহায়ন কর্তৃপক্ষ কার্যালয়ে আগুন Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/114947/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%97%E0%A7%83%E0%A6%B9%E0%A6%BE%E0%A7%9F%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%83%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
@@ -1367,42 +1406,11 @@
       "alertEventId": "b7da509ac2664ceabf019d65abd7d42f"
     },
     {
-      "title": "গাজীপুরে সংসদ সদস্যের বাড়িতে পেট্রোল বোমা নিক্ষেপ - dhakapost.com",
-      "summary": "গাজীপুরে সংসদ সদস্যের বাড়িতে পেট্রোল বোমা নিক্ষেপ dhakapost.com",
-      "link": "https://www.dhakapost.com/country/505505",
-      "publisherUrl": "https://www.dhakapost.com/country/505505",
-      "publishedAt": "2026-12-15T05:38:35+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/505505"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "গাজীপুরে সংসদ সদস্যের বাড়িতে পেট্রোল বোমা নিক্ষেপ - dhakapost.com",
-          "summary": "গাজীপুরে সংসদ সদস্যের বাড়িতে পেট্রোল বোমা নিক্ষেপ dhakapost.com",
-          "url": "https://www.dhakapost.com/country/505505"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "d538e0793b5fa5cfb40ee8eb65b64149"
-    },
-    {
-      "title": "সারজিস আলমের বাড়িতে আগুন, পেট্রোল বোমা নিক্ষেপের অভিযোগ - Dhaka Tribune Bangla",
-      "summary": "সারজিস আলমের বাড়িতে আগুন, পেট্রোল বোমা নিক্ষেপের অভিযোগ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/114938/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%9C%E0%A6%BF%E0%A6%B8-%E0%A6%86%E0%A6%B2%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A7%87%E0%A6%B0",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114938/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%9C%E0%A6%BF%E0%A6%B8-%E0%A6%86%E0%A6%B2%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2026-12-15T04:10:39+00:00",
+      "title": "ব্রাহ্মণবাড়িয়ায় জমির সীমানা নির্ধারণ নিয়ে সংঘর্ষে আহত ১০ - Dhaka Tribune Bangla",
+      "summary": "ব্রাহ্মণবাড়িয়ায় জমির সীমানা নির্ধারণ নিয়ে সংঘর্ষে আহত ১০ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/114945/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114945/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87",
+      "publishedAt": "2026-12-15T05:31:45+00:00",
       "source": "Dhaka Tribune Bangla",
       "publisherName": "Dhaka Tribune Bangla",
       "sourceEvidence": [
@@ -1411,7 +1419,7 @@
       "sourceLinks": [
         {
           "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114938/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%9C%E0%A6%BF%E0%A6%B8-%E0%A6%86%E0%A6%B2%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A7%87%E0%A6%B0"
+          "url": "https://bangla.dhakatribune.com/bangladesh/114945/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87"
         }
       ],
       "category": "Bangladesh",
@@ -1420,13 +1428,44 @@
       "sourceStories": [
         {
           "name": "Dhaka Tribune Bangla",
-          "title": "সারজিস আলমের বাড়িতে আগুন, পেট্রোল বোমা নিক্ষেপের অভিযোগ - Dhaka Tribune Bangla",
-          "summary": "সারজিস আলমের বাড়িতে আগুন, পেট্রোল বোমা নিক্ষেপের অভিযোগ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/114938/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%9C%E0%A6%BF%E0%A6%B8-%E0%A6%86%E0%A6%B2%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A7%87%E0%A6%B0"
+          "title": "ব্রাহ্মণবাড়িয়ায় জমির সীমানা নির্ধারণ নিয়ে সংঘর্ষে আহত ১০ - Dhaka Tribune Bangla",
+          "summary": "ব্রাহ্মণবাড়িয়ায় জমির সীমানা নির্ধারণ নিয়ে সংঘর্ষে আহত ১০ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114945/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "46e0787cb172193a1b7d56bdec1d7668"
+      "alertEventId": "df0f704fc59ec6b894104dde1b60a440"
+    },
+    {
+      "title": "গাজীপুরে এমপির বাড়িতে পেট্রোল বোমা নিক্ষেপ - Dhaka Tribune Bangla",
+      "summary": "গাজীপুরে এমপির বাড়িতে পেট্রোল বোমা নিক্ষেপ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/114943/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/114943/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA",
+      "publishedAt": "2026-12-15T05:19:14+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114943/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "গাজীপুরে এমপির বাড়িতে পেট্রোল বোমা নিক্ষেপ - Dhaka Tribune Bangla",
+          "summary": "গাজীপুরে এমপির বাড়িতে পেট্রোল বোমা নিক্ষেপ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/114943/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "319a9de9e11b46ec5968145753535c3b"
     }
   ]
 }
