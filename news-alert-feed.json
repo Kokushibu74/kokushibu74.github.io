@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-17T11:55:56.850611+00:00",
-  "updatedAt": "2026-12-17T11:55:56.850611+00:00",
+  "generatedAt": "2026-12-17T12:10:45.718963+00:00",
+  "updatedAt": "2026-12-17T12:10:45.718963+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 32,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 32,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 6,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 18,
+  "fallbackHealthySourceCount": 37,
+  "directFailedSourceCount": 37,
+  "fallbackOnlySourceCount": 37,
+  "fallbackWithItemsSourceCount": 29,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -122,17 +122,17 @@
     {
       "name": "Bangla Tribune",
       "domain": "banglatribune.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Dhaka Tribune",
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Daily Observer",
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 20,
+      "fallbackItems": 23,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dhaka Courier",
@@ -633,16 +633,16 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 7,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "GDACS",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 1,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,14 +840,45 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 29,
+  "candidateCount": 30,
   "alertItems": [
     {
-      "title": "কেএনএফ'র হামলায় গুলিবিদ্ধ বিজিবি সদস্যকে ৩ লাখ টাকা অনুদান প্রদান | Bogura | KNF | BGB | Jamuna TV",
+      "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ আরও ১ জনের মৃত্যু",
+      "summary": "গোপালগঞ্জের মুকসুদপুরে ককটেল বিস্ফোরণের ঘটনায় দগ্ধ ইলিয়াস কাজী (৫৫) নামে আরও একজনের চিকিৎসাধীন অবস্থায় মৃত্যু হয়েছে। এ ঘটনায় দগ্ধ তিনজনের মধ্যে দুজনের মৃত্যু হলো...",
+      "link": "https://www.jagonews24.com/country/news/1191244",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1191244",
+      "publishedAt": "2026-12-17T12:06:57+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191244"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ আরও ১ জনের মৃত্যু",
+          "summary": "গোপালগঞ্জের মুকসুদপুরে ককটেল বিস্ফোরণের ঘটনায় দগ্ধ ইলিয়াস কাজী (৫৫) নামে আরও একজনের চিকিৎসাধীন অবস্থায় মৃত্যু হয়েছে। এ ঘটনায় দগ্ধ তিনজনের মধ্যে দুজনের মৃত্যু হলো...",
+          "url": "https://www.jagonews24.com/country/news/1191244"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "f5ee8a5edd449acf2e3eb39a3b6c8588"
+    },
+    {
+      "title": "গোপালগঞ্জে ইউপি নির্বাচনের মনোনয়ন ফরম ও সংশ্লিষ্ট কাগজপত্র ছিনতাই | Gopalgonj | Attack | Jamuna TV",
       "summary": "",
-      "link": "https://www.youtube.com/watch?v=7QAVDIhR7yw",
-      "publisherUrl": "https://www.youtube.com/watch?v=7QAVDIhR7yw",
-      "publishedAt": "2026-12-17T10:59:01+00:00",
+      "link": "https://www.youtube.com/watch?v=KIzPw-z_tPg",
+      "publisherUrl": "https://www.youtube.com/watch?v=KIzPw-z_tPg",
+      "publishedAt": "2026-12-17T11:57:36+00:00",
       "source": "Jamuna TV",
       "publisherName": "Jamuna TV",
       "sourceEvidence": [
@@ -856,7 +887,7 @@
       "sourceLinks": [
         {
           "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=7QAVDIhR7yw"
+          "url": "https://www.youtube.com/watch?v=KIzPw-z_tPg"
         }
       ],
       "category": "Bangladesh",
@@ -865,13 +896,44 @@
       "sourceStories": [
         {
           "name": "Jamuna TV",
-          "title": "কেএনএফ'র হামলায় গুলিবিদ্ধ বিজিবি সদস্যকে ৩ লাখ টাকা অনুদান প্রদান | Bogura | KNF | BGB | Jamuna TV",
+          "title": "গোপালগঞ্জে ইউপি নির্বাচনের মনোনয়ন ফরম ও সংশ্লিষ্ট কাগজপত্র ছিনতাই | Gopalgonj | Attack | Jamuna TV",
           "summary": "",
-          "url": "https://www.youtube.com/watch?v=7QAVDIhR7yw"
+          "url": "https://www.youtube.com/watch?v=KIzPw-z_tPg"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "cbacd6e68ee4ef979c47973b528e476c"
+      "alertEventId": "640634f76980772b5760bcc412b78c2c"
+    },
+    {
+      "title": "বান্দরবানে কেএনএফের হামলায় আ/হ/ত বিজিবি সদস্যের পরিবার পেল অনুদান #BGB #Bandarban #KNF #Bogura",
+      "summary": "",
+      "link": "https://www.youtube.com/shorts/7jyPAS9ngCQ",
+      "publisherUrl": "https://www.youtube.com/shorts/7jyPAS9ngCQ",
+      "publishedAt": "2026-12-17T11:56:47+00:00",
+      "source": "RTV News",
+      "publisherName": "RTV News",
+      "sourceEvidence": [
+        "RTV News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "RTV News · YouTube",
+          "url": "https://www.youtube.com/shorts/7jyPAS9ngCQ"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "RTV News",
+          "title": "বান্দরবানে কেএনএফের হামলায় আ/হ/ত বিজিবি সদস্যের পরিবার পেল অনুদান #BGB #Bandarban #KNF #Bogura",
+          "summary": "",
+          "url": "https://www.youtube.com/shorts/7jyPAS9ngCQ"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9285221637f1c7103f158f3c6919549c"
     },
     {
       "title": "বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও",
@@ -983,37 +1045,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "423cd2c4f3dafdd60bf9021c59d70abc"
-    },
-    {
-      "title": "ব্রাহ্মণবাড়িয়া ও ফেনীতে পৃথক সড়ক দুর্ঘটনায় নি/হত ৪, আ/হত ৭ #RoadAccident #Brahmanbaria #Feni#rtvnews",
-      "summary": "",
-      "link": "https://www.youtube.com/shorts/sxxM-LClt5A",
-      "publisherUrl": "https://www.youtube.com/shorts/sxxM-LClt5A",
-      "publishedAt": "2026-12-17T09:32:25+00:00",
-      "source": "RTV News",
-      "publisherName": "RTV News",
-      "sourceEvidence": [
-        "RTV News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "RTV News · YouTube",
-          "url": "https://www.youtube.com/shorts/sxxM-LClt5A"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "RTV News",
-          "title": "ব্রাহ্মণবাড়িয়া ও ফেনীতে পৃথক সড়ক দুর্ঘটনায় নি/হত ৪, আ/হত ৭ #RoadAccident #Brahmanbaria #Feni#rtvnews",
-          "summary": "",
-          "url": "https://www.youtube.com/shorts/sxxM-LClt5A"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "5b09f79082169315401fb59e21769a00"
     },
     {
       "title": "এক্সপ্রেসওয়েতে সড়ক দুর্ঘটনায় বাসচালকের সহকারী ও সুপারভাইজার নিহত",
@@ -1274,37 +1305,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "b4c5d3ecf19e076c799ffe7b7dde0e91"
-    },
-    {
-      "title": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা চালক নিহত; শিক্ষকসহ আহত ১৫",
-      "summary": "কক্সবাজার থেকে শিক্ষা সফর শেষে ফেরার পথে ফেনীর মহিপাল ফ্লাইওভারে ভয়াবহ সড়ক দুর্ঘটনার শিকার হয়েছেন চাঁদপুর সরকারি কলেজের পদার্থবিজ্ঞান বিভাগের শিক্ষক-শিক্ষার্থীরা। এ দুর্ঘটনায় বাসচালক ফিরোজ (৪৬) ঘটনাস্থলেই নিহত হয়েছেন। আহত হয়েছেন অন্তত ১৫ জন। তাঁদের মধ্যে গুরুতর আহত চার শিক্ষক-শিক্ষার্থীকে উন্নত চিকিৎসার জন্য ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোর সোয়া ৪টার ...",
-      "link": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-3/",
-      "publisherUrl": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-3/",
-      "publishedAt": "2026-12-17T05:00:45+00:00",
-      "source": "Chandpur Times",
-      "publisherName": "Chandpur Times",
-      "sourceEvidence": [
-        "Chandpur Times"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chandpur Times",
-          "url": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-3/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chandpur Times",
-          "title": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা চালক নিহত; শিক্ষকসহ আহত ১৫",
-          "summary": "কক্সবাজার থেকে শিক্ষা সফর শেষে ফেরার পথে ফেনীর মহিপাল ফ্লাইওভারে ভয়াবহ সড়ক দুর্ঘটনার শিকার হয়েছেন চাঁদপুর সরকারি কলেজের পদার্থবিজ্ঞান বিভাগের শিক্ষক-শিক্ষার্থীরা। এ দুর্ঘটনায় বাসচালক ফিরোজ (৪৬) ঘটনাস্থলেই নিহত হয়েছেন। আহত হয়েছেন অন্তত ১৫ জন। তাঁদের মধ্যে গুরুতর আহত চার শিক্ষক-শিক্ষার্থীকে উন্নত চিকিৎসার জন্য ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোর সোয়া ৪টার ...",
-          "url": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-3/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b018055b603d508690fd45b2b561b1e8"
     },
     {
       "title": "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়ল ১০ দোকান - Jamuna Television",
@@ -1575,6 +1575,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "f76df55fc4b38e8195867988da152c1c"
+    },
+    {
+      "title": "চোখের সামনে সড়ক দুর্ঘটনায় মেয়ের মৃত্যু, শোকে মারা গেলেন মা - dhakapost.com",
+      "summary": "চোখের সামনে সড়ক দুর্ঘটনায় মেয়ের মৃত্যু, শোকে মারা গেলেন মা dhakapost.com",
+      "link": "https://www.dhakapost.com/country/505901",
+      "publisherUrl": "https://www.dhakapost.com/country/505901",
+      "publishedAt": "2026-12-16T16:42:17+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/country/505901"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "চোখের সামনে সড়ক দুর্ঘটনায় মেয়ের মৃত্যু, শোকে মারা গেলেন মা - dhakapost.com",
+          "summary": "চোখের সামনে সড়ক দুর্ঘটনায় মেয়ের মৃত্যু, শোকে মারা গেলেন মা dhakapost.com",
+          "url": "https://www.dhakapost.com/country/505901"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "e11ec2e5fabc2b64eb3d9a20b6aebd26"
     },
     {
       "title": "ইসরায়েলের হামলায় জাতিসংঘের দুই নেপালি শান্তিরক্ষী নিহত - dhakapost.com",
