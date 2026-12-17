@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-17T05:50:42.334709+00:00",
-  "updatedAt": "2026-12-17T05:50:42.334709+00:00",
+  "generatedAt": "2026-12-17T06:00:45.949979+00:00",
+  "updatedAt": "2026-12-17T06:00:45.949979+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
+  "fallbackHealthySourceCount": 32,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -137,17 +137,17 @@
     {
       "name": "Dhaka Tribune",
       "domain": "dhakatribune.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "The Business Standard",
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Azadi",
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Courier",
@@ -840,8 +840,41 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 30,
+  "candidateCount": 23,
   "alertItems": [
+    {
+      "title": "মাদারীপুরের শিবচরে দুই গাড়ির সংঘর্ষে নিহত ২ - Jamuna Television",
+      "summary": "মাদারীপুরের শিবচরে দুই গাড়ির সংঘর্ষে নিহত ২ Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/669902",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669902",
+      "publishedAt": "2026-12-17T05:44:03+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669902"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "মাদারীপুরের শিবচরে দুই গাড়ির সংঘর্ষে নিহত ২ - Jamuna Television",
+          "summary": "মাদারীপুরের শিবচরে দুই গাড়ির সংঘর্ষে নিহত ২ Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669902",
+          "incidentDateText": "১৭ ডিসেম্বর ২০২৬",
+          "locationText": "সূর্যনগর এলাকায়, জন্য ফরিদপুরের ভাঙ্গা উপজেলা, শিবচর হাইওয়ে থানার"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "acf59c7c6dee9db15816cb7297738b6f"
+    },
     {
       "title": "ব্রাহ্মণবাড়িয়ায় লরির চাপায় অটোরিকশার ৩ যাত্রী নি/হত #Brahmanbaria #RoadAccidentBD #rtvnews",
       "summary": "",
@@ -982,37 +1015,6 @@
       "alertEventId": "b018055b603d508690fd45b2b561b1e8"
     },
     {
-      "title": "দেশ রক্ষার জন্যই ছেলেকে দিয়েছি, শহীদ হলেও গর্বিত: বিজিবি সদস্যের বাবা",
-      "summary": "দেশ রক্ষার জন্যই ছেলেকে বিজিবিতে দিয়েছি। আমার ছেলে দেশের জন্য শহীদ হলেও আমি গর্বিত। রাঙামাটির বিলাইছড়িতে সশস্ত্র গোষ্ঠী কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) গুলিতে আহত বর্ডার...",
-      "link": "https://www.jagonews24.com/country/news/1191070",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1191070",
-      "publishedAt": "2026-12-17T04:58:05+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1191070"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "দেশ রক্ষার জন্যই ছেলেকে দিয়েছি, শহীদ হলেও গর্বিত: বিজিবি সদস্যের বাবা",
-          "summary": "দেশ রক্ষার জন্যই ছেলেকে বিজিবিতে দিয়েছি। আমার ছেলে দেশের জন্য শহীদ হলেও আমি গর্বিত। রাঙামাটির বিলাইছড়িতে সশস্ত্র গোষ্ঠী কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) গুলিতে আহত বর্ডার...",
-          "url": "https://www.jagonews24.com/country/news/1191070"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "dd0b020b8590922f9a2d4a5c2c2e642e"
-    },
-    {
       "title": "দুর্ঘটনার কবলে চাঁদপুর সরকারি কলেজের শিক্ষক–শিক্ষার্থীবাহী বাস, চালক নিহত",
       "summary": "চাঁদপুর সরকারি কলেজের পদার্থবিজ্ঞান বিভাগের শিক্ষক ও শিক্ষার্থীদের বহনকারী শিক্ষা সফরের একটি বাস ফেনীর মহিপাল ফ্লাইওভারে দুর্ঘটনার শিকার হয়েছে। এতে বাসচালক ঘটনাস্থলেই নিহত হয়েছেন।",
       "link": "https://www.prothomalo.com/bangladesh/district/5ngoqger8d",
@@ -1118,17 +1120,12 @@
       "source": "Ajker Patrika",
       "publisherName": "Ajker Patrika",
       "sourceEvidence": [
-        "Ajker Patrika",
-        "কালের কণ্ঠ"
+        "Ajker Patrika"
       ],
       "sourceLinks": [
         {
           "name": "Ajker Patrika",
           "url": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/17/1781432"
         }
       ],
       "category": "Bangladesh",
@@ -1141,16 +1138,10 @@
           "summary": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি Ajker Patrika",
           "url": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn",
           "incidentDateText": "১৭ ডিসেম্বর ২০২৬"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক - কালের কণ্ঠ",
-          "summary": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/17/1781432"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "4a21157739569cbac1e1c0e1bee7d2bf"
+      "corroborationCount": 1,
+      "alertEventId": "56f4a1f7bb7bdc1774674bccfc23a643"
     },
     {
       "title": "ভারতে খনি বিস্ফোরণে হতাহতে বাংলাদেশের শোক | Coal Mine Blast | NEWS24",
@@ -1275,37 +1266,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "5a18c2c9781c34a988c06e40f43fb4f4"
-    },
-    {
-      "title": "যৌথ বাহিনীর ওপর আওয়ামী লীগের হামলা: চার গাড়ি ভাঙচুর, ৬ পুলিশ আহত - Dhaka Tribune Bangla",
-      "summary": "যৌথ বাহিনীর ওপর আওয়ামী লীগের হামলা: চার গাড়ি ভাঙচুর, ৬ পুলিশ আহত Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115052/%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%9A%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115052/%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%9A%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF",
-      "publishedAt": "2026-12-16T17:12:33+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115052/%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%9A%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "যৌথ বাহিনীর ওপর আওয়ামী লীগের হামলা: চার গাড়ি ভাঙচুর, ৬ পুলিশ আহত - Dhaka Tribune Bangla",
-          "summary": "যৌথ বাহিনীর ওপর আওয়ামী লীগের হামলা: চার গাড়ি ভাঙচুর, ৬ পুলিশ আহত Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115052/%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%9A%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f76df55fc4b38e8195867988da152c1c"
     },
     {
       "title": "চোখের সামনে সড়ক দুর্ঘটনায় মেয়ের মৃত্যু, শোকে মারা গেলেন মা - dhakapost.com",
@@ -1463,68 +1423,6 @@
       "alertEventId": "e7d8f3f665e468847769f319ef659056"
     },
     {
-      "title": "টাঙ্গাইলে পৃথক সড়ক দুর্ঘটনায় নিহত ৩ - Dhaka Tribune Bangla",
-      "summary": "টাঙ্গাইলে পৃথক সড়ক দুর্ঘটনায় নিহত ৩ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115041/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9%C2%A0",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115041/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9%C2%A0",
-      "publishedAt": "2026-12-16T12:16:23+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115041/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9%C2%A0"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "টাঙ্গাইলে পৃথক সড়ক দুর্ঘটনায় নিহত ৩ - Dhaka Tribune Bangla",
-          "summary": "টাঙ্গাইলে পৃথক সড়ক দুর্ঘটনায় নিহত ৩ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115041/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9%C2%A0"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "8117d7974484a277d4c1db008ba59bcf"
-    },
-    {
-      "title": "বান্দরবানে সন্ত্রাসী হামলায় সড়ক নির্মাণ কাজ বন্ধ - Dhaka Tribune Bangla",
-      "summary": "বান্দরবানে সন্ত্রাসী হামলায় সড়ক নির্মাণ কাজ বন্ধ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115026/%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%B8%E0%A6%A1%E0%A6%BC%E0%A6%95-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A6%A3-%E0%A6%95%E0%A6%BE%E0%A6%9C-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115026/%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%B8%E0%A6%A1%E0%A6%BC%E0%A6%95-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A6%A3-%E0%A6%95%E0%A6%BE%E0%A6%9C-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7",
-      "publishedAt": "2026-12-16T08:03:48+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115026/%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%B8%E0%A6%A1%E0%A6%BC%E0%A6%95-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A6%A3-%E0%A6%95%E0%A6%BE%E0%A6%9C-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "বান্দরবানে সন্ত্রাসী হামলায় সড়ক নির্মাণ কাজ বন্ধ - Dhaka Tribune Bangla",
-          "summary": "বান্দরবানে সন্ত্রাসী হামলায় সড়ক নির্মাণ কাজ বন্ধ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115026/%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%B8%E0%A6%A1%E0%A6%BC%E0%A6%95-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A6%A3-%E0%A6%95%E0%A6%BE%E0%A6%9C-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "2c72c40fc550eb23e5108bf38a242678"
-    },
-    {
       "title": "বান্দরবানের লামায় সন্ত্রাসীদের হামলায় সড়ক নির্মাণকাজ বন্ধ, আহত ১৫ - Ajker Patrika",
       "summary": "বান্দরবানের লামায় সন্ত্রাসীদের হামলায় সড়ক নির্মাণকাজ বন্ধ, আহত ১৫ Ajker Patrika",
       "link": "https://www.ajkerpatrika.com/bangladesh/bandarban/ajp03sxzt3dmu",
@@ -1595,17 +1493,12 @@
       "source": "UNB",
       "publisherName": "UNB",
       "sourceEvidence": [
-        "UNB",
-        "ডেইলি সান বাংলা"
+        "UNB"
       ],
       "sourceLinks": [
         {
           "name": "UNB",
           "url": "https://unb.com.bd/video/10312/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%95%E0%A7%88%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A6%BE%E0%A6%81%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%B8%E0%A6%BE%E0%A6%AD%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B9%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8---Bus-Fire---UNB"
-        },
-        {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64366/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2-%E0%A6%B8%E0%A6%BE%E0%A6%AD%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B9%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF"
         }
       ],
       "category": "Bangladesh",
@@ -1617,16 +1510,10 @@
           "title": "গাজীপুরের কালিয়াকৈরে দাঁড়িয়ে থাকা সাভার পরিবহনের বাসে আ/গু/ন | Bus Fire | UNB - United News of Bangladesh",
           "summary": "গাজীপুরের কালিয়াকৈরে দাঁড়িয়ে থাকা সাভার পরিবহনের বাসে আ/গু/ন | Bus Fire | UNB United News of Bangladesh",
           "url": "https://unb.com.bd/video/10312/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%95%E0%A7%88%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A6%BE%E0%A6%81%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%B8%E0%A6%BE%E0%A6%AD%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B9%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86-%E0%A6%97%E0%A7%81-%E0%A6%A8---Bus-Fire---UNB"
-        },
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "গাজীপুরে ফের বাসে আগুন, পুড়ল সাভার পরিবহনের গাড়ি - ডেইলি সান বাংলা",
-          "summary": "গাজীপুরে ফের বাসে আগুন, পুড়ল সাভার পরিবহনের গাড়ি ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64366/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2-%E0%A6%B8%E0%A6%BE%E0%A6%AD%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B9%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "d7344c426c7cae1c25c4cb1b64ed9b2e"
+      "corroborationCount": 1,
+      "alertEventId": "b9a2a666bb250de7b6ee3c3df89f0ddb"
     },
     {
       "title": "ময়মনসিংহে চলন্ত মাইক্রোবাসে গ্যাস সিলিন্ডার বিস্ফোরণ, নিহত ২ - Jamuna Television",
@@ -1637,17 +1524,12 @@
       "source": "Jamuna Television",
       "publisherName": "Jamuna Television",
       "sourceEvidence": [
-        "Jamuna Television",
-        "Daily Bonik Barta"
+        "Jamuna Television"
       ],
       "sourceLinks": [
         {
           "name": "Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/669852"
-        },
-        {
-          "name": "Daily Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/2KCoDEwwG2wga4zq"
         }
       ],
       "category": "Bangladesh",
@@ -1659,47 +1541,10 @@
           "title": "ময়মনসিংহে চলন্ত মাইক্রোবাসে গ্যাস সিলিন্ডার বিস্ফোরণ, নিহত ২ - Jamuna Television",
           "summary": "ময়মনসিংহে চলন্ত মাইক্রোবাসে গ্যাস সিলিন্ডার বিস্ফোরণ, নিহত ২ Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/669852"
-        },
-        {
-          "name": "Daily Bonik Barta",
-          "title": "ময়মনসিংহে চলন্ত মাইক্রোবাসের গ্যাস সিলিন্ডার বিস্ফোরণে নিহত ২ - Daily Bonik Barta",
-          "summary": "ময়মনসিংহে চলন্ত মাইক্রোবাসের গ্যাস সিলিন্ডার বিস্ফোরণে নিহত ২ Daily Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/2KCoDEwwG2wga4zq"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "429cb6b49378b17a787e539c3d18194c"
-    },
-    {
-      "title": "চলন্ত ট্রেন লক্ষ্য করে ককটেল নিক্ষেপ, একই জায়গায় মিললো ৫ পেট্রোলবোমা - Dhaka Tribune Bangla",
-      "summary": "চলন্ত ট্রেন লক্ষ্য করে ককটেল নিক্ষেপ, একই জায়গায় মিললো ৫ পেট্রোলবোমা Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115019/%E0%A6%9A%E0%A6%B2%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA-%E0%A6%8F%E0%A6%95%E0%A6%87-%E0%A6%9C%E0%A6%BE%E0%A7%9F%E0%A6%97%E0%A6%BE%E0%A7%9F",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115019/%E0%A6%9A%E0%A6%B2%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA-%E0%A6%8F%E0%A6%95%E0%A6%87-%E0%A6%9C%E0%A6%BE%E0%A7%9F%E0%A6%97%E0%A6%BE%E0%A7%9F",
-      "publishedAt": "2026-12-16T06:23:25+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115019/%E0%A6%9A%E0%A6%B2%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA-%E0%A6%8F%E0%A6%95%E0%A6%87-%E0%A6%9C%E0%A6%BE%E0%A7%9F%E0%A6%97%E0%A6%BE%E0%A7%9F"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "চলন্ত ট্রেন লক্ষ্য করে ককটেল নিক্ষেপ, একই জায়গায় মিললো ৫ পেট্রোলবোমা - Dhaka Tribune Bangla",
-          "summary": "চলন্ত ট্রেন লক্ষ্য করে ককটেল নিক্ষেপ, একই জায়গায় মিললো ৫ পেট্রোলবোমা Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115019/%E0%A6%9A%E0%A6%B2%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA-%E0%A6%8F%E0%A6%95%E0%A6%87-%E0%A6%9C%E0%A6%BE%E0%A7%9F%E0%A6%97%E0%A6%BE%E0%A7%9F"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "5e97cf777bace52de6e01e0f0c4dd8b1"
+      "alertEventId": "fee7a5cdacd01068397afaf3a2210963"
     }
   ]
 }
