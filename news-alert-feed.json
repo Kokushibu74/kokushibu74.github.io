@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-17T19:46:12.612319+00:00",
-  "updatedAt": "2026-12-17T19:46:12.612319+00:00",
+  "generatedAt": "2026-12-17T20:15:55.292194+00:00",
+  "updatedAt": "2026-12-17T20:15:55.292194+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 9,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 24,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 13,
+      "fallbackItems": 12,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 21,
+      "fallbackItems": 19,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -332,17 +332,17 @@
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jamuna TV",
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Post",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 3,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 26,
+  "candidateCount": 24,
   "alertItems": [
     {
       "title": "যশোর-খুলনা মহাসড়কে ত্রিমুখী সংঘর্ষে নিহত ১, আহত ৫",
@@ -940,63 +940,6 @@
       "alertEventId": "b452d4715a80f4ed2972e1d8a257523d"
     },
     {
-      "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে যৌথ বাহিনীর সংঘর্ষ, কয়েকজন গুলিবিদ্ধ - Ajker Patrika",
-      "summary": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে যৌথ বাহিনীর সংঘর্ষ, কয়েকজন গুলিবিদ্ধ Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpti5q2nc4u4",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpti5q2nc4u4",
-      "publishedAt": "2026-12-17T16:39:38+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika",
-        "Jamuna TV",
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpti5q2nc4u4"
-        },
-        {
-          "name": "Jamuna TV ·",
-          "url": "https://www.youtube.com/watch?v=7e644wKP-0s"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1191296"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে যৌথ বাহিনীর সংঘর্ষ, কয়েকজন গুলিবিদ্ধ - Ajker Patrika",
-          "summary": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে যৌথ বাহিনীর সংঘর্ষ, কয়েকজন গুলিবিদ্ধ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpti5q2nc4u4",
-          "incidentDateText": "১৭ ডিসেম্বর ২০২৬",
-          "incidentTimeText": "সন্ধ্যা ৭টার দিকে",
-          "incidentTimeSource": "Ajker Patrika",
-          "locationText": "কর্মীরা থানা"
-        },
-        {
-          "name": "Jamuna TV",
-          "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ. লীগের গুলিবর্ষণ ও সংঘর্ষে ওসিসহ আহত ৫ | Shariatpur | AL | Jamuna TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=7e644wKP-0s"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "শরীয়তপুরে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষ-গুলিবর্ষণ",
-          "summary": "শরীয়তপুরে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষ-গুলিবর্ষণ",
-          "url": "https://www.jagonews24.com/country/news/1191296"
-        }
-      ],
-      "corroborationCount": 3,
-      "alertEventId": "cdfb485654236de0bf15b6bb3a210c5c"
-    },
-    {
       "title": "শরীয়তপুরের জাজিরা থানায় কার্যক্রম নিষিদ্ধ আ.লীগ নেতাকর্মীদের হামলা | DBC NEWS",
       "summary": "",
       "link": "https://www.youtube.com/watch?v=xVTMz9tCTUw",
@@ -1090,6 +1033,48 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "af3679c865649c84f83f655d9ccdf56e"
+    },
+    {
+      "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ. লীগের গুলিবর্ষণ ও সংঘর্ষে ওসিসহ আহত ৫ | Shariatpur | AL | Jamuna TV",
+      "summary": "শরীয়তপুরে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষ-গুলিবর্ষণ",
+      "link": "https://www.youtube.com/watch?v=7e644wKP-0s",
+      "publisherUrl": "https://www.youtube.com/watch?v=7e644wKP-0s",
+      "publishedAt": "2026-12-17T16:07:15+00:00",
+      "source": "Jamuna TV",
+      "publisherName": "Jamuna TV",
+      "sourceEvidence": [
+        "Jamuna TV",
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=7e644wKP-0s"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191296"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna TV",
+          "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ. লীগের গুলিবর্ষণ ও সংঘর্ষে ওসিসহ আহত ৫ | Shariatpur | AL | Jamuna TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=7e644wKP-0s"
+        },
+        {
+          "name": "Jago News 24",
+          "title": "শরীয়তপুরে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষ-গুলিবর্ষণ",
+          "summary": "শরীয়তপুরে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষ-গুলিবর্ষণ",
+          "url": "https://www.jagonews24.com/country/news/1191296"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "cdfb485654236de0bf15b6bb3a210c5c"
     },
     {
       "title": "কেএনএফের গুলিতে আহত বিজিবি সদস্যের পরিবারকে অনুদান - Dhaka Tribune Bangla",
@@ -1421,17 +1406,12 @@
       "source": "Ajker Patrika",
       "publisherName": "Ajker Patrika",
       "sourceEvidence": [
-        "Ajker Patrika",
-        "কালের কণ্ঠ"
+        "Ajker Patrika"
       ],
       "sourceLinks": [
         {
           "name": "Ajker Patrika",
           "url": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/17/1781432"
         }
       ],
       "category": "Bangladesh",
@@ -1443,16 +1423,10 @@
           "title": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি - Ajker Patrika",
           "summary": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি Ajker Patrika",
           "url": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক - কালের কণ্ঠ",
-          "summary": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/17/1781432"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "4a21157739569cbac1e1c0e1bee7d2bf"
+      "corroborationCount": 1,
+      "alertEventId": "56f4a1f7bb7bdc1774674bccfc23a643"
     },
     {
       "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত - SAMAKAL",
