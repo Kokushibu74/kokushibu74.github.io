@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-17T10:07:49.582344+00:00",
-  "updatedAt": "2026-12-17T10:07:49.582344+00:00",
+  "generatedAt": "2026-12-17T10:20:43.840847+00:00",
+  "updatedAt": "2026-12-17T10:20:43.840847+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
   "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 34,
+  "fallbackHealthySourceCount": 35,
   "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 28,
-  "fallbackZeroItemsSourceCount": 6,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 27,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jugantor",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 10,
+      "fallbackItems": 11,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 22,
+      "fallbackItems": 21,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dainik Azadi",
@@ -617,32 +617,32 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 7,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "GDACS",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 1,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,8 +840,57 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 29,
+  "candidateCount": 28,
   "alertItems": [
+    {
+      "title": "বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও",
+      "summary": "বন্ধুর মৃত্যুর খবর পেয়ে ফেসবুকে শোক প্রকাশ করে পোস্ট দিয়েছিলেন সাদ্দাম বিন আজিজ (৩০)। সেই পোস্ট দেওয়ার সাত ঘণ্টা পর মোটরসাইকেল দুর্ঘটনায় তারও মৃত্যু হয়েছে। বুধবার (১৬ ডিসেম্বর) সন্ধ্যা সাতটার দিকে চট্টগ্রাম নগরের একটি বেসরকারি হাসপাতালে চিকিৎসাধীন অবস্থায় তিনি মারা যান। নিহত সাদ্দাম চট্টগ্রামের আনোয়ারার হাইলধর ইউনিয়নের উত্তর হাইলধর মাদ্রাসা গেট এলাকার আজিজুর রহমানের ছেলে। […] The post বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও appeared first on চট্টগ্রাম নিউজ .",
+      "link": "https://chattogramnews.com/archives/162577",
+      "publisherUrl": "https://chattogramnews.com/archives/162577",
+      "publishedAt": "2026-12-17T10:20:28+00:00",
+      "source": "Chattogram News",
+      "publisherName": "Chattogram News",
+      "sourceEvidence": [
+        "Chattogram News",
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chattogram News",
+          "url": "https://chattogramnews.com/archives/162577"
+        },
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/anwara-friend-mourning-post-saddam-killed-road-crash/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chattogram News",
+          "title": "বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও",
+          "summary": "বন্ধুর মৃত্যুর খবর পেয়ে ফেসবুকে শোক প্রকাশ করে পোস্ট দিয়েছিলেন সাদ্দাম বিন আজিজ (৩০)। সেই পোস্ট দেওয়ার সাত ঘণ্টা পর মোটরসাইকেল দুর্ঘটনায় তারও মৃত্যু হয়েছে। বুধবার (১৬ ডিসেম্বর) সন্ধ্যা সাতটার দিকে চট্টগ্রাম নগরের একটি বেসরকারি হাসপাতালে চিকিৎসাধীন অবস্থায় তিনি মারা যান। নিহত সাদ্দাম চট্টগ্রামের আনোয়ারার হাইলধর ইউনিয়নের উত্তর হাইলধর মাদ্রাসা গেট এলাকার আজিজুর রহমানের ছেলে। […] The post বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও appeared first on চট্টগ্রাম নিউজ .",
+          "url": "https://chattogramnews.com/archives/162577",
+          "incidentDateText": "বুধবার (১৬ ডিসেম্বর)",
+          "incidentTimeText": "দুপুর ১২টার দিকে",
+          "incidentTimeSource": "Chattogram News",
+          "locationText": "চট্টগ্রামের আনোয়ারার হাইলধর ইউনিয়নে, চট্টগ্রাম, করে প্রথমে আনোয়ারা উপজেলা"
+        },
+        {
+          "name": "Dainik Azadi",
+          "title": "সকালে বন্ধুর জন্য ফেসবুকে শোক, সন্ধ্যায় নিজেই না ফেরার দেশে",
+          "summary": "সকালে বন্ধুর মৃত্যুর খবরে ফেসবুকে শোক জানিয়েছিলেন সাদ্দাম হোসেন (৩৬)। তখন কে জানত, দিন ফুরানোর আগেই তাঁর মৃত্যুর খবরে আবার শোকে ভাসবে গ্রাম। সড়ক দুর্ঘটনায় আহত হয়ে গতকাল বুধবার সন্ধ্যায় মারা যান তিনি। চট্টগ্রামের আনোয়ারা উপজেলার হাইলধর ইউনিয়নের উত্তর হাইলধর গ্রামে একই দিনে দুই বন্ধুর এমন মৃত্যুতে নেমে এসেছে শোকের ছায়া। অপরজন হলেন জামাল উদ্দিন […] The post সকালে বন্ধুর জন্য ফেসবুকে শোক, সন্ধ্যায় নিজেই না ফেরার দেশে appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/anwara-friend-mourning-post-saddam-killed-road-crash/",
+          "incidentTimeText": "সকাল ১০টায়",
+          "incidentTimeSource": "Dainik Azadi",
+          "locationText": "বরকল সেতু এলাকা, আহত সাদ্দামকে প্রথমে উপজেলা"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "b2981e28452dbc0f57e386cd128279fc"
+    },
     {
       "title": "যুব শক্তি নেতা রিফাত রশিদের বাড়িতে অগ্নিসংযোগের অভিযোগ - Dhaka Tribune Bangla",
       "summary": "যুব শক্তি নেতা রিফাত রশিদের বাড়িতে অগ্নিসংযোগের অভিযোগ Dhaka Tribune Bangla",
@@ -1103,40 +1152,6 @@
       "alertEventId": "edfa5349c5c6c79e7a8aaa22c9d144ff"
     },
     {
-      "title": "সকালে বন্ধুর জন্য ফেসবুকে শোক, সন্ধ্যায় নিজেই না ফেরার দেশে",
-      "summary": "সকালে বন্ধুর মৃত্যুর খবরে ফেসবুকে শোক জানিয়েছিলেন সাদ্দাম হোসেন (৩৬)। তখন কে জানত, দিন ফুরানোর আগেই তাঁর মৃত্যুর খবরে আবার শোকে ভাসবে গ্রাম। সড়ক দুর্ঘটনায় আহত হয়ে গতকাল বুধবার সন্ধ্যায় মারা যান তিনি। চট্টগ্রামের আনোয়ারা উপজেলার হাইলধর ইউনিয়নের উত্তর হাইলধর গ্রামে একই দিনে দুই বন্ধুর এমন মৃত্যুতে নেমে এসেছে শোকের ছায়া। অপরজন হলেন জামাল উদ্দিন […] The post সকালে বন্ধুর জন্য ফেসবুকে শোক, সন্ধ্যায় নিজেই না ফেরার দেশে appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/anwara-friend-mourning-post-saddam-killed-road-crash/",
-      "publisherUrl": "https://dainikazadi.net/anwara-friend-mourning-post-saddam-killed-road-crash/",
-      "publishedAt": "2026-12-17T06:53:04+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/anwara-friend-mourning-post-saddam-killed-road-crash/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "সকালে বন্ধুর জন্য ফেসবুকে শোক, সন্ধ্যায় নিজেই না ফেরার দেশে",
-          "summary": "সকালে বন্ধুর মৃত্যুর খবরে ফেসবুকে শোক জানিয়েছিলেন সাদ্দাম হোসেন (৩৬)। তখন কে জানত, দিন ফুরানোর আগেই তাঁর মৃত্যুর খবরে আবার শোকে ভাসবে গ্রাম। সড়ক দুর্ঘটনায় আহত হয়ে গতকাল বুধবার সন্ধ্যায় মারা যান তিনি। চট্টগ্রামের আনোয়ারা উপজেলার হাইলধর ইউনিয়নের উত্তর হাইলধর গ্রামে একই দিনে দুই বন্ধুর এমন মৃত্যুতে নেমে এসেছে শোকের ছায়া। অপরজন হলেন জামাল উদ্দিন […] The post সকালে বন্ধুর জন্য ফেসবুকে শোক, সন্ধ্যায় নিজেই না ফেরার দেশে appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/anwara-friend-mourning-post-saddam-killed-road-crash/",
-          "incidentTimeText": "সকাল ১০টায়",
-          "incidentTimeSource": "Dainik Azadi",
-          "locationText": "বরকল সেতু এলাকা, আহত সাদ্দামকে প্রথমে উপজেলা"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b2981e28452dbc0f57e386cd128279fc"
-    },
-    {
       "title": "কক্সবাজার শিক্ষা সফর শেষে ফেরার পথে বাস দুর্ঘটনায় চালক নিহত, আহত ১৫",
       "summary": "কক্সবাজার থেকে শিক্ষা সফর শেষে চাঁদপুরে ফেরার পথে ফেনীর মহিপাল ফ্লাইওভারে সড়ক দুর্ঘটনায় বাসচালক নিহত হয়েছেন। এ ঘটনায় চাঁদপুর সরকারি কলেজের শিক্ষক ও শিক্ষার্থীসহ অন্তত ১৫ জন আহত হয়েছেন। আহতদের মধ্যে চারজনের অবস্থা গুরুতর। তাদের উন্নত চিকিৎসার জন্য ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোর সাড়ে ৪টার দিকে ঘন কুয়াশার মধ্যে এ […] The post কক্সবাজার শিক্ষা সফর শেষে ফেরার পথে বাস দুর্ঘটনায় চালক নিহত, আহত ১৫ appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/coxsbazar-study-tour-bus-accident-feni-driver-killed/",
@@ -1161,10 +1176,7 @@
           "name": "Dainik Azadi",
           "title": "কক্সবাজার শিক্ষা সফর শেষে ফেরার পথে বাস দুর্ঘটনায় চালক নিহত, আহত ১৫",
           "summary": "কক্সবাজার থেকে শিক্ষা সফর শেষে চাঁদপুরে ফেরার পথে ফেনীর মহিপাল ফ্লাইওভারে সড়ক দুর্ঘটনায় বাসচালক নিহত হয়েছেন। এ ঘটনায় চাঁদপুর সরকারি কলেজের শিক্ষক ও শিক্ষার্থীসহ অন্তত ১৫ জন আহত হয়েছেন। আহতদের মধ্যে চারজনের অবস্থা গুরুতর। তাদের উন্নত চিকিৎসার জন্য ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোর সাড়ে ৪টার দিকে ঘন কুয়াশার মধ্যে এ […] The post কক্সবাজার শিক্ষা সফর শেষে ফেরার পথে বাস দুর্ঘটনায় চালক নিহত, আহত ১৫ appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/coxsbazar-study-tour-bus-accident-feni-driver-killed/",
-          "incidentDateText": "১৩ ডিসেম্বর",
-          "incidentTimeText": "রাত ১২টার দিকে",
-          "incidentTimeSource": "Dainik Azadi"
+          "url": "https://dainikazadi.net/coxsbazar-study-tour-bus-accident-feni-driver-killed/"
         }
       ],
       "corroborationCount": 1,
@@ -1200,37 +1212,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "6b520ea06759b5cb57a6c001206dd967"
-    },
-    {
-      "title": "চাঁপাইনবাবগঞ্জে আ.লীগের হা/ম/লায় যৌথ বাহিনীর ৫ সদস্য আহত | Joint Force Attack | UNB - United News of Bangladesh",
-      "summary": "চাঁপাইনবাবগঞ্জে আ.লীগের হা/ম/লায় যৌথ বাহিনীর ৫ সদস্য আহত | Joint Force Attack | UNB United News of Bangladesh",
-      "link": "https://unb.com.bd/video/10327/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86.%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE-%E0%A6%AE-%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A7%AB-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%86%E0%A6%B9%E0%A6%A4---Joint-Force-Attack---UNB",
-      "publisherUrl": "https://unb.com.bd/video/10327/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86.%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE-%E0%A6%AE-%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A7%AB-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%86%E0%A6%B9%E0%A6%A4---Joint-Force-Attack---UNB",
-      "publishedAt": "2026-12-17T06:12:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/video/10327/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86.%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE-%E0%A6%AE-%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A7%AB-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%86%E0%A6%B9%E0%A6%A4---Joint-Force-Attack---UNB"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "চাঁপাইনবাবগঞ্জে আ.লীগের হা/ম/লায় যৌথ বাহিনীর ৫ সদস্য আহত | Joint Force Attack | UNB - United News of Bangladesh",
-          "summary": "চাঁপাইনবাবগঞ্জে আ.লীগের হা/ম/লায় যৌথ বাহিনীর ৫ সদস্য আহত | Joint Force Attack | UNB United News of Bangladesh",
-          "url": "https://unb.com.bd/video/10327/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86.%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE-%E0%A6%AE-%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A7%AB-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%86%E0%A6%B9%E0%A6%A4---Joint-Force-Attack---UNB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "2f063e62bb69cf96b17d908b8bb30f54"
     },
     {
       "title": "মাদারীপুরের শিবচরে দুই গাড়ির সংঘর্ষে নিহত ২ - Jamuna Television",
@@ -1357,6 +1338,37 @@
       "alertEventId": "8cbc342df2da154c36b29f9d4166bd3b"
     },
     {
+      "title": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা চালক নিহত; শিক্ষকসহ আহত ১৫",
+      "summary": "কক্সবাজার থেকে শিক্ষা সফর শেষে ফেরার পথে ফেনীর মহিপাল ফ্লাইওভারে ভয়াবহ সড়ক দুর্ঘটনার শিকার হয়েছেন চাঁদপুর সরকারি কলেজের পদার্থবিজ্ঞান বিভাগের শিক্ষক-শিক্ষার্থীরা। এ দুর্ঘটনায় বাসচালক ফিরোজ (৪৬) ঘটনাস্থলেই নিহত হয়েছেন। আহত হয়েছেন অন্তত ১৫ জন। তাঁদের মধ্যে গুরুতর আহত চার শিক্ষক-শিক্ষার্থীকে উন্নত চিকিৎসার জন্য ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোর সোয়া ৪টার ...",
+      "link": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-3/",
+      "publisherUrl": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-3/",
+      "publishedAt": "2026-12-17T05:00:45+00:00",
+      "source": "Chandpur Times",
+      "publisherName": "Chandpur Times",
+      "sourceEvidence": [
+        "Chandpur Times"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chandpur Times",
+          "url": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-3/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chandpur Times",
+          "title": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা চালক নিহত; শিক্ষকসহ আহত ১৫",
+          "summary": "কক্সবাজার থেকে শিক্ষা সফর শেষে ফেরার পথে ফেনীর মহিপাল ফ্লাইওভারে ভয়াবহ সড়ক দুর্ঘটনার শিকার হয়েছেন চাঁদপুর সরকারি কলেজের পদার্থবিজ্ঞান বিভাগের শিক্ষক-শিক্ষার্থীরা। এ দুর্ঘটনায় বাসচালক ফিরোজ (৪৬) ঘটনাস্থলেই নিহত হয়েছেন। আহত হয়েছেন অন্তত ১৫ জন। তাঁদের মধ্যে গুরুতর আহত চার শিক্ষক-শিক্ষার্থীকে উন্নত চিকিৎসার জন্য ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোর সোয়া ৪টার ...",
+          "url": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-3/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b018055b603d508690fd45b2b561b1e8"
+    },
+    {
       "title": "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়ল ১০ দোকান - Jamuna Television",
       "summary": "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়ল ১০ দোকান Jamuna Television",
       "link": "https://www.jamuna.tv/all-bangladesh/669894",
@@ -1419,48 +1431,22 @@
       "alertEventId": "3ba53e6852e9f3a9b0b9ad697a2d00f8"
     },
     {
-      "title": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি - Ajker Patrika",
-      "summary": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn",
-      "publisherUrl": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn",
-      "publishedAt": "2026-12-17T03:29:50+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
+      "title": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক - কালের কণ্ঠ",
+      "summary": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক কালের কণ্ঠ",
+      "link": "https://www.kalerkantho.com/online/national/2026/12/17/1781432",
+      "publisherUrl": "https://www.kalerkantho.com/online/national/2026/12/17/1781432",
+      "publishedAt": "2026-12-17T02:38:19+00:00",
+      "source": "কালের কণ্ঠ",
+      "publisherName": "কালের কণ্ঠ",
       "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি - Ajker Patrika",
-          "summary": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "56f4a1f7bb7bdc1774674bccfc23a643"
-    },
-    {
-      "title": "ভারতের খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক - Daily Observer",
-      "summary": "ভারতের খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক Daily Observer",
-      "link": "https://bn.observerbd.com/news/154081",
-      "publisherUrl": "https://bn.observerbd.com/news/154081",
-      "publishedAt": "2026-12-17T01:55:00+00:00",
-      "source": "Daily Observer",
-      "publisherName": "Daily Observer",
-      "sourceEvidence": [
+        "কালের কণ্ঠ",
         "Daily Observer"
       ],
       "sourceLinks": [
+        {
+          "name": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/national/2026/12/17/1781432"
+        },
         {
           "name": "Daily Observer",
           "url": "https://bn.observerbd.com/news/154081"
@@ -1470,6 +1456,12 @@
       "alertScope": "bangladesh",
       "isBreaking": true,
       "sourceStories": [
+        {
+          "name": "কালের কণ্ঠ",
+          "title": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক - কালের কণ্ঠ",
+          "summary": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/national/2026/12/17/1781432"
+        },
         {
           "name": "Daily Observer",
           "title": "ভারতের খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক - Daily Observer",
@@ -1477,7 +1469,7 @@
           "url": "https://bn.observerbd.com/news/154081"
         }
       ],
-      "corroborationCount": 1,
+      "corroborationCount": 2,
       "alertEventId": "8df3c1102a3d03171ae2a2dd424f3b61"
     },
     {
@@ -1645,68 +1637,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "78a2b68a5db0675555db0a4082189bda"
-    },
-    {
-      "title": "খুলনায় ভয়াবহ আগুনে পুড়ল পাঁচ বসতঘর, আহত ২ - Amader Shomoy",
-      "summary": "খুলনায় ভয়াবহ আগুনে পুড়ল পাঁচ বসতঘর, আহত ২ Amader Shomoy",
-      "link": "https://www.dainikamadershomoy.com/details/01a27f89ae5a",
-      "publisherUrl": "https://www.dainikamadershomoy.com/details/01a27f89ae5a",
-      "publishedAt": "2026-12-16T15:47:00+00:00",
-      "source": "Amader Shomoy",
-      "publisherName": "Amader Shomoy",
-      "sourceEvidence": [
-        "Amader Shomoy"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Amader Shomoy",
-          "url": "https://www.dainikamadershomoy.com/details/01a27f89ae5a"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Amader Shomoy",
-          "title": "খুলনায় ভয়াবহ আগুনে পুড়ল পাঁচ বসতঘর, আহত ২ - Amader Shomoy",
-          "summary": "খুলনায় ভয়াবহ আগুনে পুড়ল পাঁচ বসতঘর, আহত ২ Amader Shomoy",
-          "url": "https://www.dainikamadershomoy.com/details/01a27f89ae5a"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "af6fdee278558460c19be9c05e16bf03"
-    },
-    {
-      "title": "টাঙ্গাইলে পৃথক সড়ক দুর্ঘটনায় নিহত ৩ - Dhaka Tribune Bangla",
-      "summary": "টাঙ্গাইলে পৃথক সড়ক দুর্ঘটনায় নিহত ৩ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115041/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9%C2%A0",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115041/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9%C2%A0",
-      "publishedAt": "2026-12-16T12:16:23+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115041/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9%C2%A0"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "টাঙ্গাইলে পৃথক সড়ক দুর্ঘটনায় নিহত ৩ - Dhaka Tribune Bangla",
-          "summary": "টাঙ্গাইলে পৃথক সড়ক দুর্ঘটনায় নিহত ৩ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115041/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9%C2%A0"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "8117d7974484a277d4c1db008ba59bcf"
     }
   ]
 }
