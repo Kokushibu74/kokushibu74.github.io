@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-17T04:50:48.141248+00:00",
-  "updatedAt": "2026-12-17T04:50:48.141248+00:00",
+  "generatedAt": "2026-12-17T05:05:45.997138+00:00",
+  "updatedAt": "2026-12-17T05:05:45.997138+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 49,
-  "failedSourceCount": 6,
-  "directHealthySourceCount": 14,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 41,
-  "fallbackOnlySourceCount": 35,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 34,
   "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 9,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -122,17 +122,17 @@
     {
       "name": "Bangla Tribune",
       "domain": "banglatribune.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Tribune",
@@ -172,12 +172,12 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
+      "fallbackItems": 1,
       "directHealthy": false,
       "fallbackOnly": true,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "New Age",
@@ -722,77 +722,77 @@
     {
       "name": "Jamuna TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Somoy TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "DBC News YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Independent Television YouTube",
@@ -827,21 +827,87 @@
     {
       "name": "RTV News YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 21,
+  "candidateCount": 23,
   "alertItems": [
+    {
+      "title": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা চালক নিহত; শিক্ষকসহ আহত ১৫",
+      "summary": "কক্সবাজার থেকে শিক্ষা সফর শেষে ফেরার পথে ফেনীর মহিপাল ফ্লাইওভারে ভয়াবহ সড়ক দুর্ঘটনার শিকার হয়েছেন চাঁদপুর সরকারি কলেজের পদার্থবিজ্ঞান বিভাগের শিক্ষক-শিক্ষার্থীরা। এ দুর্ঘটনায় বাসচালক ফিরোজ (৪৬) ঘটনাস্থলেই নিহত হয়েছেন। আহত হয়েছেন অন্তত ১৫ জন। তাঁদের মধ্যে গুরুতর আহত চার শিক্ষক-শিক্ষার্থীকে উন্নত চিকিৎসার জন্য ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোর সোয়া ৪টার ...",
+      "link": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-3/",
+      "publisherUrl": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-3/",
+      "publishedAt": "2026-12-17T05:00:45+00:00",
+      "source": "Chandpur Times",
+      "publisherName": "Chandpur Times",
+      "sourceEvidence": [
+        "Chandpur Times"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chandpur Times",
+          "url": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-3/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chandpur Times",
+          "title": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা চালক নিহত; শিক্ষকসহ আহত ১৫",
+          "summary": "কক্সবাজার থেকে শিক্ষা সফর শেষে ফেরার পথে ফেনীর মহিপাল ফ্লাইওভারে ভয়াবহ সড়ক দুর্ঘটনার শিকার হয়েছেন চাঁদপুর সরকারি কলেজের পদার্থবিজ্ঞান বিভাগের শিক্ষক-শিক্ষার্থীরা। এ দুর্ঘটনায় বাসচালক ফিরোজ (৪৬) ঘটনাস্থলেই নিহত হয়েছেন। আহত হয়েছেন অন্তত ১৫ জন। তাঁদের মধ্যে গুরুতর আহত চার শিক্ষক-শিক্ষার্থীকে উন্নত চিকিৎসার জন্য ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোর সোয়া ৪টার ...",
+          "url": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-3/",
+          "incidentDateText": "১৩ ডিসেম্বর",
+          "incidentTimeText": "রাত ১০টার দিকে",
+          "incidentTimeSource": "Chandpur Times",
+          "locationText": "মহাসড়কের ফেনী সদর উপজেলার, ঢাকা, চট্টগ্রাম, ফেনী, মহিপাল ফ্লাইওভার এলাকায়"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b018055b603d508690fd45b2b561b1e8"
+    },
+    {
+      "title": "দেশ রক্ষার জন্যই ছেলেকে দিয়েছি, শহীদ হলেও গর্বিত: বিজিবি সদস্যের বাবা",
+      "summary": "দেশ রক্ষার জন্যই ছেলেকে বিজিবিতে দিয়েছি। আমার ছেলে দেশের জন্য শহীদ হলেও আমি গর্বিত। রাঙামাটির বিলাইছড়িতে সশস্ত্র গোষ্ঠী কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) গুলিতে আহত বর্ডার...",
+      "link": "https://www.jagonews24.com/country/news/1191070",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1191070",
+      "publishedAt": "2026-12-17T04:58:05+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191070"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "দেশ রক্ষার জন্যই ছেলেকে দিয়েছি, শহীদ হলেও গর্বিত: বিজিবি সদস্যের বাবা",
+          "summary": "দেশ রক্ষার জন্যই ছেলেকে বিজিবিতে দিয়েছি। আমার ছেলে দেশের জন্য শহীদ হলেও আমি গর্বিত। রাঙামাটির বিলাইছড়িতে সশস্ত্র গোষ্ঠী কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) গুলিতে আহত বর্ডার...",
+          "url": "https://www.jagonews24.com/country/news/1191070"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "dd0b020b8590922f9a2d4a5c2c2e642e"
+    },
     {
       "title": "দুর্ঘটনার কবলে চাঁদপুর সরকারি কলেজের শিক্ষক–শিক্ষার্থীবাহী বাস, চালক নিহত",
       "summary": "চাঁদপুর সরকারি কলেজের পদার্থবিজ্ঞান বিভাগের শিক্ষক ও শিক্ষার্থীদের বহনকারী শিক্ষা সফরের একটি বাস ফেনীর মহিপাল ফ্লাইওভারে দুর্ঘটনার শিকার হয়েছে। এতে বাসচালক ঘটনাস্থলেই নিহত হয়েছেন।",
@@ -883,17 +949,12 @@
       "source": "Jamuna Television",
       "publisherName": "Jamuna Television",
       "sourceEvidence": [
-        "Jamuna Television",
-        "Barta 24"
+        "Jamuna Television"
       ],
       "sourceLinks": [
         {
           "name": "Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/669894"
-        },
-        {
-          "name": "Barta 24",
-          "url": "https://barta24.com/details/national/352789"
         }
       ],
       "category": "Bangladesh",
@@ -907,16 +968,84 @@
           "url": "https://www.jamuna.tv/all-bangladesh/669894",
           "incidentDateText": "১৭ ডিসেম্বর ২০২৬",
           "locationText": "ধর্মপুর ইউনিয়নে, ভাটিরটেক চৌমুহনী বাজারে, সদর উপজেলা"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "900f2ca19745e1965ae28367ec7cca70"
+    },
+    {
+      "title": "ব্রাহ্মণবাড়িয়ায় ভয়াবহ সড়ক দুর্ঘটনা, প্রাণ গেল ৩ যাত্রীর | Brahmanbaria | Road Incident | Somoy TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=TeyANIUiWo8",
+      "publisherUrl": "https://www.youtube.com/watch?v=TeyANIUiWo8",
+      "publishedAt": "2026-12-17T04:04:01+00:00",
+      "source": "Somoy News",
+      "publisherName": "Somoy News",
+      "sourceEvidence": [
+        "Somoy News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Somoy News · YouTube",
+          "url": "https://www.youtube.com/watch?v=TeyANIUiWo8"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Somoy News",
+          "title": "ব্রাহ্মণবাড়িয়ায় ভয়াবহ সড়ক দুর্ঘটনা, প্রাণ গেল ৩ যাত্রীর | Brahmanbaria | Road Incident | Somoy TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=TeyANIUiWo8"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9799aa4f1782ace7161ee32108c96851"
+    },
+    {
+      "title": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি - Ajker Patrika",
+      "summary": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn",
+      "publisherUrl": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn",
+      "publishedAt": "2026-12-17T03:29:50+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika",
+        "কালের কণ্ঠ"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn"
         },
         {
-          "name": "Barta 24",
-          "title": "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়ল ১০ দোকান - Barta 24",
-          "summary": "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়ল ১০ দোকান Barta 24",
-          "url": "https://barta24.com/details/national/352789"
+          "name": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/national/2026/12/17/1781432"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি - Ajker Patrika",
+          "summary": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn",
+          "incidentDateText": "১৭ ডিসেম্বর ২০২৬"
+        },
+        {
+          "name": "কালের কণ্ঠ",
+          "title": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক - কালের কণ্ঠ",
+          "summary": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/national/2026/12/17/1781432"
         }
       ],
       "corroborationCount": 2,
-      "alertEventId": "900f2ca19745e1965ae28367ec7cca70"
+      "alertEventId": "4a21157739569cbac1e1c0e1bee7d2bf"
     },
     {
       "title": "ভারতে খনি বিস্ফোরণে হতাহতে বাংলাদেশের শোক | Coal Mine Blast | NEWS24",
@@ -950,22 +1079,17 @@
       "alertEventId": "02d7d95baec3bc33ccd33aebc5aa5ff0"
     },
     {
-      "title": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক - কালের কণ্ঠ",
-      "summary": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক কালের কণ্ঠ",
-      "link": "https://www.kalerkantho.com/online/national/2026/12/17/1781432",
-      "publisherUrl": "https://www.kalerkantho.com/online/national/2026/12/17/1781432",
-      "publishedAt": "2026-12-17T02:38:19+00:00",
-      "source": "কালের কণ্ঠ",
-      "publisherName": "কালের কণ্ঠ",
+      "title": "ভারতের খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক - Daily Observer",
+      "summary": "ভারতের খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক Daily Observer",
+      "link": "https://bn.observerbd.com/news/154081",
+      "publisherUrl": "https://bn.observerbd.com/news/154081",
+      "publishedAt": "2026-12-17T01:55:00+00:00",
+      "source": "Daily Observer",
+      "publisherName": "Daily Observer",
       "sourceEvidence": [
-        "কালের কণ্ঠ",
         "Daily Observer"
       ],
       "sourceLinks": [
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/17/1781432"
-        },
         {
           "name": "Daily Observer",
           "url": "https://bn.observerbd.com/news/154081"
@@ -976,19 +1100,13 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "কালের কণ্ঠ",
-          "title": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক - কালের কণ্ঠ",
-          "summary": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/17/1781432"
-        },
-        {
           "name": "Daily Observer",
           "title": "ভারতের খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক - Daily Observer",
           "summary": "ভারতের খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক Daily Observer",
           "url": "https://bn.observerbd.com/news/154081"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "alertEventId": "8df3c1102a3d03171ae2a2dd424f3b61"
     },
     {
@@ -1021,37 +1139,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "95ee9875502526a0c59b016c4f14b479"
-    },
-    {
-      "title": "ভারতের আসানসোলে খনিতে বিস্ফোরণে প্রাণহানির ঘটনায় বাংলাদেশের শোক - Channel 24",
-      "summary": "ভারতের আসানসোলে খনিতে বিস্ফোরণে প্রাণহানির ঘটনায় বাংলাদেশের শোক Channel 24",
-      "link": "https://www.channel24bd.tv/national/article/365489/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%A8%E0%A6%B8%E0%A7%8B%E0%A6%B2%E0%A7%87-%E0%A6%96%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3%E0%A6%B9%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A7%8B%E0%A6%95",
-      "publisherUrl": "https://www.channel24bd.tv/national/article/365489/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%A8%E0%A6%B8%E0%A7%8B%E0%A6%B2%E0%A7%87-%E0%A6%96%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3%E0%A6%B9%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A7%8B%E0%A6%95",
-      "publishedAt": "2026-12-16T19:01:00+00:00",
-      "source": "Channel 24",
-      "publisherName": "Channel 24",
-      "sourceEvidence": [
-        "Channel 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/national/article/365489/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%A8%E0%A6%B8%E0%A7%8B%E0%A6%B2%E0%A7%87-%E0%A6%96%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3%E0%A6%B9%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A7%8B%E0%A6%95"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Channel 24",
-          "title": "ভারতের আসানসোলে খনিতে বিস্ফোরণে প্রাণহানির ঘটনায় বাংলাদেশের শোক - Channel 24",
-          "summary": "ভারতের আসানসোলে খনিতে বিস্ফোরণে প্রাণহানির ঘটনায় বাংলাদেশের শোক Channel 24",
-          "url": "https://www.channel24bd.tv/national/article/365489/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%A8%E0%A6%B8%E0%A7%8B%E0%A6%B2%E0%A7%87-%E0%A6%96%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3%E0%A6%B9%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A7%8B%E0%A6%95"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "5a18c2c9781c34a988c06e40f43fb4f4"
     },
     {
       "title": "যৌথ বাহিনীর ওপর আওয়ামী লীগের হামলা: চার গাড়ি ভাঙচুর, ৬ পুলিশ আহত - Dhaka Tribune Bangla",
@@ -1109,9 +1196,7 @@
           "name": "dhakapost.com",
           "title": "চোখের সামনে সড়ক দুর্ঘটনায় মেয়ের মৃত্যু, শোকে মারা গেলেন মা - dhakapost.com",
           "summary": "চোখের সামনে সড়ক দুর্ঘটনায় মেয়ের মৃত্যু, শোকে মারা গেলেন মা dhakapost.com",
-          "url": "https://www.dhakapost.com/country/505901",
-          "incidentDateText": "১৬ ডিসেম্বর ২০২৬",
-          "locationText": "পাঁচবাগ ইউনিয়নে, পাগলা থানা"
+          "url": "https://www.dhakapost.com/country/505901"
         }
       ],
       "corroborationCount": 1,
