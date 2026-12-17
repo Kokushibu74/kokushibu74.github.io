@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-17T23:16:18.762030+00:00",
-  "updatedAt": "2026-12-17T23:16:18.762030+00:00",
+  "generatedAt": "2026-12-17T23:30:47.770925+00:00",
+  "updatedAt": "2026-12-17T23:30:47.770925+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 18,
-  "fallbackHealthySourceCount": 37,
-  "directFailedSourceCount": 37,
-  "fallbackOnlySourceCount": 37,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 10,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 7,
+      "fallbackItems": 6,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Chandpur Times",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 3,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 25,
+  "candidateCount": 24,
   "alertItems": [
     {
       "title": "মধ্যরাতে পল্লবীতে ভাঙারি দোকান ও বস্তিতে আগুন | Dhaka | Fire Incident | Ekattor TV",
@@ -1437,17 +1437,12 @@
       "source": "Ajker Patrika",
       "publisherName": "Ajker Patrika",
       "sourceEvidence": [
-        "Ajker Patrika",
-        "কালের কণ্ঠ"
+        "Ajker Patrika"
       ],
       "sourceLinks": [
         {
           "name": "Ajker Patrika",
           "url": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/17/1781432"
         }
       ],
       "category": "Bangladesh",
@@ -1459,16 +1454,10 @@
           "title": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি - Ajker Patrika",
           "summary": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি Ajker Patrika",
           "url": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক - কালের কণ্ঠ",
-          "summary": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/17/1781432"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "4a21157739569cbac1e1c0e1bee7d2bf"
+      "corroborationCount": 1,
+      "alertEventId": "56f4a1f7bb7bdc1774674bccfc23a643"
     },
     {
       "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত - SAMAKAL",
