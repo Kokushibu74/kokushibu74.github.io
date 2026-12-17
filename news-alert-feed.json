@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-17T05:20:41.501778+00:00",
-  "updatedAt": "2026-12-17T05:20:41.501778+00:00",
+  "generatedAt": "2026-12-17T05:35:52.760962+00:00",
+  "updatedAt": "2026-12-17T05:35:52.760962+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
+  "healthySourceCount": 51,
+  "failedSourceCount": 4,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 34,
+  "fallbackHealthySourceCount": 31,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackOnlySourceCount": 31,
+  "fallbackWithItemsSourceCount": 24,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Kaler Kantho",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 1,
+      "fallbackItems": 2,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Observer",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 16,
+      "fallbackItems": 15,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -257,24 +257,9 @@
     {
       "name": "Samakal",
       "domain": "samakal.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "Dhaka Post",
-      "domain": "dhakapost.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -283,6 +268,21 @@
       "fallbackWithItems": true,
       "fallbackZeroItems": false,
       "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Dhaka Post",
+      "domain": "dhakapost.com",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Bangladesh Pratidin",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 8,
+      "fallbackItems": 7,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 26,
+  "candidateCount": 24,
   "alertItems": [
     {
       "title": "ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে সড়ক দুর্ঘটনায় নিহত ২",
@@ -1265,37 +1265,6 @@
       "alertEventId": "f76df55fc4b38e8195867988da152c1c"
     },
     {
-      "title": "চোখের সামনে সড়ক দুর্ঘটনায় মেয়ের মৃত্যু, শোকে মারা গেলেন মা - dhakapost.com",
-      "summary": "চোখের সামনে সড়ক দুর্ঘটনায় মেয়ের মৃত্যু, শোকে মারা গেলেন মা dhakapost.com",
-      "link": "https://www.dhakapost.com/country/505901",
-      "publisherUrl": "https://www.dhakapost.com/country/505901",
-      "publishedAt": "2026-12-16T16:42:17+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/505901"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "চোখের সামনে সড়ক দুর্ঘটনায় মেয়ের মৃত্যু, শোকে মারা গেলেন মা - dhakapost.com",
-          "summary": "চোখের সামনে সড়ক দুর্ঘটনায় মেয়ের মৃত্যু, শোকে মারা গেলেন মা dhakapost.com",
-          "url": "https://www.dhakapost.com/country/505901"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "e11ec2e5fabc2b64eb3d9a20b6aebd26"
-    },
-    {
       "title": "শরীয়তপুরে বিকট শব্দে বিস্ফোরণ, ৪ তরুণ আহত",
       "summary": "শরীয়তপুরে বিকট শব্দে বিস্ফোরণ, ৪ তরুণ আহত",
       "link": "https://www.jagonews24.com/country/news/1191016",
@@ -1327,20 +1296,20 @@
       "alertEventId": "e0b6a3cacd2dd1987376029d0eda2e8e"
     },
     {
-      "title": "ইসরায়েলের হামলায় জাতিসংঘের দুই নেপালি শান্তিরক্ষী নিহত - dhakapost.com",
-      "summary": "ইসরায়েলের হামলায় জাতিসংঘের দুই নেপালি শান্তিরক্ষী নিহত dhakapost.com",
-      "link": "https://www.dhakapost.com/international/505900",
-      "publisherUrl": "https://www.dhakapost.com/international/505900",
-      "publishedAt": "2026-12-16T16:23:26+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
+      "title": "খুলনায় ভয়াবহ আগুনে পুড়ল পাঁচ বসতঘর, আহত ২ - Amader Shomoy",
+      "summary": "খুলনায় ভয়াবহ আগুনে পুড়ল পাঁচ বসতঘর, আহত ২ Amader Shomoy",
+      "link": "https://www.dainikamadershomoy.com/details/01a27f89ae5a",
+      "publisherUrl": "https://www.dainikamadershomoy.com/details/01a27f89ae5a",
+      "publishedAt": "2026-12-16T15:47:00+00:00",
+      "source": "Amader Shomoy",
+      "publisherName": "Amader Shomoy",
       "sourceEvidence": [
-        "dhakapost.com"
+        "Amader Shomoy"
       ],
       "sourceLinks": [
         {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/international/505900"
+          "name": "Amader Shomoy",
+          "url": "https://www.dainikamadershomoy.com/details/01a27f89ae5a"
         }
       ],
       "category": "Bangladesh",
@@ -1348,14 +1317,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "dhakapost.com",
-          "title": "ইসরায়েলের হামলায় জাতিসংঘের দুই নেপালি শান্তিরক্ষী নিহত - dhakapost.com",
-          "summary": "ইসরায়েলের হামলায় জাতিসংঘের দুই নেপালি শান্তিরক্ষী নিহত dhakapost.com",
-          "url": "https://www.dhakapost.com/international/505900"
+          "name": "Amader Shomoy",
+          "title": "খুলনায় ভয়াবহ আগুনে পুড়ল পাঁচ বসতঘর, আহত ২ - Amader Shomoy",
+          "summary": "খুলনায় ভয়াবহ আগুনে পুড়ল পাঁচ বসতঘর, আহত ২ Amader Shomoy",
+          "url": "https://www.dainikamadershomoy.com/details/01a27f89ae5a"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "78a2b68a5db0675555db0a4082189bda"
+      "alertEventId": "af6fdee278558460c19be9c05e16bf03"
     },
     {
       "title": "শরীয়তপুরে আ’লীগের হামলায় অতিরিক্ত পুলিশ সুপারসহ আহত ৫",
@@ -1387,37 +1356,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "e7d8f3f665e468847769f319ef659056"
-    },
-    {
-      "title": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা, চালক নিহত - Barta 24",
-      "summary": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা, চালক নিহত Barta 24",
-      "link": "https://barta24.com/details/national/352788",
-      "publisherUrl": "https://barta24.com/details/national/352788",
-      "publishedAt": "2026-12-16T14:19:00+00:00",
-      "source": "Barta 24",
-      "publisherName": "Barta 24",
-      "sourceEvidence": [
-        "Barta 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Barta 24",
-          "url": "https://barta24.com/details/national/352788"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Barta 24",
-          "title": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা, চালক নিহত - Barta 24",
-          "summary": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা, চালক নিহত Barta 24",
-          "url": "https://barta24.com/details/national/352788"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "9cde2a8324e1336a020556d3d9c9bbf9"
     },
     {
       "title": "টাঙ্গাইলে পৃথক সড়ক দুর্ঘটনায় নিহত ৩ - Dhaka Tribune Bangla",
