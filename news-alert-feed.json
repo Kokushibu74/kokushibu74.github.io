@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-17T07:15:48.261891+00:00",
-  "updatedAt": "2026-12-17T07:15:48.261891+00:00",
+  "generatedAt": "2026-12-17T07:25:45.959874+00:00",
+  "updatedAt": "2026-12-17T07:25:45.959874+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 44,
-  "failedSourceCount": 11,
-  "directHealthySourceCount": 10,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 45,
-  "fallbackOnlySourceCount": 34,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 35,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 35,
   "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 7,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 5,
+      "fallbackItems": 6,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -182,47 +182,47 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Daily Observer",
       "domain": "observerbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "BSS",
       "domain": "bssnews.net",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "UNB",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 4,
+      "fallbackItems": 2,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 22,
+      "fallbackItems": 24,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -467,17 +467,17 @@
     {
       "name": "Ajker Patrika",
       "domain": "ajkerpatrika.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Manab Zamin",
@@ -603,16 +603,16 @@
       "name": "BD24Live",
       "domain": "bd24live.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "BBC News বাংলা",
@@ -633,16 +633,16 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 6,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "GDACS",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 1,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -737,77 +737,77 @@
     {
       "name": "Somoy TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "DBC News YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Independent Television YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "News24 YouTube",
@@ -827,20 +827,20 @@
     {
       "name": "RTV News YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 21,
+  "candidateCount": 30,
   "alertItems": [
     {
       "title": "মাদারীপুরের শিবচর ও ফেনীতে পৃথক সড়ক দুর্ঘটনায় নিহত ৩, আহত ২০ | Country | Accident | Jamuna TV",
@@ -1004,6 +1004,37 @@
       "alertEventId": "6b520ea06759b5cb57a6c001206dd967"
     },
     {
+      "title": "শরীয়তপুরের নড়িয়ায় বি স্ফো র ণে র ঘটনায় চার তরুণ আ হ ত | blast Shariatpur | Independent TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=RD-XPJdl1Bk",
+      "publisherUrl": "https://www.youtube.com/watch?v=RD-XPJdl1Bk",
+      "publishedAt": "2026-12-17T06:16:25+00:00",
+      "source": "Independent Television",
+      "publisherName": "Independent Television",
+      "sourceEvidence": [
+        "Independent Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Independent Television · YouTube",
+          "url": "https://www.youtube.com/watch?v=RD-XPJdl1Bk"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Independent Television",
+          "title": "শরীয়তপুরের নড়িয়ায় বি স্ফো র ণে র ঘটনায় চার তরুণ আ হ ত | blast Shariatpur | Independent TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=RD-XPJdl1Bk"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "7be10f5180daa9faa1154bc0077c791b"
+    },
+    {
       "title": "মাদারীপুরের শিবচরে দুই গাড়ির সংঘর্ষে নিহত ২ - Jamuna Television",
       "summary": "মাদারীপুরের শিবচরে দুই গাড়ির সংঘর্ষে নিহত ২ Jamuna Television",
       "link": "https://www.jamuna.tv/all-bangladesh/669902",
@@ -1035,6 +1066,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "acf59c7c6dee9db15816cb7297738b6f"
+    },
+    {
+      "title": "ব্রাহ্মণবাড়িয়ায় লরির চাপায় অটোরিকশার ৩ যাত্রী নি/হত #Brahmanbaria #RoadAccidentBD #rtvnews",
+      "summary": "",
+      "link": "https://www.youtube.com/shorts/vxW0I8UhJZM",
+      "publisherUrl": "https://www.youtube.com/shorts/vxW0I8UhJZM",
+      "publishedAt": "2026-12-17T05:39:06+00:00",
+      "source": "RTV News",
+      "publisherName": "RTV News",
+      "sourceEvidence": [
+        "RTV News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "RTV News · YouTube",
+          "url": "https://www.youtube.com/shorts/vxW0I8UhJZM"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "RTV News",
+          "title": "ব্রাহ্মণবাড়িয়ায় লরির চাপায় অটোরিকশার ৩ যাত্রী নি/হত #Brahmanbaria #RoadAccidentBD #rtvnews",
+          "summary": "",
+          "url": "https://www.youtube.com/shorts/vxW0I8UhJZM"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "95afbee9a5b09cdd57108b1e4489a79a"
     },
     {
       "title": "ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে সড়ক দুর্ঘটনায় নিহত ২",
@@ -1099,6 +1161,37 @@
       "alertEventId": "8cbc342df2da154c36b29f9d4166bd3b"
     },
     {
+      "title": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা চালক নিহত; শিক্ষকসহ আহত ১৫",
+      "summary": "কক্সবাজার থেকে শিক্ষা সফর শেষে ফেরার পথে ফেনীর মহিপাল ফ্লাইওভারে ভয়াবহ সড়ক দুর্ঘটনার শিকার হয়েছেন চাঁদপুর সরকারি কলেজের পদার্থবিজ্ঞান বিভাগের শিক্ষক-শিক্ষার্থীরা। এ দুর্ঘটনায় বাসচালক ফিরোজ (৪৬) ঘটনাস্থলেই নিহত হয়েছেন। আহত হয়েছেন অন্তত ১৫ জন। তাঁদের মধ্যে গুরুতর আহত চার শিক্ষক-শিক্ষার্থীকে উন্নত চিকিৎসার জন্য ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোর সোয়া ৪টার ...",
+      "link": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-3/",
+      "publisherUrl": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-3/",
+      "publishedAt": "2026-12-17T05:00:45+00:00",
+      "source": "Chandpur Times",
+      "publisherName": "Chandpur Times",
+      "sourceEvidence": [
+        "Chandpur Times"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chandpur Times",
+          "url": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-3/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chandpur Times",
+          "title": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা চালক নিহত; শিক্ষকসহ আহত ১৫",
+          "summary": "কক্সবাজার থেকে শিক্ষা সফর শেষে ফেরার পথে ফেনীর মহিপাল ফ্লাইওভারে ভয়াবহ সড়ক দুর্ঘটনার শিকার হয়েছেন চাঁদপুর সরকারি কলেজের পদার্থবিজ্ঞান বিভাগের শিক্ষক-শিক্ষার্থীরা। এ দুর্ঘটনায় বাসচালক ফিরোজ (৪৬) ঘটনাস্থলেই নিহত হয়েছেন। আহত হয়েছেন অন্তত ১৫ জন। তাঁদের মধ্যে গুরুতর আহত চার শিক্ষক-শিক্ষার্থীকে উন্নত চিকিৎসার জন্য ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোর সোয়া ৪টার ...",
+          "url": "https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%b2%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-3/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b018055b603d508690fd45b2b561b1e8"
+    },
+    {
       "title": "দুর্ঘটনার কবলে চাঁদপুর সরকারি কলেজের শিক্ষক–শিক্ষার্থীবাহী বাস, চালক নিহত",
       "summary": "চাঁদপুর সরকারি কলেজের পদার্থবিজ্ঞান বিভাগের শিক্ষক ও শিক্ষার্থীদের বহনকারী শিক্ষা সফরের একটি বাস ফেনীর মহিপাল ফ্লাইওভারে দুর্ঘটনার শিকার হয়েছে। এতে বাসচালক ঘটনাস্থলেই নিহত হয়েছেন।",
       "link": "https://www.prothomalo.com/bangladesh/district/5ngoqger8d",
@@ -1123,8 +1216,7 @@
           "name": "Prothom Alo",
           "title": "দুর্ঘটনার কবলে চাঁদপুর সরকারি কলেজের শিক্ষক–শিক্ষার্থীবাহী বাস, চালক নিহত",
           "summary": "চাঁদপুর সরকারি কলেজের পদার্থবিজ্ঞান বিভাগের শিক্ষক ও শিক্ষার্থীদের বহনকারী শিক্ষা সফরের একটি বাস ফেনীর মহিপাল ফ্লাইওভারে দুর্ঘটনার শিকার হয়েছে। এতে বাসচালক ঘটনাস্থলেই নিহত হয়েছেন।",
-          "url": "https://www.prothomalo.com/bangladesh/district/5ngoqger8d",
-          "incidentDateText": "১৭ ডিসেম্বর ২০২৬"
+          "url": "https://www.prothomalo.com/bangladesh/district/5ngoqger8d"
         }
       ],
       "corroborationCount": 1,
@@ -1155,9 +1247,7 @@
           "name": "Jamuna Television",
           "title": "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়ল ১০ দোকান - Jamuna Television",
           "summary": "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়ল ১০ দোকান Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669894",
-          "incidentDateText": "১৭ ডিসেম্বর ২০২৬",
-          "locationText": "ধর্মপুর ইউনিয়নে, ভাটিরটেক চৌমুহনী বাজারে, সদর উপজেলা"
+          "url": "https://www.jamuna.tv/all-bangladesh/669894"
         }
       ],
       "corroborationCount": 1,
@@ -1195,17 +1285,22 @@
       "alertEventId": "90d5e4ff9a08fddcc0a551a20aad4b9c"
     },
     {
-      "title": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক - কালের কণ্ঠ",
-      "summary": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক কালের কণ্ঠ",
-      "link": "https://www.kalerkantho.com/online/national/2026/12/17/1781432",
-      "publisherUrl": "https://www.kalerkantho.com/online/national/2026/12/17/1781432",
-      "publishedAt": "2026-12-17T02:38:19+00:00",
-      "source": "কালের কণ্ঠ",
-      "publisherName": "কালের কণ্ঠ",
+      "title": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি - Ajker Patrika",
+      "summary": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn",
+      "publisherUrl": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn",
+      "publishedAt": "2026-12-17T03:29:50+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
       "sourceEvidence": [
+        "Ajker Patrika",
         "কালের কণ্ঠ"
       ],
       "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn"
+        },
         {
           "name": "কালের কণ্ঠ",
           "url": "https://www.kalerkantho.com/online/national/2026/12/17/1781432"
@@ -1216,14 +1311,155 @@
       "isBreaking": true,
       "sourceStories": [
         {
+          "name": "Ajker Patrika",
+          "title": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি - Ajker Patrika",
+          "summary": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় বাংলাদেশের শোক, ভারতের পররাষ্ট্রমন্ত্রীকে চিঠি Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/national/ajpofu7gg1knn"
+        },
+        {
           "name": "কালের কণ্ঠ",
           "title": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক - কালের কণ্ঠ",
           "summary": "ভারতে খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক কালের কণ্ঠ",
           "url": "https://www.kalerkantho.com/online/national/2026/12/17/1781432"
         }
       ],
-      "corroborationCount": 1,
+      "corroborationCount": 2,
       "alertEventId": "4a21157739569cbac1e1c0e1bee7d2bf"
+    },
+    {
+      "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত - SAMAKAL",
+      "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত SAMAKAL",
+      "link": "https://samakal.com/mymensingh/article/386073/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4",
+      "publisherUrl": "https://samakal.com/mymensingh/article/386073/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4",
+      "publishedAt": "2026-12-17T03:09:09+00:00",
+      "source": "SAMAKAL",
+      "publisherName": "SAMAKAL",
+      "sourceEvidence": [
+        "SAMAKAL"
+      ],
+      "sourceLinks": [
+        {
+          "name": "SAMAKAL",
+          "url": "https://samakal.com/mymensingh/article/386073/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "SAMAKAL",
+          "title": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত - SAMAKAL",
+          "summary": "হালুয়াঘাট সীমান্তে বিএসএফের গুলিতে বাংলাদেশি আহত SAMAKAL",
+          "url": "https://samakal.com/mymensingh/article/386073/%E0%A6%B9%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%86%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "657516d0b076e98ad64871f3ec3b237c"
+    },
+    {
+      "title": "ভারতের খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক - Daily Observer",
+      "summary": "ভারতের খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক Daily Observer",
+      "link": "https://bn.observerbd.com/news/154081",
+      "publisherUrl": "https://bn.observerbd.com/news/154081",
+      "publishedAt": "2026-12-17T01:55:00+00:00",
+      "source": "Daily Observer",
+      "publisherName": "Daily Observer",
+      "sourceEvidence": [
+        "Daily Observer"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Daily Observer",
+          "url": "https://bn.observerbd.com/news/154081"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Daily Observer",
+          "title": "ভারতের খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক - Daily Observer",
+          "summary": "ভারতের খনি দুর্ঘটনায় প্রাণহানিতে বাংলাদেশের গভীর শোক Daily Observer",
+          "url": "https://bn.observerbd.com/news/154081"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "8df3c1102a3d03171ae2a2dd424f3b61"
+    },
+    {
+      "title": "কুমিল্লায় মহাসড়কে যান্ত্রিক ত্রুটিতে হঠাৎ স্লিপার বাসে আগুন, আহত ৫ - Daily Bonik Barta",
+      "summary": "কুমিল্লায় মহাসড়কে যান্ত্রিক ত্রুটিতে হঠাৎ স্লিপার বাসে আগুন, আহত ৫ Daily Bonik Barta",
+      "link": "https://bonikbarta.com/bangladesh/zrBnHbhQAloaBcEa",
+      "publisherUrl": "https://bonikbarta.com/bangladesh/zrBnHbhQAloaBcEa",
+      "publishedAt": "2026-12-17T00:39:38+00:00",
+      "source": "Daily Bonik Barta",
+      "publisherName": "Daily Bonik Barta",
+      "sourceEvidence": [
+        "Daily Bonik Barta"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Daily Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/zrBnHbhQAloaBcEa"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Daily Bonik Barta",
+          "title": "কুমিল্লায় মহাসড়কে যান্ত্রিক ত্রুটিতে হঠাৎ স্লিপার বাসে আগুন, আহত ৫ - Daily Bonik Barta",
+          "summary": "কুমিল্লায় মহাসড়কে যান্ত্রিক ত্রুটিতে হঠাৎ স্লিপার বাসে আগুন, আহত ৫ Daily Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/zrBnHbhQAloaBcEa"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "8fea9cddd36b5b86bf5187efb7b95cb3"
+    },
+    {
+      "title": "পশ্চিমবঙ্গে খনিতে মর্মান্তিক বিস্ফোরণ ও প্রাণহানি, বাংলাদেশের শোক প্রকাশ - Risingbd.com",
+      "summary": "পশ্চিমবঙ্গে খনিতে মর্মান্তিক বিস্ফোরণ ও প্রাণহানি, বাংলাদেশের শোক প্রকাশ Risingbd.com",
+      "link": "https://www.risingbd.com/international/news/675964",
+      "publisherUrl": "https://www.risingbd.com/international/news/675964",
+      "publishedAt": "2026-12-16T21:36:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
+      "sourceEvidence": [
+        "Risingbd.com",
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/international/news/675964"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/international/115047/%E0%A6%AA%E0%A6%B6%E0%A7%8D%E0%A6%9A%E0%A6%BF%E0%A6%AE%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%9F%E0%A6%B2%E0%A6%BE%E0%A6%96%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A7%E0%A7%AE"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Risingbd.com",
+          "title": "পশ্চিমবঙ্গে খনিতে মর্মান্তিক বিস্ফোরণ ও প্রাণহানি, বাংলাদেশের শোক প্রকাশ - Risingbd.com",
+          "summary": "পশ্চিমবঙ্গে খনিতে মর্মান্তিক বিস্ফোরণ ও প্রাণহানি, বাংলাদেশের শোক প্রকাশ Risingbd.com",
+          "url": "https://www.risingbd.com/international/news/675964"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "পশ্চিমবঙ্গের কয়লাখনিতে বিস্ফোরণে মৃত্যু বেড়ে ১৮, নিখোঁজ ৪০ শ্রমিক - Dhaka Tribune Bangla",
+          "summary": "পশ্চিমবঙ্গের কয়লাখনিতে বিস্ফোরণে মৃত্যু বেড়ে ১৮, নিখোঁজ ৪০ শ্রমিক Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/international/115047/%E0%A6%AA%E0%A6%B6%E0%A7%8D%E0%A6%9A%E0%A6%BF%E0%A6%AE%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%9F%E0%A6%B2%E0%A6%BE%E0%A6%96%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A7%E0%A7%AE"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "6489299099bdc11a60fcc8d7c4c02824"
     },
     {
       "title": "ভারতের আসানসোলে খনিতে বিস্ফোরণে প্রাণহানির ঘটনায় বাংলাদেশের শোক - Channel 24",
@@ -1234,12 +1470,17 @@
       "source": "Channel 24",
       "publisherName": "Channel 24",
       "sourceEvidence": [
-        "Channel 24"
+        "Channel 24",
+        "Daily Bonik Barta"
       ],
       "sourceLinks": [
         {
           "name": "Channel 24",
           "url": "https://www.channel24bd.tv/national/article/365489/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%A8%E0%A6%B8%E0%A7%8B%E0%A6%B2%E0%A7%87-%E0%A6%96%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3%E0%A6%B9%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A7%8B%E0%A6%95"
+        },
+        {
+          "name": "Daily Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/1AotaFcCUspoYeEO"
         }
       ],
       "category": "Bangladesh",
@@ -1251,10 +1492,16 @@
           "title": "ভারতের আসানসোলে খনিতে বিস্ফোরণে প্রাণহানির ঘটনায় বাংলাদেশের শোক - Channel 24",
           "summary": "ভারতের আসানসোলে খনিতে বিস্ফোরণে প্রাণহানির ঘটনায় বাংলাদেশের শোক Channel 24",
           "url": "https://www.channel24bd.tv/national/article/365489/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%A8%E0%A6%B8%E0%A7%8B%E0%A6%B2%E0%A7%87-%E0%A6%96%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3%E0%A6%B9%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A7%8B%E0%A6%95"
+        },
+        {
+          "name": "Daily Bonik Barta",
+          "title": "ভারতের আসানসোলে খনি বিস্ফোরণে প্রাণহানিতে বাংলাদেশের শোক - Daily Bonik Barta",
+          "summary": "ভারতের আসানসোলে খনি বিস্ফোরণে প্রাণহানিতে বাংলাদেশের শোক Daily Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/1AotaFcCUspoYeEO"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "5a18c2c9781c34a988c06e40f43fb4f4"
+      "corroborationCount": 2,
+      "alertEventId": "f7822056ebadfbe4764e024b0ac95c95"
     },
     {
       "title": "যৌথ বাহিনীর ওপর আওয়ামী লীগের হামলা: চার গাড়ি ভাঙচুর, ৬ পুলিশ আহত - Dhaka Tribune Bangla",
@@ -1286,37 +1533,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "f76df55fc4b38e8195867988da152c1c"
-    },
-    {
-      "title": "চোখের সামনে সড়ক দুর্ঘটনায় মেয়ের মৃত্যু, শোকে মারা গেলেন মা - dhakapost.com",
-      "summary": "চোখের সামনে সড়ক দুর্ঘটনায় মেয়ের মৃত্যু, শোকে মারা গেলেন মা dhakapost.com",
-      "link": "https://www.dhakapost.com/country/505901",
-      "publisherUrl": "https://www.dhakapost.com/country/505901",
-      "publishedAt": "2026-12-16T16:42:17+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/505901"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "চোখের সামনে সড়ক দুর্ঘটনায় মেয়ের মৃত্যু, শোকে মারা গেলেন মা - dhakapost.com",
-          "summary": "চোখের সামনে সড়ক দুর্ঘটনায় মেয়ের মৃত্যু, শোকে মারা গেলেন মা dhakapost.com",
-          "url": "https://www.dhakapost.com/country/505901"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "e11ec2e5fabc2b64eb3d9a20b6aebd26"
     },
     {
       "title": "শরীয়তপুরে বিকট শব্দে বিস্ফোরণ, ৪ তরুণ আহত",
@@ -1412,37 +1628,6 @@
       "alertEventId": "e7d8f3f665e468847769f319ef659056"
     },
     {
-      "title": "পশ্চিমবঙ্গের কয়লাখনিতে বিস্ফোরণে মৃত্যু বেড়ে ১৮, নিখোঁজ ৪০ শ্রমিক - Dhaka Tribune Bangla",
-      "summary": "পশ্চিমবঙ্গের কয়লাখনিতে বিস্ফোরণে মৃত্যু বেড়ে ১৮, নিখোঁজ ৪০ শ্রমিক Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/international/115047/%E0%A6%AA%E0%A6%B6%E0%A7%8D%E0%A6%9A%E0%A6%BF%E0%A6%AE%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%9F%E0%A6%B2%E0%A6%BE%E0%A6%96%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A7%E0%A7%AE",
-      "publisherUrl": "https://bangla.dhakatribune.com/international/115047/%E0%A6%AA%E0%A6%B6%E0%A7%8D%E0%A6%9A%E0%A6%BF%E0%A6%AE%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%9F%E0%A6%B2%E0%A6%BE%E0%A6%96%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A7%E0%A7%AE",
-      "publishedAt": "2026-12-16T14:34:39+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/international/115047/%E0%A6%AA%E0%A6%B6%E0%A7%8D%E0%A6%9A%E0%A6%BF%E0%A6%AE%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%9F%E0%A6%B2%E0%A6%BE%E0%A6%96%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A7%E0%A7%AE"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "পশ্চিমবঙ্গের কয়লাখনিতে বিস্ফোরণে মৃত্যু বেড়ে ১৮, নিখোঁজ ৪০ শ্রমিক - Dhaka Tribune Bangla",
-          "summary": "পশ্চিমবঙ্গের কয়লাখনিতে বিস্ফোরণে মৃত্যু বেড়ে ১৮, নিখোঁজ ৪০ শ্রমিক Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/international/115047/%E0%A6%AA%E0%A6%B6%E0%A7%8D%E0%A6%9A%E0%A6%BF%E0%A6%AE%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%9F%E0%A6%B2%E0%A6%BE%E0%A6%96%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A7%E0%A7%AE"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "6489299099bdc11a60fcc8d7c4c02824"
-    },
-    {
       "title": "টাঙ্গাইলে পৃথক সড়ক দুর্ঘটনায় নিহত ৩ - Dhaka Tribune Bangla",
       "summary": "টাঙ্গাইলে পৃথক সড়ক দুর্ঘটনায় নিহত ৩ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115041/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9%C2%A0",
@@ -1503,6 +1688,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "2c72c40fc550eb23e5108bf38a242678"
+    },
+    {
+      "title": "বান্দরবানের লামায় সন্ত্রাসীদের হামলায় সড়ক নির্মাণকাজ বন্ধ, আহত ১৫ - Ajker Patrika",
+      "summary": "বান্দরবানের লামায় সন্ত্রাসীদের হামলায় সড়ক নির্মাণকাজ বন্ধ, আহত ১৫ Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/bandarban/ajp03sxzt3dmu",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/bandarban/ajp03sxzt3dmu",
+      "publishedAt": "2026-12-16T07:57:18+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/bandarban/ajp03sxzt3dmu"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "বান্দরবানের লামায় সন্ত্রাসীদের হামলায় সড়ক নির্মাণকাজ বন্ধ, আহত ১৫ - Ajker Patrika",
+          "summary": "বান্দরবানের লামায় সন্ত্রাসীদের হামলায় সড়ক নির্মাণকাজ বন্ধ, আহত ১৫ Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/bandarban/ajp03sxzt3dmu"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "5e526a14ed920d03ba3915b4ce8092e5"
     }
   ]
 }
