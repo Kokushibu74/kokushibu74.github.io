@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-18T15:30:51.755270+00:00",
-  "updatedAt": "2026-12-18T15:30:51.755270+00:00",
+  "generatedAt": "2026-12-18T15:40:55.474787+00:00",
+  "updatedAt": "2026-12-18T15:40:55.474787+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 51,
-  "failedSourceCount": 4,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 31,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 31,
-  "fallbackWithItemsSourceCount": 24,
-  "fallbackZeroItemsSourceCount": 7,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 36,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 27,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "New Age",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 12,
+      "fallbackItems": 10,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -407,17 +407,17 @@
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Bonik Barta",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 23,
+      "fallbackItems": 24,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -467,17 +467,17 @@
     {
       "name": "Ajker Patrika",
       "domain": "ajkerpatrika.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Manab Zamin",
@@ -512,17 +512,17 @@
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Janakantha",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 4,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,8 +840,41 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 15,
+  "candidateCount": 17,
   "alertItems": [
+    {
+      "title": "কাপ্তাইয়ের চন্দ্রঘোনায় পিকআপের সঙ্গে মুখোমুখি সংঘর্ষে মোটরসাইকেল চালক নিহত",
+      "summary": "রাঙামাটির কাপ্তাই সড়কের চন্দ্রঘোনায় পিকআপ ও মোটরসাইকেলের মুখোমুখি সংঘর্ষে চাপা পড়ে মো. ওমর (২২) নামে এক মোটরসাইকেল চালকের মৃত্যু হয়েছে। আজ (শুক্রবার, ১৮ ডিসেম্বর) ১১টার দিকে কাপ্তাই-চট্টগ্রাম সড়কের চন্দ্রঘোনা বারঘোনিয়া গেট এলাকায় এ দুর্ঘটনা ঘটে। নিহত মো. ওমর চট্টগ্রামের রাঙ্গুনিয়া উপজেলার নিচিন্তাপুর এলাকার ৬ নম্বর ওয়ার্ডের আহম্মদ রশিদের ছেলে। দুর্ঘটনায় গুরুতর আহত হওয়ার পর হাসপাতালে […] The post কাপ্তাইয়ের চন্দ্রঘোনায় পিকআপের সঙ্গে মুখোমুখি সংঘর্ষে মোটরসাইকেল চালক নিহত appeared first on চট্টগ্রাম নিউজ .",
+      "link": "https://chattogramnews.com/archives/162618",
+      "publisherUrl": "https://chattogramnews.com/archives/162618",
+      "publishedAt": "2026-12-18T15:33:16+00:00",
+      "source": "Chattogram News",
+      "publisherName": "Chattogram News",
+      "sourceEvidence": [
+        "Chattogram News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chattogram News",
+          "url": "https://chattogramnews.com/archives/162618"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chattogram News",
+          "title": "কাপ্তাইয়ের চন্দ্রঘোনায় পিকআপের সঙ্গে মুখোমুখি সংঘর্ষে মোটরসাইকেল চালক নিহত",
+          "summary": "রাঙামাটির কাপ্তাই সড়কের চন্দ্রঘোনায় পিকআপ ও মোটরসাইকেলের মুখোমুখি সংঘর্ষে চাপা পড়ে মো. ওমর (২২) নামে এক মোটরসাইকেল চালকের মৃত্যু হয়েছে। আজ (শুক্রবার, ১৮ ডিসেম্বর) ১১টার দিকে কাপ্তাই-চট্টগ্রাম সড়কের চন্দ্রঘোনা বারঘোনিয়া গেট এলাকায় এ দুর্ঘটনা ঘটে। নিহত মো. ওমর চট্টগ্রামের রাঙ্গুনিয়া উপজেলার নিচিন্তাপুর এলাকার ৬ নম্বর ওয়ার্ডের আহম্মদ রশিদের ছেলে। দুর্ঘটনায় গুরুতর আহত হওয়ার পর হাসপাতালে […] The post কাপ্তাইয়ের চন্দ্রঘোনায় পিকআপের সঙ্গে মুখোমুখি সংঘর্ষে মোটরসাইকেল চালক নিহত appeared first on চট্টগ্রাম নিউজ .",
+          "url": "https://chattogramnews.com/archives/162618",
+          "incidentDateText": "১৮ ডিসেম্বর ২০২৬",
+          "locationText": "চন্দ্রঘোনা বারঘোনিয়া গেট এলাকা, চট্টগ্রাম, সঙ্গে বারঘোনিয়া গেট এলাকা, কাপ্তাই থানার, মোটরসাইকেলটি জব্দ করে থানা"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "471c61d74eab715ca58abe5e6882fc2a"
+    },
     {
       "title": "কর্নেলহাটে লরির ধাক্কায় মোটরসাইকেল আরোহী নিহত",
       "summary": "নগরীর কর্নেলহাট এলাকায় লরির ধাক্কায় এক মোটরসাইকেল আরোহী নিহত হয়েছেন। তার নাম দেওয়ান শাহ রানা (৩৫)। এ ঘটনায় আহত হয়েছেন মোহাম্মদ রফিক (৩৫) নামের আরো এক যুবক। শুক্রবার (১৮ ডিসেম্বর) বিকেল আনুমানিক পৌনে চারটার দিকে এ দুর্ঘটনাটি ঘটে। স্থানীয় সূত্রে জানা যায়, এদিন মোটরসাইকেল আরোহী মোহাম্মদ দেওয়ান শাহ্ রানা তার এক বন্ধুকে সাথে নিয়ে মোটরসাইকেল […] The post কর্নেলহাটে লরির ধাক্কায় মোটরসাইকেল আরোহী নিহত appeared first on চট্টগ্রাম নিউজ .",
@@ -917,37 +950,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "3158357f86fec9488a9dc7c8bdc3c8e0"
-    },
-    {
-      "title": "ডুমুরিয়ায় বাস উল্টে প্রথম আলোর সুদীপ কুন্ডু নিহত",
-      "summary": "ডুমুরিয়ায় নিয়ন্ত্রণ হারিয়ে যাত্রীবাহী বাস খাদে পড়ে প্রথম আলো খুলনার বিজ্ঞাপন সহযোগী সুদীপ কুন্ডু নিহত হয়েছে। এ দূর্ঘটনায় শিশুসহ কয়েকজন যাত্রী গুরুতর আহত হয়েছেন। শুক্রবার সকাল সাড়ে ১০ টা নাগাদ উপজেলার গুটুদিয়া ফুটবল মাঠে এ দুর্ঘটনা ঘটে। সুদীপ কুন্ডু প্রথম আলো খুলনায় বিজ্ঞাপন সহযোগী হিসেবে কয়েক বছর যাবৎ কাজ করে আসছেন। এ ছাড়াও তিনি খুলনা […] <p>The post ডুমুরিয়ায় বাস উল্টে প্রথম আলোর সুদীপ কুন্ডু নিহত first appeared on দৈনিক পূর্বাঞ্চল .</p>",
-      "link": "https://purbanchal.com/%e0%a6%a1%e0%a7%81%e0%a6%ae%e0%a7%81%e0%a6%b0%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%ac%e0%a6%be%e0%a6%b8-%e0%a6%89%e0%a6%b2%e0%a7%8d%e0%a6%9f%e0%a7%87-%e0%a6%aa%e0%a7%8d/",
-      "publisherUrl": "https://purbanchal.com/%e0%a6%a1%e0%a7%81%e0%a6%ae%e0%a7%81%e0%a6%b0%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%ac%e0%a6%be%e0%a6%b8-%e0%a6%89%e0%a6%b2%e0%a7%8d%e0%a6%9f%e0%a7%87-%e0%a6%aa%e0%a7%8d/",
-      "publishedAt": "2026-12-18T11:02:07+00:00",
-      "source": "Daily Purbanchal",
-      "publisherName": "Daily Purbanchal",
-      "sourceEvidence": [
-        "Daily Purbanchal"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Daily Purbanchal",
-          "url": "https://purbanchal.com/%e0%a6%a1%e0%a7%81%e0%a6%ae%e0%a7%81%e0%a6%b0%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%ac%e0%a6%be%e0%a6%b8-%e0%a6%89%e0%a6%b2%e0%a7%8d%e0%a6%9f%e0%a7%87-%e0%a6%aa%e0%a7%8d/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Daily Purbanchal",
-          "title": "ডুমুরিয়ায় বাস উল্টে প্রথম আলোর সুদীপ কুন্ডু নিহত",
-          "summary": "ডুমুরিয়ায় নিয়ন্ত্রণ হারিয়ে যাত্রীবাহী বাস খাদে পড়ে প্রথম আলো খুলনার বিজ্ঞাপন সহযোগী সুদীপ কুন্ডু নিহত হয়েছে। এ দূর্ঘটনায় শিশুসহ কয়েকজন যাত্রী গুরুতর আহত হয়েছেন। শুক্রবার সকাল সাড়ে ১০ টা নাগাদ উপজেলার গুটুদিয়া ফুটবল মাঠে এ দুর্ঘটনা ঘটে। সুদীপ কুন্ডু প্রথম আলো খুলনায় বিজ্ঞাপন সহযোগী হিসেবে কয়েক বছর যাবৎ কাজ করে আসছেন। এ ছাড়াও তিনি খুলনা […] <p>The post ডুমুরিয়ায় বাস উল্টে প্রথম আলোর সুদীপ কুন্ডু নিহত first appeared on দৈনিক পূর্বাঞ্চল .</p>",
-          "url": "https://purbanchal.com/%e0%a6%a1%e0%a7%81%e0%a6%ae%e0%a7%81%e0%a6%b0%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%ac%e0%a6%be%e0%a6%b8-%e0%a6%89%e0%a6%b2%e0%a7%8d%e0%a6%9f%e0%a7%87-%e0%a6%aa%e0%a7%8d/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "afa328e47ea76fa585865eafb70a2788"
     },
     {
       "title": "রাতভর সংঘর্ষ, জাজিরায় থমথমে পরিস্থিতি - Dhaka Tribune Bangla",
@@ -1181,6 +1183,37 @@
       "alertEventId": "beac2a161232faf0a39e7067a1f1c6f2"
     },
     {
+      "title": "কুষ্টিয়ায় বিএটির গুদামে পেট্রল বোমা ও ককটেল নিক্ষেপ - Barta 24",
+      "summary": "কুষ্টিয়ায় বিএটির গুদামে পেট্রল বোমা ও ককটেল নিক্ষেপ Barta 24",
+      "link": "https://barta24.com/details/national/352957",
+      "publisherUrl": "https://barta24.com/details/national/352957",
+      "publishedAt": "2026-12-17T18:45:00+00:00",
+      "source": "Barta 24",
+      "publisherName": "Barta 24",
+      "sourceEvidence": [
+        "Barta 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/national/352957"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Barta 24",
+          "title": "কুষ্টিয়ায় বিএটির গুদামে পেট্রল বোমা ও ককটেল নিক্ষেপ - Barta 24",
+          "summary": "কুষ্টিয়ায় বিএটির গুদামে পেট্রল বোমা ও ককটেল নিক্ষেপ Barta 24",
+          "url": "https://barta24.com/details/national/352957"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "fc84d5f922f526e1522533048c2d99bf"
+    },
+    {
       "title": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ - dhakapost.com",
       "summary": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ dhakapost.com",
       "link": "https://www.dhakapost.com/country/506133",
@@ -1210,6 +1243,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "7ddccb534e01f09cfe0681854592bfc4"
+    },
+    {
+      "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে যৌথ বাহিনীর সংঘর্ষ, কয়েকজন গুলিবিদ্ধ - Ajker Patrika",
+      "summary": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে যৌথ বাহিনীর সংঘর্ষ, কয়েকজন গুলিবিদ্ধ Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpti5q2nc4u4",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpti5q2nc4u4",
+      "publishedAt": "2026-12-17T16:39:38+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpti5q2nc4u4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে যৌথ বাহিনীর সংঘর্ষ, কয়েকজন গুলিবিদ্ধ - Ajker Patrika",
+          "summary": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে যৌথ বাহিনীর সংঘর্ষ, কয়েকজন গুলিবিদ্ধ Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpti5q2nc4u4"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9e9b49c8bcf6a00964896ac4a0ea6656"
     },
     {
       "title": "Attempt to surround Jajira police station: Successive clashes between joint forces and banned Awami League",
