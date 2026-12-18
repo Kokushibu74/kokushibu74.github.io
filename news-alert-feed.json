@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-18T18:41:09.548297+00:00",
-  "updatedAt": "2026-12-18T18:41:09.548297+00:00",
+  "generatedAt": "2026-12-18T18:55:48.216094+00:00",
+  "updatedAt": "2026-12-18T18:55:48.216094+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 18,
-  "fallbackHealthySourceCount": 37,
-  "directFailedSourceCount": 37,
-  "fallbackOnlySourceCount": 37,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 10,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 33,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Chandpur Times",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 4,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -1091,6 +1091,37 @@
       "alertEventId": "3158357f86fec9488a9dc7c8bdc3c8e0"
     },
     {
+      "title": "ডুমুরিয়ায় বাস উল্টে প্রথম আলোর সুদীপ কুন্ডু নিহত",
+      "summary": "ডুমুরিয়ায় নিয়ন্ত্রণ হারিয়ে যাত্রীবাহী বাস খাদে পড়ে প্রথম আলো খুলনার বিজ্ঞাপন সহযোগী সুদীপ কুন্ডু নিহত হয়েছে। এ দূর্ঘটনায় শিশুসহ কয়েকজন যাত্রী গুরুতর আহত হয়েছেন। শুক্রবার সকাল সাড়ে ১০ টা নাগাদ উপজেলার গুটুদিয়া ফুটবল মাঠে এ দুর্ঘটনা ঘটে। সুদীপ কুন্ডু প্রথম আলো খুলনায় বিজ্ঞাপন সহযোগী হিসেবে কয়েক বছর যাবৎ কাজ করে আসছেন। এ ছাড়াও তিনি খুলনা […] <p>The post ডুমুরিয়ায় বাস উল্টে প্রথম আলোর সুদীপ কুন্ডু নিহত first appeared on দৈনিক পূর্বাঞ্চল .</p>",
+      "link": "https://purbanchal.com/%e0%a6%a1%e0%a7%81%e0%a6%ae%e0%a7%81%e0%a6%b0%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%ac%e0%a6%be%e0%a6%b8-%e0%a6%89%e0%a6%b2%e0%a7%8d%e0%a6%9f%e0%a7%87-%e0%a6%aa%e0%a7%8d/",
+      "publisherUrl": "https://purbanchal.com/%e0%a6%a1%e0%a7%81%e0%a6%ae%e0%a7%81%e0%a6%b0%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%ac%e0%a6%be%e0%a6%b8-%e0%a6%89%e0%a6%b2%e0%a7%8d%e0%a6%9f%e0%a7%87-%e0%a6%aa%e0%a7%8d/",
+      "publishedAt": "2026-12-18T11:02:07+00:00",
+      "source": "Daily Purbanchal",
+      "publisherName": "Daily Purbanchal",
+      "sourceEvidence": [
+        "Daily Purbanchal"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Daily Purbanchal",
+          "url": "https://purbanchal.com/%e0%a6%a1%e0%a7%81%e0%a6%ae%e0%a7%81%e0%a6%b0%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%ac%e0%a6%be%e0%a6%b8-%e0%a6%89%e0%a6%b2%e0%a7%8d%e0%a6%9f%e0%a7%87-%e0%a6%aa%e0%a7%8d/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Daily Purbanchal",
+          "title": "ডুমুরিয়ায় বাস উল্টে প্রথম আলোর সুদীপ কুন্ডু নিহত",
+          "summary": "ডুমুরিয়ায় নিয়ন্ত্রণ হারিয়ে যাত্রীবাহী বাস খাদে পড়ে প্রথম আলো খুলনার বিজ্ঞাপন সহযোগী সুদীপ কুন্ডু নিহত হয়েছে। এ দূর্ঘটনায় শিশুসহ কয়েকজন যাত্রী গুরুতর আহত হয়েছেন। শুক্রবার সকাল সাড়ে ১০ টা নাগাদ উপজেলার গুটুদিয়া ফুটবল মাঠে এ দুর্ঘটনা ঘটে। সুদীপ কুন্ডু প্রথম আলো খুলনায় বিজ্ঞাপন সহযোগী হিসেবে কয়েক বছর যাবৎ কাজ করে আসছেন। এ ছাড়াও তিনি খুলনা […] <p>The post ডুমুরিয়ায় বাস উল্টে প্রথম আলোর সুদীপ কুন্ডু নিহত first appeared on দৈনিক পূর্বাঞ্চল .</p>",
+          "url": "https://purbanchal.com/%e0%a6%a1%e0%a7%81%e0%a6%ae%e0%a7%81%e0%a6%b0%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%ac%e0%a6%be%e0%a6%b8-%e0%a6%89%e0%a6%b2%e0%a7%8d%e0%a6%9f%e0%a7%87-%e0%a6%aa%e0%a7%8d/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "afa328e47ea76fa585865eafb70a2788"
+    },
+    {
       "title": "রাতভর সংঘর্ষ, জাজিরায় থমথমে পরিস্থিতি - Dhaka Tribune Bangla",
       "summary": "রাতভর সংঘর্ষ, জাজিরায় থমথমে পরিস্থিতি Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115151/%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%AD%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%9C%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%A5%E0%A6%AE%E0%A6%A5%E0%A6%AE%E0%A7%87-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF",
@@ -1184,48 +1215,6 @@
       "alertEventId": "11c4396a8f071726af609b9944ecec66"
     },
     {
-      "title": "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ - Manab Zamin",
-      "summary": "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ Manab Zamin",
-      "link": "https://www.mzamin.com/article/71304",
-      "publisherUrl": "https://www.mzamin.com/article/71304",
-      "publishedAt": "2026-12-18T03:24:49+00:00",
-      "source": "Manab Zamin",
-      "publisherName": "Manab Zamin",
-      "sourceEvidence": [
-        "Manab Zamin",
-        "Daily Observer"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Manab Zamin",
-          "url": "https://www.mzamin.com/article/71304"
-        },
-        {
-          "name": "Daily Observer",
-          "url": "https://bn.observerbd.com/news/154215"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Manab Zamin",
-          "title": "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ - Manab Zamin",
-          "summary": "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ Manab Zamin",
-          "url": "https://www.mzamin.com/article/71304"
-        },
-        {
-          "name": "Daily Observer",
-          "title": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ - Daily Observer",
-          "summary": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ Daily Observer",
-          "url": "https://bn.observerbd.com/news/154215"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "7ddccb534e01f09cfe0681854592bfc4"
-    },
-    {
       "title": "রাজধানীতে স্টিল মিলে বিস্ফোরণ, দগ্ধ ৫ - Dhaka Tribune Bangla",
       "summary": "রাজধানীতে স্টিল মিলে বিস্ফোরণ, দগ্ধ ৫ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115119/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%B2-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%AB",
@@ -1286,6 +1275,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "beac2a161232faf0a39e7067a1f1c6f2"
+    },
+    {
+      "title": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ - Daily Observer",
+      "summary": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ Daily Observer",
+      "link": "https://bn.observerbd.com/news/154215",
+      "publisherUrl": "https://bn.observerbd.com/news/154215",
+      "publishedAt": "2026-12-18T01:46:00+00:00",
+      "source": "Daily Observer",
+      "publisherName": "Daily Observer",
+      "sourceEvidence": [
+        "Daily Observer"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Daily Observer",
+          "url": "https://bn.observerbd.com/news/154215"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Daily Observer",
+          "title": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ - Daily Observer",
+          "summary": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ Daily Observer",
+          "url": "https://bn.observerbd.com/news/154215"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "7ddccb534e01f09cfe0681854592bfc4"
     }
   ]
 }
