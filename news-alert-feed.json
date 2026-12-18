@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-18T16:05:59.053977+00:00",
-  "updatedAt": "2026-12-18T16:05:59.053977+00:00",
+  "generatedAt": "2026-12-18T16:20:50.182856+00:00",
+  "updatedAt": "2026-12-18T16:20:50.182856+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 50,
-  "failedSourceCount": 5,
-  "directHealthySourceCount": 18,
-  "fallbackHealthySourceCount": 32,
-  "directFailedSourceCount": 37,
-  "fallbackOnlySourceCount": 32,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 34,
   "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 7,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -77,36 +77,6 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "Jugantor",
-      "domain": "jugantor.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "Kaler Kantho",
-      "domain": "kalerkantho.com",
       "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
@@ -118,6 +88,36 @@
       "fallbackWithItems": true,
       "fallbackZeroItems": false,
       "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Jugantor",
+      "domain": "jugantor.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Kaler Kantho",
+      "domain": "kalerkantho.com",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 10,
+      "fallbackItems": 7,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -407,17 +407,17 @@
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Bonik Barta",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 25,
+      "fallbackItems": 26,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ajker Patrika",
@@ -512,17 +512,17 @@
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Janakantha",
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "BD24Live",
@@ -633,16 +633,16 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 5,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "GDACS",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 16,
+  "candidateCount": 15,
   "alertItems": [
+    {
+      "title": "হামলা বা অগ্নিসংযোগ ওসমান হাদির আদর্শের পরিপন্থি",
+      "summary": "শহীদ শরিফ ওসমান হাদির স্বপ্ন ছিল বৈষম্যহীন, জবাবদিহিমূলক ও ন্যায়ভিত্তিক বাংলাদেশ গড়া। সেই স্বপ্ন বাস্তবায়নে সাংস্কৃতিক লড়াইয়ের পাশাপাশি ভিন্নমত...",
+      "link": "https://www.jagonews24.com/politics/news/1191556",
+      "publisherUrl": "https://www.jagonews24.com/politics/news/1191556",
+      "publishedAt": "2026-12-18T16:12:37+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1191556"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "হামলা বা অগ্নিসংযোগ ওসমান হাদির আদর্শের পরিপন্থি",
+          "summary": "শহীদ শরিফ ওসমান হাদির স্বপ্ন ছিল বৈষম্যহীন, জবাবদিহিমূলক ও ন্যায়ভিত্তিক বাংলাদেশ গড়া। সেই স্বপ্ন বাস্তবায়নে সাংস্কৃতিক লড়াইয়ের পাশাপাশি ভিন্নমত...",
+          "url": "https://www.jagonews24.com/politics/news/1191556"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "3694a3129ad5ca7a403c66d7c7527dd2"
+    },
     {
       "title": "কাপ্তাইয়ের চন্দ্রঘোনায় পিকআপের সঙ্গে মুখোমুখি সংঘর্ষে মোটরসাইকেল চালক নিহত",
       "summary": "রাঙামাটির কাপ্তাই সড়কের চন্দ্রঘোনায় পিকআপ ও মোটরসাইকেলের মুখোমুখি সংঘর্ষে চাপা পড়ে মো. ওমর (২২) নামে এক মোটরসাইকেল চালকের মৃত্যু হয়েছে। আজ (শুক্রবার, ১৮ ডিসেম্বর) ১১টার দিকে কাপ্তাই-চট্টগ্রাম সড়কের চন্দ্রঘোনা বারঘোনিয়া গেট এলাকায় এ দুর্ঘটনা ঘটে। নিহত মো. ওমর চট্টগ্রামের রাঙ্গুনিয়া উপজেলার নিচিন্তাপুর এলাকার ৬ নম্বর ওয়ার্ডের আহম্মদ রশিদের ছেলে। দুর্ঘটনায় গুরুতর আহত হওয়ার পর হাসপাতালে […] The post কাপ্তাইয়ের চন্দ্রঘোনায় পিকআপের সঙ্গে মুখোমুখি সংঘর্ষে মোটরসাইকেল চালক নিহত appeared first on চট্টগ্রাম নিউজ .",
@@ -869,7 +900,7 @@
           "summary": "রাঙামাটির কাপ্তাই সড়কের চন্দ্রঘোনায় পিকআপ ও মোটরসাইকেলের মুখোমুখি সংঘর্ষে চাপা পড়ে মো. ওমর (২২) নামে এক মোটরসাইকেল চালকের মৃত্যু হয়েছে। আজ (শুক্রবার, ১৮ ডিসেম্বর) ১১টার দিকে কাপ্তাই-চট্টগ্রাম সড়কের চন্দ্রঘোনা বারঘোনিয়া গেট এলাকায় এ দুর্ঘটনা ঘটে। নিহত মো. ওমর চট্টগ্রামের রাঙ্গুনিয়া উপজেলার নিচিন্তাপুর এলাকার ৬ নম্বর ওয়ার্ডের আহম্মদ রশিদের ছেলে। দুর্ঘটনায় গুরুতর আহত হওয়ার পর হাসপাতালে […] The post কাপ্তাইয়ের চন্দ্রঘোনায় পিকআপের সঙ্গে মুখোমুখি সংঘর্ষে মোটরসাইকেল চালক নিহত appeared first on চট্টগ্রাম নিউজ .",
           "url": "https://chattogramnews.com/archives/162618",
           "incidentDateText": "১৮ ডিসেম্বর ২০২৬",
-          "locationText": "চন্দ্রঘোনা বারঘোনিয়া গেট এলাকা, চট্টগ্রাম, সঙ্গে বারঘোনিয়া গেট এলাকা, কাপ্তাই থানার, মোটরসাইকেলটি জব্দ করে থানা"
+          "locationText": "চন্দ্রঘোনা বারঘোনিয়া গেট এলাকা, চট্টগ্রাম, সঙ্গে বারঘোনিয়া গেট এলাকা, কাপ্তাই থানার, মোটরসাইকেলটি জব্দ করে থানা, নিহত নগরীর কর্নেলহাট এলাকা"
         }
       ],
       "corroborationCount": 1,
@@ -1045,37 +1076,6 @@
       "alertEventId": "9936e62025f87488cd2e6da9a215ad3c"
     },
     {
-      "title": "যশোরে সড়ক দুর্ঘটনায় প্রাণ গেলো ২ শ্রমিকের - Dhaka Tribune Bangla",
-      "summary": "যশোরে সড়ক দুর্ঘটনায় প্রাণ গেলো ২ শ্রমিকের Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115129/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2%E0%A7%8B-%E0%A7%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B0",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115129/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2%E0%A7%8B-%E0%A7%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2026-12-18T04:53:14+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115129/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2%E0%A7%8B-%E0%A7%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B0"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "যশোরে সড়ক দুর্ঘটনায় প্রাণ গেলো ২ শ্রমিকের - Dhaka Tribune Bangla",
-          "summary": "যশোরে সড়ক দুর্ঘটনায় প্রাণ গেলো ২ শ্রমিকের Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115129/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2%E0%A7%8B-%E0%A7%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B0"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "11c4396a8f071726af609b9944ecec66"
-    },
-    {
       "title": "টাঙ্গাইলে ট্রাক-অটোরিকশার মুখোমুখি সংঘর্ষ, নিহত ১ - Dhaka Tribune Bangla",
       "summary": "টাঙ্গাইলে ট্রাক-অটোরিকশার মুখোমুখি সংঘর্ষ, নিহত ১ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115126/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%85%E0%A6%9F%E0%A7%8B%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B6%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7",
@@ -1245,20 +1245,20 @@
       "alertEventId": "7ddccb534e01f09cfe0681854592bfc4"
     },
     {
-      "title": "Attempt to surround Jajira police station: Successive clashes between joint forces and banned Awami League",
-      "summary": "In Shariatpur’s Jajira, leaders and activists of the Awami League attempted to surround the police station in protest of the detention of a leader of the activities-banned Swechchhasebak League. During… The post Attempt to surround Jajira police station: Successive clashes between joint forces and banned Awami League appeared first on Bangla Online News Portal .",
-      "link": "https://www.bd24live.com/attempt-to-surround-jajira-police-station-successive-clashes-between-joint-forces-and-banned-awami-league/",
-      "publisherUrl": "https://www.bd24live.com/attempt-to-surround-jajira-police-station-successive-clashes-between-joint-forces-and-banned-awami-league/",
-      "publishedAt": "2026-12-17T16:20:05+00:00",
-      "source": "BD24Live",
-      "publisherName": "BD24Live",
+      "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে যৌথ বাহিনীর সংঘর্ষ, কয়েকজন গুলিবিদ্ধ - Ajker Patrika",
+      "summary": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে যৌথ বাহিনীর সংঘর্ষ, কয়েকজন গুলিবিদ্ধ Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpti5q2nc4u4",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpti5q2nc4u4",
+      "publishedAt": "2026-12-17T16:39:38+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
       "sourceEvidence": [
-        "BD24Live"
+        "Ajker Patrika"
       ],
       "sourceLinks": [
         {
-          "name": "BD24Live",
-          "url": "https://www.bd24live.com/attempt-to-surround-jajira-police-station-successive-clashes-between-joint-forces-and-banned-awami-league/"
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpti5q2nc4u4"
         }
       ],
       "category": "Bangladesh",
@@ -1266,45 +1266,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "BD24Live",
-          "title": "Attempt to surround Jajira police station: Successive clashes between joint forces and banned Awami League",
-          "summary": "In Shariatpur’s Jajira, leaders and activists of the Awami League attempted to surround the police station in protest of the detention of a leader of the activities-banned Swechchhasebak League. During… The post Attempt to surround Jajira police station: Successive clashes between joint forces and banned Awami League appeared first on Bangla Online News Portal .",
-          "url": "https://www.bd24live.com/attempt-to-surround-jajira-police-station-successive-clashes-between-joint-forces-and-banned-awami-league/"
+          "name": "Ajker Patrika",
+          "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে যৌথ বাহিনীর সংঘর্ষ, কয়েকজন গুলিবিদ্ধ - Ajker Patrika",
+          "summary": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে যৌথ বাহিনীর সংঘর্ষ, কয়েকজন গুলিবিদ্ধ Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpti5q2nc4u4"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "12e39911359fbc416e172463a6bc1bfb"
-    },
-    {
-      "title": "থানা ঘেরাও, আওয়ামী লীগের নেতাকর্মীদের সঙ্গে যৌথ বাহিনীর সংঘর্ষ - Dhaka Tribune Bangla",
-      "summary": "থানা ঘেরাও, আওয়ামী লীগের নেতাকর্মীদের সঙ্গে যৌথ বাহিনীর সংঘর্ষ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115116/%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A6%98%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%93-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%AF%E0%A7%8C%E0%A6%A5",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115116/%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A6%98%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%93-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%AF%E0%A7%8C%E0%A6%A5",
-      "publishedAt": "2026-12-17T16:19:35+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115116/%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A6%98%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%93-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%AF%E0%A7%8C%E0%A6%A5"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "থানা ঘেরাও, আওয়ামী লীগের নেতাকর্মীদের সঙ্গে যৌথ বাহিনীর সংঘর্ষ - Dhaka Tribune Bangla",
-          "summary": "থানা ঘেরাও, আওয়ামী লীগের নেতাকর্মীদের সঙ্গে যৌথ বাহিনীর সংঘর্ষ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115116/%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A6%98%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%93-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%AF%E0%A7%8C%E0%A6%A5"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "af3679c865649c84f83f655d9ccdf56e"
+      "alertEventId": "9e9b49c8bcf6a00964896ac4a0ea6656"
     }
   ]
 }
