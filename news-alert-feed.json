@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-18T02:50:43.689054+00:00",
-  "updatedAt": "2026-12-18T02:50:43.689054+00:00",
+  "generatedAt": "2026-12-18T03:00:53.021773+00:00",
+  "updatedAt": "2026-12-18T03:00:53.021773+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 50,
+  "failedSourceCount": 5,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
+  "fallbackHealthySourceCount": 30,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 9,
+  "fallbackOnlySourceCount": 30,
+  "fallbackWithItemsSourceCount": 23,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -137,17 +137,17 @@
     {
       "name": "Dhaka Tribune",
       "domain": "dhakatribune.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Standard",
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 1,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "New Age",
@@ -242,17 +242,17 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Samakal",
@@ -307,27 +307,27 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 1,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Somoy News",
-      "domain": "somoynews.tv",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": false,
       "fallbackZeroItems": true,
       "healthClass": "fallback_zero_items"
+    },
+    {
+      "name": "Somoy News",
+      "domain": "somoynews.tv",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24",
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Azadi",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 17,
+  "candidateCount": 16,
   "alertItems": [
     {
       "title": "সুনামগঞ্জে বিএনপির দুই পক্ষের সংঘর্ষ",
@@ -1172,48 +1172,6 @@
       "alertEventId": "ab25e03478571a37c35261c0f1fb389c"
     },
     {
-      "title": "নোয়াখালীতে মধ্যরাতে আগুনে পুড়ল ১০ দোকান - Risingbd.com",
-      "summary": "নোয়াখালীতে মধ্যরাতে আগুনে পুড়ল ১০ দোকান Risingbd.com",
-      "link": "https://www.risingbd.com/bangladesh/news/676016",
-      "publisherUrl": "https://www.risingbd.com/bangladesh/news/676016",
-      "publishedAt": "2026-12-17T06:24:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
-      "sourceEvidence": [
-        "Risingbd.com",
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/676016"
-        },
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669894"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Risingbd.com",
-          "title": "নোয়াখালীতে মধ্যরাতে আগুনে পুড়ল ১০ দোকান - Risingbd.com",
-          "summary": "নোয়াখালীতে মধ্যরাতে আগুনে পুড়ল ১০ দোকান Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/676016"
-        },
-        {
-          "name": "Jamuna Television",
-          "title": "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়ল ১০ দোকান - Jamuna Television",
-          "summary": "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়ল ১০ দোকান Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669894"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "900f2ca19745e1965ae28367ec7cca70"
-    },
-    {
       "title": "মাদারীপুরের শিবচরে দুই গাড়ির সংঘর্ষে নিহত ২ - Jamuna Television",
       "summary": "মাদারীপুরের শিবচরে দুই গাড়ির সংঘর্ষে নিহত ২ Jamuna Television",
       "link": "https://www.jamuna.tv/all-bangladesh/669902",
@@ -1243,6 +1201,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "acf59c7c6dee9db15816cb7297738b6f"
+    },
+    {
+      "title": "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়ল ১০ দোকান - Jamuna Television",
+      "summary": "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়ল ১০ দোকান Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/669894",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669894",
+      "publishedAt": "2026-12-17T04:16:45+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669894"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়ল ১০ দোকান - Jamuna Television",
+          "summary": "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়ল ১০ দোকান Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669894"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "900f2ca19745e1965ae28367ec7cca70"
     },
     {
       "title": "সৌদি বিদ্যুৎকেন্দ্রে হুথিদের হামলা, সরবরাহ ব্যাহত - dhakapost.com",
