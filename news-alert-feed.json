@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-18T23:05:47.285056+00:00",
-  "updatedAt": "2026-12-18T23:05:47.285056+00:00",
+  "generatedAt": "2026-12-18T23:16:02.200371+00:00",
+  "updatedAt": "2026-12-18T23:16:02.200371+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 54,
   "failedSourceCount": 1,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 9,
+  "directHealthySourceCount": 18,
+  "fallbackHealthySourceCount": 36,
+  "directFailedSourceCount": 37,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 10,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -137,17 +137,17 @@
     {
       "name": "Dhaka Tribune",
       "domain": "dhakatribune.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "The Business Standard",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 7,
+      "fallbackItems": 8,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ajker Patrika",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error timed out>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 4,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 11,
+  "candidateCount": 16,
   "alertItems": [
     {
       "title": "ঘিওর থানার ফ্যামিলি কোয়ার্টারের সামনে পরপর দুটি ককটেল বিস্ফোরণ",
@@ -1080,20 +1080,20 @@
       "alertEventId": "3158357f86fec9488a9dc7c8bdc3c8e0"
     },
     {
-      "title": "ডুমুরিয়ায় বাস উল্টে প্রথম আলোর সুদীপ কুন্ডু নিহত",
-      "summary": "ডুমুরিয়ায় নিয়ন্ত্রণ হারিয়ে যাত্রীবাহী বাস খাদে পড়ে প্রথম আলো খুলনার বিজ্ঞাপন সহযোগী সুদীপ কুন্ডু নিহত হয়েছে। এ দূর্ঘটনায় শিশুসহ কয়েকজন যাত্রী গুরুতর আহত হয়েছেন। শুক্রবার সকাল সাড়ে ১০ টা নাগাদ উপজেলার গুটুদিয়া ফুটবল মাঠে এ দুর্ঘটনা ঘটে। সুদীপ কুন্ডু প্রথম আলো খুলনায় বিজ্ঞাপন সহযোগী হিসেবে কয়েক বছর যাবৎ কাজ করে আসছেন। এ ছাড়াও তিনি খুলনা […] <p>The post ডুমুরিয়ায় বাস উল্টে প্রথম আলোর সুদীপ কুন্ডু নিহত first appeared on দৈনিক পূর্বাঞ্চল .</p>",
-      "link": "https://purbanchal.com/%e0%a6%a1%e0%a7%81%e0%a6%ae%e0%a7%81%e0%a6%b0%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%ac%e0%a6%be%e0%a6%b8-%e0%a6%89%e0%a6%b2%e0%a7%8d%e0%a6%9f%e0%a7%87-%e0%a6%aa%e0%a7%8d/",
-      "publisherUrl": "https://purbanchal.com/%e0%a6%a1%e0%a7%81%e0%a6%ae%e0%a7%81%e0%a6%b0%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%ac%e0%a6%be%e0%a6%b8-%e0%a6%89%e0%a6%b2%e0%a7%8d%e0%a6%9f%e0%a7%87-%e0%a6%aa%e0%a7%8d/",
-      "publishedAt": "2026-12-18T11:02:07+00:00",
-      "source": "Daily Purbanchal",
-      "publisherName": "Daily Purbanchal",
+      "title": "রাতভর সংঘর্ষ, জাজিরায় থমথমে পরিস্থিতি - Dhaka Tribune Bangla",
+      "summary": "রাতভর সংঘর্ষ, জাজিরায় থমথমে পরিস্থিতি Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115151/%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%AD%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%9C%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%A5%E0%A6%AE%E0%A6%A5%E0%A6%AE%E0%A7%87-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115151/%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%AD%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%9C%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%A5%E0%A6%AE%E0%A6%A5%E0%A6%AE%E0%A7%87-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF",
+      "publishedAt": "2026-12-18T10:41:00+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
       "sourceEvidence": [
-        "Daily Purbanchal"
+        "Dhaka Tribune Bangla"
       ],
       "sourceLinks": [
         {
-          "name": "Daily Purbanchal",
-          "url": "https://purbanchal.com/%e0%a6%a1%e0%a7%81%e0%a6%ae%e0%a7%81%e0%a6%b0%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%ac%e0%a6%be%e0%a6%b8-%e0%a6%89%e0%a6%b2%e0%a7%8d%e0%a6%9f%e0%a7%87-%e0%a6%aa%e0%a7%8d/"
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115151/%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%AD%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%9C%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%A5%E0%A6%AE%E0%A6%A5%E0%A6%AE%E0%A7%87-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF"
         }
       ],
       "category": "Bangladesh",
@@ -1101,14 +1101,76 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Daily Purbanchal",
-          "title": "ডুমুরিয়ায় বাস উল্টে প্রথম আলোর সুদীপ কুন্ডু নিহত",
-          "summary": "ডুমুরিয়ায় নিয়ন্ত্রণ হারিয়ে যাত্রীবাহী বাস খাদে পড়ে প্রথম আলো খুলনার বিজ্ঞাপন সহযোগী সুদীপ কুন্ডু নিহত হয়েছে। এ দূর্ঘটনায় শিশুসহ কয়েকজন যাত্রী গুরুতর আহত হয়েছেন। শুক্রবার সকাল সাড়ে ১০ টা নাগাদ উপজেলার গুটুদিয়া ফুটবল মাঠে এ দুর্ঘটনা ঘটে। সুদীপ কুন্ডু প্রথম আলো খুলনায় বিজ্ঞাপন সহযোগী হিসেবে কয়েক বছর যাবৎ কাজ করে আসছেন। এ ছাড়াও তিনি খুলনা […] <p>The post ডুমুরিয়ায় বাস উল্টে প্রথম আলোর সুদীপ কুন্ডু নিহত first appeared on দৈনিক পূর্বাঞ্চল .</p>",
-          "url": "https://purbanchal.com/%e0%a6%a1%e0%a7%81%e0%a6%ae%e0%a7%81%e0%a6%b0%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%ac%e0%a6%be%e0%a6%b8-%e0%a6%89%e0%a6%b2%e0%a7%8d%e0%a6%9f%e0%a7%87-%e0%a6%aa%e0%a7%8d/"
+          "name": "Dhaka Tribune Bangla",
+          "title": "রাতভর সংঘর্ষ, জাজিরায় থমথমে পরিস্থিতি - Dhaka Tribune Bangla",
+          "summary": "রাতভর সংঘর্ষ, জাজিরায় থমথমে পরিস্থিতি Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115151/%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%AD%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%9C%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%A5%E0%A6%AE%E0%A6%A5%E0%A6%AE%E0%A7%87-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "afa328e47ea76fa585865eafb70a2788"
+      "alertEventId": "8b293f3cf0b062eb4f1bacb61b31157f"
+    },
+    {
+      "title": "খুলনায় পৃথক সড়ক দুর্ঘটনায় নিহত ২, আহত ১৫ - Dhaka Tribune Bangla",
+      "summary": "খুলনায় পৃথক সড়ক দুর্ঘটনায় নিহত ২, আহত ১৫ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115145/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A7%E0%A7%AB",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115145/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A7%E0%A7%AB",
+      "publishedAt": "2026-12-18T08:59:00+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115145/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A7%E0%A7%AB"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "খুলনায় পৃথক সড়ক দুর্ঘটনায় নিহত ২, আহত ১৫ - Dhaka Tribune Bangla",
+          "summary": "খুলনায় পৃথক সড়ক দুর্ঘটনায় নিহত ২, আহত ১৫ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115145/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A7%E0%A7%AB"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9936e62025f87488cd2e6da9a215ad3c"
+    },
+    {
+      "title": "যশোরে সড়ক দুর্ঘটনায় প্রাণ গেলো ২ শ্রমিকের - Dhaka Tribune Bangla",
+      "summary": "যশোরে সড়ক দুর্ঘটনায় প্রাণ গেলো ২ শ্রমিকের Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115129/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2%E0%A7%8B-%E0%A7%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B0",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115129/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2%E0%A7%8B-%E0%A7%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B0",
+      "publishedAt": "2026-12-18T04:53:14+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115129/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2%E0%A7%8B-%E0%A7%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B0"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "যশোরে সড়ক দুর্ঘটনায় প্রাণ গেলো ২ শ্রমিকের - Dhaka Tribune Bangla",
+          "summary": "যশোরে সড়ক দুর্ঘটনায় প্রাণ গেলো ২ শ্রমিকের Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115129/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%97%E0%A7%87%E0%A6%B2%E0%A7%8B-%E0%A7%A8-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B0"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "11c4396a8f071726af609b9944ecec66"
     },
     {
       "title": "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ - Manab Zamin",
@@ -1140,10 +1202,7 @@
           "name": "Manab Zamin",
           "title": "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ - Manab Zamin",
           "summary": "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ Manab Zamin",
-          "url": "https://www.mzamin.com/article/71304",
-          "incidentTimeText": "সন্ধ্যা ৭টার দিকে",
-          "incidentTimeSource": "Manab Zamin",
-          "locationText": "রংমহল মাঠ এলাকায়, বিওপির দায়িত্বাধীন সীমান্ত এলাকায়"
+          "url": "https://www.mzamin.com/article/71304"
         },
         {
           "name": "Daily Observer",
@@ -1154,6 +1213,99 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "7ddccb534e01f09cfe0681854592bfc4"
+    },
+    {
+      "title": "রাজধানীতে স্টিল মিলে বিস্ফোরণ, দগ্ধ ৫ - Dhaka Tribune Bangla",
+      "summary": "রাজধানীতে স্টিল মিলে বিস্ফোরণ, দগ্ধ ৫ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115119/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%B2-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%AB",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115119/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%B2-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%AB",
+      "publishedAt": "2026-12-18T03:14:00+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115119/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%B2-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%AB"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "রাজধানীতে স্টিল মিলে বিস্ফোরণ, দগ্ধ ৫ - Dhaka Tribune Bangla",
+          "summary": "রাজধানীতে স্টিল মিলে বিস্ফোরণ, দগ্ধ ৫ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115119/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%B2-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7-%E0%A7%AB"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9dc09c024d232d00ff5a65013602d2aa"
+    },
+    {
+      "title": "কক্সবাজার জেলা প্রশাসক ও জেলা নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ - Barta 24",
+      "summary": "কক্সবাজার জেলা প্রশাসক ও জেলা নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ Barta 24",
+      "link": "https://barta24.com/details/archive/353026",
+      "publisherUrl": "https://barta24.com/details/archive/353026",
+      "publishedAt": "2026-12-18T03:02:00+00:00",
+      "source": "Barta 24",
+      "publisherName": "Barta 24",
+      "sourceEvidence": [
+        "Barta 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/archive/353026"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Barta 24",
+          "title": "কক্সবাজার জেলা প্রশাসক ও জেলা নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ - Barta 24",
+          "summary": "কক্সবাজার জেলা প্রশাসক ও জেলা নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ Barta 24",
+          "url": "https://barta24.com/details/archive/353026"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "a2cf852e684ef6761d31d34bf8957cd7"
+    },
+    {
+      "title": "রাজশাহীতে দাঁড়িয়ে থাকা বাসে আগুন - Dhaka Tribune Bangla",
+      "summary": "রাজশাহীতে দাঁড়িয়ে থাকা বাসে আগুন Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115118/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%A6%E0%A6%BE%E0%A6%81%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115118/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%A6%E0%A6%BE%E0%A6%81%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
+      "publishedAt": "2026-12-18T03:01:00+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115118/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%A6%E0%A6%BE%E0%A6%81%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "রাজশাহীতে দাঁড়িয়ে থাকা বাসে আগুন - Dhaka Tribune Bangla",
+          "summary": "রাজশাহীতে দাঁড়িয়ে থাকা বাসে আগুন Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115118/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%A6%E0%A6%BE%E0%A6%81%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "beac2a161232faf0a39e7067a1f1c6f2"
     }
   ]
 }
