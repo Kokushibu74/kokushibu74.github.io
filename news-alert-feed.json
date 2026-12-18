@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-18T08:15:51.217503+00:00",
-  "updatedAt": "2026-12-18T08:15:51.217503+00:00",
+  "generatedAt": "2026-12-18T08:40:48.529995+00:00",
+  "updatedAt": "2026-12-18T08:40:48.529995+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 50,
-  "failedSourceCount": 5,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 30,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 30,
-  "fallbackWithItemsSourceCount": 24,
-  "fallbackZeroItemsSourceCount": 6,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 18,
+  "fallbackHealthySourceCount": 35,
+  "directFailedSourceCount": 37,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 28,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -227,17 +227,17 @@
     {
       "name": "UNB",
       "domain": "unb.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 24,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Risingbd",
@@ -362,17 +362,17 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Inqilab",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 15,
+      "fallbackItems": 16,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "BD24Live",
@@ -678,16 +678,16 @@
       "name": "Chattogram News",
       "domain": "chattogramnews.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 9,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Sylhet News",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 3,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,11 +840,42 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 18,
+  "candidateCount": 19,
   "alertItems": [
     {
+      "title": "কুষ্টিয়ায় বিএটি'র গোডাউনে পেট্রোল ও ককটেল নিক্ষেপ",
+      "summary": "কুষ্টিয়ার জগতীতে ব্রিটিশ আমেরিকান টোব্যাকো (বিএটি) কোম্পানির গোডাউনের গেটে পেট্রোল বোমা ও ককটেল নিক্ষেপ করেছে দুর্বৃত্তরা। বৃহস্পতিবার...",
+      "link": "https://www.jagonews24.com/country/news/1191424",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1191424",
+      "publishedAt": "2026-12-18T08:37:11+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191424"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "কুষ্টিয়ায় বিএটি'র গোডাউনে পেট্রোল ও ককটেল নিক্ষেপ",
+          "summary": "কুষ্টিয়ার জগতীতে ব্রিটিশ আমেরিকান টোব্যাকো (বিএটি) কোম্পানির গোডাউনের গেটে পেট্রোল বোমা ও ককটেল নিক্ষেপ করেছে দুর্বৃত্তরা। বৃহস্পতিবার...",
+          "url": "https://www.jagonews24.com/country/news/1191424"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9907936527d6a7a6d64a9f1e2e7542a1"
+    },
+    {
       "title": "যশোরে মহাসড়কে তিন যানবাহনের সংঘর্ষ, প্রাণ গেল দুই শ্রমিকের",
-      "summary": "যশোরের অভয়নগরে কাভার্ডভ্যান-ইজিবাইক-ইটভাঙা মেশিন গাড়ির ত্রিমুখী সংঘর্ষে দুই শ্রমিক নিহত হয়েছে। এ ঘটনায় আহত হয়েছেন অন্তত আরও পাঁচজন। তাদের মধ্যে কয়েকজনের অবস্থা আশঙ্কাজনক....",
+      "summary": "যশোরে মহাসড়কে তিন যানবাহনের সংঘর্ষ, প্রাণ গেল দুই শ্রমিকের",
       "link": "https://www.jagonews24.com/country/news/1191409",
       "publisherUrl": "https://www.jagonews24.com/country/news/1191409",
       "publishedAt": "2026-12-18T07:09:42+00:00",
@@ -866,7 +897,7 @@
         {
           "name": "Jago News 24",
           "title": "যশোরে মহাসড়কে তিন যানবাহনের সংঘর্ষ, প্রাণ গেল দুই শ্রমিকের",
-          "summary": "যশোরের অভয়নগরে কাভার্ডভ্যান-ইজিবাইক-ইটভাঙা মেশিন গাড়ির ত্রিমুখী সংঘর্ষে দুই শ্রমিক নিহত হয়েছে। এ ঘটনায় আহত হয়েছেন অন্তত আরও পাঁচজন। তাদের মধ্যে কয়েকজনের অবস্থা আশঙ্কাজনক....",
+          "summary": "যশোরে মহাসড়কে তিন যানবাহনের সংঘর্ষ, প্রাণ গেল দুই শ্রমিকের",
           "url": "https://www.jagonews24.com/country/news/1191409"
         }
       ],
@@ -1264,6 +1295,37 @@
       "alertEventId": "af3679c865649c84f83f655d9ccdf56e"
     },
     {
+      "title": "কেএনএফের গুলিতে আহত বিজিবি সদস্যের পরিবারকে অনুদান - Dhaka Tribune Bangla",
+      "summary": "কেএনএফের গুলিতে আহত বিজিবি সদস্যের পরিবারকে অনুদান Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115100/%E0%A6%95%E0%A7%87%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A7%87-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%A6%E0%A6%BE%E0%A6%A8",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115100/%E0%A6%95%E0%A7%87%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A7%87-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%A6%E0%A6%BE%E0%A6%A8",
+      "publishedAt": "2026-12-17T13:15:08+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115100/%E0%A6%95%E0%A7%87%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A7%87-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%A6%E0%A6%BE%E0%A6%A8"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "কেএনএফের গুলিতে আহত বিজিবি সদস্যের পরিবারকে অনুদান - Dhaka Tribune Bangla",
+          "summary": "কেএনএফের গুলিতে আহত বিজিবি সদস্যের পরিবারকে অনুদান Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115100/%E0%A6%95%E0%A7%87%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A7%87-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%A6%E0%A6%BE%E0%A6%A8"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "a348cf8a8104b70d0885fd6ec08ad08d"
+    },
+    {
       "title": "আন্দামান সাগরে নৌকাডুবিতে ২৫০ জন নিখোঁজ, আছেন বাংলাদেশিও - SAMAKAL",
       "summary": "আন্দামান সাগরে নৌকাডুবিতে ২৫০ জন নিখোঁজ, আছেন বাংলাদেশিও SAMAKAL",
       "link": "https://samakal.com/bangladesh/article/347348",
@@ -1324,37 +1386,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "3b924468f93fd0568d111e79ffb4316d"
-    },
-    {
-      "title": "বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও",
-      "summary": "বন্ধুর মৃত্যুর খবর পেয়ে ফেসবুকে শোক প্রকাশ করে পোস্ট দিয়েছিলেন সাদ্দাম বিন আজিজ (৩০)। সেই পোস্ট দেওয়ার সাত ঘণ্টা পর মোটরসাইকেল দুর্ঘটনায় তারও মৃত্যু হয়েছে। বুধবার (১৬ ডিসেম্বর) সন্ধ্যা সাতটার দিকে চট্টগ্রাম নগরের একটি বেসরকারি হাসপাতালে চিকিৎসাধীন অবস্থায় তিনি মারা যান। নিহত সাদ্দাম চট্টগ্রামের আনোয়ারার হাইলধর ইউনিয়নের উত্তর হাইলধর মাদ্রাসা গেট এলাকার আজিজুর রহমানের ছেলে। […] The post বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও appeared first on চট্টগ্রাম নিউজ .",
-      "link": "https://chattogramnews.com/archives/162577",
-      "publisherUrl": "https://chattogramnews.com/archives/162577",
-      "publishedAt": "2026-12-17T10:20:28+00:00",
-      "source": "Chattogram News",
-      "publisherName": "Chattogram News",
-      "sourceEvidence": [
-        "Chattogram News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chattogram News",
-          "url": "https://chattogramnews.com/archives/162577"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chattogram News",
-          "title": "বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও",
-          "summary": "বন্ধুর মৃত্যুর খবর পেয়ে ফেসবুকে শোক প্রকাশ করে পোস্ট দিয়েছিলেন সাদ্দাম বিন আজিজ (৩০)। সেই পোস্ট দেওয়ার সাত ঘণ্টা পর মোটরসাইকেল দুর্ঘটনায় তারও মৃত্যু হয়েছে। বুধবার (১৬ ডিসেম্বর) সন্ধ্যা সাতটার দিকে চট্টগ্রাম নগরের একটি বেসরকারি হাসপাতালে চিকিৎসাধীন অবস্থায় তিনি মারা যান। নিহত সাদ্দাম চট্টগ্রামের আনোয়ারার হাইলধর ইউনিয়নের উত্তর হাইলধর মাদ্রাসা গেট এলাকার আজিজুর রহমানের ছেলে। […] The post বন্ধুর মৃত্যুতে শোক জানিয়ে ফেসবুকে পোস্ট, সাত ঘণ্টা পর মারা গেলেন তিনিও appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/162577"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ab25e03478571a37c35261c0f1fb389c"
     },
     {
       "title": "টাঙ্গাইলে জামায়াত নেতার বাড়িতে অগ্নিসংযোগের প্রতিবাদে সংবাদ সম্মেলন - Daily Naya Diganta",
