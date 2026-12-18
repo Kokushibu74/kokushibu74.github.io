@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-18T20:30:47.792853+00:00",
-  "updatedAt": "2026-12-18T20:30:47.792853+00:00",
+  "generatedAt": "2026-12-18T20:45:52.738171+00:00",
+  "updatedAt": "2026-12-18T20:45:52.738171+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 10,
+  "healthySourceCount": 50,
+  "failedSourceCount": 5,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 30,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 30,
+  "fallbackWithItemsSourceCount": 23,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "New Age",
@@ -227,32 +227,32 @@
     {
       "name": "UNB",
       "domain": "unb.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 8,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Samakal",
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 28,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -497,17 +497,17 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Naya Diganta",
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "BD24Live",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -840,25 +840,20 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 18,
+  "candidateCount": 15,
   "alertItems": [
     {
-      "title": "কক্সবাজারে ডিসি ও নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ - কালের কণ্ঠ",
-      "summary": "কক্সবাজারে ডিসি ও নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ কালের কণ্ঠ",
-      "link": "https://www.kalerkantho.com/online/country-news/2026/12/19/1782149",
-      "publisherUrl": "https://www.kalerkantho.com/online/country-news/2026/12/19/1782149",
-      "publishedAt": "2026-12-18T20:17:23+00:00",
-      "source": "কালের কণ্ঠ",
-      "publisherName": "কালের কণ্ঠ",
+      "title": "কক্সবাজারে ডিসি ও নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ",
+      "summary": "কক্সবাজার জেলা প্রশাসকের (ডিসি) কার্যালয় ও জেলা নির্বাচন কার্যালয়ের সামনে দুটি ককটেল বিস্ফোরণ ঘটানো হয়েছে বলে পুলিশ ও প্রত্যক্ষদর্শীরা জানিয়েছেন। এ ঘটনায় কেউ হতাহত হননি। কোনো ক্ষয়ক্ষতির খবরও পাওয়া যায়নি। আজ শুক্রবার রাত ১০টার পরপর মোটরসাইকেলে আসা দুই ব্যক্তি দুটি ককটেল ছুড়ে পালিয়ে যান। জেলা নির্বাচন কার্যালয়ের নিরাপত্তা প্রহরী আজমির হোসেন বলেন, একটি ককটেল তাদের […] The post কক্সবাজারে ডিসি ও নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/coxsbazar-dc-election-office-cocktail-explosion/",
+      "publisherUrl": "https://dainikazadi.net/coxsbazar-dc-election-office-cocktail-explosion/",
+      "publishedAt": "2026-12-18T17:53:04+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
       "sourceEvidence": [
-        "কালের কণ্ঠ",
         "Dainik Azadi"
       ],
       "sourceLinks": [
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/19/1782149"
-        },
         {
           "name": "Dainik Azadi",
           "url": "https://dainikazadi.net/coxsbazar-dc-election-office-cocktail-explosion/"
@@ -869,12 +864,6 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "কালের কণ্ঠ",
-          "title": "কক্সবাজারে ডিসি ও নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ - কালের কণ্ঠ",
-          "summary": "কক্সবাজারে ডিসি ও নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/19/1782149"
-        },
-        {
           "name": "Dainik Azadi",
           "title": "কক্সবাজারে ডিসি ও নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ",
           "summary": "কক্সবাজার জেলা প্রশাসকের (ডিসি) কার্যালয় ও জেলা নির্বাচন কার্যালয়ের সামনে দুটি ককটেল বিস্ফোরণ ঘটানো হয়েছে বলে পুলিশ ও প্রত্যক্ষদর্শীরা জানিয়েছেন। এ ঘটনায় কেউ হতাহত হননি। কোনো ক্ষয়ক্ষতির খবরও পাওয়া যায়নি। আজ শুক্রবার রাত ১০টার পরপর মোটরসাইকেলে আসা দুই ব্যক্তি দুটি ককটেল ছুড়ে পালিয়ে যান। জেলা নির্বাচন কার্যালয়ের নিরাপত্তা প্রহরী আজমির হোসেন বলেন, একটি ককটেল তাদের […] The post কক্সবাজারে ডিসি ও নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ appeared first on দৈনিক আজাদী .",
@@ -883,41 +872,8 @@
           "incidentTimeSource": "Dainik Azadi"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "9f4eb9a8f7df9174219f0a5da031a1c1"
-    },
-    {
-      "title": "মেহেরপুর সীমান্তে ভারতীয় ড্রোনের উপস্থিতি, বিজিবি’র গুলিবর্ষণ - Manab Zamin",
-      "summary": "মেহেরপুর সীমান্তে ভারতীয় ড্রোনের উপস্থিতি, বিজিবি’র গুলিবর্ষণ Manab Zamin",
-      "link": "https://www.mzamin.com/article/71401/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%A1%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3",
-      "publisherUrl": "https://www.mzamin.com/article/71401/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%A1%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3",
-      "publishedAt": "2026-12-18T19:13:40+00:00",
-      "source": "Manab Zamin",
-      "publisherName": "Manab Zamin",
-      "sourceEvidence": [
-        "Manab Zamin"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Manab Zamin",
-          "url": "https://www.mzamin.com/article/71401/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%A1%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Manab Zamin",
-          "title": "মেহেরপুর সীমান্তে ভারতীয় ড্রোনের উপস্থিতি, বিজিবি’র গুলিবর্ষণ - Manab Zamin",
-          "summary": "মেহেরপুর সীমান্তে ভারতীয় ড্রোনের উপস্থিতি, বিজিবি’র গুলিবর্ষণ Manab Zamin",
-          "url": "https://www.mzamin.com/article/71401/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%A1%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3",
-          "incidentTimeText": "সন্ধ্যা ৭টা ৩৫ মিনিটে",
-          "incidentTimeSource": "Manab Zamin"
-        }
-      ],
       "corroborationCount": 1,
-      "alertEventId": "b70c50af6894af6f50feb38a03e10d56"
+      "alertEventId": "9f4eb9a8f7df9174219f0a5da031a1c1"
     },
     {
       "title": "নড়াইলে প্রতিপক্ষের বাড়ির পাশে যাওয়াকে কেন্দ্র করে সংঘর্ষ, নিহত ২",
@@ -1236,17 +1192,12 @@
       "source": "Manab Zamin",
       "publisherName": "Manab Zamin",
       "sourceEvidence": [
-        "Manab Zamin",
-        "Daily Observer"
+        "Manab Zamin"
       ],
       "sourceLinks": [
         {
           "name": "Manab Zamin",
           "url": "https://www.mzamin.com/article/71304"
-        },
-        {
-          "name": "Daily Observer",
-          "url": "https://bn.observerbd.com/news/154215"
         }
       ],
       "category": "Bangladesh",
@@ -1258,16 +1209,10 @@
           "title": "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ - Manab Zamin",
           "summary": "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ Manab Zamin",
           "url": "https://www.mzamin.com/article/71304"
-        },
-        {
-          "name": "Daily Observer",
-          "title": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ - Daily Observer",
-          "summary": "বাংলাদেশের আকাশসীমায় ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ Daily Observer",
-          "url": "https://bn.observerbd.com/news/154215"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "7ddccb534e01f09cfe0681854592bfc4"
+      "corroborationCount": 1,
+      "alertEventId": "fa2c68dafac079795e854bc649e84a05"
     },
     {
       "title": "রাজধানীতে স্টিল মিলে বিস্ফোরণ, দগ্ধ ৫ - Dhaka Tribune Bangla",
