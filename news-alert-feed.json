@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-19T15:52:58.861352+00:00",
-  "updatedAt": "2026-12-19T15:52:58.861352+00:00",
+  "generatedAt": "2026-12-19T16:05:54.293668+00:00",
+  "updatedAt": "2026-12-19T16:05:54.293668+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 28,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 33,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 21,
+      "fallbackItems": 22,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -302,17 +302,17 @@
     {
       "name": "Daily Sun",
       "domain": "daily-sun.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 20,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Somoy News",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 29,
+      "fallbackItems": 30,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ajker Patrika",
@@ -633,16 +633,16 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 10,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "GDACS",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 43,
+  "candidateCount": 37,
   "alertItems": [
     {
       "title": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৭",
@@ -1232,17 +1232,12 @@
       "source": "UNB",
       "publisherName": "UNB",
       "sourceEvidence": [
-        "UNB",
-        "ডেইলি সান বাংলা"
+        "UNB"
       ],
       "sourceLinks": [
         {
           "name": "UNB",
           "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE,-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97/116946"
-        },
-        {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64606/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%AA%E0%A6%BF%E0%A6%95%E0%A6%86%E0%A6%AA%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
         }
       ],
       "category": "Bangladesh",
@@ -1254,16 +1249,10 @@
           "title": "ময়মনসিংহে পুলিশের টহল গাড়িতে হামলা, অগ্নিসংযোগ - United News of Bangladesh",
           "summary": "ময়মনসিংহে পুলিশের টহল গাড়িতে হামলা, অগ্নিসংযোগ United News of Bangladesh",
           "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE,-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97/116946"
-        },
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "ময়মনসিংহে পুলিশের টহল পিকআপে হামলা, আগুন - ডেইলি সান বাংলা",
-          "summary": "ময়মনসিংহে পুলিশের টহল পিকআপে হামলা, আগুন ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64606/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%AA%E0%A6%BF%E0%A6%95%E0%A6%86%E0%A6%AA%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "c26804e1ab473526edf40794d3139e6e"
+      "corroborationCount": 1,
+      "alertEventId": "f5d998614e85883196288bfa1cdb6d68"
     },
     {
       "title": "গোপালগঞ্জে যৌথ বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ৩ - dhakapost.com",
@@ -1419,43 +1408,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "7325761be03c978d322a02ab6b2f0d5f"
-    },
-    {
-      "title": "মাদারীপুরে আ.লীগ-পুলিশ সংঘর্ষে নিহত বেড়ে ২, আহত ২০ - ডেইলি সান বাংলা",
-      "summary": "মাদারীপুরে আ.লীগ-পুলিশ সংঘর্ষে নিহত বেড়ে ২, আহত ২০ ডেইলি সান বাংলা",
-      "link": "https://bangla.daily-sun.com/district-news/64622/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6",
-      "publisherUrl": "https://bangla.daily-sun.com/district-news/64622/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6",
-      "publishedAt": "2026-12-19T09:48:19+00:00",
-      "source": "ডেইলি সান বাংলা",
-      "publisherName": "ডেইলি সান বাংলা",
-      "sourceEvidence": [
-        "ডেইলি সান বাংলা"
-      ],
-      "sourceLinks": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/district-news/64622/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "মাদারীপুরে আ.লীগ-পুলিশ সংঘর্ষে নিহত বেড়ে ২, আহত ২০ - ডেইলি সান বাংলা",
-          "summary": "মাদারীপুরে আ.লীগ-পুলিশ সংঘর্ষে নিহত বেড়ে ২, আহত ২০ ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/district-news/64622/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6"
-        },
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ১, আহত ২০ - ডেইলি সান বাংলা",
-          "summary": "মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ১, আহত ২০ ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64607/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "2213761190ea9cefa6fd748c8515c77f"
     },
     {
       "title": "কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ",
@@ -1644,37 +1596,6 @@
       "alertEventId": "37e75c6181969f66f8186caef613cee2"
     },
     {
-      "title": "হরমুজে ২শ’ টির বেশি জাহাজে হামলায় নিহত ২৭ নাবিক - Chandpur Times",
-      "summary": "হরমুজে ২শ’ টির বেশি জাহাজে হামলায় নিহত ২৭ নাবিক Chandpur Times",
-      "link": "https://chandpurtimes.com/%E0%A6%B9%E0%A6%B0%E0%A6%AE%E0%A7%81%E0%A6%9C%E0%A7%87/",
-      "publisherUrl": "https://chandpurtimes.com/%E0%A6%B9%E0%A6%B0%E0%A6%AE%E0%A7%81%E0%A6%9C%E0%A7%87/",
-      "publishedAt": "2026-12-19T07:14:30+00:00",
-      "source": "Chandpur Times",
-      "publisherName": "Chandpur Times",
-      "sourceEvidence": [
-        "Chandpur Times"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chandpur Times",
-          "url": "https://chandpurtimes.com/%E0%A6%B9%E0%A6%B0%E0%A6%AE%E0%A7%81%E0%A6%9C%E0%A7%87/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chandpur Times",
-          "title": "হরমুজে ২শ’ টির বেশি জাহাজে হামলায় নিহত ২৭ নাবিক - Chandpur Times",
-          "summary": "হরমুজে ২শ’ টির বেশি জাহাজে হামলায় নিহত ২৭ নাবিক Chandpur Times",
-          "url": "https://chandpurtimes.com/%E0%A6%B9%E0%A6%B0%E0%A6%AE%E0%A7%81%E0%A6%9C%E0%A7%87/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ccf8dcfb470224f1a64f1226ab3c678b"
-    },
-    {
       "title": "মাদারীপুরে নিজেদের ছোড়া গুলিতে ২ অবরোধকারী গুলিবিদ্ধ - Jamuna Television",
       "summary": "মাদারীপুরে নিজেদের ছোড়া গুলিতে ২ অবরোধকারী গুলিবিদ্ধ Jamuna Television",
       "link": "https://www.jamuna.tv/all-bangladesh/669990",
@@ -1706,37 +1627,6 @@
       "alertEventId": "77261152e6fad89614713c1a7a777e94"
     },
     {
-      "title": "ঘন কুয়াশায় ঢাকা-চট্টগ্রাম মহাসড়কে তিন গাড়ির সংঘর্ষ, আহত ২ - Chandpur Times",
-      "summary": "ঘন কুয়াশায় ঢাকা-চট্টগ্রাম মহাসড়কে তিন গাড়ির সংঘর্ষ, আহত ২ Chandpur Times",
-      "link": "https://chandpurtimes.com/%E0%A6%98%E0%A6%A8-%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B6%E0%A6%BE%E0%A7%9F-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0/",
-      "publisherUrl": "https://chandpurtimes.com/%E0%A6%98%E0%A6%A8-%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B6%E0%A6%BE%E0%A7%9F-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0/",
-      "publishedAt": "2026-12-19T04:36:24+00:00",
-      "source": "Chandpur Times",
-      "publisherName": "Chandpur Times",
-      "sourceEvidence": [
-        "Chandpur Times"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chandpur Times",
-          "url": "https://chandpurtimes.com/%E0%A6%98%E0%A6%A8-%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B6%E0%A6%BE%E0%A7%9F-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chandpur Times",
-          "title": "ঘন কুয়াশায় ঢাকা-চট্টগ্রাম মহাসড়কে তিন গাড়ির সংঘর্ষ, আহত ২ - Chandpur Times",
-          "summary": "ঘন কুয়াশায় ঢাকা-চট্টগ্রাম মহাসড়কে তিন গাড়ির সংঘর্ষ, আহত ২ Chandpur Times",
-          "url": "https://chandpurtimes.com/%E0%A6%98%E0%A6%A8-%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B6%E0%A6%BE%E0%A7%9F-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "59c5ae73b95f1f5c50082698c84e3cfe"
-    },
-    {
       "title": "৫ বছর পর দেশে ফিরেছিলেন, সড়ক দুর্ঘটনায় শেষ হলো প্রবাসীর জীবন - Dhaka Tribune Bangla",
       "summary": "৫ বছর পর দেশে ফিরেছিলেন, সড়ক দুর্ঘটনায় শেষ হলো প্রবাসীর জীবন Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115173/%E0%A6%B6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%B6%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%86%E0%A6%81%E0%A6%9A%E0%A7%9C%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%AE%E0%A7%8B%E0%A6%9F%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BE%E0%A6%B8-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87",
@@ -1766,37 +1656,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "61e623f7bb00ac9ed4112f88fda38b6b"
-    },
-    {
-      "title": "ঠাকুরগাঁওয়ে ট্রাক-অটোর মুখোমুখি সংঘর্ষে নিহত ১, আহত ৬ - The Daily Ittefaq",
-      "summary": "ঠাকুরগাঁওয়ে ট্রাক-অটোর মুখোমুখি সংঘর্ষে নিহত ১, আহত ৬ The Daily Ittefaq",
-      "link": "https://www.ittefaq.com.bd/827068/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93%E0%A7%9F%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%85%E0%A6%9F%E0%A7%8B%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7",
-      "publisherUrl": "https://www.ittefaq.com.bd/827068/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93%E0%A7%9F%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%85%E0%A6%9F%E0%A7%8B%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7",
-      "publishedAt": "2026-12-19T03:52:56+00:00",
-      "source": "The Daily Ittefaq",
-      "publisherName": "The Daily Ittefaq",
-      "sourceEvidence": [
-        "The Daily Ittefaq"
-      ],
-      "sourceLinks": [
-        {
-          "name": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/827068/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93%E0%A7%9F%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%85%E0%A6%9F%E0%A7%8B%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "The Daily Ittefaq",
-          "title": "ঠাকুরগাঁওয়ে ট্রাক-অটোর মুখোমুখি সংঘর্ষে নিহত ১, আহত ৬ - The Daily Ittefaq",
-          "summary": "ঠাকুরগাঁওয়ে ট্রাক-অটোর মুখোমুখি সংঘর্ষে নিহত ১, আহত ৬ The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/827068/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93%E0%A7%9F%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%85%E0%A6%9F%E0%A7%8B%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f08108996df8157a5fab7ed4df6a5233"
     },
     {
       "title": "ঢাকা-চট্টগ্রাম মহাসড়কে তিন গাড়ির সংঘর্ষ, আহত ২ - Dhaka Tribune Bangla",
