@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-19T21:56:05.523335+00:00",
-  "updatedAt": "2026-12-19T21:56:05.523335+00:00",
+  "generatedAt": "2026-12-19T22:05:50.944497+00:00",
+  "updatedAt": "2026-12-19T22:05:50.944497+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 17,
+  "fallbackHealthySourceCount": 37,
+  "directFailedSourceCount": 38,
+  "fallbackOnlySourceCount": 37,
   "fallbackWithItemsSourceCount": 28,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 1,
+      "fallbackItems": 2,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 19,
+      "fallbackItems": 17,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error timed out>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -678,46 +678,46 @@
       "name": "Chattogram News",
       "domain": "chattogramnews.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
-    },
-    {
-      "name": "Daily Sylhet News",
-      "domain": "dailysylhetnews24.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
-    },
-    {
-      "name": "Daily Purbanchal",
-      "domain": "purbanchal.com",
-      "status": "healthy",
       "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "directError": "The read operation timed out",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 5,
+      "fallbackItems": 22,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
       "fallbackZeroItems": false,
       "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Daily Sylhet News",
+      "domain": "dailysylhetnews24.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 4,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Daily Purbanchal",
+      "domain": "purbanchal.com",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 34,
+  "candidateCount": 33,
   "alertItems": [
+    {
+      "title": "কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ - Chattogram News",
+      "summary": "কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ Chattogram News",
+      "link": "https://chattogramnews.com/archives/162629",
+      "publisherUrl": "https://chattogramnews.com/archives/162629",
+      "publishedAt": "2026-12-19T21:53:54+00:00",
+      "source": "Chattogram News",
+      "publisherName": "Chattogram News",
+      "sourceEvidence": [
+        "Chattogram News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chattogram News",
+          "url": "https://chattogramnews.com/archives/162629"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chattogram News",
+          "title": "কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ - Chattogram News",
+          "summary": "কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ Chattogram News",
+          "url": "https://chattogramnews.com/archives/162629"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "a01bbec5b0faf3d40165d853ba47054a"
+    },
     {
       "title": "গোপালগঞ্জ-মাদারীপুরে আ’লীগ নেতাকর্মীর সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ৬",
       "summary": "গোপালগঞ্জের মুকসুদপুর ও মাদারীপুরের রাজৈরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও সহযোগী সংগঠনের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে নিহতের সংখ্যা বেড়ে ছয়...",
@@ -1038,41 +1069,6 @@
       "alertEventId": "97fdf381322b39ceb2ea2489e698eb55"
     },
     {
-      "title": "আনোয়ারা কালাবিবির দিঘি এলাকায় নিয়ন্ত্রণ হারিয়ে বাস খাদে, একাধিক যাত্রী আহত",
-      "summary": "চট্টগ্রামের আনোয়ারা কালাবিবির দিঘি সংলগ্ন এলাকায় একটি এস আলমের যাত্রীবাহী বাস নিয়ন্ত্রণ হারিয়ে খাদে পড়ে একাধিক যাত্রী ও চালক আহত হয়েছেন। আজ শনিবার রাত ৯ টা ২০মিনিটে এই দুর্ঘটনা ঘটে। দুর্ঘটনার পর স্থানীয়রা বাসটির থেকে যাত্রীদের বের করে চিকিৎসার জন্য পাঠার। খবর পেয়ে আনোয়ারা থানা পুলিশ দ্রুত ঘটনাস্থলে পৌঁছে আহতদের উদ্ধারের চেষ্টা চালান। স্থানীয় প্রত্যক্ষদর্শী […] The post আনোয়ারা কালাবিবির দিঘি এলাকায় নিয়ন্ত্রণ হারিয়ে বাস খাদে, একাধিক যাত্রী আহত appeared first on চট্টগ্রাম নিউজ .",
-      "link": "https://chattogramnews.com/archives/162687",
-      "publisherUrl": "https://chattogramnews.com/archives/162687",
-      "publishedAt": "2026-12-19T16:22:35+00:00",
-      "source": "Chattogram News",
-      "publisherName": "Chattogram News",
-      "sourceEvidence": [
-        "Chattogram News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chattogram News",
-          "url": "https://chattogramnews.com/archives/162687"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chattogram News",
-          "title": "আনোয়ারা কালাবিবির দিঘি এলাকায় নিয়ন্ত্রণ হারিয়ে বাস খাদে, একাধিক যাত্রী আহত",
-          "summary": "চট্টগ্রামের আনোয়ারা কালাবিবির দিঘি সংলগ্ন এলাকায় একটি এস আলমের যাত্রীবাহী বাস নিয়ন্ত্রণ হারিয়ে খাদে পড়ে একাধিক যাত্রী ও চালক আহত হয়েছেন। আজ শনিবার রাত ৯ টা ২০মিনিটে এই দুর্ঘটনা ঘটে। দুর্ঘটনার পর স্থানীয়রা বাসটির থেকে যাত্রীদের বের করে চিকিৎসার জন্য পাঠার। খবর পেয়ে আনোয়ারা থানা পুলিশ দ্রুত ঘটনাস্থলে পৌঁছে আহতদের উদ্ধারের চেষ্টা চালান। স্থানীয় প্রত্যক্ষদর্শী […] The post আনোয়ারা কালাবিবির দিঘি এলাকায় নিয়ন্ত্রণ হারিয়ে বাস খাদে, একাধিক যাত্রী আহত appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/162687",
-          "incidentDateText": "১৯ ডিসেম্বর ২০২৬",
-          "incidentTimeText": "রাত ৯ টা ২০মিনিটে",
-          "incidentTimeSource": "Chattogram News",
-          "locationText": "আনোয়ারা কালাবিবির দিঘি এলাকা, কালাবিবির দিঘি সংলগ্ন এলাকা, চট্টগ্রাম, খবর পেয়ে আনোয়ারা থানা, অবস্থায় তাদেরকে আনোয়ারা উপজেলা, কক্সবাজারের মহেশখালী উপজেলার, কক্সবাজার"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "137de8c0e6ac96d14a16ac4e48e6d171"
-    },
-    {
       "title": "সংঘর্ষের পর ঢাকা-বরিশাল সড়কে যানবাহনের দীর্ঘ সারি, দুর্ভোগে যাত্রীরা",
       "summary": "সংঘর্ষের পর ঢাকা-বরিশাল সড়কে যানবাহনের দীর্ঘ সারি, দুর্ভোগে যাত্রীরা",
       "link": "https://www.jagonews24.com/country/news/1191866",
@@ -1139,11 +1135,11 @@
       "alertEventId": "ce6dc91ef606fe2209e80ee52809189f"
     },
     {
-      "title": "সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু",
-      "summary": "কক্সবাজারের মহেশখালী উপজেলার কুতুবজোম ইউনিয়ন বিএনপির সদস্যসচিব আলমগীর চৌধুরী হামলায় গুরুতর আহত হয়ে চিকিৎসাধীন অবস্থায় মারা গেছেন। শনিবার (১৯ ডিসেম্বর) বিকেল ৩টা ১৫ মিনিটের দিকে চট্টগ্রাম মেডিকেল কলেজ হাসপাতালে চিকিৎসাধীন অবস্থায় তাঁর মৃত্যু হয়। জানা গেছে, কুতুবজোম ইউনিয়নের ‘বশির মেম্বারের ঘোনা’ নামক মৎস্যঘেরের জমিসংক্রান্ত বিরোধের জেরে হামলার শিকার হন আলমগীর চৌধুরী। গুরুতর আহত অবস্থায় তাঁকে […] The post সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু appeared first on চট্টগ্রাম নিউজ .",
+      "title": "সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু - Chattogram News",
+      "summary": "সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু Chattogram News",
       "link": "https://chattogramnews.com/archives/162680",
       "publisherUrl": "https://chattogramnews.com/archives/162680",
-      "publishedAt": "2026-12-19T13:45:27+00:00",
+      "publishedAt": "2026-12-19T13:48:15+00:00",
       "source": "Chattogram News",
       "publisherName": "Chattogram News",
       "sourceEvidence": [
@@ -1161,13 +1157,13 @@
       "sourceStories": [
         {
           "name": "Chattogram News",
-          "title": "সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু",
-          "summary": "কক্সবাজারের মহেশখালী উপজেলার কুতুবজোম ইউনিয়ন বিএনপির সদস্যসচিব আলমগীর চৌধুরী হামলায় গুরুতর আহত হয়ে চিকিৎসাধীন অবস্থায় মারা গেছেন। শনিবার (১৯ ডিসেম্বর) বিকেল ৩টা ১৫ মিনিটের দিকে চট্টগ্রাম মেডিকেল কলেজ হাসপাতালে চিকিৎসাধীন অবস্থায় তাঁর মৃত্যু হয়। জানা গেছে, কুতুবজোম ইউনিয়নের ‘বশির মেম্বারের ঘোনা’ নামক মৎস্যঘেরের জমিসংক্রান্ত বিরোধের জেরে হামলার শিকার হন আলমগীর চৌধুরী। গুরুতর আহত অবস্থায় তাঁকে […] The post সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু appeared first on চট্টগ্রাম নিউজ .",
+          "title": "সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু - Chattogram News",
+          "summary": "সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু Chattogram News",
           "url": "https://chattogramnews.com/archives/162680"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "5b66460150d4e261fa9cfd51cdafef7a"
+      "alertEventId": "5f3f0cbf741b3291c1ae1732ba9ce83e"
     },
     {
       "title": "টাঙ্গাইলে গ্রামীণ ব্যাংক কার্যালয়ে পেট্রোল ঢেলে আগুন - United News of Bangladesh",
@@ -1199,11 +1195,7 @@
           "name": "UNB",
           "title": "টাঙ্গাইলে গ্রামীণ ব্যাংক কার্যালয়ে পেট্রোল ঢেলে আগুন - United News of Bangladesh",
           "summary": "টাঙ্গাইলে গ্রামীণ ব্যাংক কার্যালয়ে পেট্রোল ঢেলে আগুন United News of Bangladesh",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%A2%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/116951",
-          "incidentDateText": "শনিবার (১৯ ডিসেম্বর)",
-          "incidentTimeText": "ভোর ৪টার দিকে",
-          "incidentTimeSource": "UNB",
-          "locationText": "সারাদেশ ঢাকা টাঙ্গাইলে গ্রাম, ঢাকা, টাঙ্গাইল, প্রতিনিধি টাঙ্গাইলের ঘাটাইলে গ্রাম, বলে নিশ্চিত করেছেন থানার"
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%A2%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/116951"
         },
         {
           "name": "Jamuna Television",
@@ -1435,11 +1427,11 @@
       "alertEventId": "a77ef24d0af9aa23b50e47877bccb070"
     },
     {
-      "title": "সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু",
-      "summary": "চট্টগ্রামের সীতাকুণ্ডে গভীর রাতে বৈদ্যুতিক শর্টসার্কিট থেকে লাগা আগুনে পুড়ে ৫৫ বছর বয়সি এক নারীর মৃত্যু হয়েছে। এ ঘটনায় একটি বসতঘর ও দুটি খড়ের গাদা ভস্মীভূত হলেও পরিবারের অন্য সদস্যরা প্রাণে বেঁচে গেছেন। শুক্রবার দিবাগত রাত ২টা ৪৫ মিনিটে উপজেলার বাড়বকুণ্ড ইউনিয়নের দক্ষিণ নড়ালিয়া গ্রামের আমান উল্লাহ হাজীবাড়িতে এ অগ্নিকাণ্ড ঘটে। নিহত নারী ওই গ্রামের […] The post সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু appeared first on চট্টগ্রাম নিউজ .",
+      "title": "সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু - Chattogram News",
+      "summary": "সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু Chattogram News",
       "link": "https://chattogramnews.com/archives/162643",
       "publisherUrl": "https://chattogramnews.com/archives/162643",
-      "publishedAt": "2026-12-19T10:47:30+00:00",
+      "publishedAt": "2026-12-19T10:49:32+00:00",
       "source": "Chattogram News",
       "publisherName": "Chattogram News",
       "sourceEvidence": [
@@ -1457,8 +1449,8 @@
       "sourceStories": [
         {
           "name": "Chattogram News",
-          "title": "সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু",
-          "summary": "চট্টগ্রামের সীতাকুণ্ডে গভীর রাতে বৈদ্যুতিক শর্টসার্কিট থেকে লাগা আগুনে পুড়ে ৫৫ বছর বয়সি এক নারীর মৃত্যু হয়েছে। এ ঘটনায় একটি বসতঘর ও দুটি খড়ের গাদা ভস্মীভূত হলেও পরিবারের অন্য সদস্যরা প্রাণে বেঁচে গেছেন। শুক্রবার দিবাগত রাত ২টা ৪৫ মিনিটে উপজেলার বাড়বকুণ্ড ইউনিয়নের দক্ষিণ নড়ালিয়া গ্রামের আমান উল্লাহ হাজীবাড়িতে এ অগ্নিকাণ্ড ঘটে। নিহত নারী ওই গ্রামের […] The post সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু appeared first on চট্টগ্রাম নিউজ .",
+          "title": "সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু - Chattogram News",
+          "summary": "সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু Chattogram News",
           "url": "https://chattogramnews.com/archives/162643"
         }
       ],
@@ -1557,37 +1549,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "7325761be03c978d322a02ab6b2f0d5f"
-    },
-    {
-      "title": "কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ",
-      "summary": "কক্সবাজার জেলা প্রশাসকের কার্যালয় ও জেলা নির্বাচন অফিসে ককটেল বিস্ফোরণের ঘটনা ঘটেছে। শুক্রবার (১৮ ডিসেম্বর) রাতে পৃথক এ-দুটি স্থানে ককটেল বিস্ফোরণ ঘটিয়ে পালিয়ে যায় দুর্বৃত্তরা। তবে বিস্ফোরণে কোনো হতাহতের ঘটনা ঘটেনি। প্রত্যক্ষদর্শীদের ভাষ্য অনুযায়ী, রাত ১০টার পরপরই দুটি মোটরসাইকেলে আসা দুর্বৃত্তরা জেলা নির্বাচন অফিসের কম্পাউন্ড ও জেলা প্রশাসকের কার্যালয়ের প্রধান ফটকের সামনে ককটেল বিস্ফোরণ ঘটায়। […] The post কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ appeared first on চট্টগ্রাম নিউজ .",
-      "link": "https://chattogramnews.com/archives/162629",
-      "publisherUrl": "https://chattogramnews.com/archives/162629",
-      "publishedAt": "2026-12-19T09:43:03+00:00",
-      "source": "Chattogram News",
-      "publisherName": "Chattogram News",
-      "sourceEvidence": [
-        "Chattogram News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chattogram News",
-          "url": "https://chattogramnews.com/archives/162629"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chattogram News",
-          "title": "কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ",
-          "summary": "কক্সবাজার জেলা প্রশাসকের কার্যালয় ও জেলা নির্বাচন অফিসে ককটেল বিস্ফোরণের ঘটনা ঘটেছে। শুক্রবার (১৮ ডিসেম্বর) রাতে পৃথক এ-দুটি স্থানে ককটেল বিস্ফোরণ ঘটিয়ে পালিয়ে যায় দুর্বৃত্তরা। তবে বিস্ফোরণে কোনো হতাহতের ঘটনা ঘটেনি। প্রত্যক্ষদর্শীদের ভাষ্য অনুযায়ী, রাত ১০টার পরপরই দুটি মোটরসাইকেলে আসা দুর্বৃত্তরা জেলা নির্বাচন অফিসের কম্পাউন্ড ও জেলা প্রশাসকের কার্যালয়ের প্রধান ফটকের সামনে ককটেল বিস্ফোরণ ঘটায়। […] The post কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/162629"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "a01bbec5b0faf3d40165d853ba47054a"
     },
     {
       "title": "বৈদ্যুতিক শর্টসার্কিটের আগুন কেড়ে নিলো নারীর প্রাণ - Dhaka Tribune Bangla",
