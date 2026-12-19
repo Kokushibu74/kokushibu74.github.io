@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-19T16:45:49.100005+00:00",
-  "updatedAt": "2026-12-19T16:45:49.100005+00:00",
+  "generatedAt": "2026-12-19T16:56:16.649467+00:00",
+  "updatedAt": "2026-12-19T16:56:16.649467+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 33,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 7,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 18,
+  "fallbackHealthySourceCount": 37,
+  "directFailedSourceCount": 37,
+  "fallbackOnlySourceCount": 37,
+  "fallbackWithItemsSourceCount": 29,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Daily Observer",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 19,
+      "fallbackItems": 21,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 26,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Ajker Patrika",
@@ -543,16 +543,16 @@
       "name": "Dainik Azadi",
       "domain": "dainikazadi.net",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Sangbad",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 5,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -843,6 +843,70 @@
   "candidateCount": 35,
   "alertItems": [
     {
+      "title": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহত ৭",
+      "summary": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহত ৭",
+      "link": "https://www.prothomalo.com/bangladesh/district/gopaalgnyj-o-maadaariipure-snghrsse-niht-7",
+      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/gopaalgnyj-o-maadaariipure-snghrsse-niht-7",
+      "publishedAt": "2026-12-19T16:36:54+00:00",
+      "source": "Prothom Alo",
+      "publisherName": "Prothom Alo",
+      "sourceEvidence": [
+        "Prothom Alo"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/gopaalgnyj-o-maadaariipure-snghrsse-niht-7"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Prothom Alo",
+          "title": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহত ৭",
+          "summary": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহত ৭",
+          "url": "https://www.prothomalo.com/bangladesh/district/gopaalgnyj-o-maadaariipure-snghrsse-niht-7",
+          "incidentDateText": "১৯ ডিসেম্বর ২০২৬"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "6d194798d3eb855f6df2609e084e29f4"
+    },
+    {
+      "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৯ - Banglanews24",
+      "summary": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৯ Banglanews24",
+      "link": "https://www.banglanews24.com/politics/news/bd/1700908.details",
+      "publisherUrl": "https://www.banglanews24.com/politics/news/bd/1700908.details",
+      "publishedAt": "2026-12-19T16:36:24+00:00",
+      "source": "Banglanews24",
+      "publisherName": "Banglanews24",
+      "sourceEvidence": [
+        "Banglanews24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Banglanews24",
+          "url": "https://www.banglanews24.com/politics/news/bd/1700908.details"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Banglanews24",
+          "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৯ - Banglanews24",
+          "summary": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৯ Banglanews24",
+          "url": "https://www.banglanews24.com/politics/news/bd/1700908.details",
+          "incidentDateText": "১৯ ডিসেম্বর"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9e1b49d9d0393f40d6108a07af6875db"
+    },
+    {
       "title": "আনোয়ারা কালাবিবির দিঘি এলাকায় নিয়ন্ত্রণ হারিয়ে বাস খাদে, একাধিক যাত্রী আহত",
       "summary": "চট্টগ্রামের আনোয়ারা কালাবিবির দিঘি সংলগ্ন এলাকায় একটি এস আলমের যাত্রীবাহী বাস নিয়ন্ত্রণ হারিয়ে খাদে পড়ে একাধিক যাত্রী ও চালক আহত হয়েছেন। আজ শনিবার রাত ৯ টা ২০মিনিটে এই দুর্ঘটনা ঘটে। দুর্ঘটনার পর স্থানীয়রা বাসটির থেকে যাত্রীদের বের করে চিকিৎসার জন্য পাঠার। খবর পেয়ে আনোয়ারা থানা পুলিশ দ্রুত ঘটনাস্থলে পৌঁছে আহতদের উদ্ধারের চেষ্টা চালান। স্থানীয় প্রত্যক্ষদর্শী […] The post আনোয়ারা কালাবিবির দিঘি এলাকায় নিয়ন্ত্রণ হারিয়ে বাস খাদে, একাধিক যাত্রী আহত appeared first on চট্টগ্রাম নিউজ .",
       "link": "https://chattogramnews.com/archives/162687",
@@ -911,37 +975,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "ec753c0d6199764fff106a8a6ce79e1f"
-    },
-    {
-      "title": "গোপালগঞ্জ-মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ. লীগের সংঘর্ষে নিহত বেড়ে ৬ - ডেইলি সান বাংলা",
-      "summary": "গোপালগঞ্জ-মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ. লীগের সংঘর্ষে নিহত বেড়ে ৬ ডেইলি সান বাংলা",
-      "link": "https://bangla.daily-sun.com/bangladesh/64646/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AC",
-      "publisherUrl": "https://bangla.daily-sun.com/bangladesh/64646/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AC",
-      "publishedAt": "2026-12-19T14:35:38+00:00",
-      "source": "ডেইলি সান বাংলা",
-      "publisherName": "ডেইলি সান বাংলা",
-      "sourceEvidence": [
-        "ডেইলি সান বাংলা"
-      ],
-      "sourceLinks": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64646/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AC"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "গোপালগঞ্জ-মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ. লীগের সংঘর্ষে নিহত বেড়ে ৬ - ডেইলি সান বাংলা",
-          "summary": "গোপালগঞ্জ-মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ. লীগের সংঘর্ষে নিহত বেড়ে ৬ ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64646/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AC"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ce6dc91ef606fe2209e80ee52809189f"
     },
     {
       "title": "৯ জেলায় নাশকতা—পুলিশের পিকআপে আগুন, ককটেল বিস্ফোরণ, গ্রামীণ ব্যাংকের দুই শাখায় অগ্নিসংযোগ",
@@ -1137,39 +1170,6 @@
       "alertEventId": "8935c4fed321e5d6d71ca40661851673"
     },
     {
-      "title": "হাসিনার ফেরার অপেক্ষায় চার জেলায় সংঘাত, মূল্য দিচ্ছেন কারা",
-      "summary": "১৯ নভেম্বর ২০২৬। গোপালগঞ্জের মুকসুদপুর থানা ভবন থেকে ধোঁয়া উঠছে। ভেতরের আসবাব ও গুরুত্বপূর্ণ কাগজপত্র পুড়ছে। বাইরে রাখা পুলিশের গাড়িতেও আগুন। ওই দিনই কাশিয়ানীতে বিএনপির সংসদ সদস্য সেলিমুজ্জামান মোল্যার বাড়িতে হামলা ও অগ্নিসংযোগের খবর পাওয়া যায়। শহরের দোকানপাট বন্ধ ছিল, সড়কে যান চলাচল ছিল না। প্রয়োজন ছাড়া কেউ ঘর থেকে বের হননি। এর আগের কয়েক […] The post হাসিনার ফেরার অপেক্ষায় চার জেলায় সংঘাত, মূল্য দিচ্ছেন কারা appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/awami-league-violence-hasina-return-four-districts/",
-      "publisherUrl": "https://dainikazadi.net/awami-league-violence-hasina-return-four-districts/",
-      "publishedAt": "2026-12-19T12:12:16+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/awami-league-violence-hasina-return-four-districts/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "হাসিনার ফেরার অপেক্ষায় চার জেলায় সংঘাত, মূল্য দিচ্ছেন কারা",
-          "summary": "১৯ নভেম্বর ২০২৬। গোপালগঞ্জের মুকসুদপুর থানা ভবন থেকে ধোঁয়া উঠছে। ভেতরের আসবাব ও গুরুত্বপূর্ণ কাগজপত্র পুড়ছে। বাইরে রাখা পুলিশের গাড়িতেও আগুন। ওই দিনই কাশিয়ানীতে বিএনপির সংসদ সদস্য সেলিমুজ্জামান মোল্যার বাড়িতে হামলা ও অগ্নিসংযোগের খবর পাওয়া যায়। শহরের দোকানপাট বন্ধ ছিল, সড়কে যান চলাচল ছিল না। প্রয়োজন ছাড়া কেউ ঘর থেকে বের হননি। এর আগের কয়েক […] The post হাসিনার ফেরার অপেক্ষায় চার জেলায় সংঘাত, মূল্য দিচ্ছেন কারা appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/awami-league-violence-hasina-return-four-districts/",
-          "incidentDateText": "১৯ নভেম্বর ২০২৬",
-          "locationText": "অবরোধ থেকে থানা, গোপালগঞ্জ, এরপর মুকসুদপুর থানা, সদস্যের বাড়ির পাশাপাশি থানা, থেকে কালিয়ার বেন্দারচর গ্রামে, বড় কালিয়া এলাকায় উপজেলা"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "08b3203d8459dc9411f968c2ef78e579"
-    },
-    {
       "title": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর সঙ্গে সংঘর্ষে নিহত ৩ - United News of Bangladesh",
       "summary": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর সঙ্গে সংঘর্ষে নিহত ৩ United News of Bangladesh",
       "link": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9/116949",
@@ -1221,37 +1221,6 @@
       ],
       "corroborationCount": 3,
       "alertEventId": "3bcc5b9c32c37ae04f3345fd1ee049ae"
-    },
-    {
-      "title": "গোপালগঞ্জ ও মাদারীপুরে আ.লীগের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ, নিহত অন্তত ৪",
-      "summary": "গোপালগঞ্জের মুকসুদপুর ও মাদারীপুরের রাজৈর উপজেলায় ঢাকা-বরিশাল মহাসড়কে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে পুলিশ ও বিজিবির সংঘর্ষে অন্তত চারজন নিহত হয়েছেন। আহত হয়েছেন অন্তত অর্ধশত। আজ শনিবার সকালে দলটির ‘লকডাউন’ কর্মসূচিকে কেন্দ্র করে মুকসুদপুরের বরইতলা এবং রাজৈরের টেকেরহাট-তাঁতিকান্দা এলাকায় এ সংঘর্ষ হয়। দুটি স্থানের দূরত্ব প্রায় ১১ কিলোমিটার। নিহতের সংখ্যা নিয়ে প্রশাসন ও সংবাদমাধ্যমে […] The post গোপালগঞ্জ ও মাদারীপুরে আ.লীগের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ, নিহত অন্তত ৪ appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/takerhat-muksudpur-clash-deaths/",
-      "publisherUrl": "https://dainikazadi.net/takerhat-muksudpur-clash-deaths/",
-      "publishedAt": "2026-12-19T12:04:28+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/takerhat-muksudpur-clash-deaths/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "গোপালগঞ্জ ও মাদারীপুরে আ.লীগের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ, নিহত অন্তত ৪",
-          "summary": "গোপালগঞ্জের মুকসুদপুর ও মাদারীপুরের রাজৈর উপজেলায় ঢাকা-বরিশাল মহাসড়কে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে পুলিশ ও বিজিবির সংঘর্ষে অন্তত চারজন নিহত হয়েছেন। আহত হয়েছেন অন্তত অর্ধশত। আজ শনিবার সকালে দলটির ‘লকডাউন’ কর্মসূচিকে কেন্দ্র করে মুকসুদপুরের বরইতলা এবং রাজৈরের টেকেরহাট-তাঁতিকান্দা এলাকায় এ সংঘর্ষ হয়। দুটি স্থানের দূরত্ব প্রায় ১১ কিলোমিটার। নিহতের সংখ্যা নিয়ে প্রশাসন ও সংবাদমাধ্যমে […] The post গোপালগঞ্জ ও মাদারীপুরে আ.লীগের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ, নিহত অন্তত ৪ appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/takerhat-muksudpur-clash-deaths/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "fe964e36ab989f090fa2d2dd99041e70"
     },
     {
       "title": "ময়মনসিংহে পুলিশের টহল গাড়িতে হামলা, অগ্নিসংযোগ - United News of Bangladesh",
@@ -1366,12 +1335,17 @@
       "source": "Jamuna Television",
       "publisherName": "Jamuna Television",
       "sourceEvidence": [
-        "Jamuna Television"
+        "Jamuna Television",
+        "Banglanews24"
       ],
       "sourceLinks": [
         {
           "name": "Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/670003"
+        },
+        {
+          "name": "Banglanews24",
+          "url": "https://banglanews24.com/politics/news/bd/1700813.details"
         }
       ],
       "category": "Bangladesh",
@@ -1383,10 +1357,16 @@
           "title": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ. লীগ কর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ২ - Jamuna Television",
           "summary": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ. লীগ কর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ২ Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/670003"
+        },
+        {
+          "name": "Banglanews24",
+          "title": "গোপালগঞ্জে সংঘর্ষে নিহত ২, আহত ৩০ - Banglanews24",
+          "summary": "গোপালগঞ্জে সংঘর্ষে নিহত ২, আহত ৩০ Banglanews24",
+          "url": "https://banglanews24.com/politics/news/bd/1700813.details"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "dfe28fa2059cf62f073b9ddde493feaf"
+      "corroborationCount": 2,
+      "alertEventId": "01a92643949460323620f7ef4ecc986a"
     },
     {
       "title": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ, গুলিবিদ্ধ হয়ে নিহত ২ - Dhaka Tribune Bangla",
@@ -1581,37 +1561,6 @@
       "alertEventId": "05118ed372afc891078aa29ba469aa4b"
     },
     {
-      "title": "মাদারীপুরের আ. লীগের কর্মীদের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ, গুলিবিদ্ধ ৫, একজনের মৃত্যুর খবর",
-      "summary": "মাদারীপুরের রাজৈরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের লকডাউন কর্মসূচিকে ঘিরে দলটির নেতা-কর্মীদের সঙ্গে পুলিশ ও বিজিবির সংঘর্ষ হয়েছে। আজ শনিবার ঢাকা-বরিশাল মহাসড়কের টেকেরহাট এলাকায় ঘটা এ ঘটনায় অন্তত পাঁচজন গুলিবিদ্ধসহ ২০ জন আহত হয়েছেন। সংঘর্ষের পর থেকে মহাসড়কের ওই অংশে যান চলাচল বন্ধ রয়েছে। পুলিশ ও স্থানীয় সূত্র জানায়, সকালে খণ্ড খণ্ড মিছিল নিয়ে টেকেরহাটে জড়ো […] The post মাদারীপুরের আ. লীগের কর্মীদের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ, গুলিবিদ্ধ ৫, একজনের মৃত্যুর খবর appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/madaripur-rajoir-awami-league-lockdown-clash-police-bgb/",
-      "publisherUrl": "https://dainikazadi.net/madaripur-rajoir-awami-league-lockdown-clash-police-bgb/",
-      "publishedAt": "2026-12-19T07:52:35+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/madaripur-rajoir-awami-league-lockdown-clash-police-bgb/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "মাদারীপুরের আ. লীগের কর্মীদের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ, গুলিবিদ্ধ ৫, একজনের মৃত্যুর খবর",
-          "summary": "মাদারীপুরের রাজৈরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের লকডাউন কর্মসূচিকে ঘিরে দলটির নেতা-কর্মীদের সঙ্গে পুলিশ ও বিজিবির সংঘর্ষ হয়েছে। আজ শনিবার ঢাকা-বরিশাল মহাসড়কের টেকেরহাট এলাকায় ঘটা এ ঘটনায় অন্তত পাঁচজন গুলিবিদ্ধসহ ২০ জন আহত হয়েছেন। সংঘর্ষের পর থেকে মহাসড়কের ওই অংশে যান চলাচল বন্ধ রয়েছে। পুলিশ ও স্থানীয় সূত্র জানায়, সকালে খণ্ড খণ্ড মিছিল নিয়ে টেকেরহাটে জড়ো […] The post মাদারীপুরের আ. লীগের কর্মীদের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ, গুলিবিদ্ধ ৫, একজনের মৃত্যুর খবর appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/madaripur-rajoir-awami-league-lockdown-clash-police-bgb/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "8b734c458e3d0b5c1d682149665437b2"
-    },
-    {
       "title": "জামালপুরে পৃথক স্থানে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
       "summary": "জামালপুরে পৃথক স্থানে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115191/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
@@ -1765,6 +1714,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "216847de04328744bfd6306dc53f3a3b"
+    },
+    {
+      "title": "মানিকগঞ্জে যাত্রীবাহী বাসে আগুন - dhakapost.com",
+      "summary": "মানিকগঞ্জে যাত্রীবাহী বাসে আগুন dhakapost.com",
+      "link": "https://www.dhakapost.com/country/506325",
+      "publisherUrl": "https://www.dhakapost.com/country/506325",
+      "publishedAt": "2026-12-19T01:42:27+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/country/506325"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "মানিকগঞ্জে যাত্রীবাহী বাসে আগুন - dhakapost.com",
+          "summary": "মানিকগঞ্জে যাত্রীবাহী বাসে আগুন dhakapost.com",
+          "url": "https://www.dhakapost.com/country/506325"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "04318e93a699a5e86d39b5f5e71c8267"
     },
     {
       "title": "ঘন কুয়াশায় চাঁদপুর-ঢাকা রুটে লঞ্চ চলাচল ব্যাহত, বাড়ছে দুর্ঘটনার ঝুঁকি - Daily Bonik Barta",
