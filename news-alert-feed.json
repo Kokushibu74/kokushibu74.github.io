@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-19T17:46:11.296282+00:00",
-  "updatedAt": "2026-12-19T17:46:11.296282+00:00",
+  "generatedAt": "2026-12-19T18:00:46.490825+00:00",
+  "updatedAt": "2026-12-19T18:00:46.490825+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 28,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 51,
+  "failedSourceCount": 4,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 31,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 31,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 4,
+      "fallbackItems": 5,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -227,17 +227,17 @@
     {
       "name": "UNB",
       "domain": "unb.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 19,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Risingbd",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -362,17 +362,17 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
-      "directError": "HTTP 415",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "directError": "HTTP 404",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Inqilab",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 26,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Azadi",
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Post",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 5,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 37,
+  "candidateCount": 27,
   "alertItems": [
     {
       "title": "আনোয়ারায় সড়কের চলমান কাজে নিরাপত্তাহীনতা, গর্তে পড়ে উল্টে গেল যাত্রীবাহী বাস",
@@ -1170,52 +1170,6 @@
       "alertEventId": "45e79184dab6c3e867dce1987de26c2d"
     },
     {
-      "title": "টাঙ্গাইলে গ্রামীণ ব্যাংক কার্যালয়ে পেট্রোল ঢেলে আগুন - United News of Bangladesh",
-      "summary": "টাঙ্গাইলে গ্রামীণ ব্যাংক কার্যালয়ে পেট্রোল ঢেলে আগুন United News of Bangladesh",
-      "link": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%A2%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/116951",
-      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%A2%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/116951",
-      "publishedAt": "2026-12-19T13:04:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB",
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%A2%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/116951"
-        },
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669982"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "টাঙ্গাইলে গ্রামীণ ব্যাংক কার্যালয়ে পেট্রোল ঢেলে আগুন - United News of Bangladesh",
-          "summary": "টাঙ্গাইলে গ্রামীণ ব্যাংক কার্যালয়ে পেট্রোল ঢেলে আগুন United News of Bangladesh",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%A2%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/116951",
-          "incidentDateText": "শনিবার (১৯ ডিসেম্বর)",
-          "incidentTimeText": "ভোর ৪টার দিকে",
-          "incidentTimeSource": "UNB",
-          "locationText": "সারাদেশ ঢাকা টাঙ্গাইলে গ্রাম, ঢাকা, টাঙ্গাইল, প্রতিনিধি টাঙ্গাইলের ঘাটাইলে গ্রাম, বলে নিশ্চিত করেছেন থানার"
-        },
-        {
-          "name": "Jamuna Television",
-          "title": "টাঙ্গাইলে গ্রামীণ ব্যাংকের শাখায় আগুন - Jamuna Television",
-          "summary": "টাঙ্গাইলে গ্রামীণ ব্যাংকের শাখায় আগুন Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669982"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "059f1709590656d8186da1536c12edb4"
-    },
-    {
       "title": "গোপালগঞ্জে সংঘর্ষে প্রাণহানির সংখ্যা বেড়ে ৫ - Ajker Patrika",
       "summary": "গোপালগঞ্জে সংঘর্ষে প্রাণহানির সংখ্যা বেড়ে ৫ Ajker Patrika",
       "link": "https://www.ajkerpatrika.com/bangladesh/gopalganj/ajpdtnm59r7v5",
@@ -1224,17 +1178,12 @@
       "source": "Ajker Patrika",
       "publisherName": "Ajker Patrika",
       "sourceEvidence": [
-        "Ajker Patrika",
-        "UNB"
+        "Ajker Patrika"
       ],
       "sourceLinks": [
         {
           "name": "Ajker Patrika",
           "url": "https://www.ajkerpatrika.com/bangladesh/gopalganj/ajpdtnm59r7v5"
-        },
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86.-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%AB/116949"
         }
       ],
       "category": "Bangladesh",
@@ -1245,17 +1194,13 @@
           "name": "Ajker Patrika",
           "title": "গোপালগঞ্জে সংঘর্ষে প্রাণহানির সংখ্যা বেড়ে ৫ - Ajker Patrika",
           "summary": "গোপালগঞ্জে সংঘর্ষে প্রাণহানির সংখ্যা বেড়ে ৫ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/gopalganj/ajpdtnm59r7v5"
-        },
-        {
-          "name": "UNB",
-          "title": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ. লীগের সংঘর্ষে নিহত ৫ - United News of Bangladesh",
-          "summary": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ. লীগের সংঘর্ষে নিহত ৫ United News of Bangladesh",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86.-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%AB/116949"
+          "url": "https://www.ajkerpatrika.com/bangladesh/gopalganj/ajpdtnm59r7v5",
+          "incidentDateText": "১৯ ডিসেম্বর ২০২৬",
+          "locationText": "হলেন মুকসুদপুরের পাইকাদিয়া গ্রামে, টেকেরহাটের ফতেপট্টি গ্রামে, টেকেরহাট উত্তরপাড় চরপ্রসন্নদি এলাকা, মাদারীপুর, মাদারীপুর জেলার রাজৈর উপজেলার, টেকেরহাট দক্ষিণপাড় এলাকায়"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "8935c4fed321e5d6d71ca40661851673"
+      "corroborationCount": 1,
+      "alertEventId": "796c06a9f7a8b74d9c577878e4fecdbe"
     },
     {
       "title": "হাসিনার ফেরার অপেক্ষায় চার জেলায় সংঘাত, মূল্য দিচ্ছেন কারা",
@@ -1289,59 +1234,6 @@
       "alertEventId": "08b3203d8459dc9411f968c2ef78e579"
     },
     {
-      "title": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর সঙ্গে সংঘর্ষে নিহত ৩ - United News of Bangladesh",
-      "summary": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর সঙ্গে সংঘর্ষে নিহত ৩ United News of Bangladesh",
-      "link": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9/116949",
-      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9/116949",
-      "publishedAt": "2026-12-19T12:11:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB",
-        "Jago News 24",
-        "Channel 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9/116949"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1191797"
-        },
-        {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/365933/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9%E0%A7%A6"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর সঙ্গে সংঘর্ষে নিহত ৩ - United News of Bangladesh",
-          "summary": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর সঙ্গে সংঘর্ষে নিহত ৩ United News of Bangladesh",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9/116949"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "গোপালগঞ্জে আ’লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৩",
-          "summary": "গোপালগঞ্জে আ’লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৩",
-          "url": "https://www.jagonews24.com/country/news/1191797"
-        },
-        {
-          "name": "Channel 24",
-          "title": "গোপালগঞ্জে আ.লীগ-যৌথবাহিনীর সংঘর্ষে নিহত ৩, আহত ৩০ - Channel 24",
-          "summary": "গোপালগঞ্জে আ.লীগ-যৌথবাহিনীর সংঘর্ষে নিহত ৩, আহত ৩০ Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/365933/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9%E0%A7%A6"
-        }
-      ],
-      "corroborationCount": 3,
-      "alertEventId": "3bcc5b9c32c37ae04f3345fd1ee049ae"
-    },
-    {
       "title": "গোপালগঞ্জ ও মাদারীপুরে আ.লীগের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ, নিহত অন্তত ৪",
       "summary": "গোপালগঞ্জের মুকসুদপুর ও মাদারীপুরের রাজৈর উপজেলায় ঢাকা-বরিশাল মহাসড়কে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে পুলিশ ও বিজিবির সংঘর্ষে অন্তত চারজন নিহত হয়েছেন। আহত হয়েছেন অন্তত অর্ধশত। আজ শনিবার সকালে দলটির ‘লকডাউন’ কর্মসূচিকে কেন্দ্র করে মুকসুদপুরের বরইতলা এবং রাজৈরের টেকেরহাট-তাঁতিকান্দা এলাকায় এ সংঘর্ষ হয়। দুটি স্থানের দূরত্ব প্রায় ১১ কিলোমিটার। নিহতের সংখ্যা নিয়ে প্রশাসন ও সংবাদমাধ্যমে […] The post গোপালগঞ্জ ও মাদারীপুরে আ.লীগের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ, নিহত অন্তত ৪ appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/takerhat-muksudpur-clash-deaths/",
@@ -1373,25 +1265,25 @@
       "alertEventId": "fe964e36ab989f090fa2d2dd99041e70"
     },
     {
-      "title": "ময়মনসিংহে পুলিশের টহল গাড়িতে হামলা, অগ্নিসংযোগ - United News of Bangladesh",
-      "summary": "ময়মনসিংহে পুলিশের টহল গাড়িতে হামলা, অগ্নিসংযোগ United News of Bangladesh",
-      "link": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE,-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97/116946",
-      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE,-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97/116946",
-      "publishedAt": "2026-12-19T10:57:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
+      "title": "গোপালগঞ্জে আ’লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৩",
+      "summary": "গোপালগঞ্জে আ’লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৩",
+      "link": "https://www.jagonews24.com/country/news/1191797",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1191797",
+      "publishedAt": "2026-12-19T11:58:51+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
       "sourceEvidence": [
-        "UNB",
-        "ডেইলি সান বাংলা"
+        "Jago News 24",
+        "Channel 24"
       ],
       "sourceLinks": [
         {
-          "name": "UNB",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE,-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97/116946"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191797"
         },
         {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64606/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%AA%E0%A6%BF%E0%A6%95%E0%A6%86%E0%A6%AA%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/countries/article/365933/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9%E0%A7%A6"
         }
       ],
       "category": "Bangladesh",
@@ -1399,51 +1291,20 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "UNB",
-          "title": "ময়মনসিংহে পুলিশের টহল গাড়িতে হামলা, অগ্নিসংযোগ - United News of Bangladesh",
-          "summary": "ময়মনসিংহে পুলিশের টহল গাড়িতে হামলা, অগ্নিসংযোগ United News of Bangladesh",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE,-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97/116946"
+          "name": "Jago News 24",
+          "title": "গোপালগঞ্জে আ’লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৩",
+          "summary": "গোপালগঞ্জে আ’লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৩",
+          "url": "https://www.jagonews24.com/country/news/1191797"
         },
         {
-          "name": "ডেইলি সান বাংলা",
-          "title": "ময়মনসিংহে পুলিশের টহল পিকআপে হামলা, আগুন - ডেইলি সান বাংলা",
-          "summary": "ময়মনসিংহে পুলিশের টহল পিকআপে হামলা, আগুন ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64606/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%AA%E0%A6%BF%E0%A6%95%E0%A6%86%E0%A6%AA%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
+          "name": "Channel 24",
+          "title": "গোপালগঞ্জে আ.লীগ-যৌথবাহিনীর সংঘর্ষে নিহত ৩, আহত ৩০ - Channel 24",
+          "summary": "গোপালগঞ্জে আ.লীগ-যৌথবাহিনীর সংঘর্ষে নিহত ৩, আহত ৩০ Channel 24",
+          "url": "https://www.channel24bd.tv/countries/article/365933/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9%E0%A7%A6"
         }
       ],
       "corroborationCount": 2,
-      "alertEventId": "c26804e1ab473526edf40794d3139e6e"
-    },
-    {
-      "title": "গোপালগঞ্জে যৌথ বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ৩ - dhakapost.com",
-      "summary": "গোপালগঞ্জে যৌথ বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ৩ dhakapost.com",
-      "link": "https://www.dhakapost.com/country/506450",
-      "publisherUrl": "https://www.dhakapost.com/country/506450",
-      "publishedAt": "2026-12-19T10:52:55+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/506450"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "গোপালগঞ্জে যৌথ বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ৩ - dhakapost.com",
-          "summary": "গোপালগঞ্জে যৌথ বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ৩ dhakapost.com",
-          "url": "https://www.dhakapost.com/country/506450"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "a77ef24d0af9aa23b50e47877bccb070"
+      "alertEventId": "3bcc5b9c32c37ae04f3345fd1ee049ae"
     },
     {
       "title": "সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু",
@@ -1606,16 +1467,10 @@
           "title": "মাদারীপুরে আ.লীগ-পুলিশ সংঘর্ষে নিহত বেড়ে ২, আহত ২০ - ডেইলি সান বাংলা",
           "summary": "মাদারীপুরে আ.লীগ-পুলিশ সংঘর্ষে নিহত বেড়ে ২, আহত ২০ ডেইলি সান বাংলা",
           "url": "https://bangla.daily-sun.com/district-news/64622/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6"
-        },
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ১, আহত ২০ - ডেইলি সান বাংলা",
-          "summary": "মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ১, আহত ২০ ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64607/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "2213761190ea9cefa6fd748c8515c77f"
+      "alertEventId": "d1ae9b544266572d79c64ce7887039ae"
     },
     {
       "title": "কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ",
@@ -1711,73 +1566,11 @@
       "alertEventId": "05118ed372afc891078aa29ba469aa4b"
     },
     {
-      "title": "জামালপুরে পৃথক স্থানে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
-      "summary": "জামালপুরে পৃথক স্থানে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115191/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115191/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
-      "publishedAt": "2026-12-19T07:29:38+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115191/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "জামালপুরে পৃথক স্থানে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
-          "summary": "জামালপুরে পৃথক স্থানে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115191/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "14e1c92fde56efd886606c6567b2a4d6"
-    },
-    {
-      "title": "টাঙ্গাইলে গ্রামীণ ব্যাংক শাখায় আগুন - Dhaka Tribune Bangla",
-      "summary": "টাঙ্গাইলে গ্রামীণ ব্যাংক শাখায় আগুন Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115189/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115189/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
-      "publishedAt": "2026-12-19T07:23:12+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115189/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "টাঙ্গাইলে গ্রামীণ ব্যাংক শাখায় আগুন - Dhaka Tribune Bangla",
-          "summary": "টাঙ্গাইলে গ্রামীণ ব্যাংক শাখায় আগুন Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115189/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "37e75c6181969f66f8186caef613cee2"
-    },
-    {
-      "title": "মাদারীপুরে নিজেদের ছোড়া গুলিতে ২ অবরোধকারী গুলিবিদ্ধ - Jamuna Television",
-      "summary": "মাদারীপুরে নিজেদের ছোড়া গুলিতে ২ অবরোধকারী গুলিবিদ্ধ Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/669990",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669990",
-      "publishedAt": "2026-12-19T07:12:23+00:00",
+      "title": "টাঙ্গাইলে গ্রামীণ ব্যাংকের শাখায় আগুন - Jamuna Television",
+      "summary": "টাঙ্গাইলে গ্রামীণ ব্যাংকের শাখায় আগুন Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/669982",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669982",
+      "publishedAt": "2026-12-19T06:10:00+00:00",
       "source": "Jamuna Television",
       "publisherName": "Jamuna Television",
       "sourceEvidence": [
@@ -1786,7 +1579,7 @@
       "sourceLinks": [
         {
           "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669990"
+          "url": "https://www.jamuna.tv/all-bangladesh/669982"
         }
       ],
       "category": "Bangladesh",
@@ -1795,13 +1588,13 @@
       "sourceStories": [
         {
           "name": "Jamuna Television",
-          "title": "মাদারীপুরে নিজেদের ছোড়া গুলিতে ২ অবরোধকারী গুলিবিদ্ধ - Jamuna Television",
-          "summary": "মাদারীপুরে নিজেদের ছোড়া গুলিতে ২ অবরোধকারী গুলিবিদ্ধ Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669990"
+          "title": "টাঙ্গাইলে গ্রামীণ ব্যাংকের শাখায় আগুন - Jamuna Television",
+          "summary": "টাঙ্গাইলে গ্রামীণ ব্যাংকের শাখায় আগুন Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/669982"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "77261152e6fad89614713c1a7a777e94"
+      "alertEventId": "059f1709590656d8186da1536c12edb4"
     },
     {
       "title": "৫ বছর পর দেশে ফিরেছিলেন, সড়ক দুর্ঘটনায় শেষ হলো প্রবাসীর জীবন - Dhaka Tribune Bangla",
