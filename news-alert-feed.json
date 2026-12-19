@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-19T12:46:01.911346+00:00",
-  "updatedAt": "2026-12-19T12:46:01.911346+00:00",
+  "generatedAt": "2026-12-19T13:00:47.051561+00:00",
+  "updatedAt": "2026-12-19T13:00:47.051561+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
-  "directHealthySourceCount": 18,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 37,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 9,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 35,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 27,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jugantor",
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 14,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "New Age",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 16,
+      "fallbackItems": 17,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 18,
+      "fallbackItems": 21,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 5,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 43,
+  "candidateCount": 46,
   "alertItems": [
+    {
+      "title": "বিজিবির ওপর হা'ম'লার পর সং'ঘ'র্ষ, নি'হ'ত ৪ | BGB | Madaripur Clash | Ekattor TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=Io0y-A4TBOQ",
+      "publisherUrl": "https://www.youtube.com/watch?v=Io0y-A4TBOQ",
+      "publishedAt": "2026-12-19T12:56:20+00:00",
+      "source": "Ekattor TV",
+      "publisherName": "Ekattor TV",
+      "sourceEvidence": [
+        "Ekattor TV"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ekattor TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=Io0y-A4TBOQ"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ekattor TV",
+          "title": "বিজিবির ওপর হা'ম'লার পর সং'ঘ'র্ষ, নি'হ'ত ৪ | BGB | Madaripur Clash | Ekattor TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=Io0y-A4TBOQ"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "d17607473b96192434ecab7ffe228cdd"
+    },
     {
       "title": "একাধিক জেলায় আগুন ও ককটেল #BangladeshNews #LawAndOrder #Mymensingh",
       "summary": "",
@@ -883,12 +914,17 @@
       "publisherName": "Jamuna TV",
       "sourceEvidence": [
         "Jamuna TV",
+        "Ekattor TV",
         "Prothom Alo"
       ],
       "sourceLinks": [
         {
           "name": "Jamuna TV · YouTube",
           "url": "https://www.youtube.com/watch?v=IjRUWT01MU4"
+        },
+        {
+          "name": "Ekattor TV ·",
+          "url": "https://www.youtube.com/watch?v=MNgtqhHqbfg"
         },
         {
           "name": "Prothom Alo",
@@ -906,6 +942,12 @@
           "url": "https://www.youtube.com/watch?v=IjRUWT01MU4"
         },
         {
+          "name": "Ekattor TV",
+          "title": "নি’হ’ত তিন আহত কত? | Gopalganj clash | Ekattor TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=MNgtqhHqbfg"
+        },
+        {
           "name": "Prothom Alo",
           "title": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, তিনজন নিহত",
           "summary": "",
@@ -920,7 +962,7 @@
           "incidentDateText": "১৯ ডিসেম্বর ২০২৬"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 3,
       "alertEventId": "54ae46cfad7d2763fd95ba27c5e49cca"
     },
     {
@@ -1021,7 +1063,8 @@
           "name": "Jamuna TV",
           "title": "সিসিটিভি ফুটেজে টাঙ্গাইলে গ্রামীণ ব্যাংকের একটি শাখায় আগুন দেয়ার দৃশ্য | CCTV | Jamuna TV",
           "summary": "",
-          "url": "https://www.youtube.com/watch?v=QtucGSLXe9w"
+          "url": "https://www.youtube.com/watch?v=QtucGSLXe9w",
+          "locationText": "সিসিটিভি ফুটেজে টাঙ্গাইলে গ্রাম, টাঙ্গাইল"
         },
         {
           "name": "Jamuna Television",
@@ -1062,9 +1105,7 @@
           "name": "Dainik Azadi",
           "title": "হাসিনার ফেরার অপেক্ষায় চার জেলায় সংঘাত, মূল্য দিচ্ছেন কারা",
           "summary": "১৯ নভেম্বর ২০২৬। গোপালগঞ্জের মুকসুদপুর থানা ভবন থেকে ধোঁয়া উঠছে। ভেতরের আসবাব ও গুরুত্বপূর্ণ কাগজপত্র পুড়ছে। বাইরে রাখা পুলিশের গাড়িতেও আগুন। ওই দিনই কাশিয়ানীতে বিএনপির সংসদ সদস্য সেলিমুজ্জামান মোল্যার বাড়িতে হামলা ও অগ্নিসংযোগের খবর পাওয়া যায়। শহরের দোকানপাট বন্ধ ছিল, সড়কে যান চলাচল ছিল না। প্রয়োজন ছাড়া কেউ ঘর থেকে বের হননি। এর আগের কয়েক […] The post হাসিনার ফেরার অপেক্ষায় চার জেলায় সংঘাত, মূল্য দিচ্ছেন কারা appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/awami-league-violence-hasina-return-four-districts/",
-          "incidentDateText": "১৯ নভেম্বর ২০২৬",
-          "locationText": "অবরোধ থেকে থানা, গোপালগঞ্জ, এরপর মুকসুদপুর থানা, সদস্যের বাড়ির পাশাপাশি থানা, থেকে কালিয়ার বেন্দারচর গ্রামে, বড় কালিয়া এলাকায় উপজেলা"
+          "url": "https://dainikazadi.net/awami-league-violence-hasina-return-four-districts/"
         }
       ],
       "corroborationCount": 1,
@@ -1080,8 +1121,7 @@
       "publisherName": "UNB",
       "sourceEvidence": [
         "UNB",
-        "Jago News 24",
-        "Somoy News"
+        "Jago News 24"
       ],
       "sourceLinks": [
         {
@@ -1091,10 +1131,6 @@
         {
           "name": "Jago News 24",
           "url": "https://www.jagonews24.com/country/news/1191797"
-        },
-        {
-          "name": "Somoy News ·",
-          "url": "https://www.youtube.com/watch?v=1KWLOFQMA1M"
         }
       ],
       "category": "Bangladesh",
@@ -1105,25 +1141,17 @@
           "name": "UNB",
           "title": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর সঙ্গে সংঘর্ষে নিহত ৩ - United News of Bangladesh",
           "summary": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর সঙ্গে সংঘর্ষে নিহত ৩ United News of Bangladesh",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9/116949",
-          "incidentDateText": "১৯ ডিসেম্বর ২০২৬",
-          "locationText": "বড়ইতলা এলাকায়, বরিশাল, উদ্ধার করে মুকসুদপুর উপজেলা"
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9/116949"
         },
         {
           "name": "Jago News 24",
           "title": "গোপালগঞ্জে আ’লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৩",
-          "summary": "গোপালগঞ্জের মুকসুদপুরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও সহযোগী সংগঠনের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে জুবায়ের নামে আরও একজনের মৃত্যু হয়েছে। এ নিয়ে মৃত্যুর সংখ্যা বেড়ে....",
+          "summary": "গোপালগঞ্জে আ’লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৩",
           "url": "https://www.jagonews24.com/country/news/1191797"
-        },
-        {
-          "name": "Somoy News",
-          "title": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ'লীগের অবরোধ, সংঘর্ষে নি’হ’ত ৩ | Gopalganj | Awami League",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=1KWLOFQMA1M"
         }
       ],
-      "corroborationCount": 3,
-      "alertEventId": "8a88497b949e2b1aff4401ca256698e9"
+      "corroborationCount": 2,
+      "alertEventId": "8269b1a5ada2557e4f40a1c3cc248c19"
     },
     {
       "title": "গোপালগঞ্জ ও মাদারীপুরে আ.লীগের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ, নিহত অন্তত ৪",
@@ -1386,7 +1414,7 @@
     },
     {
       "title": "মাদারীপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, পাঁচজন গুলিবিদ্ধ",
-      "summary": "মাদারীপুরে পুলিশ-বিজিবির সঙ্গে আ’লীগের সংঘর্ষ, গুলিবিদ্ধ ৫",
+      "summary": "মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ১, আহত ২০ ডেইলি সান বাংলা",
       "link": "https://www.prothomalo.com/video/bangladesh/3g3yia6us7",
       "publisherUrl": "https://www.prothomalo.com/video/bangladesh/3g3yia6us7",
       "publishedAt": "2026-12-19T10:11:14+00:00",
@@ -1394,7 +1422,7 @@
       "publisherName": "Prothom Alo",
       "sourceEvidence": [
         "Prothom Alo",
-        "Jago News 24"
+        "ডেইলি সান বাংলা"
       ],
       "sourceLinks": [
         {
@@ -1402,8 +1430,8 @@
           "url": "https://www.prothomalo.com/video/bangladesh/3g3yia6us7"
         },
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1191685"
+          "name": "ডেইলি সান বাংলা",
+          "url": "https://bangla.daily-sun.com/bangladesh/64607/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6"
         }
       ],
       "category": "Bangladesh",
@@ -1417,14 +1445,14 @@
           "url": "https://www.prothomalo.com/video/bangladesh/3g3yia6us7"
         },
         {
-          "name": "Jago News 24",
-          "title": "মাদারীপুরে পুলিশ-বিজিবির সঙ্গে আ’লীগের সংঘর্ষ, গুলিবিদ্ধ ৫",
-          "summary": "মাদারীপুরে পুলিশ-বিজিবির সঙ্গে আ’লীগের সংঘর্ষ, গুলিবিদ্ধ ৫",
-          "url": "https://www.jagonews24.com/country/news/1191685"
+          "name": "ডেইলি সান বাংলা",
+          "title": "মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ১, আহত ২০ - ডেইলি সান বাংলা",
+          "summary": "মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ১, আহত ২০ ডেইলি সান বাংলা",
+          "url": "https://bangla.daily-sun.com/bangladesh/64607/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6"
         }
       ],
       "corroborationCount": 2,
-      "alertEventId": "31c83bfe2901fccf1792a2b10b6b4df5"
+      "alertEventId": "2213761190ea9cefa6fd748c8515c77f"
     },
     {
       "title": "গোপালগঞ্জ ও মাদারীপুরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সংঘর্ষ, নিহত বেড়ে ৪",
@@ -1487,37 +1515,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "7325761be03c978d322a02ab6b2f0d5f"
-    },
-    {
-      "title": "মাদারীপুরে আ.লীগ-পুলিশ সংঘর্ষে নিহত বেড়ে ২, আহত ২০ - ডেইলি সান বাংলা",
-      "summary": "মাদারীপুরে আ.লীগ-পুলিশ সংঘর্ষে নিহত বেড়ে ২, আহত ২০ ডেইলি সান বাংলা",
-      "link": "https://bangla.daily-sun.com/district-news/64622/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6",
-      "publisherUrl": "https://bangla.daily-sun.com/district-news/64622/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6",
-      "publishedAt": "2026-12-19T09:48:19+00:00",
-      "source": "ডেইলি সান বাংলা",
-      "publisherName": "ডেইলি সান বাংলা",
-      "sourceEvidence": [
-        "ডেইলি সান বাংলা"
-      ],
-      "sourceLinks": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/district-news/64622/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "মাদারীপুরে আ.লীগ-পুলিশ সংঘর্ষে নিহত বেড়ে ২, আহত ২০ - ডেইলি সান বাংলা",
-          "summary": "মাদারীপুরে আ.লীগ-পুলিশ সংঘর্ষে নিহত বেড়ে ২, আহত ২০ ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/district-news/64622/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "d1ae9b544266572d79c64ce7887039ae"
     },
     {
       "title": "কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ",
@@ -1861,6 +1858,37 @@
       "alertEventId": "f08108996df8157a5fab7ed4df6a5233"
     },
     {
+      "title": "ঢাকা-চট্টগ্রাম মহাসড়কে তিন গাড়ির সংঘর্ষ, আহত ২ - Dhaka Tribune Bangla",
+      "summary": "ঢাকা-চট্টগ্রাম মহাসড়কে তিন গাড়ির সংঘর্ষ, আহত ২ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115172/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A7%9C%E0%A6%95%E0%A7%87-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115172/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A7%9C%E0%A6%95%E0%A7%87-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8",
+      "publishedAt": "2026-12-19T03:47:39+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115172/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A7%9C%E0%A6%95%E0%A7%87-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "ঢাকা-চট্টগ্রাম মহাসড়কে তিন গাড়ির সংঘর্ষ, আহত ২ - Dhaka Tribune Bangla",
+          "summary": "ঢাকা-চট্টগ্রাম মহাসড়কে তিন গাড়ির সংঘর্ষ, আহত ২ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115172/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A7%9C%E0%A6%95%E0%A7%87-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1e70aa191616597b52e6e9b43eba82c9"
+    },
+    {
       "title": "কক্সবাজারে ডিসি-নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
       "summary": "কক্সবাজারে ডিসি-নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115170/%E0%A6%95%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2",
@@ -1954,6 +1982,37 @@
       "alertEventId": "e1b6e57b62d8c8356f2bbc667fc82518"
     },
     {
+      "title": "মেহেরপুর সীমান্তে ভারতীয় ড্রোনের উপস্থিতি, বিজিবি’র গুলিবর্ষণ - Manab Zamin",
+      "summary": "মেহেরপুর সীমান্তে ভারতীয় ড্রোনের উপস্থিতি, বিজিবি’র গুলিবর্ষণ Manab Zamin",
+      "link": "https://www.mzamin.com/article/71401/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%A1%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3",
+      "publisherUrl": "https://www.mzamin.com/article/71401/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%A1%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3",
+      "publishedAt": "2026-12-18T19:13:40+00:00",
+      "source": "Manab Zamin",
+      "publisherName": "Manab Zamin",
+      "sourceEvidence": [
+        "Manab Zamin"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Manab Zamin",
+          "url": "https://www.mzamin.com/article/71401/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%A1%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Manab Zamin",
+          "title": "মেহেরপুর সীমান্তে ভারতীয় ড্রোনের উপস্থিতি, বিজিবি’র গুলিবর্ষণ - Manab Zamin",
+          "summary": "মেহেরপুর সীমান্তে ভারতীয় ড্রোনের উপস্থিতি, বিজিবি’র গুলিবর্ষণ Manab Zamin",
+          "url": "https://www.mzamin.com/article/71401/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A7%9F-%E0%A6%A1%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b70c50af6894af6f50feb38a03e10d56"
+    },
+    {
       "title": "ঘন কুয়াশায় চাঁদপুর-ঢাকা রুটে লঞ্চ চলাচল ব্যাহত, বাড়ছে দুর্ঘটনার ঝুঁকি - Daily Bonik Barta",
       "summary": "ঘন কুয়াশায় চাঁদপুর-ঢাকা রুটে লঞ্চ চলাচল ব্যাহত, বাড়ছে দুর্ঘটনার ঝুঁকি Daily Bonik Barta",
       "link": "https://www.bonikbarta.com/bangladesh/yalQuONJqCN0gnhs",
@@ -1983,6 +2042,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "9a9accd2098561ecde64f67a16bb8981"
+    },
+    {
+      "title": "কক্সবাজার ডিসি ও নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ - The Financial Express",
+      "summary": "কক্সবাজার ডিসি ও নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ The Financial Express",
+      "link": "https://bangla.thefinancialexpress.com.bd/national/kksbajar-disi-oo-nirwacn-karzalyer-samne-kktel-bisforn",
+      "publisherUrl": "https://bangla.thefinancialexpress.com.bd/national/kksbajar-disi-oo-nirwacn-karzalyer-samne-kktel-bisforn",
+      "publishedAt": "2026-12-18T17:26:00+00:00",
+      "source": "The Financial Express",
+      "publisherName": "The Financial Express",
+      "sourceEvidence": [
+        "The Financial Express"
+      ],
+      "sourceLinks": [
+        {
+          "name": "The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/national/kksbajar-disi-oo-nirwacn-karzalyer-samne-kktel-bisforn"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "The Financial Express",
+          "title": "কক্সবাজার ডিসি ও নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ - The Financial Express",
+          "summary": "কক্সবাজার ডিসি ও নির্বাচন কার্যালয়ের সামনে ককটেল বিস্ফোরণ The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/national/kksbajar-disi-oo-nirwacn-karzalyer-samne-kktel-bisforn"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "40c374a302e200b848f189d5e5710954"
     },
     {
       "title": "কাপ্তাইয়ের চন্দ্রঘোনায় পিকআপের সঙ্গে মুখোমুখি সংঘর্ষে মোটরসাইকেল চালক নিহত",
