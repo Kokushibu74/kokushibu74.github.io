@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-20T03:21:15.679303+00:00",
-  "updatedAt": "2026-12-20T03:21:15.679303+00:00",
+  "generatedAt": "2026-12-20T03:35:52.355346+00:00",
+  "updatedAt": "2026-12-20T03:35:52.355346+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 17,
-  "fallbackHealthySourceCount": 38,
-  "directFailedSourceCount": 38,
-  "fallbackOnlySourceCount": 38,
-  "fallbackWithItemsSourceCount": 29,
-  "fallbackZeroItemsSourceCount": 9,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 24,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -302,17 +302,17 @@
     {
       "name": "Daily Sun",
       "domain": "daily-sun.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 23,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Somoy News",
@@ -347,24 +347,24 @@
     {
       "name": "Jamuna TV",
       "domain": "jamuna.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -497,17 +497,17 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Naya Diganta",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -678,16 +678,16 @@
       "name": "Chattogram News",
       "domain": "chattogramnews.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 22,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Sylhet News",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 5,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,8 +840,70 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 35,
+  "candidateCount": 29,
   "alertItems": [
+    {
+      "title": "গোপালগঞ্জে আজও অবরোধ, দুই মহাসড়কে যান চলাচল বন্ধ",
+      "summary": "গোপালগঞ্জ ও মাদারীপুরে কার্যক্রম নিষিদ্ধ সংগঠন আওয়ামী লীগ ও যৌথ বাহিনীর সংঘর্ষে হতাহতের ঘটনাকে কেন্দ্র করে গোপালগঞ্জে সড়ক অবরোধ অব্যাহত রয়েছে। ঢাকা-খুলনা মহাসড়কসহ...",
+      "link": "https://www.jagonews24.com/country/news/1191906",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1191906",
+      "publishedAt": "2026-12-20T03:31:15+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1191906"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "গোপালগঞ্জে আজও অবরোধ, দুই মহাসড়কে যান চলাচল বন্ধ",
+          "summary": "গোপালগঞ্জ ও মাদারীপুরে কার্যক্রম নিষিদ্ধ সংগঠন আওয়ামী লীগ ও যৌথ বাহিনীর সংঘর্ষে হতাহতের ঘটনাকে কেন্দ্র করে গোপালগঞ্জে সড়ক অবরোধ অব্যাহত রয়েছে। ঢাকা-খুলনা মহাসড়কসহ...",
+          "url": "https://www.jagonews24.com/country/news/1191906"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "be248260f392958c5836b29bb49876c2"
+    },
+    {
+      "title": "বেগুন ক্ষেতে পোকার হানা, কৃষকের স্বপ্নে ধস | Eggplant Cultivation | Jamalpur News | Somoy TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=22MCBKB7-OE",
+      "publisherUrl": "https://www.youtube.com/watch?v=22MCBKB7-OE",
+      "publishedAt": "2026-12-20T03:28:07+00:00",
+      "source": "Somoy News",
+      "publisherName": "Somoy News",
+      "sourceEvidence": [
+        "Somoy News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Somoy News · YouTube",
+          "url": "https://www.youtube.com/watch?v=22MCBKB7-OE"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Somoy News",
+          "title": "বেগুন ক্ষেতে পোকার হানা, কৃষকের স্বপ্নে ধস | Eggplant Cultivation | Jamalpur News | Somoy TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=22MCBKB7-OE"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "59281ccf9ca97d199241f8ad0911623a"
+    },
     {
       "title": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে আগুনে স্বামী-স্ত্রী-সন্তান দগ্ধ",
       "summary": "নারায়ণগঞ্জে ভোরে রান্নার সময় গ্যাস লিকেজ থেকে আগুনে দুই বছরের শিশুসহ একই পরিবারের তিনজন দগ্ধ হয়েছেন। তাঁরা ঢাকার জাতীয় বার্ন ইনস্টিটিউটে চিকিৎসাধীন।",
@@ -1034,103 +1096,6 @@
       "alertEventId": "71b4171c497f9fa594e3c957bcfa6171"
     },
     {
-      "title": "সাতক্ষীরায় আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১৫ - Jamuna Television",
-      "summary": "সাতক্ষীরায় আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১৫ Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670028",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670028",
-      "publishedAt": "2026-12-20T00:31:29+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670028"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "সাতক্ষীরায় আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১৫ - Jamuna Television",
-          "summary": "সাতক্ষীরায় আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১৫ Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670028",
-          "incidentDateText": "শনিবার (১৯ ডিসেম্বর)",
-          "incidentTimeText": "বিকেল ৪টার দিকে",
-          "incidentTimeSource": "Jamuna Television",
-          "locationText": "ঘটনাকে কেন্দ্র করে এলাকায়, প্রস্তুতি নিলে পাটকেলঘাটা থানার, পাটকেলঘাটা থানার, পরে দুই গ্রামে"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "5d1d7da570e721a94e139b11a4c8ec6b"
-    },
-    {
-      "title": "সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু - Chattogram News",
-      "summary": "সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু Chattogram News",
-      "link": "https://chattogramnews.com/archives/162643",
-      "publisherUrl": "https://chattogramnews.com/archives/162643",
-      "publishedAt": "2026-12-19T22:49:45+00:00",
-      "source": "Chattogram News",
-      "publisherName": "Chattogram News",
-      "sourceEvidence": [
-        "Chattogram News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chattogram News",
-          "url": "https://chattogramnews.com/archives/162643"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chattogram News",
-          "title": "সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু - Chattogram News",
-          "summary": "সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু Chattogram News",
-          "url": "https://chattogramnews.com/archives/162643"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "c457a5b371eb0583323b942fde8f17ca"
-    },
-    {
-      "title": "কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ - Chattogram News",
-      "summary": "কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ Chattogram News",
-      "link": "https://chattogramnews.com/archives/162629",
-      "publisherUrl": "https://chattogramnews.com/archives/162629",
-      "publishedAt": "2026-12-19T21:53:54+00:00",
-      "source": "Chattogram News",
-      "publisherName": "Chattogram News",
-      "sourceEvidence": [
-        "Chattogram News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chattogram News",
-          "url": "https://chattogramnews.com/archives/162629"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chattogram News",
-          "title": "কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ - Chattogram News",
-          "summary": "কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ Chattogram News",
-          "url": "https://chattogramnews.com/archives/162629"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "a01bbec5b0faf3d40165d853ba47054a"
-    },
-    {
       "title": "গোপালগঞ্জ-মাদারীপুরে আ’লীগ নেতাকর্মীর সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ৬",
       "summary": "গোপালগঞ্জ-মাদারীপুরে আ’লীগ নেতাকর্মীর সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ৬",
       "link": "https://www.jagonews24.com/country/news/1191876",
@@ -1164,37 +1129,6 @@
       "alertEventId": "741a7191c62b5021450580b8644977ae"
     },
     {
-      "title": "রাঙ্গামাটিতে দুর্বৃত্তদের গুলিতে নিহত আঙ্গু চাকমা l Rangamati Death l Jamuna TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=-RH5Khrpo7A",
-      "publisherUrl": "https://www.youtube.com/watch?v=-RH5Khrpo7A",
-      "publishedAt": "2026-12-19T18:47:25+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
-      "sourceEvidence": [
-        "Jamuna TV"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=-RH5Khrpo7A"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna TV",
-          "title": "রাঙ্গামাটিতে দুর্বৃত্তদের গুলিতে নিহত আঙ্গু চাকমা l Rangamati Death l Jamuna TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=-RH5Khrpo7A"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "7727486883981a520f51ff7450470e65"
-    },
-    {
       "title": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৮ - dhakapost.com",
       "summary": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৮ dhakapost.com",
       "link": "https://www.dhakapost.com/country/506535",
@@ -1219,7 +1153,9 @@
           "name": "dhakapost.com",
           "title": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৮ - dhakapost.com",
           "summary": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৮ dhakapost.com",
-          "url": "https://www.dhakapost.com/country/506535"
+          "url": "https://www.dhakapost.com/country/506535",
+          "incidentDateText": "১৯ ডিসেম্বর ২০২৬",
+          "locationText": "মাদারীপুরের টেকেরহাট বন্দর এলাকা, গোপালগঞ্জ, মাদারীপুর, নিহতেরা হলেন মুকসুদপুর উপজেলার, চাওচা গ্রামে, পার্শ্ববর্তী পাইকদিয়া গ্রামে"
         }
       ],
       "corroborationCount": 1,
@@ -1255,6 +1191,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "9e1b49d9d0393f40d6108a07af6875db"
+    },
+    {
+      "title": "আনোয়ারা কালাবিবির দিঘি এলাকায় নিয়ন্ত্রণ হারিয়ে বাস খাদে, একাধিক যাত্রী আহত",
+      "summary": "চট্টগ্রামের আনোয়ারা কালাবিবির দিঘি সংলগ্ন এলাকায় একটি এস আলমের যাত্রীবাহী বাস নিয়ন্ত্রণ হারিয়ে খাদে পড়ে একাধিক যাত্রী ও চালক আহত হয়েছেন। আজ শনিবার রাত ৯ টা ২০মিনিটে এই দুর্ঘটনা ঘটে। দুর্ঘটনার পর স্থানীয়রা বাসটির থেকে যাত্রীদের বের করে চিকিৎসার জন্য পাঠার। খবর পেয়ে আনোয়ারা থানা পুলিশ দ্রুত ঘটনাস্থলে পৌঁছে আহতদের উদ্ধারের চেষ্টা চালান। স্থানীয় প্রত্যক্ষদর্শী […] The post আনোয়ারা কালাবিবির দিঘি এলাকায় নিয়ন্ত্রণ হারিয়ে বাস খাদে, একাধিক যাত্রী আহত appeared first on চট্টগ্রাম নিউজ .",
+      "link": "https://chattogramnews.com/archives/162687",
+      "publisherUrl": "https://chattogramnews.com/archives/162687",
+      "publishedAt": "2026-12-19T16:22:35+00:00",
+      "source": "Chattogram News",
+      "publisherName": "Chattogram News",
+      "sourceEvidence": [
+        "Chattogram News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chattogram News",
+          "url": "https://chattogramnews.com/archives/162687"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chattogram News",
+          "title": "আনোয়ারা কালাবিবির দিঘি এলাকায় নিয়ন্ত্রণ হারিয়ে বাস খাদে, একাধিক যাত্রী আহত",
+          "summary": "চট্টগ্রামের আনোয়ারা কালাবিবির দিঘি সংলগ্ন এলাকায় একটি এস আলমের যাত্রীবাহী বাস নিয়ন্ত্রণ হারিয়ে খাদে পড়ে একাধিক যাত্রী ও চালক আহত হয়েছেন। আজ শনিবার রাত ৯ টা ২০মিনিটে এই দুর্ঘটনা ঘটে। দুর্ঘটনার পর স্থানীয়রা বাসটির থেকে যাত্রীদের বের করে চিকিৎসার জন্য পাঠার। খবর পেয়ে আনোয়ারা থানা পুলিশ দ্রুত ঘটনাস্থলে পৌঁছে আহতদের উদ্ধারের চেষ্টা চালান। স্থানীয় প্রত্যক্ষদর্শী […] The post আনোয়ারা কালাবিবির দিঘি এলাকায় নিয়ন্ত্রণ হারিয়ে বাস খাদে, একাধিক যাত্রী আহত appeared first on চট্টগ্রাম নিউজ .",
+          "url": "https://chattogramnews.com/archives/162687"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "137de8c0e6ac96d14a16ac4e48e6d171"
     },
     {
       "title": "সংঘর্ষের পর ঢাকা-বরিশাল সড়কে যানবাহনের দীর্ঘ সারি, দুর্ভোগে যাত্রীরা",
@@ -1319,11 +1286,11 @@
       "alertEventId": "ce6dc91ef606fe2209e80ee52809189f"
     },
     {
-      "title": "সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু - Chattogram News",
-      "summary": "সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু Chattogram News",
+      "title": "সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু",
+      "summary": "কক্সবাজারের মহেশখালী উপজেলার কুতুবজোম ইউনিয়ন বিএনপির সদস্যসচিব আলমগীর চৌধুরী হামলায় গুরুতর আহত হয়ে চিকিৎসাধীন অবস্থায় মারা গেছেন। শনিবার (১৯ ডিসেম্বর) বিকেল ৩টা ১৫ মিনিটের দিকে চট্টগ্রাম মেডিকেল কলেজ হাসপাতালে চিকিৎসাধীন অবস্থায় তাঁর মৃত্যু হয়। জানা গেছে, কুতুবজোম ইউনিয়নের ‘বশির মেম্বারের ঘোনা’ নামক মৎস্যঘেরের জমিসংক্রান্ত বিরোধের জেরে হামলার শিকার হন আলমগীর চৌধুরী। গুরুতর আহত অবস্থায় তাঁকে […] The post সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু appeared first on চট্টগ্রাম নিউজ .",
       "link": "https://chattogramnews.com/archives/162680",
       "publisherUrl": "https://chattogramnews.com/archives/162680",
-      "publishedAt": "2026-12-19T13:48:15+00:00",
+      "publishedAt": "2026-12-19T13:45:27+00:00",
       "source": "Chattogram News",
       "publisherName": "Chattogram News",
       "sourceEvidence": [
@@ -1341,13 +1308,13 @@
       "sourceStories": [
         {
           "name": "Chattogram News",
-          "title": "সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু - Chattogram News",
-          "summary": "সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু Chattogram News",
+          "title": "সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু",
+          "summary": "কক্সবাজারের মহেশখালী উপজেলার কুতুবজোম ইউনিয়ন বিএনপির সদস্যসচিব আলমগীর চৌধুরী হামলায় গুরুতর আহত হয়ে চিকিৎসাধীন অবস্থায় মারা গেছেন। শনিবার (১৯ ডিসেম্বর) বিকেল ৩টা ১৫ মিনিটের দিকে চট্টগ্রাম মেডিকেল কলেজ হাসপাতালে চিকিৎসাধীন অবস্থায় তাঁর মৃত্যু হয়। জানা গেছে, কুতুবজোম ইউনিয়নের ‘বশির মেম্বারের ঘোনা’ নামক মৎস্যঘেরের জমিসংক্রান্ত বিরোধের জেরে হামলার শিকার হন আলমগীর চৌধুরী। গুরুতর আহত অবস্থায় তাঁকে […] The post সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু appeared first on চট্টগ্রাম নিউজ .",
           "url": "https://chattogramnews.com/archives/162680"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "5f3f0cbf741b3291c1ae1732ba9ce83e"
+      "alertEventId": "5b66460150d4e261fa9cfd51cdafef7a"
     },
     {
       "title": "টাঙ্গাইলে গ্রামীণ ব্যাংক কার্যালয়ে পেট্রোল ঢেলে আগুন - United News of Bangladesh",
@@ -1358,17 +1325,12 @@
       "source": "UNB",
       "publisherName": "UNB",
       "sourceEvidence": [
-        "UNB",
-        "Jamuna Television"
+        "UNB"
       ],
       "sourceLinks": [
         {
           "name": "UNB",
           "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%A2%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/116951"
-        },
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669982"
         }
       ],
       "category": "Bangladesh",
@@ -1380,16 +1342,10 @@
           "title": "টাঙ্গাইলে গ্রামীণ ব্যাংক কার্যালয়ে পেট্রোল ঢেলে আগুন - United News of Bangladesh",
           "summary": "টাঙ্গাইলে গ্রামীণ ব্যাংক কার্যালয়ে পেট্রোল ঢেলে আগুন United News of Bangladesh",
           "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%80%E0%A6%A3-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%A2%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/116951"
-        },
-        {
-          "name": "Jamuna Television",
-          "title": "টাঙ্গাইলে গ্রামীণ ব্যাংকের শাখায় আগুন - Jamuna Television",
-          "summary": "টাঙ্গাইলে গ্রামীণ ব্যাংকের শাখায় আগুন Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669982"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "059f1709590656d8186da1536c12edb4"
+      "corroborationCount": 1,
+      "alertEventId": "c1f31d5513f6818e6b107a2f955ab5b9"
     },
     {
       "title": "সাতক্ষীরায় বিএনপি-ছাত্রদলের দুই পক্ষের সংঘর্ষে আহত ১৫ - Barta 24",
@@ -1465,48 +1421,6 @@
       "alertEventId": "8935c4fed321e5d6d71ca40661851673"
     },
     {
-      "title": "গোপালগঞ্জে আ’লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৩",
-      "summary": "গোপালগঞ্জে আ’লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৩",
-      "link": "https://www.jagonews24.com/country/news/1191797",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1191797",
-      "publishedAt": "2026-12-19T11:58:51+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24",
-        "Channel 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1191797"
-        },
-        {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/365933/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9%E0%A7%A6"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "গোপালগঞ্জে আ’লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৩",
-          "summary": "গোপালগঞ্জে আ’লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৩",
-          "url": "https://www.jagonews24.com/country/news/1191797"
-        },
-        {
-          "name": "Channel 24",
-          "title": "গোপালগঞ্জে আ.লীগ-যৌথবাহিনীর সংঘর্ষে নিহত ৩, আহত ৩০ - Channel 24",
-          "summary": "গোপালগঞ্জে আ.লীগ-যৌথবাহিনীর সংঘর্ষে নিহত ৩, আহত ৩০ Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/365933/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9%E0%A7%A6"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "3bcc5b9c32c37ae04f3345fd1ee049ae"
-    },
-    {
       "title": "ময়মনসিংহে পুলিশের টহল গাড়িতে হামলা, অগ্নিসংযোগ - United News of Bangladesh",
       "summary": "ময়মনসিংহে পুলিশের টহল গাড়িতে হামলা, অগ্নিসংযোগ United News of Bangladesh",
       "link": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE,-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97/116946",
@@ -1515,17 +1429,12 @@
       "source": "UNB",
       "publisherName": "UNB",
       "sourceEvidence": [
-        "UNB",
-        "ডেইলি সান বাংলা"
+        "UNB"
       ],
       "sourceLinks": [
         {
           "name": "UNB",
           "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE,-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97/116946"
-        },
-        {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64606/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%AA%E0%A6%BF%E0%A6%95%E0%A6%86%E0%A6%AA%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
         }
       ],
       "category": "Bangladesh",
@@ -1537,16 +1446,10 @@
           "title": "ময়মনসিংহে পুলিশের টহল গাড়িতে হামলা, অগ্নিসংযোগ - United News of Bangladesh",
           "summary": "ময়মনসিংহে পুলিশের টহল গাড়িতে হামলা, অগ্নিসংযোগ United News of Bangladesh",
           "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE,-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97/116946"
-        },
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "ময়মনসিংহে পুলিশের টহল পিকআপে হামলা, আগুন - ডেইলি সান বাংলা",
-          "summary": "ময়মনসিংহে পুলিশের টহল পিকআপে হামলা, আগুন ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64606/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%AA%E0%A6%BF%E0%A6%95%E0%A6%86%E0%A6%AA%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "c26804e1ab473526edf40794d3139e6e"
+      "corroborationCount": 1,
+      "alertEventId": "f5d998614e85883196288bfa1cdb6d68"
     },
     {
       "title": "গোপালগঞ্জে যৌথ বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ৩ - dhakapost.com",
@@ -1580,20 +1483,20 @@
       "alertEventId": "a77ef24d0af9aa23b50e47877bccb070"
     },
     {
-      "title": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ. লীগ কর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ২ - Jamuna Television",
-      "summary": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ. লীগ কর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ২ Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670003",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670003",
-      "publishedAt": "2026-12-19T10:31:28+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
+      "title": "সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু",
+      "summary": "চট্টগ্রামের সীতাকুণ্ডে গভীর রাতে বৈদ্যুতিক শর্টসার্কিট থেকে লাগা আগুনে পুড়ে ৫৫ বছর বয়সি এক নারীর মৃত্যু হয়েছে। এ ঘটনায় একটি বসতঘর ও দুটি খড়ের গাদা ভস্মীভূত হলেও পরিবারের অন্য সদস্যরা প্রাণে বেঁচে গেছেন। শুক্রবার দিবাগত রাত ২টা ৪৫ মিনিটে উপজেলার বাড়বকুণ্ড ইউনিয়নের দক্ষিণ নড়ালিয়া গ্রামের আমান উল্লাহ হাজীবাড়িতে এ অগ্নিকাণ্ড ঘটে। নিহত নারী ওই গ্রামের […] The post সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু appeared first on চট্টগ্রাম নিউজ .",
+      "link": "https://chattogramnews.com/archives/162643",
+      "publisherUrl": "https://chattogramnews.com/archives/162643",
+      "publishedAt": "2026-12-19T10:47:30+00:00",
+      "source": "Chattogram News",
+      "publisherName": "Chattogram News",
       "sourceEvidence": [
-        "Jamuna Television"
+        "Chattogram News"
       ],
       "sourceLinks": [
         {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670003"
+          "name": "Chattogram News",
+          "url": "https://chattogramnews.com/archives/162643"
         }
       ],
       "category": "Bangladesh",
@@ -1601,14 +1504,45 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Jamuna Television",
-          "title": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ. লীগ কর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ২ - Jamuna Television",
-          "summary": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ. লীগ কর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ২ Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670003"
+          "name": "Chattogram News",
+          "title": "সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু",
+          "summary": "চট্টগ্রামের সীতাকুণ্ডে গভীর রাতে বৈদ্যুতিক শর্টসার্কিট থেকে লাগা আগুনে পুড়ে ৫৫ বছর বয়সি এক নারীর মৃত্যু হয়েছে। এ ঘটনায় একটি বসতঘর ও দুটি খড়ের গাদা ভস্মীভূত হলেও পরিবারের অন্য সদস্যরা প্রাণে বেঁচে গেছেন। শুক্রবার দিবাগত রাত ২টা ৪৫ মিনিটে উপজেলার বাড়বকুণ্ড ইউনিয়নের দক্ষিণ নড়ালিয়া গ্রামের আমান উল্লাহ হাজীবাড়িতে এ অগ্নিকাণ্ড ঘটে। নিহত নারী ওই গ্রামের […] The post সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু appeared first on চট্টগ্রাম নিউজ .",
+          "url": "https://chattogramnews.com/archives/162643"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "dfe28fa2059cf62f073b9ddde493feaf"
+      "alertEventId": "c457a5b371eb0583323b942fde8f17ca"
+    },
+    {
+      "title": "গোপালগঞ্জে আ.লীগ-যৌথবাহিনীর সংঘর্ষে নিহত ৩, আহত ৩০ - Channel 24",
+      "summary": "গোপালগঞ্জে আ.লীগ-যৌথবাহিনীর সংঘর্ষে নিহত ৩, আহত ৩০ Channel 24",
+      "link": "https://www.channel24bd.tv/countries/article/365933/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9%E0%A7%A6",
+      "publisherUrl": "https://www.channel24bd.tv/countries/article/365933/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9%E0%A7%A6",
+      "publishedAt": "2026-12-19T10:03:00+00:00",
+      "source": "Channel 24",
+      "publisherName": "Channel 24",
+      "sourceEvidence": [
+        "Channel 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/countries/article/365933/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9%E0%A7%A6"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Channel 24",
+          "title": "গোপালগঞ্জে আ.লীগ-যৌথবাহিনীর সংঘর্ষে নিহত ৩, আহত ৩০ - Channel 24",
+          "summary": "গোপালগঞ্জে আ.লীগ-যৌথবাহিনীর সংঘর্ষে নিহত ৩, আহত ৩০ Channel 24",
+          "url": "https://www.channel24bd.tv/countries/article/365933/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9%E0%A7%A6"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "3bcc5b9c32c37ae04f3345fd1ee049ae"
     },
     {
       "title": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ, গুলিবিদ্ধ হয়ে নিহত ২ - Dhaka Tribune Bangla",
@@ -1673,20 +1607,20 @@
       "alertEventId": "7325761be03c978d322a02ab6b2f0d5f"
     },
     {
-      "title": "মাদারীপুরে আ.লীগ-পুলিশ সংঘর্ষে নিহত বেড়ে ২, আহত ২০ - ডেইলি সান বাংলা",
-      "summary": "মাদারীপুরে আ.লীগ-পুলিশ সংঘর্ষে নিহত বেড়ে ২, আহত ২০ ডেইলি সান বাংলা",
-      "link": "https://bangla.daily-sun.com/district-news/64622/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6",
-      "publisherUrl": "https://bangla.daily-sun.com/district-news/64622/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6",
-      "publishedAt": "2026-12-19T09:48:19+00:00",
-      "source": "ডেইলি সান বাংলা",
-      "publisherName": "ডেইলি সান বাংলা",
+      "title": "কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ",
+      "summary": "কক্সবাজার জেলা প্রশাসকের কার্যালয় ও জেলা নির্বাচন অফিসে ককটেল বিস্ফোরণের ঘটনা ঘটেছে। শুক্রবার (১৮ ডিসেম্বর) রাতে পৃথক এ-দুটি স্থানে ককটেল বিস্ফোরণ ঘটিয়ে পালিয়ে যায় দুর্বৃত্তরা। তবে বিস্ফোরণে কোনো হতাহতের ঘটনা ঘটেনি। প্রত্যক্ষদর্শীদের ভাষ্য অনুযায়ী, রাত ১০টার পরপরই দুটি মোটরসাইকেলে আসা দুর্বৃত্তরা জেলা নির্বাচন অফিসের কম্পাউন্ড ও জেলা প্রশাসকের কার্যালয়ের প্রধান ফটকের সামনে ককটেল বিস্ফোরণ ঘটায়। […] The post কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ appeared first on চট্টগ্রাম নিউজ .",
+      "link": "https://chattogramnews.com/archives/162629",
+      "publisherUrl": "https://chattogramnews.com/archives/162629",
+      "publishedAt": "2026-12-19T09:43:03+00:00",
+      "source": "Chattogram News",
+      "publisherName": "Chattogram News",
       "sourceEvidence": [
-        "ডেইলি সান বাংলা"
+        "Chattogram News"
       ],
       "sourceLinks": [
         {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/district-news/64622/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6"
+          "name": "Chattogram News",
+          "url": "https://chattogramnews.com/archives/162629"
         }
       ],
       "category": "Bangladesh",
@@ -1694,20 +1628,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "ডেইলি সান বাংলা",
-          "title": "মাদারীপুরে আ.লীগ-পুলিশ সংঘর্ষে নিহত বেড়ে ২, আহত ২০ - ডেইলি সান বাংলা",
-          "summary": "মাদারীপুরে আ.লীগ-পুলিশ সংঘর্ষে নিহত বেড়ে ২, আহত ২০ ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/district-news/64622/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6"
-        },
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ১, আহত ২০ - ডেইলি সান বাংলা",
-          "summary": "মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ১, আহত ২০ ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64607/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%A6"
+          "name": "Chattogram News",
+          "title": "কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ",
+          "summary": "কক্সবাজার জেলা প্রশাসকের কার্যালয় ও জেলা নির্বাচন অফিসে ককটেল বিস্ফোরণের ঘটনা ঘটেছে। শুক্রবার (১৮ ডিসেম্বর) রাতে পৃথক এ-দুটি স্থানে ককটেল বিস্ফোরণ ঘটিয়ে পালিয়ে যায় দুর্বৃত্তরা। তবে বিস্ফোরণে কোনো হতাহতের ঘটনা ঘটেনি। প্রত্যক্ষদর্শীদের ভাষ্য অনুযায়ী, রাত ১০টার পরপরই দুটি মোটরসাইকেলে আসা দুর্বৃত্তরা জেলা নির্বাচন অফিসের কম্পাউন্ড ও জেলা প্রশাসকের কার্যালয়ের প্রধান ফটকের সামনে ককটেল বিস্ফোরণ ঘটায়। […] The post কক্সবাজার ডিসি অফিস ও নির্বাচন অফিসে ককটেল বিস্ফোরণ appeared first on চট্টগ্রাম নিউজ .",
+          "url": "https://chattogramnews.com/archives/162629"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "2213761190ea9cefa6fd748c8515c77f"
+      "alertEventId": "a01bbec5b0faf3d40165d853ba47054a"
     },
     {
       "title": "বৈদ্যুতিক শর্টসার্কিটের আগুন কেড়ে নিলো নারীর প্রাণ - Dhaka Tribune Bangla",
@@ -1770,37 +1698,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "37e75c6181969f66f8186caef613cee2"
-    },
-    {
-      "title": "মাদারীপুরে নিজেদের ছোড়া গুলিতে ২ অবরোধকারী গুলিবিদ্ধ - Jamuna Television",
-      "summary": "মাদারীপুরে নিজেদের ছোড়া গুলিতে ২ অবরোধকারী গুলিবিদ্ধ Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/669990",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/669990",
-      "publishedAt": "2026-12-19T07:12:23+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669990"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "মাদারীপুরে নিজেদের ছোড়া গুলিতে ২ অবরোধকারী গুলিবিদ্ধ - Jamuna Television",
-          "summary": "মাদারীপুরে নিজেদের ছোড়া গুলিতে ২ অবরোধকারী গুলিবিদ্ধ Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/669990"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "77261152e6fad89614713c1a7a777e94"
     },
     {
       "title": "মাদারীপুরে সংঘর্ষে ৫ জন গুলিবিদ্ধসহ আহত ২০, ঢাকা-বরিশাল মহাসড়কে যান চলাচল বন্ধ - Banglanews24",
