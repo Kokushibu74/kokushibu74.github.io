@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-20T11:55:47.541575+00:00",
-  "updatedAt": "2026-12-20T11:55:47.541575+00:00",
+  "generatedAt": "2026-12-20T12:05:50.188655+00:00",
+  "updatedAt": "2026-12-20T12:05:50.188655+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
   "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
+  "fallbackHealthySourceCount": 33,
   "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 9,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
@@ -197,17 +197,17 @@
     {
       "name": "Daily Observer",
       "domain": "observerbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "BSS",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 17,
+      "fallbackItems": 16,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -512,17 +512,17 @@
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Janakantha",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "not well-formed (invalid token): line 9219, column 29",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 2,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,8 +840,70 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 32,
+  "candidateCount": 33,
   "alertItems": [
+    {
+      "title": "হাসপাতাল থেকে পালিয়েছেন গুলিবিদ্ধ দুজন",
+      "summary": "গোপালগঞ্জ ও মাদারীপুরে যৌথবাহিনীর সঙ্গে সংঘর্ষে গুলিবিদ্ধ হয়ে ফরিদপুর মেডিকেলে ভর্তি হওয়া দুজন পালিয়ে গেছেন। মিলন ফকির নামের একজনকে হেফাজতে নিয়েছে পুলিশ..",
+      "link": "https://www.jagonews24.com/country/news/1192104",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1192104",
+      "publishedAt": "2026-12-20T11:56:34+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1192104"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "হাসপাতাল থেকে পালিয়েছেন গুলিবিদ্ধ দুজন",
+          "summary": "গোপালগঞ্জ ও মাদারীপুরে যৌথবাহিনীর সঙ্গে সংঘর্ষে গুলিবিদ্ধ হয়ে ফরিদপুর মেডিকেলে ভর্তি হওয়া দুজন পালিয়ে গেছেন। মিলন ফকির নামের একজনকে হেফাজতে নিয়েছে পুলিশ..",
+          "url": "https://www.jagonews24.com/country/news/1192104"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "3e909a1f561a063fa926678b484cb4f2"
+    },
+    {
+      "title": "সংঘর্ষ-প্রা/ণ/হা/নির পর থমথমে গোপালগঞ্জ ও মাদারীপুর | Madaripur | Gopalganj | Channel 24",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=vok_w0bz6vQ",
+      "publisherUrl": "https://www.youtube.com/watch?v=vok_w0bz6vQ",
+      "publishedAt": "2026-12-20T11:42:16+00:00",
+      "source": "Channel 24",
+      "publisherName": "Channel 24",
+      "sourceEvidence": [
+        "Channel 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Channel 24 · YouTube",
+          "url": "https://www.youtube.com/watch?v=vok_w0bz6vQ"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Channel 24",
+          "title": "সংঘর্ষ-প্রা/ণ/হা/নির পর থমথমে গোপালগঞ্জ ও মাদারীপুর | Madaripur | Gopalganj | Channel 24",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=vok_w0bz6vQ"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "eec23ec62388e280690cff9fc7464638"
+    },
     {
       "title": "চাঁপাইনবাবগঞ্জে ৩০টি তাজা ককটেল উদ্ধার করেছে এসআরবি | DBC NEWS",
       "summary": "‎চাঁপাইনবাবগঞ্জের শিবগঞ্জ থেকে ৩০টি ককটেল উদ্ধার করেছে এসআরবি Jamuna Television",
@@ -1015,43 +1077,11 @@
           "name": "Prothom Alo",
           "title": "মাদারীপুরে মহাসড়কে আগুন জ্বালিয়ে অবস্থান, থমথমে অবস্থা, দূরপাল্লার গাড়ি চলাচল বন্ধ",
           "summary": "",
-          "url": "https://www.prothomalo.com/video/bangladesh/7he26dyscc",
-          "incidentDateText": "২০ ডিসেম্বর ২০২৬"
+          "url": "https://www.prothomalo.com/video/bangladesh/7he26dyscc"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "2f75160b6e4d70770712ef7c489dc6fa"
-    },
-    {
-      "title": "অ গ্নি ঝুঁকিতে সিলেট নগরের বেশিরভাগ সুউচ্চ ভবন, মার্কেট ও শপিংমল! | Sylhet | Fire Incident |Somoy TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=QK09SE8-q3M",
-      "publisherUrl": "https://www.youtube.com/watch?v=QK09SE8-q3M",
-      "publishedAt": "2026-12-20T10:43:13+00:00",
-      "source": "Somoy News",
-      "publisherName": "Somoy News",
-      "sourceEvidence": [
-        "Somoy News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Somoy News · YouTube",
-          "url": "https://www.youtube.com/watch?v=QK09SE8-q3M"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Somoy News",
-          "title": "অ গ্নি ঝুঁকিতে সিলেট নগরের বেশিরভাগ সুউচ্চ ভবন, মার্কেট ও শপিংমল! | Sylhet | Fire Incident |Somoy TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=QK09SE8-q3M"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "364d973c5bd6a80ae2f20beb4f82e3eb"
     },
     {
       "title": "নোয়াখালীতে নিষিদ্ধ আ.লীগের মশাল মিছিল, ককটেল বিস্ফোরণ ও ধাওয়া-পাল্টাধাওয়া",
@@ -1145,6 +1175,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "d671fcb2c40f23ee435e8d039991a0a5"
+    },
+    {
+      "title": "গোপালগঞ্জে আ.লীগের গুলিতেই নিহত হতে পারেন অনেকে : স্বরাষ্ট্রমন্ত্রী - dhakapost.com",
+      "summary": "গোপালগঞ্জে আ.লীগের গুলিতেই নিহত হতে পারেন অনেকে : স্বরাষ্ট্রমন্ত্রী dhakapost.com",
+      "link": "https://www.dhakapost.com/national/506640",
+      "publisherUrl": "https://www.dhakapost.com/national/506640",
+      "publishedAt": "2026-12-20T08:05:14+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/national/506640"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "গোপালগঞ্জে আ.লীগের গুলিতেই নিহত হতে পারেন অনেকে : স্বরাষ্ট্রমন্ত্রী - dhakapost.com",
+          "summary": "গোপালগঞ্জে আ.লীগের গুলিতেই নিহত হতে পারেন অনেকে : স্বরাষ্ট্রমন্ত্রী dhakapost.com",
+          "url": "https://www.dhakapost.com/national/506640"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1cd65deda39e80b095066f5706db9109"
     },
     {
       "title": "Not yet certain whose bullets killed those in Gopalganj and Madaripur: Home Minister",
@@ -1364,37 +1425,6 @@
       "alertEventId": "2b19b1a35a9092ce25624803f24340b3"
     },
     {
-      "title": "সাইবার হামলার শঙ্কায় মালয়েশিয়ার সব ব্যাংকে সীমিত করা হলো লেনদেন - dhakapost.com",
-      "summary": "সাইবার হামলার শঙ্কায় মালয়েশিয়ার সব ব্যাংকে সীমিত করা হলো লেনদেন dhakapost.com",
-      "link": "https://www.dhakapost.com/international/506559",
-      "publisherUrl": "https://www.dhakapost.com/international/506559",
-      "publishedAt": "2026-12-20T02:19:46+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/international/506559"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "সাইবার হামলার শঙ্কায় মালয়েশিয়ার সব ব্যাংকে সীমিত করা হলো লেনদেন - dhakapost.com",
-          "summary": "সাইবার হামলার শঙ্কায় মালয়েশিয়ার সব ব্যাংকে সীমিত করা হলো লেনদেন dhakapost.com",
-          "url": "https://www.dhakapost.com/international/506559"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0f6ae365a97e360c7cc7c6eb8ee24a7d"
-    },
-    {
       "title": "সাতক্ষীরায় আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১৫ - Jamuna Television",
       "summary": "সাতক্ষীরায় আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১৫ Jamuna Television",
       "link": "https://www.jamuna.tv/all-bangladesh/670028",
@@ -1455,37 +1485,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "1cd65deda39e80b095066f5706db9109"
-    },
-    {
-      "title": "চট্টগ্রামে আধিপত্য বিস্তারে দু'গ্রুপের সংঘর্ষে যুবদল কর্মীকে কুপিয়ে হত্যা - Jamuna Television",
-      "summary": "চট্টগ্রামে আধিপত্য বিস্তারে দু'গ্রুপের সংঘর্ষে যুবদল কর্মীকে কুপিয়ে হত্যা Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/588142",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/588142",
-      "publishedAt": "2026-12-19T18:34:43+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/588142"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "চট্টগ্রামে আধিপত্য বিস্তারে দু'গ্রুপের সংঘর্ষে যুবদল কর্মীকে কুপিয়ে হত্যা - Jamuna Television",
-          "summary": "চট্টগ্রামে আধিপত্য বিস্তারে দু'গ্রুপের সংঘর্ষে যুবদল কর্মীকে কুপিয়ে হত্যা Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/588142"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "52f8020825355aad9ca3cd8cbf6406cb"
     },
     {
       "title": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৮ - dhakapost.com",
@@ -1672,6 +1671,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "c1f31d5513f6818e6b107a2f955ab5b9"
+    },
+    {
+      "title": "গোপালগঞ্জ ও মাদারীপুরে কার্যক্রম নিষিদ্ধ আ. লীগ-যৌথবাহিনী সংঘর্ষে নিহত ৫ - Risingbd.com",
+      "summary": "গোপালগঞ্জ ও মাদারীপুরে কার্যক্রম নিষিদ্ধ আ. লীগ-যৌথবাহিনী সংঘর্ষে নিহত ৫ Risingbd.com",
+      "link": "https://www.risingbd.com/bangladesh/news/676422",
+      "publisherUrl": "https://www.risingbd.com/bangladesh/news/676422",
+      "publishedAt": "2026-12-19T12:41:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
+      "sourceEvidence": [
+        "Risingbd.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/676422"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Risingbd.com",
+          "title": "গোপালগঞ্জ ও মাদারীপুরে কার্যক্রম নিষিদ্ধ আ. লীগ-যৌথবাহিনী সংঘর্ষে নিহত ৫ - Risingbd.com",
+          "summary": "গোপালগঞ্জ ও মাদারীপুরে কার্যক্রম নিষিদ্ধ আ. লীগ-যৌথবাহিনী সংঘর্ষে নিহত ৫ Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/676422"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9daf162dfc6229fe69310368013bec03"
     },
     {
       "title": "গোপালগঞ্জে সংঘর্ষে প্রাণহানির সংখ্যা বেড়ে ৫ - Ajker Patrika",
