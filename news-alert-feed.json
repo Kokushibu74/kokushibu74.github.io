@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-20T19:45:44.889530+00:00",
-  "updatedAt": "2026-12-20T19:45:44.889530+00:00",
+  "generatedAt": "2026-12-20T20:00:55.025289+00:00",
+  "updatedAt": "2026-12-20T20:00:55.025289+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 19,
   "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
+  "directFailedSourceCount": 36,
   "fallbackOnlySourceCount": 35,
   "fallbackWithItemsSourceCount": 26,
   "fallbackZeroItemsSourceCount": 9,
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 11,
+      "fallbackItems": 10,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -229,10 +229,10 @@
       "domain": "unb.com.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "The read operation timed out",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 23,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 26,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -377,17 +377,17 @@
     {
       "name": "Daily Inqilab",
       "domain": "dailyinqilab.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Barta24",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 2,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -1051,6 +1051,38 @@
       "alertEventId": "a87b71aaefea17e3b35a6058da70cfbc"
     },
     {
+      "title": "নাটোর জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ",
+      "summary": "নাটোর জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ",
+      "link": "https://www.jagonews24.com/country/news/1192203",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1192203",
+      "publishedAt": "2026-12-20T16:38:31+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1192203"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "নাটোর জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ",
+          "summary": "নাটোর জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ",
+          "url": "https://www.jagonews24.com/country/news/1192203",
+          "incidentDateText": "২০ ডিসেম্বর"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "0c529b84b351d3c01f5ecc1d42e69ee8"
+    },
+    {
       "title": "খুলনায় একটি কারখানার ফটকে এলোপাতাড়ি গুলি, নিরাপত্তাকর্মী গুলিবিদ্ধ | Khulna | Fire | Jamuna TV",
       "summary": "",
       "link": "https://www.youtube.com/watch?v=tWQ3tlo3s04",
@@ -1080,39 +1112,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "62e7dec929160b8153edcabd45e95a71"
-    },
-    {
-      "title": "গোপালগঞ্জে শনিবার সংঘর্ষের পর ৭ বাস–ট্রাকে আগুন দেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীরা",
-      "summary": "",
-      "link": "https://www.prothomalo.com/bangladesh/district/owdtblku2v",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/owdtblku2v",
-      "publishedAt": "2026-12-20T15:53:01+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
-      "sourceEvidence": [
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/owdtblku2v"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "গোপালগঞ্জে শনিবার সংঘর্ষের পর ৭ বাস–ট্রাকে আগুন দেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীরা",
-          "summary": "",
-          "url": "https://www.prothomalo.com/bangladesh/district/owdtblku2v",
-          "incidentDateText": "২০ ডিসেম্বর ২০২৬",
-          "locationText": "গোপালগঞ্জের মুকসুদপুরের বরইতলা এলাকায়, গোপালগঞ্জ, বরিশাল মহাসড়কের মুকসুদপুর উপজেলার, ঢাকা, বরিশাল, বরইতলা এলাকায়"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "171f6c08f52b5911a7a2686a49d0f651"
     },
     {
       "title": "কলেজ অধ্যক্ষের কক্ষে অগ্নিসংযোগ, উপজেলা পরিষদে পেট্রলবোমা নিক্ষেপ, ককটেল বিস্ফোরণ—ছয় জেলায় নাশকতা",
