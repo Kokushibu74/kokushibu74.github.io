@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-20T10:25:57.709567+00:00",
-  "updatedAt": "2026-12-20T10:25:57.709567+00:00",
+  "generatedAt": "2026-12-20T10:41:00.148844+00:00",
+  "updatedAt": "2026-12-20T10:41:00.148844+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 51,
+  "failedSourceCount": 4,
   "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
+  "fallbackHealthySourceCount": 32,
   "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 28,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 24,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jugantor",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 10,
+      "fallbackItems": 11,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -394,7 +394,7 @@
       "domain": "barta24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "The read operation timed out",
+      "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -422,17 +422,17 @@
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 14,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Desh Rupantor",
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Chandpur Times",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error timed out>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 5,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 39,
+  "candidateCount": 34,
   "alertItems": [
     {
       "title": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৯, তিন জেলায় আওয়ামী লীগের অবরোধে অচল মহাসড়ক - United News of Bangladesh",
@@ -1036,38 +1036,6 @@
       "alertEventId": "3f044070dd7be9078858afbb382d2876"
     },
     {
-      "title": "গোপালগঞ্জে আ.লীগের গুলিতেই নিহত হতে পারেন অনেকে : স্বরাষ্ট্রমন্ত্রী - The Financial Express",
-      "summary": "গোপালগঞ্জে আ.লীগের গুলিতেই নিহত হতে পারেন অনেকে : স্বরাষ্ট্রমন্ত্রী The Financial Express",
-      "link": "https://bangla.thefinancialexpress.com.bd/national/gopalgnje-aleeger-gulitei-niht-hte-paren-oneke-swrashtrmntree",
-      "publisherUrl": "https://bangla.thefinancialexpress.com.bd/national/gopalgnje-aleeger-gulitei-niht-hte-paren-oneke-swrashtrmntree",
-      "publishedAt": "2026-12-20T08:29:05+00:00",
-      "source": "The Financial Express",
-      "publisherName": "The Financial Express",
-      "sourceEvidence": [
-        "The Financial Express"
-      ],
-      "sourceLinks": [
-        {
-          "name": "The Financial Express",
-          "url": "https://bangla.thefinancialexpress.com.bd/national/gopalgnje-aleeger-gulitei-niht-hte-paren-oneke-swrashtrmntree"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "The Financial Express",
-          "title": "গোপালগঞ্জে আ.লীগের গুলিতেই নিহত হতে পারেন অনেকে : স্বরাষ্ট্রমন্ত্রী - The Financial Express",
-          "summary": "গোপালগঞ্জে আ.লীগের গুলিতেই নিহত হতে পারেন অনেকে : স্বরাষ্ট্রমন্ত্রী The Financial Express",
-          "url": "https://bangla.thefinancialexpress.com.bd/national/gopalgnje-aleeger-gulitei-niht-hte-paren-oneke-swrashtrmntree",
-          "incidentDateText": "২০ ডিসেম্বর"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "1cd65deda39e80b095066f5706db9109"
-    },
-    {
       "title": "Not yet certain whose bullets killed those in Gopalganj and Madaripur: Home Minister",
       "summary": "Home Minister Salahuddin Ahmed has stated that it is still not certain whose bullets killed the people who lost their lives in recent clashes in Gopalganj and Madaripur. He mentioned… The post Not yet certain whose bullets killed those in Gopalganj and Madaripur: Home Minister appeared first on Bangla Online News Portal .",
       "link": "https://www.bd24live.com/not-yet-certain-whose-bullets-killed-those-in-gopalganj-and-madaripur-home-minister/",
@@ -1123,42 +1091,15 @@
           "name": "Dainik Azadi",
           "title": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে বেড়েছে নিহতের সংখ্যা, ১১ জেলায় বিজিবি মোতায়েন",
           "summary": "গোপালগঞ্জের মুকসুদপুর ও মাদারীপুরের রাজৈরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৯ জনে দাঁড়িয়েছে। শনিবারের সংঘর্ষের রেশ কাটেনি এক দিন পরও। রোববার সকাল থেকে আবারও ঢাকা-বরিশাল মহাসড়কের টেকেরহাট অংশ অবরোধ করে রেখেছেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও সহযোগী সংগঠনের নেতা-কর্মীরা। টায়ার জ্বালিয়ে ও সড়কে ব্যারিকেড দিয়ে যান চলাচল বন্ধ করে দেওয়া হয়েছে। গোপালগঞ্জের কয়েকটি সড়কেও অবরোধ চলছে। […] The post গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে বেড়েছে নিহতের সংখ্যা, ১১ জেলায় বিজিবি মোতায়েন appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/gopalganj-madaripur-clash-tekerhat-blockade-continues/"
+          "url": "https://dainikazadi.net/gopalganj-madaripur-clash-tekerhat-blockade-continues/",
+          "incidentDateText": "শনিবার (১৯ ডিসেম্বর)",
+          "incidentTimeText": "সকাল ১০টার দিকে",
+          "incidentTimeSource": "Dainik Azadi",
+          "locationText": "পড়েছে গোপালগঞ্জের অন্যান্য এলাকাতে, গোপালগঞ্জ"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "95f3fc9cfe291ebdfc45f53d7d91fc4f"
-    },
-    {
-      "title": "মহাসড়ক অবরোধের নামে গোপালগঞ্জ ও মাদারীপুরে সশস্ত্র হামলা চালানো হয়েছে: স্বরাষ্ট্রমন্ত্রী | DBC NEWS",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=4ELIZrvwpug",
-      "publisherUrl": "https://www.youtube.com/watch?v=4ELIZrvwpug",
-      "publishedAt": "2026-12-20T07:13:02+00:00",
-      "source": "DBC News",
-      "publisherName": "DBC News",
-      "sourceEvidence": [
-        "DBC News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "DBC News · YouTube",
-          "url": "https://www.youtube.com/watch?v=4ELIZrvwpug"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "DBC News",
-          "title": "মহাসড়ক অবরোধের নামে গোপালগঞ্জ ও মাদারীপুরে সশস্ত্র হামলা চালানো হয়েছে: স্বরাষ্ট্রমন্ত্রী | DBC NEWS",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=4ELIZrvwpug"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "23f2fb570da25d0e2c22577be3af9302"
     },
     {
       "title": "নাটোরে বেগম খালেদা জিয়া কলেজে আগুন",
@@ -1316,37 +1257,6 @@
       "alertEventId": "91dbce7c804efa6e6ce4968e923cf0be"
     },
     {
-      "title": "মাদারীপুরে থমথমে অবস্থা, মহাসড়কে আগুন জ্বালিয়ে অবস্থান, দূরপাল্লার গাড়ি চলাচল বন্ধ",
-      "summary": "ঢাকা-বরিশাল মহাসড়কে দূরপাল্লার যানবাহন চলাচল পুরোপুরি বন্ধ থাকায় চরম ভোগান্তিতে পড়েছেন যাত্রী ও চালকেরা।",
-      "link": "https://www.prothomalo.com/bangladesh/district/kz3dhogam5",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/kz3dhogam5",
-      "publishedAt": "2026-12-20T05:37:43+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
-      "sourceEvidence": [
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/kz3dhogam5"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "মাদারীপুরে থমথমে অবস্থা, মহাসড়কে আগুন জ্বালিয়ে অবস্থান, দূরপাল্লার গাড়ি চলাচল বন্ধ",
-          "summary": "ঢাকা-বরিশাল মহাসড়কে দূরপাল্লার যানবাহন চলাচল পুরোপুরি বন্ধ থাকায় চরম ভোগান্তিতে পড়েছেন যাত্রী ও চালকেরা।",
-          "url": "https://www.prothomalo.com/bangladesh/district/kz3dhogam5"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "5c4cd2e1890d798336006057a63a2056"
-    },
-    {
       "title": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে আগুন, একই পরিবারের ৩ জন দগ্ধ - Dhaka Tribune Bangla",
       "summary": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে আগুন, একই পরিবারের ৩ জন দগ্ধ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115233/%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A6%A3%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8-%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%9C-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%8F%E0%A6%95%E0%A6%87-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A7%A9",
@@ -1502,6 +1412,37 @@
       "alertEventId": "5d1d7da570e721a94e139b11a4c8ec6b"
     },
     {
+      "title": "গোপালগঞ্জে আ.লীগের গুলিতেই নিহত হতে পারেন অনেকে: স্বরাষ্ট্রমন্ত্রী - The Financial Express",
+      "summary": "গোপালগঞ্জে আ.লীগের গুলিতেই নিহত হতে পারেন অনেকে: স্বরাষ্ট্রমন্ত্রী The Financial Express",
+      "link": "https://bangla.thefinancialexpress.com.bd/national/gopalgnje-aleeger-gulitei-niht-hte-paren-oneke-swrashtrmntree",
+      "publisherUrl": "https://bangla.thefinancialexpress.com.bd/national/gopalgnje-aleeger-gulitei-niht-hte-paren-oneke-swrashtrmntree",
+      "publishedAt": "2026-12-19T20:01:00+00:00",
+      "source": "The Financial Express",
+      "publisherName": "The Financial Express",
+      "sourceEvidence": [
+        "The Financial Express"
+      ],
+      "sourceLinks": [
+        {
+          "name": "The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/national/gopalgnje-aleeger-gulitei-niht-hte-paren-oneke-swrashtrmntree"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "The Financial Express",
+          "title": "গোপালগঞ্জে আ.লীগের গুলিতেই নিহত হতে পারেন অনেকে: স্বরাষ্ট্রমন্ত্রী - The Financial Express",
+          "summary": "গোপালগঞ্জে আ.লীগের গুলিতেই নিহত হতে পারেন অনেকে: স্বরাষ্ট্রমন্ত্রী The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/national/gopalgnje-aleeger-gulitei-niht-hte-paren-oneke-swrashtrmntree"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1cd65deda39e80b095066f5706db9109"
+    },
+    {
       "title": "চট্টগ্রামে আধিপত্য বিস্তারে দু'গ্রুপের সংঘর্ষে যুবদল কর্মীকে কুপিয়ে হত্যা - Jamuna Television",
       "summary": "চট্টগ্রামে আধিপত্য বিস্তারে দু'গ্রুপের সংঘর্ষে যুবদল কর্মীকে কুপিয়ে হত্যা Jamuna Television",
       "link": "https://www.jamuna.tv/all-bangladesh/588142",
@@ -1626,37 +1567,6 @@
       "alertEventId": "5694cc743387b253e454e7be6cadc640"
     },
     {
-      "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৬ - Dhaka Tribune Bangla",
-      "summary": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৬ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115220/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AC",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115220/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AC",
-      "publishedAt": "2026-12-19T15:15:00+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115220/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AC"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৬ - Dhaka Tribune Bangla",
-          "summary": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৬ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115220/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AC"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "23afae36e884155644a3074ded3a1572"
-    },
-    {
       "title": "গোপালগঞ্জ-মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ.লীগের সংঘর্ষ, নিহত বেড়ে ৬ - dhakapost.com",
       "summary": "গোপালগঞ্জ-মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ.লীগের সংঘর্ষ, নিহত বেড়ে ৬ dhakapost.com",
       "link": "https://www.dhakapost.com/country/506496",
@@ -1759,37 +1669,6 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "871c237b65021a8043bbbc942098c72d"
-    },
-    {
-      "title": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ, নিহত ৩ - Dhaka Tribune Bangla",
-      "summary": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ, নিহত ৩ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115212/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115212/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2026-12-19T12:42:16+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115212/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ, নিহত ৩ - Dhaka Tribune Bangla",
-          "summary": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ, নিহত ৩ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115212/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f611300f7efdde3214401527f64d8032"
     },
     {
       "title": "গোপালগঞ্জে সংঘর্ষে প্রাণহানির সংখ্যা বেড়ে ৫ - Ajker Patrika",
@@ -1925,37 +1804,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "c457a5b371eb0583323b942fde8f17ca"
-    },
-    {
-      "title": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ. লীগ কর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ২ - Jamuna Television",
-      "summary": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ. লীগ কর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ২ Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670003",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670003",
-      "publishedAt": "2026-12-19T10:31:28+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670003"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ. লীগ কর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ২ - Jamuna Television",
-          "summary": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ. লীগ কর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ২ Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670003"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "dfe28fa2059cf62f073b9ddde493feaf"
     }
   ]
 }
