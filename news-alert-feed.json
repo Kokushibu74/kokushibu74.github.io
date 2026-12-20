@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-20T09:10:47.050857+00:00",
-  "updatedAt": "2026-12-20T09:10:47.050857+00:00",
+  "generatedAt": "2026-12-20T09:25:45.320448+00:00",
+  "updatedAt": "2026-12-20T09:25:45.320448+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 53,
   "failedSourceCount": 2,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 33,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bangla Tribune",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 8,
+      "fallbackItems": 9,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -197,17 +197,17 @@
     {
       "name": "Daily Observer",
       "domain": "observerbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "BSS",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 22,
+      "fallbackItems": 23,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -272,17 +272,17 @@
     {
       "name": "Dhaka Post",
       "domain": "dhakapost.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangladesh Pratidin",
@@ -334,7 +334,7 @@
       "domain": "channel24bd.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
+      "directError": "The read operation timed out",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -347,24 +347,24 @@
     {
       "name": "Jamuna TV",
       "domain": "jamuna.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 5,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 30,
+  "candidateCount": 32,
   "alertItems": [
+    {
+      "title": "নোয়াখালীতে নিষিদ্ধ আ.লীগের মশাল মিছিল, ককটেল বিস্ফোরণ ও ধাওয়া-পাল্টাধাওয়া",
+      "summary": "নোয়াখালী সদর উপজেলার দাদপুর ইউনিয়নে রাতের আঁধারে মশাল মিছিল করেছেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীরা। এ সময় সাবেক প্রধানমন্ত্রী শেখ হাসিনাকে দেশে ফিরিয়ে আনার দাবিতে স্লোগান দেন তাঁরা। মিছিল শেষে খলিফার হাট বাজার এলাকায় কয়েকটি ককটেল বিস্ফোরণের ঘটনা ঘটে। এ নিয়ে স্থানীয় বিএনপির নেতা-কর্মীদের সঙ্গে মিছিলকারীদের ধাওয়া-পাল্টাধাওয়াও হয়। গত ১৯ ডিসেম্বর দিবাগত রাতে বারাহীপুর গ্রামে […] The post নোয়াখালীতে নিষিদ্ধ আ.লীগের মশাল মিছিল, ককটেল বিস্ফোরণ ও ধাওয়া-পাল্টাধাওয়া appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/noakhali-awami-league-torch-procession-cocktail-blast/",
+      "publisherUrl": "https://dainikazadi.net/noakhali-awami-league-torch-procession-cocktail-blast/",
+      "publishedAt": "2026-12-20T09:24:04+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/noakhali-awami-league-torch-procession-cocktail-blast/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "নোয়াখালীতে নিষিদ্ধ আ.লীগের মশাল মিছিল, ককটেল বিস্ফোরণ ও ধাওয়া-পাল্টাধাওয়া",
+          "summary": "নোয়াখালী সদর উপজেলার দাদপুর ইউনিয়নে রাতের আঁধারে মশাল মিছিল করেছেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীরা। এ সময় সাবেক প্রধানমন্ত্রী শেখ হাসিনাকে দেশে ফিরিয়ে আনার দাবিতে স্লোগান দেন তাঁরা। মিছিল শেষে খলিফার হাট বাজার এলাকায় কয়েকটি ককটেল বিস্ফোরণের ঘটনা ঘটে। এ নিয়ে স্থানীয় বিএনপির নেতা-কর্মীদের সঙ্গে মিছিলকারীদের ধাওয়া-পাল্টাধাওয়াও হয়। গত ১৯ ডিসেম্বর দিবাগত রাতে বারাহীপুর গ্রামে […] The post নোয়াখালীতে নিষিদ্ধ আ.লীগের মশাল মিছিল, ককটেল বিস্ফোরণ ও ধাওয়া-পাল্টাধাওয়া appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/noakhali-awami-league-torch-procession-cocktail-blast/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "f9761afaec08306a0bc9b2d8248d7539"
+    },
     {
       "title": "গোপালগঞ্জে নির্বাচন অফিসে হামলা; নির্বাচন স্থগিতের বিষয়ে যা জানালেন সিইসি | CEC | Jamuna TV",
       "summary": "",
@@ -945,17 +976,12 @@
       "source": "Prothom Alo",
       "publisherName": "Prothom Alo",
       "sourceEvidence": [
-        "Prothom Alo",
-        "Jago News 24"
+        "Prothom Alo"
       ],
       "sourceLinks": [
         {
           "name": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/district/fcz0ukrhxb"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1191905"
         }
       ],
       "category": "Bangladesh",
@@ -970,16 +996,10 @@
           "incidentDateText": "২০ ডিসেম্বর ২০২৬",
           "incidentTimeText": "আজ সকালে",
           "incidentTimeSource": "Prothom Alo"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে আগুনে স্বামী-স্ত্রী-সন্তান দগ্ধ",
-          "summary": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে আগুনে স্বামী-স্ত্রী-সন্তান দগ্ধ",
-          "url": "https://www.jagonews24.com/national/news/1191905"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "c2f240e194edf9f4b2ce563312acbe79"
+      "corroborationCount": 1,
+      "alertEventId": "3f044070dd7be9078858afbb382d2876"
     },
     {
       "title": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে বেড়েছে নিহতের সংখ্যা, ১১ জেলায় বিজিবি মোতায়েন",
@@ -1006,11 +1026,7 @@
           "name": "Dainik Azadi",
           "title": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে বেড়েছে নিহতের সংখ্যা, ১১ জেলায় বিজিবি মোতায়েন",
           "summary": "গোপালগঞ্জের মুকসুদপুর ও মাদারীপুরের রাজৈরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৯ জনে দাঁড়িয়েছে। শনিবারের সংঘর্ষের রেশ কাটেনি এক দিন পরও। রোববার সকাল থেকে আবারও ঢাকা-বরিশাল মহাসড়কের টেকেরহাট অংশ অবরোধ করে রেখেছেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও সহযোগী সংগঠনের নেতা-কর্মীরা। টায়ার জ্বালিয়ে ও সড়কে ব্যারিকেড দিয়ে যান চলাচল বন্ধ করে দেওয়া হয়েছে। গোপালগঞ্জের কয়েকটি সড়কেও অবরোধ চলছে। […] The post গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে বেড়েছে নিহতের সংখ্যা, ১১ জেলায় বিজিবি মোতায়েন appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/gopalganj-madaripur-clash-tekerhat-blockade-continues/",
-          "incidentDateText": "শনিবার (১৯ ডিসেম্বর)",
-          "incidentTimeText": "সকাল ১০টার দিকে",
-          "incidentTimeSource": "Dainik Azadi",
-          "locationText": "পড়েছে গোপালগঞ্জের অন্যান্য এলাকাতে, গোপালগঞ্জ"
+          "url": "https://dainikazadi.net/gopalganj-madaripur-clash-tekerhat-blockade-continues/"
         }
       ],
       "corroborationCount": 1,
@@ -1114,6 +1130,101 @@
       "alertEventId": "6c80954c5eb7d330797e01556349b909"
     },
     {
+      "title": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে অগ্নিকাণ্ড; দগ্ধ ৩ - Jamuna Television",
+      "summary": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে অগ্নিকাণ্ড; দগ্ধ ৩ Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670040",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670040",
+      "publishedAt": "2026-12-20T06:18:55+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670040"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে অগ্নিকাণ্ড; দগ্ধ ৩ - Jamuna Television",
+          "summary": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে অগ্নিকাণ্ড; দগ্ধ ৩ Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670040",
+          "incidentDateText": "২০ ডিসেম্বর ২০২৬",
+          "locationText": "পিএম নারায়ণগঞ্জে বাবুরাইল এলাকায়, নারায়ণগঞ্জ"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "ab314b00262b0708bd660ae0b06a7ce8"
+    },
+    {
+      "title": "নোয়াখালীতে আওয়ামী লীগের মশাল মিছিল, ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
+      "summary": "নোয়াখালীতে আওয়ামী লীগের মশাল মিছিল, ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115237/%E0%A6%A8%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B6%E0%A6%BE%E0%A6%B2-%E0%A6%AE%E0%A6%BF%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115237/%E0%A6%A8%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B6%E0%A6%BE%E0%A6%B2-%E0%A6%AE%E0%A6%BF%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
+      "publishedAt": "2026-12-20T06:06:07+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115237/%E0%A6%A8%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B6%E0%A6%BE%E0%A6%B2-%E0%A6%AE%E0%A6%BF%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "নোয়াখালীতে আওয়ামী লীগের মশাল মিছিল, ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
+          "summary": "নোয়াখালীতে আওয়ামী লীগের মশাল মিছিল, ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115237/%E0%A6%A8%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B6%E0%A6%BE%E0%A6%B2-%E0%A6%AE%E0%A6%BF%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "df323fe56b99bcfaca19fc73e21cd245"
+    },
+    {
+      "title": "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে আগুন - Dhaka Tribune Bangla",
+      "summary": "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে আগুন Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115234/%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A7%87%E0%A6%97%E0%A6%AE-%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A6%E0%A6%BE-%E0%A6%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%A2%E0%A7%87%E0%A6%B2%E0%A7%87",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115234/%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A7%87%E0%A6%97%E0%A6%AE-%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A6%E0%A6%BE-%E0%A6%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%A2%E0%A7%87%E0%A6%B2%E0%A7%87",
+      "publishedAt": "2026-12-20T05:52:48+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115234/%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A7%87%E0%A6%97%E0%A6%AE-%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A6%E0%A6%BE-%E0%A6%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%A2%E0%A7%87%E0%A6%B2%E0%A7%87"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে আগুন - Dhaka Tribune Bangla",
+          "summary": "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে আগুন Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115234/%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A7%87%E0%A6%97%E0%A6%AE-%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A6%E0%A6%BE-%E0%A6%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%A2%E0%A7%87%E0%A6%B2%E0%A7%87"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "91dbce7c804efa6e6ce4968e923cf0be"
+    },
+    {
       "title": "মাদারীপুরে থমথমে অবস্থা, মহাসড়কে আগুন জ্বালিয়ে অবস্থান, দূরপাল্লার গাড়ি চলাচল বন্ধ",
       "summary": "ঢাকা-বরিশাল মহাসড়কে দূরপাল্লার যানবাহন চলাচল পুরোপুরি বন্ধ থাকায় চরম ভোগান্তিতে পড়েছেন যাত্রী ও চালকেরা।",
       "link": "https://www.prothomalo.com/bangladesh/district/kz3dhogam5",
@@ -1138,11 +1249,7 @@
           "name": "Prothom Alo",
           "title": "মাদারীপুরে থমথমে অবস্থা, মহাসড়কে আগুন জ্বালিয়ে অবস্থান, দূরপাল্লার গাড়ি চলাচল বন্ধ",
           "summary": "ঢাকা-বরিশাল মহাসড়কে দূরপাল্লার যানবাহন চলাচল পুরোপুরি বন্ধ থাকায় চরম ভোগান্তিতে পড়েছেন যাত্রী ও চালকেরা।",
-          "url": "https://www.prothomalo.com/bangladesh/district/kz3dhogam5",
-          "incidentDateText": "২০ ডিসেম্বর ২০২৬",
-          "incidentTimeText": "আজ সকালে",
-          "incidentTimeSource": "Prothom Alo",
-          "locationText": "মহাসড়কে মাদারীপুরের রাজৈর উপজেলার, ঢাকা, বরিশাল, মাদারীপুর, সংঘর্ষের পর পুরো এলাকায়, এবং মাদারীপুরের রাজৈর উপজেলার, গোপালগঞ্জ"
+          "url": "https://www.prothomalo.com/bangladesh/district/kz3dhogam5"
         }
       ],
       "corroborationCount": 1,
@@ -1211,20 +1318,20 @@
       "alertEventId": "2b19b1a35a9092ce25624803f24340b3"
     },
     {
-      "title": "সাইবার হামলার শঙ্কায় মালয়েশিয়ার সব ব্যাংকে সীমিত করা হলো লেনদেন - dhakapost.com",
-      "summary": "সাইবার হামলার শঙ্কায় মালয়েশিয়ার সব ব্যাংকে সীমিত করা হলো লেনদেন dhakapost.com",
-      "link": "https://www.dhakapost.com/international/506559",
-      "publisherUrl": "https://www.dhakapost.com/international/506559",
-      "publishedAt": "2026-12-20T02:19:46+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
+      "title": "সাতক্ষীরায় আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১৫ - Jamuna Television",
+      "summary": "সাতক্ষীরায় আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১৫ Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670028",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670028",
+      "publishedAt": "2026-12-20T00:31:29+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
       "sourceEvidence": [
-        "dhakapost.com"
+        "Jamuna Television"
       ],
       "sourceLinks": [
         {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/international/506559"
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670028"
         }
       ],
       "category": "Bangladesh",
@@ -1232,30 +1339,30 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "dhakapost.com",
-          "title": "সাইবার হামলার শঙ্কায় মালয়েশিয়ার সব ব্যাংকে সীমিত করা হলো লেনদেন - dhakapost.com",
-          "summary": "সাইবার হামলার শঙ্কায় মালয়েশিয়ার সব ব্যাংকে সীমিত করা হলো লেনদেন dhakapost.com",
-          "url": "https://www.dhakapost.com/international/506559"
+          "name": "Jamuna Television",
+          "title": "সাতক্ষীরায় আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১৫ - Jamuna Television",
+          "summary": "সাতক্ষীরায় আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১৫ Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670028"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "0f6ae365a97e360c7cc7c6eb8ee24a7d"
+      "alertEventId": "5d1d7da570e721a94e139b11a4c8ec6b"
     },
     {
-      "title": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৮ - dhakapost.com",
-      "summary": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৮ dhakapost.com",
-      "link": "https://www.dhakapost.com/country/506535",
-      "publisherUrl": "https://www.dhakapost.com/country/506535",
-      "publishedAt": "2026-12-19T17:45:57+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
+      "title": "চট্টগ্রামে আধিপত্য বিস্তারে দু'গ্রুপের সংঘর্ষে যুবদল কর্মীকে কুপিয়ে হত্যা - Jamuna Television",
+      "summary": "চট্টগ্রামে আধিপত্য বিস্তারে দু'গ্রুপের সংঘর্ষে যুবদল কর্মীকে কুপিয়ে হত্যা Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/588142",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/588142",
+      "publishedAt": "2026-12-19T18:34:43+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
       "sourceEvidence": [
-        "dhakapost.com"
+        "Jamuna Television"
       ],
       "sourceLinks": [
         {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/506535"
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/588142"
         }
       ],
       "category": "Bangladesh",
@@ -1263,14 +1370,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "dhakapost.com",
-          "title": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৮ - dhakapost.com",
-          "summary": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৮ dhakapost.com",
-          "url": "https://www.dhakapost.com/country/506535"
+          "name": "Jamuna Television",
+          "title": "চট্টগ্রামে আধিপত্য বিস্তারে দু'গ্রুপের সংঘর্ষে যুবদল কর্মীকে কুপিয়ে হত্যা - Jamuna Television",
+          "summary": "চট্টগ্রামে আধিপত্য বিস্তারে দু'গ্রুপের সংঘর্ষে যুবদল কর্মীকে কুপিয়ে হত্যা Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/588142"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "6263bd8e7653e173267ff4e0d32bd2e0"
+      "alertEventId": "52f8020825355aad9ca3cd8cbf6406cb"
     },
     {
       "title": "আনোয়ারা কালাবিবির দিঘি এলাকায় নিয়ন্ত্রণ হারিয়ে বাস খাদে, একাধিক যাত্রী আহত",
@@ -1333,37 +1440,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "23afae36e884155644a3074ded3a1572"
-    },
-    {
-      "title": "গোপালগঞ্জ-মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ.লীগের সংঘর্ষ, নিহত বেড়ে ৬ - dhakapost.com",
-      "summary": "গোপালগঞ্জ-মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ.লীগের সংঘর্ষ, নিহত বেড়ে ৬ dhakapost.com",
-      "link": "https://www.dhakapost.com/country/506496",
-      "publisherUrl": "https://www.dhakapost.com/country/506496",
-      "publishedAt": "2026-12-19T14:11:49+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/506496"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "গোপালগঞ্জ-মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ.লীগের সংঘর্ষ, নিহত বেড়ে ৬ - dhakapost.com",
-          "summary": "গোপালগঞ্জ-মাদারীপুরে আইনশৃঙ্খলা বাহিনীর সঙ্গে আ.লীগের সংঘর্ষ, নিহত বেড়ে ৬ dhakapost.com",
-          "url": "https://www.dhakapost.com/country/506496"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ce6dc91ef606fe2209e80ee52809189f"
     },
     {
       "title": "সন্ত্রাসী হামলায় কুতুবজোম বিএনপির সদস্যসচিব আলমগীর চৌধুরীর মৃত্যু",
@@ -1532,37 +1608,6 @@
       "alertEventId": "f5d998614e85883196288bfa1cdb6d68"
     },
     {
-      "title": "গোপালগঞ্জে যৌথ বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ৩ - dhakapost.com",
-      "summary": "গোপালগঞ্জে যৌথ বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ৩ dhakapost.com",
-      "link": "https://www.dhakapost.com/country/506450",
-      "publisherUrl": "https://www.dhakapost.com/country/506450",
-      "publishedAt": "2026-12-19T10:52:55+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/506450"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "গোপালগঞ্জে যৌথ বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ৩ - dhakapost.com",
-          "summary": "গোপালগঞ্জে যৌথ বাহিনীর সঙ্গে আ.লীগের সংঘর্ষে নিহত ৩ dhakapost.com",
-          "url": "https://www.dhakapost.com/country/506450"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "a77ef24d0af9aa23b50e47877bccb070"
-    },
-    {
       "title": "সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু",
       "summary": "চট্টগ্রামের সীতাকুণ্ডে গভীর রাতে বৈদ্যুতিক শর্টসার্কিট থেকে লাগা আগুনে পুড়ে ৫৫ বছর বয়সি এক নারীর মৃত্যু হয়েছে। এ ঘটনায় একটি বসতঘর ও দুটি খড়ের গাদা ভস্মীভূত হলেও পরিবারের অন্য সদস্যরা প্রাণে বেঁচে গেছেন। শুক্রবার দিবাগত রাত ২টা ৪৫ মিনিটে উপজেলার বাড়বকুণ্ড ইউনিয়নের দক্ষিণ নড়ালিয়া গ্রামের আমান উল্লাহ হাজীবাড়িতে এ অগ্নিকাণ্ড ঘটে। নিহত নারী ওই গ্রামের […] The post সীতাকুণ্ডে বসতঘরে আগুন, ঘুমন্ত নারীর মৃত্যু appeared first on চট্টগ্রাম নিউজ .",
       "link": "https://chattogramnews.com/archives/162643",
@@ -1592,6 +1637,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "c457a5b371eb0583323b942fde8f17ca"
+    },
+    {
+      "title": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ. লীগ কর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ২ - Jamuna Television",
+      "summary": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ. লীগ কর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ২ Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670003",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670003",
+      "publishedAt": "2026-12-19T10:31:28+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670003"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ. লীগ কর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ২ - Jamuna Television",
+          "summary": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ. লীগ কর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষ, নিহত ২ Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670003"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "dfe28fa2059cf62f073b9ddde493feaf"
     },
     {
       "title": "গোপালগঞ্জে আ.লীগ-যৌথবাহিনীর সংঘর্ষে নিহত ৩, আহত ৩০ - Channel 24",
