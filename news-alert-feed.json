@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-20T15:50:47.535700+00:00",
-  "updatedAt": "2026-12-20T15:50:47.535700+00:00",
+  "generatedAt": "2026-12-20T16:00:51.071734+00:00",
+  "updatedAt": "2026-12-20T16:00:51.071734+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
+  "fallbackHealthySourceCount": 33,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -332,17 +332,17 @@
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jamuna TV",
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "BD24Live",
@@ -840,8 +840,41 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 38,
+  "candidateCount": 35,
   "alertItems": [
+    {
+      "title": "গোপালগঞ্জে শনিবার সংঘর্ষের পর ৭ বাস–ট্রাকে আগুন দেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীরা",
+      "summary": "",
+      "link": "https://www.prothomalo.com/bangladesh/district/owdtblku2v",
+      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/owdtblku2v",
+      "publishedAt": "2026-12-20T15:53:01+00:00",
+      "source": "Prothom Alo",
+      "publisherName": "Prothom Alo",
+      "sourceEvidence": [
+        "Prothom Alo"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/owdtblku2v"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Prothom Alo",
+          "title": "গোপালগঞ্জে শনিবার সংঘর্ষের পর ৭ বাস–ট্রাকে আগুন দেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীরা",
+          "summary": "",
+          "url": "https://www.prothomalo.com/bangladesh/district/owdtblku2v",
+          "incidentDateText": "২০ ডিসেম্বর ২০২৬",
+          "locationText": "গোপালগঞ্জের মুকসুদপুরের বরইতলা এলাকায়, গোপালগঞ্জ, বরিশাল মহাসড়কের মুকসুদপুর উপজেলার, ঢাকা, বরিশাল, বরইতলা এলাকায়"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "171f6c08f52b5911a7a2686a49d0f651"
+    },
     {
       "title": "ব্রাহ্মণবাড়িয়ার টেটা যুদ্ধ নিয়ে রুমিন ফারহানার বিস্ফোরণ | The Untold Podcast | Ekattor TV",
       "summary": "",
@@ -942,79 +975,6 @@
       "alertEventId": "e738f7701a5ba9c0e3adc6336c696e13"
     },
     {
-      "title": "বিএনপিপন্থি আইনজীবী নেতার ওপর ছাত্রদল-যুবদলের হামলা, অপহরণচেষ্টা",
-      "summary": "কক্সবাজার জেলা আইনজীবী সমিতির বিএনপিপন্থি সভাপতি আব্দুল মন্নানকে মারধর করার অভিযোগ উঠেছে ছাত্রদল ও যুবদলের একদল নেতাকর্মীর...",
-      "link": "https://www.jagonews24.com/country/news/1192181",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1192181",
-      "publishedAt": "2026-12-20T15:15:19+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24",
-        "Risingbd.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1192181"
-        },
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/676594"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "বিএনপিপন্থি আইনজীবী নেতার ওপর ছাত্রদল-যুবদলের হামলা, অপহরণচেষ্টা",
-          "summary": "কক্সবাজার জেলা আইনজীবী সমিতির বিএনপিপন্থি সভাপতি আব্দুল মন্নানকে মারধর করার অভিযোগ উঠেছে ছাত্রদল ও যুবদলের একদল নেতাকর্মীর...",
-          "url": "https://www.jagonews24.com/country/news/1192181"
-        },
-        {
-          "name": "Risingbd.com",
-          "title": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা - Risingbd.com",
-          "summary": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/676594"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "6ebe535df7c894976b1a07c561a2b613"
-    },
-    {
-      "title": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড - Ajker Patrika",
-      "summary": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/sports/cricket/ajpp21t8lox4d",
-      "publisherUrl": "https://www.ajkerpatrika.com/sports/cricket/ajpp21t8lox4d",
-      "publishedAt": "2026-12-20T14:59:11+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/sports/cricket/ajpp21t8lox4d"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড - Ajker Patrika",
-          "summary": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/sports/cricket/ajpp21t8lox4d"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "63e3876fd4a0ae34c71c1d3671986ad4"
-    },
-    {
       "title": "নোয়াখালীতে নিষিদ্ধ আ.লীগের মশাল মিছিল, ককটেল বিস্ফোরণ",
       "summary": "নোয়াখালীতে নিষিদ্ধ আ.লীগের মশাল মিছিল, ককটেল বিস্ফোরণ",
       "link": "https://www.jagonews24.com/country/news/1192175",
@@ -1069,17 +1029,12 @@
       "source": "UNB",
       "publisherName": "UNB",
       "sourceEvidence": [
-        "UNB",
-        "Jamuna Television"
+        "UNB"
       ],
       "sourceLinks": [
         {
           "name": "UNB",
           "url": "https://unb.com.bd/video/10368/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%96%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A7%A9%E0%A7%A6%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A7%9F-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0---Chapainawabganj---UNB"
-        },
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670056"
         }
       ],
       "category": "Bangladesh",
@@ -1093,19 +1048,13 @@
           "url": "https://unb.com.bd/video/10368/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%96%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A7%A9%E0%A7%A6%E0%A6%9F%E0%A6%BF-%E0%A6%B8%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A7%9F-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0---Chapainawabganj---UNB"
         },
         {
-          "name": "Jamuna Television",
-          "title": "‎চাঁপাইনবাবগঞ্জের শিবগঞ্জ থেকে ৩০টি ককটেল উদ্ধার করেছে এসআরবি - Jamuna Television",
-          "summary": "‎চাঁপাইনবাবগঞ্জের শিবগঞ্জ থেকে ৩০টি ককটেল উদ্ধার করেছে এসআরবি Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670056"
-        },
-        {
           "name": "UNB",
           "title": "চাঁপাইনবাবগঞ্জে আখক্ষেত থেকে ৩০ ককটেল উদ্ধার - United News of Bangladesh",
           "summary": "চাঁপাইনবাবগঞ্জে আখক্ষেত থেকে ৩০ ককটেল উদ্ধার United News of Bangladesh",
           "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%96%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A7%A9%E0%A7%A6-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0/116957"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "alertEventId": "8396dd7165b268f914df6bc73c684647"
     },
     {
@@ -1164,7 +1113,8 @@
           "name": "Dainik Azadi",
           "title": "ফটিকছড়ি উপজেলা পরিষদের ফটকে ককটেল বিস্ফোরণের ভিডিও ফেসবুকে, ‘জয় বাংলা’ স্লোগান",
           "summary": "চট্টগ্রামের ফটিকছড়ি উপজেলা পরিষদের ফটক ও উপজেলা ভূমি অফিসের সামনে ককটেল বিস্ফোরণের দুটি ভিডিও সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়েছে। ভিডিওতে হেলমেট পরা এক যুবককে বিস্ফোরণ ঘটাতে দেখা গেছে। এ নিয়ে এলাকায় আলোচনা চলছে। আজ রবিবার (২০ ডিসেম্বর) দুপুরে নিষিদ্ধ ঘোষিত ছাত্রলীগের চট্টগ্রাম উত্তর জেলা শাখার সাধারণ সম্পাদক মো. রেজাউল করিমের ব্যবহৃত ফেসবুক অ্যাকাউন্ট থেকে ভিডিও দুটি […] The post ফটিকছড়ি উপজেলা পরিষদের ফটকে ককটেল বিস্ফোরণের ভিডিও ফেসবুকে, ‘জয় বাংলা’ স্লোগান appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/fatikchhari-upazila-parishad-cocktail-blast-video/"
+          "url": "https://dainikazadi.net/fatikchhari-upazila-parishad-cocktail-blast-video/",
+          "incidentDateText": "রবিবার (২০ ডিসেম্বর)"
         }
       ],
       "corroborationCount": 1,
@@ -1231,6 +1181,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "5c99b2f10ac13ed59b685387afcb94e5"
+    },
+    {
+      "title": "সেই সংসদ সদস্যের বাড়িতে গুলিবর্ষণের নেতৃত্বে ছিল রায়হান - Dhaka Tribune Bangla",
+      "summary": "সেই সংসদ সদস্যের বাড়িতে গুলিবর্ষণের নেতৃত্বে ছিল রায়হান Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115259/%E0%A6%B8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115259/%E0%A6%B8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2",
+      "publishedAt": "2026-12-20T10:16:22+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115259/%E0%A6%B8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "সেই সংসদ সদস্যের বাড়িতে গুলিবর্ষণের নেতৃত্বে ছিল রায়হান - Dhaka Tribune Bangla",
+          "summary": "সেই সংসদ সদস্যের বাড়িতে গুলিবর্ষণের নেতৃত্বে ছিল রায়হান Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115259/%E0%A6%B8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "782c964d7cea1054d2c410d5d55d8104"
     },
     {
       "title": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৯, তিন জেলায় আওয়ামী লীগের অবরোধে অচল মহাসড়ক - United News of Bangladesh",
@@ -1851,37 +1832,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "1cd65deda39e80b095066f5706db9109"
-    },
-    {
-      "title": "চট্টগ্রামে আধিপত্য বিস্তারে দু'গ্রুপের সংঘর্ষে যুবদল কর্মীকে কুপিয়ে হত্যা - Jamuna Television",
-      "summary": "চট্টগ্রামে আধিপত্য বিস্তারে দু'গ্রুপের সংঘর্ষে যুবদল কর্মীকে কুপিয়ে হত্যা Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/588142",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/588142",
-      "publishedAt": "2026-12-19T18:34:43+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/588142"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "চট্টগ্রামে আধিপত্য বিস্তারে দু'গ্রুপের সংঘর্ষে যুবদল কর্মীকে কুপিয়ে হত্যা - Jamuna Television",
-          "summary": "চট্টগ্রামে আধিপত্য বিস্তারে দু'গ্রুপের সংঘর্ষে যুবদল কর্মীকে কুপিয়ে হত্যা Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/588142"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "52f8020825355aad9ca3cd8cbf6406cb"
     },
     {
       "title": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৮ - dhakapost.com",
