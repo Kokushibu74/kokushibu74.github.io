@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-20T02:41:05.613034+00:00",
-  "updatedAt": "2026-12-20T02:41:05.613034+00:00",
+  "generatedAt": "2026-12-20T02:55:51.818557+00:00",
+  "updatedAt": "2026-12-20T02:55:51.818557+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 18,
-  "fallbackHealthySourceCount": 37,
-  "directFailedSourceCount": 37,
-  "fallbackOnlySourceCount": 37,
-  "fallbackWithItemsSourceCount": 28,
-  "fallbackZeroItemsSourceCount": 9,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 28,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Azadi",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 5,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 33,
+  "candidateCount": 34,
   "alertItems": [
+    {
+      "title": "সদরঘাটে বাড়তি চাপ ছিল লঞ্চযাত্রীদের",
+      "summary": "মাদারীপুর ও গোপালগঞ্জে সংঘর্ষের জেরে ঢাকা-বরিশাল মহাসড়কে বাস চলাচল ব্যাহত হয়েছে। এতে দক্ষিণাঞ্চলের যাত্রীদের বাড়তি চাপ পড়েছে সদরঘাট লঞ্চ টার্মিনালে।",
+      "link": "https://www.jagonews24.com/national/news/1191897",
+      "publisherUrl": "https://www.jagonews24.com/national/news/1191897",
+      "publishedAt": "2026-12-20T02:48:37+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1191897"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "সদরঘাটে বাড়তি চাপ ছিল লঞ্চযাত্রীদের",
+          "summary": "মাদারীপুর ও গোপালগঞ্জে সংঘর্ষের জেরে ঢাকা-বরিশাল মহাসড়কে বাস চলাচল ব্যাহত হয়েছে। এতে দক্ষিণাঞ্চলের যাত্রীদের বাড়তি চাপ পড়েছে সদরঘাট লঞ্চ টার্মিনালে।",
+          "url": "https://www.jagonews24.com/national/news/1191897"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "5ec9c8041b10d1a3576d05f2bdfc41f5"
+    },
     {
       "title": "‘জয় বাংলা’ স্লোগান দিয়ে উপজেলা পরিষদে আগুন দেওয়ার ভিডিও ভাইরাল",
       "summary": "চট্টগ্রামের সীতাকুণ্ড উপজেলা পরিষদের প্রধান ফটকে আগুন দেওয়ার একটি ভিডিও সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়েছে। ভিডিওতে এক ব্যক্তিকে ফটকের দুই পাশে পেট্রলজাতীয় তরল ঢেলে...",
@@ -1092,9 +1123,7 @@
           "name": "Banglanews24",
           "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৯ - Banglanews24",
           "summary": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৯ Banglanews24",
-          "url": "https://www.banglanews24.com/politics/news/bd/1700908.details",
-          "incidentDateText": "১৯ ডিসেম্বর",
-          "locationText": "খবর রাজধানীতে সাবেক উপজেলা, গোপালগঞ্জ, মাদারীপুর"
+          "url": "https://www.banglanews24.com/politics/news/bd/1700908.details"
         }
       ],
       "corroborationCount": 1,
@@ -1160,11 +1189,7 @@
           "name": "Jago News 24",
           "title": "সংঘর্ষের পর ঢাকা-বরিশাল সড়কে যানবাহনের দীর্ঘ সারি, দুর্ভোগে যাত্রীরা",
           "summary": "সংঘর্ষের পর ঢাকা-বরিশাল সড়কে যানবাহনের দীর্ঘ সারি, দুর্ভোগে যাত্রীরা",
-          "url": "https://www.jagonews24.com/country/news/1191866",
-          "incidentDateText": "শনিবার (১৯ ডিসেম্বর)",
-          "incidentTimeText": "রাত ৮টা",
-          "incidentTimeSource": "Jago News 24",
-          "locationText": "সংঘর্ষের পর থেকে এলাকায়, আশপাশের এলাকায়, রাজৈর থানার"
+          "url": "https://www.jagonews24.com/country/news/1191866"
         }
       ],
       "corroborationCount": 1,
