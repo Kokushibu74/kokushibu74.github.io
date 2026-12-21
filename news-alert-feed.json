@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-20T23:55:50.965869+00:00",
-  "updatedAt": "2026-12-20T23:55:50.965869+00:00",
+  "generatedAt": "2026-12-21T00:10:20.886495+00:00",
+  "updatedAt": "2026-12-21T00:10:20.886495+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 51,
-  "failedSourceCount": 4,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 31,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 31,
-  "fallbackWithItemsSourceCount": 23,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 36,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 11,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Kaler Kantho",
@@ -172,12 +172,12 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 1,
+      "fallbackItems": 0,
       "directHealthy": false,
       "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "New Age",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 23,
+      "fallbackItems": 22,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -242,17 +242,17 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Samakal",
@@ -347,17 +347,17 @@
     {
       "name": "Jamuna TV",
       "domain": "jamuna.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Ekattor TV",
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "The Business Post",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,73 +840,8 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 24,
+  "candidateCount": 28,
   "alertItems": [
-    {
-      "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত ৯, জানাল পুলিশ",
-      "summary": "গোপালগঞ্জের মুকসুদপুর ও মাদারীপুরের রাজৈরে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে কার্যক্রমে নিষেধাজ্ঞা থাকা আওয়ামী লীগের নেতাকর্মীদের সংঘর্ষে নয়জন নিহত হয়েছেন বলে জানিয়েছে পুলিশ। গত শনিবারের এই সংঘর্ষের পর দুই জেলার বিভিন্ন সড়কে অবরোধ, বিক্ষোভ ও লকডাউন কর্মসূচি অব্যাহত রয়েছে। সড়কে গাছের গুঁড়ি, বাঁশ ও বিভিন্ন সামগ্রী ফেলে যান চলাচল বন্ধ করে দেওয়া হয়েছে। কোথাও কোথাও টায়ার […] The post গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত ৯, জানাল পুলিশ appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/%e0%a6%97%e0%a7%8b%e0%a6%aa%e0%a6%be%e0%a6%b2%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c-%e0%a6%ae%e0%a6%be%e0%a6%a6%e0%a6%be%e0%a6%b0%e0%a7%80%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%b8%e0%a6%82-2/",
-      "publisherUrl": "https://dainikazadi.net/%e0%a6%97%e0%a7%8b%e0%a6%aa%e0%a6%be%e0%a6%b2%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c-%e0%a6%ae%e0%a6%be%e0%a6%a6%e0%a6%be%e0%a6%b0%e0%a7%80%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%b8%e0%a6%82-2/",
-      "publishedAt": "2026-12-20T23:26:35+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/%e0%a6%97%e0%a7%8b%e0%a6%aa%e0%a6%be%e0%a6%b2%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c-%e0%a6%ae%e0%a6%be%e0%a6%a6%e0%a6%be%e0%a6%b0%e0%a7%80%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%b8%e0%a6%82-2/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত ৯, জানাল পুলিশ",
-          "summary": "গোপালগঞ্জের মুকসুদপুর ও মাদারীপুরের রাজৈরে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে কার্যক্রমে নিষেধাজ্ঞা থাকা আওয়ামী লীগের নেতাকর্মীদের সংঘর্ষে নয়জন নিহত হয়েছেন বলে জানিয়েছে পুলিশ। গত শনিবারের এই সংঘর্ষের পর দুই জেলার বিভিন্ন সড়কে অবরোধ, বিক্ষোভ ও লকডাউন কর্মসূচি অব্যাহত রয়েছে। সড়কে গাছের গুঁড়ি, বাঁশ ও বিভিন্ন সামগ্রী ফেলে যান চলাচল বন্ধ করে দেওয়া হয়েছে। কোথাও কোথাও টায়ার […] The post গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত ৯, জানাল পুলিশ appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/%e0%a6%97%e0%a7%8b%e0%a6%aa%e0%a6%be%e0%a6%b2%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c-%e0%a6%ae%e0%a6%be%e0%a6%a6%e0%a6%be%e0%a6%b0%e0%a7%80%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%b8%e0%a6%82-2/",
-          "locationText": "বলে জানিয়েছে রাজৈর থানা, ঢাকা, মাদারীপুরের বিভিন্ন এলাকায়, গোপালগঞ্জ, মাদারীপুর"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "d35884e4a184a8a8153939bc4d346ad2"
-    },
-    {
-      "title": "ইনানীর সেই গ্যাস কূপের মুখ স্থায়ীভাবে বন্ধ",
-      "summary": "কক্সবাজারের উখিয়ার ইনানীতে ভূগর্ভস্থ গ্যাস উদ্‌গিরণ ও আগুনের ঘটনায় সৃষ্ট আতঙ্ক এবং দীর্ঘদিনের অচলাবস্থার অবসান হয়েছে। সেই কূপটি স্থায়ীভাবে বন্ধ করে দিয়েছে বাপেক্স। এর ফলে নিরাপত্তার ঘাটতি পুরোপুরি কেটে গেছে। তাই অবশেষে এক মাস ২৩ দিন পর রোববার (২০ ডিসেম্বর) সড়কটি খুলে দেওয়া হয়েছে। একই সঙ্গে প্রত্যাহার করা হয়েছে প্রশাসনের জারি করা ১৪৪ ধারা। নলকূপ […] The post ইনানীর সেই গ্যাস কূপের মুখ স্থায়ীভাবে বন্ধ appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/%e0%a6%87%e0%a6%a8%e0%a6%be%e0%a6%a8%e0%a7%80%e0%a6%b0-%e0%a6%b8%e0%a7%87%e0%a6%87-%e0%a6%97%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b8-%e0%a6%95%e0%a7%82%e0%a6%aa%e0%a7%87%e0%a6%b0-%e0%a6%ae%e0%a7%81/",
-      "publisherUrl": "https://dainikazadi.net/%e0%a6%87%e0%a6%a8%e0%a6%be%e0%a6%a8%e0%a7%80%e0%a6%b0-%e0%a6%b8%e0%a7%87%e0%a6%87-%e0%a6%97%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b8-%e0%a6%95%e0%a7%82%e0%a6%aa%e0%a7%87%e0%a6%b0-%e0%a6%ae%e0%a7%81/",
-      "publishedAt": "2026-12-20T23:26:15+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/%e0%a6%87%e0%a6%a8%e0%a6%be%e0%a6%a8%e0%a7%80%e0%a6%b0-%e0%a6%b8%e0%a7%87%e0%a6%87-%e0%a6%97%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b8-%e0%a6%95%e0%a7%82%e0%a6%aa%e0%a7%87%e0%a6%b0-%e0%a6%ae%e0%a7%81/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "ইনানীর সেই গ্যাস কূপের মুখ স্থায়ীভাবে বন্ধ",
-          "summary": "কক্সবাজারের উখিয়ার ইনানীতে ভূগর্ভস্থ গ্যাস উদ্‌গিরণ ও আগুনের ঘটনায় সৃষ্ট আতঙ্ক এবং দীর্ঘদিনের অচলাবস্থার অবসান হয়েছে। সেই কূপটি স্থায়ীভাবে বন্ধ করে দিয়েছে বাপেক্স। এর ফলে নিরাপত্তার ঘাটতি পুরোপুরি কেটে গেছে। তাই অবশেষে এক মাস ২৩ দিন পর রোববার (২০ ডিসেম্বর) সড়কটি খুলে দেওয়া হয়েছে। একই সঙ্গে প্রত্যাহার করা হয়েছে প্রশাসনের জারি করা ১৪৪ ধারা। নলকূপ […] The post ইনানীর সেই গ্যাস কূপের মুখ স্থায়ীভাবে বন্ধ appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/%e0%a6%87%e0%a6%a8%e0%a6%be%e0%a6%a8%e0%a7%80%e0%a6%b0-%e0%a6%b8%e0%a7%87%e0%a6%87-%e0%a6%97%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b8-%e0%a6%95%e0%a7%82%e0%a6%aa%e0%a7%87%e0%a6%b0-%e0%a6%ae%e0%a7%81/",
-          "incidentDateText": "২০ ডিসেম্বর",
-          "locationText": "ধরে গেলে আশপাশের এলাকায়"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "9fb26225bcc1b3980cc4da4a8a335f05"
-    },
     {
       "title": "শার্শায় রাতে বোমাবাজি, সকালে ককটেল সদৃশ বস্তু উদ্ধার",
       "summary": "যশোরের শার্শা উপজেলার বাগআঁচড়ায় লাল স্কচটেপে মোড়ানো ককটেল সদৃশ বস্তু উদ্ধার করেছে পুলিশ। এর আগে গভীর রাতে ওই এলাকায়...",
@@ -938,39 +873,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "88a65c1f4ffd1ee7f04eeea5c0612f05"
-    },
-    {
-      "title": "আনোয়ারায় শ্রমিকবাহী বাস উল্টে আহত ২৫, বাসচাপায় প্রাণ গেল তরুণী পম্পির",
-      "summary": "একই সন্ধ্যায় দুটি পৃথক সড়ক দুর্ঘটনা। একদিকে গার্মেন্টসের কাজ শেষে ঘরে ফেরার পথে শ্রমিকবাহী বাস উল্টে আহত হয়েছেন অন্তত ২৫ জন। অন্যদিকে, সড়কে প্রাণ হারিয়েছেন ২৫ বছর বয়সী এক তরুণী। মুহূর্তের দুর্ঘটনায় থেমে গেছে পম্পি চৌধুরীর জীবন। স্বজনদের কাছে তাঁর বাড়ি ফেরা আর হলো না। রোববার (২০ ডিসেম্বর) সন্ধ্যায় চট্টগ্রামের আনোয়ারায় ঘটে মর্মান্তিক এ […] The post আনোয়ারায় শ্রমিকবাহী বাস উল্টে আহত ২৫, বাসচাপায় প্রাণ গেল তরুণী পম্পির appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/anwara-bus-accident-25-workers-injured-woman-killed/",
-      "publisherUrl": "https://dainikazadi.net/anwara-bus-accident-25-workers-injured-woman-killed/",
-      "publishedAt": "2026-12-20T19:25:28+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/anwara-bus-accident-25-workers-injured-woman-killed/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "আনোয়ারায় শ্রমিকবাহী বাস উল্টে আহত ২৫, বাসচাপায় প্রাণ গেল তরুণী পম্পির",
-          "summary": "একই সন্ধ্যায় দুটি পৃথক সড়ক দুর্ঘটনা। একদিকে গার্মেন্টসের কাজ শেষে ঘরে ফেরার পথে শ্রমিকবাহী বাস উল্টে আহত হয়েছেন অন্তত ২৫ জন। অন্যদিকে, সড়কে প্রাণ হারিয়েছেন ২৫ বছর বয়সী এক তরুণী। মুহূর্তের দুর্ঘটনায় থেমে গেছে পম্পি চৌধুরীর জীবন। স্বজনদের কাছে তাঁর বাড়ি ফেরা আর হলো না। রোববার (২০ ডিসেম্বর) সন্ধ্যায় চট্টগ্রামের আনোয়ারায় ঘটে মর্মান্তিক এ […] The post আনোয়ারায় শ্রমিকবাহী বাস উল্টে আহত ২৫, বাসচাপায় প্রাণ গেল তরুণী পম্পির appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/anwara-bus-accident-25-workers-injured-woman-killed/",
-          "incidentDateText": "২০ ডিসেম্বর",
-          "locationText": "বিষয়ে কর্ণফুলী থানার"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "afd3534596c65b16104a442745c0eaae"
     },
     {
       "title": "সিরাজগঞ্জে অটোরিকশা-নসিমন সংঘর্ষে দাদি-নাতি নিহত",
@@ -1200,7 +1102,9 @@
           "name": "Jago News 24",
           "title": "নারায়ণগঞ্জে আ’লীগ-বিএনপির সংঘর্ষে আহত ১০, বাড়িঘর ভাঙচুর",
           "summary": "নারায়ণগঞ্জে আ’লীগ-বিএনপির সংঘর্ষে আহত ১০, বাড়িঘর ভাঙচুর",
-          "url": "https://www.jagonews24.com/country/news/1192183"
+          "url": "https://www.jagonews24.com/country/news/1192183",
+          "incidentDateText": "২০ ডিসেম্বর",
+          "locationText": "চেঙ্গাকান্দি এলাকায়, ঘটনাস্থলে থাকা উপস্থিত বাজারে, ফেরার পথে বারদী ইউনিয়ন, সোনারগাঁ থানার"
         }
       ],
       "corroborationCount": 1,
@@ -1300,6 +1204,68 @@
       "alertEventId": "fe92c1220dfeb3abe820fece13b46844"
     },
     {
+      "title": "আগুন-সন্ত্রাসমুক্ত শান্তিপূর্ণ বাংলাদেশ চাই - দেশ রূপান্তর",
+      "summary": "আগুন-সন্ত্রাসমুক্ত শান্তিপূর্ণ বাংলাদেশ চাই দেশ রূপান্তর",
+      "link": "https://www.deshrupantor.com/744044/%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%9A%E0%A6%BE%E0%A6%87",
+      "publisherUrl": "https://www.deshrupantor.com/744044/%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%9A%E0%A6%BE%E0%A6%87",
+      "publishedAt": "2026-12-20T12:40:14+00:00",
+      "source": "দেশ রূপান্তর",
+      "publisherName": "দেশ রূপান্তর",
+      "sourceEvidence": [
+        "দেশ রূপান্তর"
+      ],
+      "sourceLinks": [
+        {
+          "name": "দেশ রূপান্তর",
+          "url": "https://www.deshrupantor.com/744044/%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%9A%E0%A6%BE%E0%A6%87"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "দেশ রূপান্তর",
+          "title": "আগুন-সন্ত্রাসমুক্ত শান্তিপূর্ণ বাংলাদেশ চাই - দেশ রূপান্তর",
+          "summary": "আগুন-সন্ত্রাসমুক্ত শান্তিপূর্ণ বাংলাদেশ চাই দেশ রূপান্তর",
+          "url": "https://www.deshrupantor.com/744044/%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%9A%E0%A6%BE%E0%A6%87"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "6ba4333e9bb795955dd1758f49eaedd8"
+    },
+    {
+      "title": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা - Risingbd.com",
+      "summary": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা Risingbd.com",
+      "link": "https://www.risingbd.com/bangladesh/news/676594",
+      "publisherUrl": "https://www.risingbd.com/bangladesh/news/676594",
+      "publishedAt": "2026-12-20T12:24:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
+      "sourceEvidence": [
+        "Risingbd.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/676594"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Risingbd.com",
+          "title": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা - Risingbd.com",
+          "summary": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/676594"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "6ebe535df7c894976b1a07c561a2b613"
+    },
+    {
       "title": "সেই সংসদ সদস্যের বাড়িতে গুলিবর্ষণের নেতৃত্বে ছিল রায়হান - Dhaka Tribune Bangla",
       "summary": "সেই সংসদ সদস্যের বাড়িতে গুলিবর্ষণের নেতৃত্বে ছিল রায়হান Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115259/%E0%A6%B8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2",
@@ -1362,17 +1328,22 @@
       "alertEventId": "57a914d9636171a33868c50783ee919e"
     },
     {
-      "title": "চাঁপাইনবাবগঞ্জে আখক্ষেত থেকে ৩০ ককটেল উদ্ধার - United News of Bangladesh",
-      "summary": "চাঁপাইনবাবগঞ্জে আখক্ষেত থেকে ৩০ ককটেল উদ্ধার United News of Bangladesh",
-      "link": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%96%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A7%A9%E0%A7%A6-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0/116957",
-      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%96%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A7%A9%E0%A7%A6-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0/116957",
-      "publishedAt": "2026-12-20T09:57:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
+      "title": "‎চাঁপাইনবাবগঞ্জের শিবগঞ্জ থেকে ৩০টি ককটেল উদ্ধার করেছে এসআরবি - Jamuna Television",
+      "summary": "‎চাঁপাইনবাবগঞ্জের শিবগঞ্জ থেকে ৩০টি ককটেল উদ্ধার করেছে এসআরবি Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670056",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670056",
+      "publishedAt": "2026-12-20T09:58:55+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
       "sourceEvidence": [
+        "Jamuna Television",
         "UNB"
       ],
       "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670056"
+        },
         {
           "name": "UNB",
           "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%96%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A7%A9%E0%A7%A6-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0/116957"
@@ -1383,13 +1354,19 @@
       "isBreaking": true,
       "sourceStories": [
         {
+          "name": "Jamuna Television",
+          "title": "‎চাঁপাইনবাবগঞ্জের শিবগঞ্জ থেকে ৩০টি ককটেল উদ্ধার করেছে এসআরবি - Jamuna Television",
+          "summary": "‎চাঁপাইনবাবগঞ্জের শিবগঞ্জ থেকে ৩০টি ককটেল উদ্ধার করেছে এসআরবি Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670056"
+        },
+        {
           "name": "UNB",
           "title": "চাঁপাইনবাবগঞ্জে আখক্ষেত থেকে ৩০ ককটেল উদ্ধার - United News of Bangladesh",
           "summary": "চাঁপাইনবাবগঞ্জে আখক্ষেত থেকে ৩০ ককটেল উদ্ধার United News of Bangladesh",
           "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%96%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A7%A9%E0%A7%A6-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0/116957"
         }
       ],
-      "corroborationCount": 1,
+      "corroborationCount": 2,
       "alertEventId": "8396dd7165b268f914df6bc73c684647"
     },
     {
@@ -1455,6 +1432,37 @@
       "alertEventId": "fffa1451da5c8e88681379b64e881714"
     },
     {
+      "title": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে অগ্নিকাণ্ড; দগ্ধ ৩ - Jamuna Television",
+      "summary": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে অগ্নিকাণ্ড; দগ্ধ ৩ Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670040",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670040",
+      "publishedAt": "2026-12-20T06:18:55+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670040"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে অগ্নিকাণ্ড; দগ্ধ ৩ - Jamuna Television",
+          "summary": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে অগ্নিকাণ্ড; দগ্ধ ৩ Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670040"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "ab314b00262b0708bd660ae0b06a7ce8"
+    },
+    {
       "title": "নোয়াখালীতে আওয়ামী লীগের মশাল মিছিল, ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
       "summary": "নোয়াখালীতে আওয়ামী লীগের মশাল মিছিল, ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115237/%E0%A6%A8%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B6%E0%A6%BE%E0%A6%B2-%E0%A6%AE%E0%A6%BF%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
@@ -1517,6 +1525,37 @@
       "alertEventId": "f98f26188212bdf29eaf18bfa8de0917"
     },
     {
+      "title": "নারায়ণগঞ্জে গ্যাস বিস্ফোরণে একই পরিবারের ৩ জন দগ্ধ - Risingbd.com",
+      "summary": "নারায়ণগঞ্জে গ্যাস বিস্ফোরণে একই পরিবারের ৩ জন দগ্ধ Risingbd.com",
+      "link": "https://www.risingbd.com/bangladesh/news/676515",
+      "publisherUrl": "https://www.risingbd.com/bangladesh/news/676515",
+      "publishedAt": "2026-12-20T05:02:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
+      "sourceEvidence": [
+        "Risingbd.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/676515"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Risingbd.com",
+          "title": "নারায়ণগঞ্জে গ্যাস বিস্ফোরণে একই পরিবারের ৩ জন দগ্ধ - Risingbd.com",
+          "summary": "নারায়ণগঞ্জে গ্যাস বিস্ফোরণে একই পরিবারের ৩ জন দগ্ধ Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/676515"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "6c15a8a38b2e8c843fb6e368c6db076c"
+    },
+    {
       "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৭ - Dhaka Tribune Bangla",
       "summary": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৭ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115230/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AD",
@@ -1548,6 +1587,37 @@
       "alertEventId": "25806e65f12bd8c0a26ac996ee7f31b3"
     },
     {
+      "title": "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে অগ্নিকাণ্ড - Risingbd.com",
+      "summary": "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে অগ্নিকাণ্ড Risingbd.com",
+      "link": "https://www.risingbd.com/bangladesh/news/676509",
+      "publisherUrl": "https://www.risingbd.com/bangladesh/news/676509",
+      "publishedAt": "2026-12-20T04:06:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
+      "sourceEvidence": [
+        "Risingbd.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/676509"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Risingbd.com",
+          "title": "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে অগ্নিকাণ্ড - Risingbd.com",
+          "summary": "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে অগ্নিকাণ্ড Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/676509"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "66009b5be2d5c15e3a4618653cf85295"
+    },
+    {
       "title": "সাইবার হামলার শঙ্কায় মালয়েশিয়ার সব ব্যাংকে সীমিত করা হলো লেনদেন - dhakapost.com",
       "summary": "সাইবার হামলার শঙ্কায় মালয়েশিয়ার সব ব্যাংকে সীমিত করা হলো লেনদেন dhakapost.com",
       "link": "https://www.dhakapost.com/international/506559",
@@ -1577,6 +1647,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "0f6ae365a97e360c7cc7c6eb8ee24a7d"
+    },
+    {
+      "title": "সাতক্ষীরায় আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১৫ - Jamuna Television",
+      "summary": "সাতক্ষীরায় আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১৫ Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670028",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670028",
+      "publishedAt": "2026-12-20T00:31:29+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670028"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "সাতক্ষীরায় আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১৫ - Jamuna Television",
+          "summary": "সাতক্ষীরায় আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১৫ Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670028"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "5d1d7da570e721a94e139b11a4c8ec6b"
     }
   ]
 }
