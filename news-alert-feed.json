@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-21T12:15:30.950412+00:00",
-  "updatedAt": "2026-12-21T12:15:30.950412+00:00",
+  "generatedAt": "2026-12-21T12:25:33.096436+00:00",
+  "updatedAt": "2026-12-21T12:25:33.096436+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 55,
   "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 36,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 36,
   "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 9,
+  "fallbackZeroItemsSourceCount": 10,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 17,
+      "fallbackItems": 18,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 15,
+      "fallbackItems": 16,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -559,7 +559,7 @@
       "domain": "sangbad.net.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
+      "directError": "feed redirected outside its publisher domain",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "[Errno 104] Connection reset by peer",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -843,6 +843,49 @@
   "candidateCount": 38,
   "alertItems": [
     {
+      "title": "সাইবার হামলার ঝুঁকিতে ব্যাংক খাত, কতটা প্রস্তুত বাংলাদেশ? | Banking Cyber Security | Ekattor TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=hE9jMj1TgwE",
+      "publisherUrl": "https://www.youtube.com/watch?v=hE9jMj1TgwE",
+      "publishedAt": "2026-12-21T12:18:45+00:00",
+      "source": "Ekattor TV",
+      "publisherName": "Ekattor TV",
+      "sourceEvidence": [
+        "Ekattor TV",
+        "Prothom Alo"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ekattor TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=hE9jMj1TgwE"
+        },
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/h2bz4gq2ja"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ekattor TV",
+          "title": "সাইবার হামলার ঝুঁকিতে ব্যাংক খাত, কতটা প্রস্তুত বাংলাদেশ? | Banking Cyber Security | Ekattor TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=hE9jMj1TgwE"
+        },
+        {
+          "name": "Prothom Alo",
+          "title": "এআইয়ের যুগে সাইবার হামলা মোকাবিলায় কতটা প্রস্তুত বাংলাদেশ",
+          "summary": "",
+          "url": "https://www.prothomalo.com/bangladesh/h2bz4gq2ja",
+          "incidentDateText": "২১ ডিসেম্বর ২০২৬"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "a221403faa4c4559d90ab0c6c467cc3a"
+    },
+    {
       "title": "সরানো হলো মাদারীপুরের এসপিকে",
       "summary": "মাদারীপুরে আওয়ামী লীগের লকডাউন ঘিরে সংঘর্ষ ও হতাহতের পর পুলিশ সুপার মো. ফজলে এলাহীকে এসবিতে বদলি করা হয়েছে। নতুন এসপি হয়েছেন শাহ মো. আব্দুর রউফ।",
       "link": "https://www.jagonews24.com/national/news/1192481",
@@ -872,37 +915,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "24adf25c807041932765abd54cffeb07"
-    },
-    {
-      "title": "ফটিকছড়িতে চুলার আগুনে বসতঘর পুড়ে ছাই, ক্ষতি ১০ লাখ টাকা",
-      "summary": "চট্টগ্রামের ফটিকছড়িতে রান্নার চুলা থেকে সৃষ্ট অগ্নিকাণ্ডে একটি বসতঘর সম্পূর্ণ পুড়ে গেছে। এতে আনুমানিক ১০ লাখ টাকার ক্ষয়ক্ষতি হয়েছে বলে...",
-      "link": "https://www.jagonews24.com/national/news/1192473",
-      "publisherUrl": "https://www.jagonews24.com/national/news/1192473",
-      "publishedAt": "2026-12-21T12:01:25+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1192473"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "ফটিকছড়িতে চুলার আগুনে বসতঘর পুড়ে ছাই, ক্ষতি ১০ লাখ টাকা",
-          "summary": "চট্টগ্রামের ফটিকছড়িতে রান্নার চুলা থেকে সৃষ্ট অগ্নিকাণ্ডে একটি বসতঘর সম্পূর্ণ পুড়ে গেছে। এতে আনুমানিক ১০ লাখ টাকার ক্ষয়ক্ষতি হয়েছে বলে...",
-          "url": "https://www.jagonews24.com/national/news/1192473"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "aa24cd29f3e70aa69123d95487edf81e"
     },
     {
       "title": "সাইবার হামলার শঙ্কায় সীমিতভাবে চলছে আর্থিক খাতের কিছু সেবা: অর্থমন্ত্রী - United News of Bangladesh",
@@ -1023,8 +1035,7 @@
           "name": "Daily Naya Diganta",
           "title": "বড় ধরনের সাইবার হামলা বা আর্থিক ক্ষতির তথ্য পায়নি বাংলাদেশ ব্যাংক - Daily Naya Diganta",
           "summary": "বড় ধরনের সাইবার হামলা বা আর্থিক ক্ষতির তথ্য পায়নি বাংলাদেশ ব্যাংক Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/last-page/1080511",
-          "incidentDateText": "সোমবার (২১ ডিসেম্বর)"
+          "url": "https://dailynayadiganta.com/post/last-page/1080511"
         }
       ],
       "corroborationCount": 2,
@@ -1796,37 +1807,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "6ba4333e9bb795955dd1758f49eaedd8"
-    },
-    {
-      "title": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা - Risingbd.com",
-      "summary": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা Risingbd.com",
-      "link": "https://www.risingbd.com/bangladesh/news/676594",
-      "publisherUrl": "https://www.risingbd.com/bangladesh/news/676594",
-      "publishedAt": "2026-12-20T12:24:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
-      "sourceEvidence": [
-        "Risingbd.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/676594"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Risingbd.com",
-          "title": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা - Risingbd.com",
-          "summary": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/676594"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "6ebe535df7c894976b1a07c561a2b613"
     }
   ]
 }
