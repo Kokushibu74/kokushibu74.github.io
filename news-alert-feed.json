@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-21T01:20:48.383138+00:00",
-  "updatedAt": "2026-12-21T01:20:48.383138+00:00",
+  "generatedAt": "2026-12-21T01:30:49.003625+00:00",
+  "updatedAt": "2026-12-21T01:30:49.003625+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 25,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 33,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 23,
   "fallbackZeroItemsSourceCount": 10,
   "sourceHealth": [
     {
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 23,
+      "fallbackItems": 21,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -332,17 +332,17 @@
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jamuna TV",
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 29,
+      "fallbackItems": 27,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -392,24 +392,9 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Bhorer Kagoj",
-      "domain": "bhorerkagoj.com",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -418,6 +403,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Bhorer Kagoj",
+      "domain": "bhorerkagoj.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Bonik Barta",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 29,
+  "candidateCount": 28,
   "alertItems": [
     {
       "title": "শার্শায় রাতে বোমাবাজি, সকালে ককটেল সদৃশ বস্তু উদ্ধার",
@@ -1045,8 +1045,7 @@
       "publisherName": "Jago News 24",
       "sourceEvidence": [
         "Jago News 24",
-        "Ajker Patrika",
-        "Barta 24"
+        "Ajker Patrika"
       ],
       "sourceLinks": [
         {
@@ -1056,10 +1055,6 @@
         {
           "name": "Ajker Patrika",
           "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y"
-        },
-        {
-          "name": "Barta 24",
-          "url": "https://barta24.com/details/archive/353305"
         }
       ],
       "category": "Bangladesh",
@@ -1080,16 +1075,10 @@
           "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y",
           "incidentDateText": "২০ ডিসেম্বর ২০২৬",
           "locationText": "নাটোর সদর থানা, নাটোর"
-        },
-        {
-          "name": "Barta 24",
-          "title": "নাটোরে জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ - Barta 24",
-          "summary": "নাটোরে জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ Barta 24",
-          "url": "https://barta24.com/details/archive/353305"
         }
       ],
-      "corroborationCount": 3,
-      "alertEventId": "0c529b84b351d3c01f5ecc1d42e69ee8"
+      "corroborationCount": 2,
+      "alertEventId": "7b21399f330adb3335d5666452ea0545"
     },
     {
       "title": "খুলনায় একটি কারখানার ফটকে এলোপাতাড়ি গুলি, নিরাপত্তাকর্মী গুলিবিদ্ধ | Khulna | Fire | Jamuna TV",
@@ -1147,7 +1136,9 @@
           "name": "Jago News 24",
           "title": "নারায়ণগঞ্জে আ’লীগ-বিএনপির সংঘর্ষে আহত ১০, বাড়িঘর ভাঙচুর",
           "summary": "নারায়ণগঞ্জে আ’লীগ-বিএনপির সংঘর্ষে আহত ১০, বাড়িঘর ভাঙচুর",
-          "url": "https://www.jagonews24.com/country/news/1192183"
+          "url": "https://www.jagonews24.com/country/news/1192183",
+          "incidentDateText": "২০ ডিসেম্বর",
+          "locationText": "চেঙ্গাকান্দি এলাকায়, ঘটনাস্থলে থাকা উপস্থিত বাজারে, ফেরার পথে বারদী ইউনিয়ন, সোনারগাঁ থানার"
         }
       ],
       "corroborationCount": 1,
