@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-21T10:00:47.214948+00:00",
-  "updatedAt": "2026-12-21T10:00:47.214948+00:00",
+  "generatedAt": "2026-12-21T10:15:51.417842+00:00",
+  "updatedAt": "2026-12-21T10:15:51.417842+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 10,
+  "healthySourceCount": 50,
+  "failedSourceCount": 5,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 30,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 30,
+  "fallbackWithItemsSourceCount": 23,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 28,
+      "fallbackItems": 26,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -392,32 +392,32 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Bonik Barta",
@@ -467,17 +467,17 @@
     {
       "name": "Ajker Patrika",
       "domain": "ajkerpatrika.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Manab Zamin",
@@ -497,17 +497,17 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Naya Diganta",
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Azadi",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -840,8 +840,72 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 27,
+  "candidateCount": 20,
   "alertItems": [
+    {
+      "title": "‘ভারত বাংলাদেশে অস্ত্র পাঠালে আমরাও মিজোরামে অস্ত্র পাঠাব’",
+      "summary": "‘ভারত যদি বাংলাদেশে অস্ত্র পাঠায়, আমরাও ভারতের মিজোরামে অস্ত্র পাঠাব।’ এমন মন্তব্য করেছেন জাতীয় নাগরিক পার্টির (এনসিপি) চট্টগ্রাম মহানগরের সদস্যসচিব আরিফ মঈনুদ্দিন। আজ সোমবার দুপুর ১২টায় নগরীর দুই নম্বর গেট মোড়ে আয়োজিত এক আধিপত্যবাদবিরোধী সমাবেশে তিনি এ মন্তব্য করেন। পার্বত্য চট্টগ্রামসহ দেশের বিভিন্ন স্থানে সশস্ত্র হামলা, হত্যাকাণ্ড এবং দেশের সার্বভৌমত্বের বিরুদ্ধে দেশি-বিদেশি ষড়যন্ত্র ও আধিপত্যবাদী […] The post ‘ভারত বাংলাদেশে অস্ত্র পাঠালে আমরাও মিজোরামে অস্ত্র পাঠাব’ appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/ncp-leader-threatens-to-send-arms-to-mizoram/",
+      "publisherUrl": "https://dainikazadi.net/ncp-leader-threatens-to-send-arms-to-mizoram/",
+      "publishedAt": "2026-12-21T10:08:33+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/ncp-leader-threatens-to-send-arms-to-mizoram/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "‘ভারত বাংলাদেশে অস্ত্র পাঠালে আমরাও মিজোরামে অস্ত্র পাঠাব’",
+          "summary": "‘ভারত যদি বাংলাদেশে অস্ত্র পাঠায়, আমরাও ভারতের মিজোরামে অস্ত্র পাঠাব।’ এমন মন্তব্য করেছেন জাতীয় নাগরিক পার্টির (এনসিপি) চট্টগ্রাম মহানগরের সদস্যসচিব আরিফ মঈনুদ্দিন। আজ সোমবার দুপুর ১২টায় নগরীর দুই নম্বর গেট মোড়ে আয়োজিত এক আধিপত্যবাদবিরোধী সমাবেশে তিনি এ মন্তব্য করেন। পার্বত্য চট্টগ্রামসহ দেশের বিভিন্ন স্থানে সশস্ত্র হামলা, হত্যাকাণ্ড এবং দেশের সার্বভৌমত্বের বিরুদ্ধে দেশি-বিদেশি ষড়যন্ত্র ও আধিপত্যবাদী […] The post ‘ভারত বাংলাদেশে অস্ত্র পাঠালে আমরাও মিজোরামে অস্ত্র পাঠাব’ appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/ncp-leader-threatens-to-send-arms-to-mizoram/",
+          "incidentTimeText": "দুপুর ১২টায়",
+          "incidentTimeSource": "Dainik Azadi"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "ee52ca6dfe78c0a161fcbf30e358341b"
+    },
+    {
+      "title": "ওয়াদা সম্পাদক শফিকুল আলমের ব্যাংক হিসাব থেকে কত টাকা চুরি করল হ্যাকাররা",
+      "summary": "বাংলাদেশ ডেভেলপমেন্ট ব্যাংক লিমিটেডের (বিডিবিএল) সাইবার হামলায় সাবেক অন্তর্বর্তী সরকারের প্রধান উপদেষ্টার প্রেস সচিব ও ডেইলি ওয়াদার প্রধান সম্পাদক শফিকুল আলমের ব্যাংক হিসাব থেকে ১০ লাখ টাকা চুরি হয়েছে। গত শনিবার (১৯ ডিসেম্বর) রাত সাড়ে ৯টার দিকে মুঠোফোনে কয়েকটি বার্তা দেখে তিনি বিষয়টি টের পান। শফিকুল আলম এ নিয়ে ফেসবুকে একটি পোস্ট দেন। পোস্টে বলা […] The post ওয়াদা সম্পাদক শফিকুল আলমের ব্যাংক হিসাব থেকে কত টাকা চুরি করল হ্যাকাররা appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/shafiqul-alam-bdbl-10-lakh-taka-stolen-cyber-attack/",
+      "publisherUrl": "https://dainikazadi.net/shafiqul-alam-bdbl-10-lakh-taka-stolen-cyber-attack/",
+      "publishedAt": "2026-12-21T09:41:18+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/shafiqul-alam-bdbl-10-lakh-taka-stolen-cyber-attack/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "ওয়াদা সম্পাদক শফিকুল আলমের ব্যাংক হিসাব থেকে কত টাকা চুরি করল হ্যাকাররা",
+          "summary": "বাংলাদেশ ডেভেলপমেন্ট ব্যাংক লিমিটেডের (বিডিবিএল) সাইবার হামলায় সাবেক অন্তর্বর্তী সরকারের প্রধান উপদেষ্টার প্রেস সচিব ও ডেইলি ওয়াদার প্রধান সম্পাদক শফিকুল আলমের ব্যাংক হিসাব থেকে ১০ লাখ টাকা চুরি হয়েছে। গত শনিবার (১৯ ডিসেম্বর) রাত সাড়ে ৯টার দিকে মুঠোফোনে কয়েকটি বার্তা দেখে তিনি বিষয়টি টের পান। শফিকুল আলম এ নিয়ে ফেসবুকে একটি পোস্ট দেন। পোস্টে বলা […] The post ওয়াদা সম্পাদক শফিকুল আলমের ব্যাংক হিসাব থেকে কত টাকা চুরি করল হ্যাকাররা appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/shafiqul-alam-bdbl-10-lakh-taka-stolen-cyber-attack/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "61ef654ad71d6fb5e4c3c9c896283edc"
+    },
     {
       "title": "সাইবার হামলার শঙ্কা কাটেনি, গ্রাহকদের ধৈর্য ধরার আহ্বান বাংলাদেশ ব্যাংকের | DBC NEWS",
       "summary": "সাইবার হামলার শঙ্কা নিয়ে যা বলল বাংলাদেশ ব্যাংক Jugantor",
@@ -966,17 +1030,12 @@
       "source": "Prothom Alo",
       "publisherName": "Prothom Alo",
       "sourceEvidence": [
-        "Prothom Alo",
-        "Dhaka Tribune Bangla"
+        "Prothom Alo"
       ],
       "sourceLinks": [
         {
           "name": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/capital/3pt11ivyhr"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115300/%E0%A6%97%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0-%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2"
         }
       ],
       "category": "Bangladesh",
@@ -991,16 +1050,10 @@
           "incidentDateText": "২১ ডিসেম্বর ২০২৬",
           "incidentTimeText": "গতকাল রাত ১১টার দিকে",
           "incidentTimeSource": "Prothom Alo"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "গয়েশ্বর চন্দ্র রায়ের বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপের অভিযোগ - Dhaka Tribune Bangla",
-          "summary": "গয়েশ্বর চন্দ্র রায়ের বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপের অভিযোগ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115300/%E0%A6%97%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0-%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "a8d4add4d3acdb884d3689dfa04bf6fe"
+      "corroborationCount": 1,
+      "alertEventId": "e4e904978d6af0256f92af194680c871"
     },
     {
       "title": "মাইক্রোসফটের সার্ভারে নতুন ম্যালওয়্যার, সাইবার হামলার আশঙ্কায় বাংলাদেশ - SAMAKAL",
@@ -1131,105 +1184,6 @@
       "alertEventId": "9efd955754ae2de1eeca68e91c6eedb4"
     },
     {
-      "title": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক - Ajker Patrika",
-      "summary": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1",
-      "publishedAt": "2026-12-21T06:00:39+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক - Ajker Patrika",
-          "summary": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b07a8e0f17d41cda6e230807db2e4a24"
-    },
-    {
-      "title": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ - Jamuna Television",
-      "summary": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670090",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670090",
-      "publishedAt": "2026-12-21T03:28:41+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670090"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ - Jamuna Television",
-          "summary": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670090"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0bff6dc3b1f3ce7c026d46eed9bf7701"
-    },
-    {
-      "title": "তেজগাঁও শিল্পাঞ্চলে বিএফডিসির বাসে আগুন - dhakapost.com",
-      "summary": "তেজগাঁও শিল্পাঞ্চলে বিএফডিসির বাসে আগুন dhakapost.com",
-      "link": "https://www.dhakapost.com/national/506789",
-      "publisherUrl": "https://www.dhakapost.com/national/506789",
-      "publishedAt": "2026-12-20T21:40:32+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/national/506789"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "তেজগাঁও শিল্পাঞ্চলে বিএফডিসির বাসে আগুন - dhakapost.com",
-          "summary": "তেজগাঁও শিল্পাঞ্চলে বিএফডিসির বাসে আগুন dhakapost.com",
-          "url": "https://www.dhakapost.com/national/506789"
-        },
-        {
-          "name": "dhakapost.com",
-          "title": "তেহরানে ভয়াবহ বিস্ফোরণে নিহত ২ - dhakapost.com",
-          "summary": "তেহরানে ভয়াবহ বিস্ফোরণে নিহত ২ dhakapost.com",
-          "url": "https://www.dhakapost.com/international/506740"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "2832f63dc746d71061a73ab2ffe45729"
-    },
-    {
       "title": "নাটোরে ডিসিসহ পাঁচ কর্মকর্তার বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ - Ekattor Television",
       "summary": "নাটোরে ডিসিসহ পাঁচ কর্মকর্তার বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ Ekattor Television",
       "link": "https://ekattor.tv/news/353334",
@@ -1238,17 +1192,12 @@
       "source": "Ekattor Television",
       "publisherName": "Ekattor Television",
       "sourceEvidence": [
-        "Ekattor Television",
-        "Ajker Patrika"
+        "Ekattor Television"
       ],
       "sourceLinks": [
         {
           "name": "Ekattor Television",
           "url": "https://ekattor.tv/news/353334"
-        },
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y"
         }
       ],
       "category": "Bangladesh",
@@ -1260,16 +1209,10 @@
           "title": "নাটোরে ডিসিসহ পাঁচ কর্মকর্তার বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ - Ekattor Television",
           "summary": "নাটোরে ডিসিসহ পাঁচ কর্মকর্তার বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ Ekattor Television",
           "url": "https://ekattor.tv/news/353334"
-        },
-        {
-          "name": "Ajker Patrika",
-          "title": "নাটোরে ডিসির বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ - Ajker Patrika",
-          "summary": "নাটোরে ডিসির বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "7b21399f330adb3335d5666452ea0545"
+      "corroborationCount": 1,
+      "alertEventId": "c11351f7302cb371f3ca00b9c074b7ee"
     },
     {
       "title": "এমপি গয়েশ্বর চন্দ্র রায়ের বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ - dhakapost.com",
@@ -1303,68 +1246,6 @@
       "alertEventId": "941507b8d71ff0d26b99d789d0d81ef1"
     },
     {
-      "title": "সাইবার হামলার ঝুঁকির মধ্যে বাংলাদেশ ব্যাংকের নতুন নির্দেশনা - Barta 24",
-      "summary": "সাইবার হামলার ঝুঁকির মধ্যে বাংলাদেশ ব্যাংকের নতুন নির্দেশনা Barta 24",
-      "link": "https://barta24.com/details/economics/353374",
-      "publisherUrl": "https://barta24.com/details/economics/353374",
-      "publishedAt": "2026-12-20T18:38:00+00:00",
-      "source": "Barta 24",
-      "publisherName": "Barta 24",
-      "sourceEvidence": [
-        "Barta 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Barta 24",
-          "url": "https://barta24.com/details/economics/353374"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Barta 24",
-          "title": "সাইবার হামলার ঝুঁকির মধ্যে বাংলাদেশ ব্যাংকের নতুন নির্দেশনা - Barta 24",
-          "summary": "সাইবার হামলার ঝুঁকির মধ্যে বাংলাদেশ ব্যাংকের নতুন নির্দেশনা Barta 24",
-          "url": "https://barta24.com/details/economics/353374"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "38b35e7052a46715bb7368a01e30a266"
-    },
-    {
-      "title": "রাজধানীর কাফরুল থানার সামনে বাসে আগুন - Dhaka Tribune Bangla",
-      "summary": "রাজধানীর কাফরুল থানার সামনে বাসে আগুন Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115294/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%AB%E0%A6%B0%E0%A7%81%E0%A6%B2-%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115294/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%AB%E0%A6%B0%E0%A7%81%E0%A6%B2-%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
-      "publishedAt": "2026-12-20T17:42:53+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115294/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%AB%E0%A6%B0%E0%A7%81%E0%A6%B2-%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "রাজধানীর কাফরুল থানার সামনে বাসে আগুন - Dhaka Tribune Bangla",
-          "summary": "রাজধানীর কাফরুল থানার সামনে বাসে আগুন Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115294/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%AB%E0%A6%B0%E0%A7%81%E0%A6%B2-%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "db43e2484aae04ce178a49b4ca575c9a"
-    },
-    {
       "title": "নাটোরে জেলা প্রশাসকের বাসভবনের সামনে দুটি পেট্রোল বোমা নিক্ষেপ - Dhaka Tribune Bangla",
       "summary": "নাটোরে জেলা প্রশাসকের বাসভবনের সামনে দুটি পেট্রোল বোমা নিক্ষেপ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115293/%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2",
@@ -1396,20 +1277,20 @@
       "alertEventId": "bfa9257155ccc03e79dce71333e5bdcb"
     },
     {
-      "title": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড - Ajker Patrika",
-      "summary": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/sports/cricket/ajpp21t8lox4d",
-      "publisherUrl": "https://www.ajkerpatrika.com/sports/cricket/ajpp21t8lox4d",
-      "publishedAt": "2026-12-20T14:59:11+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
+      "title": "তেহরানে ভয়াবহ বিস্ফোরণে নিহত ২ - dhakapost.com",
+      "summary": "তেহরানে ভয়াবহ বিস্ফোরণে নিহত ২ dhakapost.com",
+      "link": "https://www.dhakapost.com/international/506740",
+      "publisherUrl": "https://www.dhakapost.com/international/506740",
+      "publishedAt": "2026-12-20T14:03:01+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
       "sourceEvidence": [
-        "Ajker Patrika"
+        "dhakapost.com"
       ],
       "sourceLinks": [
         {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/sports/cricket/ajpp21t8lox4d"
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/international/506740"
         }
       ],
       "category": "Bangladesh",
@@ -1417,14 +1298,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Ajker Patrika",
-          "title": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড - Ajker Patrika",
-          "summary": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/sports/cricket/ajpp21t8lox4d"
+          "name": "dhakapost.com",
+          "title": "তেহরানে ভয়াবহ বিস্ফোরণে নিহত ২ - dhakapost.com",
+          "summary": "তেহরানে ভয়াবহ বিস্ফোরণে নিহত ২ dhakapost.com",
+          "url": "https://www.dhakapost.com/international/506740"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "4995e9e8d92051e935309b8230e516c1"
+      "alertEventId": "2832f63dc746d71061a73ab2ffe45729"
     },
     {
       "title": "বগুড়ায় ছুরিকাঘাতে যুবদল নেতার মৃত্যু, অভিযুক্তের বাড়িতে আগুন - Dhaka Tribune Bangla",
@@ -1549,37 +1430,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "782c964d7cea1054d2c410d5d55d8104"
-    },
-    {
-      "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষ: ফমেক হাসপাতাল থেকে গুলিবিদ্ধ একজন পুলিশের হেফাজতে, পালিয়েছেন দুজন - Ajker Patrika",
-      "summary": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষ: ফমেক হাসপাতাল থেকে গুলিবিদ্ধ একজন পুলিশের হেফাজতে, পালিয়েছেন দুজন Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/faridpur/ajpn6k2mmnjha",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/faridpur/ajpn6k2mmnjha",
-      "publishedAt": "2026-12-20T10:01:53+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/faridpur/ajpn6k2mmnjha"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষ: ফমেক হাসপাতাল থেকে গুলিবিদ্ধ একজন পুলিশের হেফাজতে, পালিয়েছেন দুজন - Ajker Patrika",
-          "summary": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষ: ফমেক হাসপাতাল থেকে গুলিবিদ্ধ একজন পুলিশের হেফাজতে, পালিয়েছেন দুজন Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/faridpur/ajpn6k2mmnjha"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "57a914d9636171a33868c50783ee919e"
     }
   ]
 }
