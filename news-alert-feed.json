@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-21T00:11:08.374314+00:00",
-  "updatedAt": "2026-12-21T00:11:08.374314+00:00",
+  "generatedAt": "2026-12-21T00:20:55.283020+00:00",
+  "updatedAt": "2026-12-21T00:20:55.283020+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 53,
   "failedSourceCount": 2,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 33,
-  "fallbackWithItemsSourceCount": 24,
-  "fallbackZeroItemsSourceCount": 9,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 23,
+  "fallbackZeroItemsSourceCount": 11,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -137,17 +137,17 @@
     {
       "name": "Dhaka Tribune",
       "domain": "dhakatribune.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "The Business Standard",
@@ -197,17 +197,17 @@
     {
       "name": "Daily Observer",
       "domain": "observerbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "BSS",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 21,
+      "fallbackItems": 23,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -334,7 +334,7 @@
       "domain": "channel24bd.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "The read operation timed out",
+      "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -467,17 +467,17 @@
     {
       "name": "Ajker Patrika",
       "domain": "ajkerpatrika.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Manab Zamin",
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dhaka Courier",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error timed out>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 28,
+  "candidateCount": 19,
   "alertItems": [
     {
       "title": "শার্শায় রাতে বোমাবাজি, সকালে ককটেল সদৃশ বস্তু উদ্ধার",
@@ -907,37 +907,6 @@
       "alertEventId": "83088b1033ec5f499cccd2bf371b9e2a"
     },
     {
-      "title": "রাজধানীর কাফরুল থানার সামনে বাসে আগুন - Dhaka Tribune Bangla",
-      "summary": "রাজধানীর কাফরুল থানার সামনে বাসে আগুন Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115294/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%AB%E0%A6%B0%E0%A7%81%E0%A6%B2-%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115294/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%AB%E0%A6%B0%E0%A7%81%E0%A6%B2-%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
-      "publishedAt": "2026-12-20T17:42:53+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115294/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%AB%E0%A6%B0%E0%A7%81%E0%A6%B2-%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "রাজধানীর কাফরুল থানার সামনে বাসে আগুন - Dhaka Tribune Bangla",
-          "summary": "রাজধানীর কাফরুল থানার সামনে বাসে আগুন Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115294/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%AB%E0%A6%B0%E0%A7%81%E0%A6%B2-%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "db43e2484aae04ce178a49b4ca575c9a"
-    },
-    {
       "title": "ভোলায় ডাকাতির অভিযোগে বসতঘরে আগুন দিলো বিক্ষুব্ধ জনতা",
       "summary": "ভোলায় ডাকাতির অভিযোগে বসতঘরে আগুন দিলো বিক্ষুব্ধ জনতা",
       "link": "https://www.jagonews24.com/country/news/1192206",
@@ -971,37 +940,6 @@
       "alertEventId": "f88a75179cf5e66ed2133b9cf49b40ef"
     },
     {
-      "title": "নাটোরে জেলা প্রশাসকের বাসভবনের সামনে দুটি পেট্রোল বোমা নিক্ষেপ - Dhaka Tribune Bangla",
-      "summary": "নাটোরে জেলা প্রশাসকের বাসভবনের সামনে দুটি পেট্রোল বোমা নিক্ষেপ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115293/%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115293/%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2",
-      "publishedAt": "2026-12-20T16:55:01+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115293/%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "নাটোরে জেলা প্রশাসকের বাসভবনের সামনে দুটি পেট্রোল বোমা নিক্ষেপ - Dhaka Tribune Bangla",
-          "summary": "নাটোরে জেলা প্রশাসকের বাসভবনের সামনে দুটি পেট্রোল বোমা নিক্ষেপ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115293/%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "bfa9257155ccc03e79dce71333e5bdcb"
-    },
-    {
       "title": "নাটোর জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ",
       "summary": "নাটোর জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ",
       "link": "https://www.jagonews24.com/country/news/1192203",
@@ -1011,7 +949,7 @@
       "publisherName": "Jago News 24",
       "sourceEvidence": [
         "Jago News 24",
-        "Ajker Patrika"
+        "Barta 24"
       ],
       "sourceLinks": [
         {
@@ -1019,8 +957,8 @@
           "url": "https://www.jagonews24.com/country/news/1192203"
         },
         {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y"
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/archive/353305"
         }
       ],
       "category": "Bangladesh",
@@ -1035,16 +973,14 @@
           "incidentDateText": "২০ ডিসেম্বর"
         },
         {
-          "name": "Ajker Patrika",
-          "title": "নাটোরে ডিসির বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ - Ajker Patrika",
-          "summary": "নাটোরে ডিসির বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y",
-          "incidentDateText": "২০ ডিসেম্বর ২০২৬",
-          "locationText": "নাটোর সদর থানা, নাটোর"
+          "name": "Barta 24",
+          "title": "নাটোরে জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ - Barta 24",
+          "summary": "নাটোরে জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ Barta 24",
+          "url": "https://barta24.com/details/archive/353305"
         }
       ],
       "corroborationCount": 2,
-      "alertEventId": "7b21399f330adb3335d5666452ea0545"
+      "alertEventId": "0c529b84b351d3c01f5ecc1d42e69ee8"
     },
     {
       "title": "খুলনায় একটি কারখানার ফটকে এলোপাতাড়ি গুলি, নিরাপত্তাকর্মী গুলিবিদ্ধ | Khulna | Fire | Jamuna TV",
@@ -1111,37 +1047,6 @@
       "alertEventId": "e738f7701a5ba9c0e3adc6336c696e13"
     },
     {
-      "title": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড - Ajker Patrika",
-      "summary": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/sports/cricket/ajpp21t8lox4d",
-      "publisherUrl": "https://www.ajkerpatrika.com/sports/cricket/ajpp21t8lox4d",
-      "publishedAt": "2026-12-20T14:59:11+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/sports/cricket/ajpp21t8lox4d"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড - Ajker Patrika",
-          "summary": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/sports/cricket/ajpp21t8lox4d"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "4995e9e8d92051e935309b8230e516c1"
-    },
-    {
       "title": "নোয়াখালীতে নিষিদ্ধ আ.লীগের মশাল মিছিল, ককটেল বিস্ফোরণ",
       "summary": "নোয়াখালীতে নিষিদ্ধ আ.লীগের মশাল মিছিল, ককটেল বিস্ফোরণ",
       "link": "https://www.jagonews24.com/country/news/1192175",
@@ -1166,42 +1071,13 @@
           "name": "Jago News 24",
           "title": "নোয়াখালীতে নিষিদ্ধ আ.লীগের মশাল মিছিল, ককটেল বিস্ফোরণ",
           "summary": "নোয়াখালীতে নিষিদ্ধ আ.লীগের মশাল মিছিল, ককটেল বিস্ফোরণ",
-          "url": "https://www.jagonews24.com/country/news/1192175"
+          "url": "https://www.jagonews24.com/country/news/1192175",
+          "incidentDateText": "২০ ডিসেম্বর",
+          "locationText": "বারাহীপুর গ্রামে, তারা খলিফার হাট বাজারে, জানতে সুধারাম মডেল থানার"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "7e376a2443f973172d12813d8004f320"
-    },
-    {
-      "title": "বগুড়ায় ছুরিকাঘাতে যুবদল নেতার মৃত্যু, অভিযুক্তের বাড়িতে আগুন - Dhaka Tribune Bangla",
-      "summary": "বগুড়ায় ছুরিকাঘাতে যুবদল নেতার মৃত্যু, অভিযুক্তের বাড়িতে আগুন Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115282/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%9B%E0%A7%81%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115282/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%9B%E0%A7%81%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2026-12-20T13:44:02+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115282/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%9B%E0%A7%81%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "বগুড়ায় ছুরিকাঘাতে যুবদল নেতার মৃত্যু, অভিযুক্তের বাড়িতে আগুন - Dhaka Tribune Bangla",
-          "summary": "বগুড়ায় ছুরিকাঘাতে যুবদল নেতার মৃত্যু, অভিযুক্তের বাড়িতে আগুন Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115282/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%9B%E0%A7%81%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "fe92c1220dfeb3abe820fece13b46844"
     },
     {
       "title": "আগুন-সন্ত্রাসমুক্ত শান্তিপূর্ণ বাংলাদেশ চাই - দেশ রূপান্তর",
@@ -1264,68 +1140,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "6ebe535df7c894976b1a07c561a2b613"
-    },
-    {
-      "title": "সেই সংসদ সদস্যের বাড়িতে গুলিবর্ষণের নেতৃত্বে ছিল রায়হান - Dhaka Tribune Bangla",
-      "summary": "সেই সংসদ সদস্যের বাড়িতে গুলিবর্ষণের নেতৃত্বে ছিল রায়হান Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115259/%E0%A6%B8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115259/%E0%A6%B8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2",
-      "publishedAt": "2026-12-20T10:16:22+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115259/%E0%A6%B8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "সেই সংসদ সদস্যের বাড়িতে গুলিবর্ষণের নেতৃত্বে ছিল রায়হান - Dhaka Tribune Bangla",
-          "summary": "সেই সংসদ সদস্যের বাড়িতে গুলিবর্ষণের নেতৃত্বে ছিল রায়হান Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115259/%E0%A6%B8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "782c964d7cea1054d2c410d5d55d8104"
-    },
-    {
-      "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষ: ফমেক হাসপাতাল থেকে গুলিবিদ্ধ একজন পুলিশের হেফাজতে, পালিয়েছেন দুজন - Ajker Patrika",
-      "summary": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষ: ফমেক হাসপাতাল থেকে গুলিবিদ্ধ একজন পুলিশের হেফাজতে, পালিয়েছেন দুজন Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/faridpur/ajpn6k2mmnjha",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/faridpur/ajpn6k2mmnjha",
-      "publishedAt": "2026-12-20T10:01:53+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/faridpur/ajpn6k2mmnjha"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষ: ফমেক হাসপাতাল থেকে গুলিবিদ্ধ একজন পুলিশের হেফাজতে, পালিয়েছেন দুজন - Ajker Patrika",
-          "summary": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষ: ফমেক হাসপাতাল থেকে গুলিবিদ্ধ একজন পুলিশের হেফাজতে, পালিয়েছেন দুজন Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/faridpur/ajpn6k2mmnjha"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "57a914d9636171a33868c50783ee919e"
     },
     {
       "title": "‎চাঁপাইনবাবগঞ্জের শিবগঞ্জ থেকে ৩০টি ককটেল উদ্ধার করেছে এসআরবি - Jamuna Television",
@@ -1463,68 +1277,6 @@
       "alertEventId": "ab314b00262b0708bd660ae0b06a7ce8"
     },
     {
-      "title": "নোয়াখালীতে আওয়ামী লীগের মশাল মিছিল, ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
-      "summary": "নোয়াখালীতে আওয়ামী লীগের মশাল মিছিল, ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115237/%E0%A6%A8%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B6%E0%A6%BE%E0%A6%B2-%E0%A6%AE%E0%A6%BF%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115237/%E0%A6%A8%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B6%E0%A6%BE%E0%A6%B2-%E0%A6%AE%E0%A6%BF%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
-      "publishedAt": "2026-12-20T06:06:07+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115237/%E0%A6%A8%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B6%E0%A6%BE%E0%A6%B2-%E0%A6%AE%E0%A6%BF%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "নোয়াখালীতে আওয়ামী লীগের মশাল মিছিল, ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
-          "summary": "নোয়াখালীতে আওয়ামী লীগের মশাল মিছিল, ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115237/%E0%A6%A8%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B6%E0%A6%BE%E0%A6%B2-%E0%A6%AE%E0%A6%BF%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "df323fe56b99bcfaca19fc73e21cd245"
-    },
-    {
-      "title": "সংঘর্ষ ও মৃত্যুর পর গোপালগঞ্জে যান চলাচল বন্ধ, আরিচা রুটে চাপ - Ajker Patrika",
-      "summary": "সংঘর্ষ ও মৃত্যুর পর গোপালগঞ্জে যান চলাচল বন্ধ, আরিচা রুটে চাপ Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/khulna/ajp77669ww74k",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/khulna/ajp77669ww74k",
-      "publishedAt": "2026-12-20T05:44:07+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/khulna/ajp77669ww74k"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "সংঘর্ষ ও মৃত্যুর পর গোপালগঞ্জে যান চলাচল বন্ধ, আরিচা রুটে চাপ - Ajker Patrika",
-          "summary": "সংঘর্ষ ও মৃত্যুর পর গোপালগঞ্জে যান চলাচল বন্ধ, আরিচা রুটে চাপ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/khulna/ajp77669ww74k"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f98f26188212bdf29eaf18bfa8de0917"
-    },
-    {
       "title": "নারায়ণগঞ্জে গ্যাস বিস্ফোরণে একই পরিবারের ৩ জন দগ্ধ - Risingbd.com",
       "summary": "নারায়ণগঞ্জে গ্যাস বিস্ফোরণে একই পরিবারের ৩ জন দগ্ধ Risingbd.com",
       "link": "https://www.risingbd.com/bangladesh/news/676515",
@@ -1554,37 +1306,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "6c15a8a38b2e8c843fb6e368c6db076c"
-    },
-    {
-      "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৭ - Dhaka Tribune Bangla",
-      "summary": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৭ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115230/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AD",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115230/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AD",
-      "publishedAt": "2026-12-20T05:01:07+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115230/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AD"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৭ - Dhaka Tribune Bangla",
-          "summary": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষে নিহত বেড়ে ৭ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115230/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AD"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "25806e65f12bd8c0a26ac996ee7f31b3"
     },
     {
       "title": "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে অগ্নিকাণ্ড - Risingbd.com",
