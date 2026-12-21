@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-21T05:56:01.775164+00:00",
-  "updatedAt": "2026-12-21T05:56:01.775164+00:00",
+  "generatedAt": "2026-12-21T06:20:51.794311+00:00",
+  "updatedAt": "2026-12-21T06:20:51.794311+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 51,
-  "failedSourceCount": 4,
-  "directHealthySourceCount": 14,
-  "fallbackHealthySourceCount": 37,
-  "directFailedSourceCount": 41,
-  "fallbackOnlySourceCount": 37,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 10,
+  "healthySourceCount": 47,
+  "failedSourceCount": 8,
+  "directHealthySourceCount": 13,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 42,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 3,
+      "fallbackItems": 4,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Post",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 12,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -737,17 +737,17 @@
     {
       "name": "Somoy TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24 YouTube",
@@ -767,17 +767,17 @@
     {
       "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "DBC News YouTube",
@@ -797,66 +797,66 @@
     {
       "name": "Independent Television YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "News24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "RTV News YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     }
   ],
-  "candidateCount": 26,
+  "candidateCount": 28,
   "alertItems": [
     {
-      "title": "বেশিরভাগ ব্যাংকের অনলাইন লেনদেন বন্ধ #CyberAttack #BangladeshBanks #OnlineBanking",
-      "summary": "",
-      "link": "https://www.youtube.com/shorts/ik8UCF-vkt4",
-      "publisherUrl": "https://www.youtube.com/shorts/ik8UCF-vkt4",
-      "publishedAt": "2026-12-21T05:54:49+00:00",
-      "source": "RTV News",
-      "publisherName": "RTV News",
+      "title": "গোপালগঞ্জে বন্ধ দুই মহাসড়ক, বিচ্ছিন্ন ১৫ জেলা",
+      "summary": "গোপালগঞ্জের মুকসুদপুরে আইন-শৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে সংঘর্ষে হতাহতের ঘটনার প্রতিবাদে ১২০ ঘণ্টার লকডাউন ঘোষণা করেছে কার্যক্রম নিষিদ্ধ সংগঠন আওয়ামী লীগ...",
+      "link": "https://www.jagonews24.com/country/news/1192312",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1192312",
+      "publishedAt": "2026-12-21T06:08:41+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
       "sourceEvidence": [
-        "RTV News"
+        "Jago News 24"
       ],
       "sourceLinks": [
         {
-          "name": "RTV News · YouTube",
-          "url": "https://www.youtube.com/shorts/ik8UCF-vkt4"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1192312"
         }
       ],
       "category": "Bangladesh",
@@ -864,14 +864,78 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "RTV News",
-          "title": "বেশিরভাগ ব্যাংকের অনলাইন লেনদেন বন্ধ #CyberAttack #BangladeshBanks #OnlineBanking",
-          "summary": "",
-          "url": "https://www.youtube.com/shorts/ik8UCF-vkt4"
+          "name": "Jago News 24",
+          "title": "গোপালগঞ্জে বন্ধ দুই মহাসড়ক, বিচ্ছিন্ন ১৫ জেলা",
+          "summary": "গোপালগঞ্জের মুকসুদপুরে আইন-শৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে সংঘর্ষে হতাহতের ঘটনার প্রতিবাদে ১২০ ঘণ্টার লকডাউন ঘোষণা করেছে কার্যক্রম নিষিদ্ধ সংগঠন আওয়ামী লীগ...",
+          "url": "https://www.jagonews24.com/country/news/1192312"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "cb4e6c752ceb4f4b4dea9aebe00042d6"
+      "alertEventId": "b0f31c61252555c13b2e10b673580e2a"
+    },
+    {
+      "title": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক - Ajker Patrika",
+      "summary": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1",
+      "publishedAt": "2026-12-21T06:00:39+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক - Ajker Patrika",
+          "summary": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1",
+          "incidentDateText": "২১ ডিসেম্বর ২০২৬",
+          "locationText": "পারিলা ইউনিয়নে, রাজশাহী, ধীন পবা উপজেলার"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b07a8e0f17d41cda6e230807db2e4a24"
+    },
+    {
+      "title": "মাদারীপুরের সংঘর্ষের প্রভাব পড়ছে যাত্রাবাড়ী বাস টার্মিনালে | Madaripur | Jatrabari | Ekattor TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=v59M4IjCoKY",
+      "publisherUrl": "https://www.youtube.com/watch?v=v59M4IjCoKY",
+      "publishedAt": "2026-12-21T05:44:51+00:00",
+      "source": "Ekattor TV",
+      "publisherName": "Ekattor TV",
+      "sourceEvidence": [
+        "Ekattor TV"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ekattor TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=v59M4IjCoKY"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ekattor TV",
+          "title": "মাদারীপুরের সংঘর্ষের প্রভাব পড়ছে যাত্রাবাড়ী বাস টার্মিনালে | Madaripur | Jatrabari | Ekattor TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=v59M4IjCoKY"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "c48d5271fb198168198b6890dc846016"
     },
     {
       "title": "সংঘর্ষের পর গোপালগঞ্জ-মাদারীপুরে থমথমে পরিস্থিতি - Jamuna Television",
@@ -1074,22 +1138,21 @@
           "name": "Ekattor Television",
           "title": "নাটোরে ডিসিসহ পাঁচ কর্মকর্তার বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ - Ekattor Television",
           "summary": "নাটোরে ডিসিসহ পাঁচ কর্মকর্তার বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ Ekattor Television",
-          "url": "https://ekattor.tv/news/353334"
+          "url": "https://ekattor.tv/news/353334",
+          "incidentDateText": "২১ ডিসেম্বর",
+          "locationText": "সদর থানা"
         },
         {
           "name": "Jago News 24",
           "title": "নাটোর জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ",
           "summary": "নাটোর জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ",
-          "url": "https://www.jagonews24.com/country/news/1192203",
-          "incidentDateText": "২০ ডিসেম্বর"
+          "url": "https://www.jagonews24.com/country/news/1192203"
         },
         {
           "name": "Ajker Patrika",
           "title": "নাটোরে ডিসির বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ - Ajker Patrika",
           "summary": "নাটোরে ডিসির বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y",
-          "incidentDateText": "২০ ডিসেম্বর ২০২৬",
-          "locationText": "নাটোর সদর থানা, নাটোর"
+          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y"
         }
       ],
       "corroborationCount": 3,
@@ -1249,6 +1312,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "bfa9257155ccc03e79dce71333e5bdcb"
+    },
+    {
+      "title": "গানপাউডার ছিটিয়ে রাজশাহীতে ট্রাকে আগুন - Barta 24",
+      "summary": "গানপাউডার ছিটিয়ে রাজশাহীতে ট্রাকে আগুন Barta 24",
+      "link": "https://barta24.com/details/national/353346",
+      "publisherUrl": "https://barta24.com/details/national/353346",
+      "publishedAt": "2026-12-20T15:38:00+00:00",
+      "source": "Barta 24",
+      "publisherName": "Barta 24",
+      "sourceEvidence": [
+        "Barta 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/national/353346"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Barta 24",
+          "title": "গানপাউডার ছিটিয়ে রাজশাহীতে ট্রাকে আগুন - Barta 24",
+          "summary": "গানপাউডার ছিটিয়ে রাজশাহীতে ট্রাকে আগুন Barta 24",
+          "url": "https://barta24.com/details/national/353346"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "f8c15be2a134ea98eedc6c1a6a9d4a6e"
     },
     {
       "title": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড - Ajker Patrika",
@@ -1539,37 +1633,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "fffa1451da5c8e88681379b64e881714"
-    },
-    {
-      "title": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে অগ্নিকাণ্ড; দগ্ধ ৩ - Jamuna Television",
-      "summary": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে অগ্নিকাণ্ড; দগ্ধ ৩ Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670040",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670040",
-      "publishedAt": "2026-12-20T06:18:55+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670040"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে অগ্নিকাণ্ড; দগ্ধ ৩ - Jamuna Television",
-          "summary": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে অগ্নিকাণ্ড; দগ্ধ ৩ Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670040"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ab314b00262b0708bd660ae0b06a7ce8"
     }
   ]
 }
