@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-21T02:35:52.492759+00:00",
-  "updatedAt": "2026-12-21T02:35:52.492759+00:00",
+  "generatedAt": "2026-12-21T02:50:55.019019+00:00",
+  "updatedAt": "2026-12-21T02:50:55.019019+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 49,
-  "failedSourceCount": 6,
+  "healthySourceCount": 46,
+  "failedSourceCount": 9,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 29,
+  "fallbackHealthySourceCount": 26,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 29,
-  "fallbackWithItemsSourceCount": 19,
-  "fallbackZeroItemsSourceCount": 10,
+  "fallbackOnlySourceCount": 26,
+  "fallbackWithItemsSourceCount": 20,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jugantor",
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bangla Tribune",
@@ -182,32 +182,32 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Observer",
       "domain": "observerbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "BSS",
@@ -257,17 +257,17 @@
     {
       "name": "Samakal",
       "domain": "samakal.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Post",
@@ -287,6 +287,21 @@
     {
       "name": "Bangladesh Pratidin",
       "domain": "bd-pratidin.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Daily Sun",
+      "domain": "daily-sun.com",
       "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
@@ -298,21 +313,6 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
-    },
-    {
-      "name": "Daily Sun",
-      "domain": "daily-sun.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Somoy News",
@@ -332,17 +332,17 @@
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jamuna TV",
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 27,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -497,17 +497,17 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Naya Diganta",
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Azadi",
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "BD24Live",
@@ -843,6 +843,52 @@
   "candidateCount": 22,
   "alertItems": [
     {
+      "title": "গয়েশ্বর চন্দ্র রায়ের বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ",
+      "summary": "রাজধানীর হাজারীবাগের রায়েরবাজার এলাকায় বাংলাদেশ জাতীয়তাবাদী দলের (বিএনপি) জাতীয় স্থায়ী কমিটির সদস্য এবং তিনি ঢাকা-৩ আসনের সংসদ সদস্য (এমপি) গয়েশ্বর চন্দ্র রায়ের বাড়িতে পেট্রোল বোমা নিক্ষেপ করেছে দুর্বৃত্তরা। রবিবার (২০ ডিসেম্বর) দিবাগত রাত ১২টা ৪৮ মিনিটে বিষয়টি নিশ্চিত করেন হাজারীবাগ থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) মোশাররফ হোসেন। তিনি জানান, রোববার সন্ধ্যা ৭টা ২৮ মিনিটের দিকে হাজারীবাগ […] The post গয়েশ্বর চন্দ্র রায়ের বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/petrol-bomb-thrown-at-gayeshwar-chandra-roy-house/",
+      "publisherUrl": "https://dainikazadi.net/petrol-bomb-thrown-at-gayeshwar-chandra-roy-house/",
+      "publishedAt": "2026-12-21T02:45:11+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi",
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/petrol-bomb-thrown-at-gayeshwar-chandra-roy-house/"
+        },
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/national/506785"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "গয়েশ্বর চন্দ্র রায়ের বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ",
+          "summary": "রাজধানীর হাজারীবাগের রায়েরবাজার এলাকায় বাংলাদেশ জাতীয়তাবাদী দলের (বিএনপি) জাতীয় স্থায়ী কমিটির সদস্য এবং তিনি ঢাকা-৩ আসনের সংসদ সদস্য (এমপি) গয়েশ্বর চন্দ্র রায়ের বাড়িতে পেট্রোল বোমা নিক্ষেপ করেছে দুর্বৃত্তরা। রবিবার (২০ ডিসেম্বর) দিবাগত রাত ১২টা ৪৮ মিনিটে বিষয়টি নিশ্চিত করেন হাজারীবাগ থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) মোশাররফ হোসেন। তিনি জানান, রোববার সন্ধ্যা ৭টা ২৮ মিনিটের দিকে হাজারীবাগ […] The post গয়েশ্বর চন্দ্র রায়ের বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/petrol-bomb-thrown-at-gayeshwar-chandra-roy-house/",
+          "incidentTimeText": "রাত ১২টা ৪৮ মিনিটে",
+          "incidentTimeSource": "Dainik Azadi"
+        },
+        {
+          "name": "dhakapost.com",
+          "title": "এমপি গয়েশ্বর চন্দ্র রায়ের বাড়িতে লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ - dhakapost.com",
+          "summary": "এমপি গয়েশ্বর চন্দ্র রায়ের বাড়িতে লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ dhakapost.com",
+          "url": "https://www.dhakapost.com/national/506785",
+          "incidentTimeText": "রাত ১২টা ৪৮ মিনিটে",
+          "incidentTimeSource": "dhakapost.com"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "080334e1b4f7c6d1dfe68a93a22768be"
+    },
+    {
       "title": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই গ্রামবাসীর সংঘর্ষ, আহত ২০ | DBC NEWS",
       "summary": "",
       "link": "https://www.youtube.com/watch?v=i4F7Apo0XUE",
@@ -872,39 +918,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "3bcb065334d8b6c4c5fca29b0126f704"
-    },
-    {
-      "title": "এমপি গয়েশ্বর চন্দ্র রায়ের বাড়িতে লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ - dhakapost.com",
-      "summary": "এমপি গয়েশ্বর চন্দ্র রায়ের বাড়িতে লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ dhakapost.com",
-      "link": "https://www.dhakapost.com/national/506785",
-      "publisherUrl": "https://www.dhakapost.com/national/506785",
-      "publishedAt": "2026-12-20T19:07:50+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/national/506785"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "এমপি গয়েশ্বর চন্দ্র রায়ের বাড়িতে লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ - dhakapost.com",
-          "summary": "এমপি গয়েশ্বর চন্দ্র রায়ের বাড়িতে লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ dhakapost.com",
-          "url": "https://www.dhakapost.com/national/506785",
-          "incidentTimeText": "রাত ১২টা ৪৮ মিনিটে",
-          "incidentTimeSource": "dhakapost.com"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "080334e1b4f7c6d1dfe68a93a22768be"
     },
     {
       "title": "সিরাজগঞ্জে অটোরিকশা-নসিমন সংঘর্ষে দাদি-নাতি নিহত",
@@ -1482,37 +1495,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "25806e65f12bd8c0a26ac996ee7f31b3"
-    },
-    {
-      "title": "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে অগ্নিকাণ্ড - Risingbd.com",
-      "summary": "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে অগ্নিকাণ্ড Risingbd.com",
-      "link": "https://www.risingbd.com/bangladesh/news/676509",
-      "publisherUrl": "https://www.risingbd.com/bangladesh/news/676509",
-      "publishedAt": "2026-12-20T04:06:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
-      "sourceEvidence": [
-        "Risingbd.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/676509"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Risingbd.com",
-          "title": "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে অগ্নিকাণ্ড - Risingbd.com",
-          "summary": "নাটোরে বেগম খালেদা জিয়া মহাবিদ্যালয়ে অগ্নিকাণ্ড Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/676509"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "66009b5be2d5c15e3a4618653cf85295"
     }
   ]
 }
