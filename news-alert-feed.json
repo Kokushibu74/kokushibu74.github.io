@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-21T05:10:52.958800+00:00",
-  "updatedAt": "2026-12-21T05:10:52.958800+00:00",
+  "generatedAt": "2026-12-21T05:25:49.982868+00:00",
+  "updatedAt": "2026-12-21T05:25:49.982868+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 25,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 36,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 27,
   "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 3,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "New Age",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 25,
+      "fallbackItems": 26,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -529,7 +529,7 @@
       "domain": "dailyjanakantha.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 12,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 28,
+  "candidateCount": 27,
   "alertItems": [
     {
       "title": "সংঘর্ষের পর গোপালগঞ্জ-মাদারীপুরে থমথমে পরিস্থিতি - Jamuna Television",
@@ -965,7 +965,8 @@
           "name": "DBC News",
           "title": "হবিগঞ্জে ধানের টাকা নিয়ে বিরোধে দুই গ্রামের সংঘর্ষ, আহত ২০ | DBC NEWS",
           "summary": "",
-          "url": "https://www.youtube.com/shorts/Rnjtyl8ZH5M"
+          "url": "https://www.youtube.com/shorts/Rnjtyl8ZH5M",
+          "locationText": "নিয়ে বিরোধে দুই গ্রামে, হবিগঞ্জ"
         },
         {
           "name": "Jamuna Television",
@@ -1078,9 +1079,7 @@
           "name": "Ekattor Television",
           "title": "নাটোরে ডিসিসহ পাঁচ কর্মকর্তার বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ - Ekattor Television",
           "summary": "নাটোরে ডিসিসহ পাঁচ কর্মকর্তার বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ Ekattor Television",
-          "url": "https://ekattor.tv/news/353334",
-          "incidentDateText": "২১ ডিসেম্বর",
-          "locationText": "সদর থানা"
+          "url": "https://ekattor.tv/news/353334"
         },
         {
           "name": "Jago News 24",
@@ -1255,37 +1254,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "bfa9257155ccc03e79dce71333e5bdcb"
-    },
-    {
-      "title": "নারায়ণগঞ্জে আ’লীগ-বিএনপির সংঘর্ষে আহত ১০, বাড়িঘর ভাঙচুর",
-      "summary": "নারায়ণগঞ্জে আ’লীগ-বিএনপির সংঘর্ষে আহত ১০, বাড়িঘর ভাঙচুর",
-      "link": "https://www.jagonews24.com/country/news/1192183",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1192183",
-      "publishedAt": "2026-12-20T15:19:34+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1192183"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "নারায়ণগঞ্জে আ’লীগ-বিএনপির সংঘর্ষে আহত ১০, বাড়িঘর ভাঙচুর",
-          "summary": "নারায়ণগঞ্জে আ’লীগ-বিএনপির সংঘর্ষে আহত ১০, বাড়িঘর ভাঙচুর",
-          "url": "https://www.jagonews24.com/country/news/1192183"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "e738f7701a5ba9c0e3adc6336c696e13"
     },
     {
       "title": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড - Ajker Patrika",
