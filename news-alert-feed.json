@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-21T06:20:51.794311+00:00",
-  "updatedAt": "2026-12-21T06:20:51.794311+00:00",
+  "generatedAt": "2026-12-21T06:22:54.235066+00:00",
+  "updatedAt": "2026-12-21T06:22:54.235066+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 47,
-  "failedSourceCount": 8,
-  "directHealthySourceCount": 13,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 42,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
+  "healthySourceCount": 48,
+  "failedSourceCount": 7,
+  "directHealthySourceCount": 16,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 39,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 24,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jugantor",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 26,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -362,17 +362,17 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Inqilab",
@@ -407,17 +407,17 @@
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Bonik Barta",
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "The Business Post",
@@ -737,35 +737,20 @@
     {
       "name": "Somoy TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Channel 24 YouTube",
-      "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
-      "fallbackStatus": "not_needed",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
       "status": "healthy",
       "directStatus": "healthy",
@@ -780,7 +765,7 @@
       "healthClass": "direct_healthy"
     },
     {
-      "name": "DBC News YouTube",
+      "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
       "status": "failed",
       "directStatus": "failed",
@@ -793,6 +778,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "DBC News YouTube",
+      "domain": "youtube.com",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Independent Television YouTube",
@@ -827,20 +827,20 @@
     {
       "name": "RTV News YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 28,
+  "candidateCount": 27,
   "alertItems": [
     {
       "title": "গোপালগঞ্জে বন্ধ দুই মহাসড়ক, বিচ্ছিন্ন ১৫ জেলা",
@@ -907,20 +907,30 @@
       "alertEventId": "b07a8e0f17d41cda6e230807db2e4a24"
     },
     {
-      "title": "মাদারীপুরের সংঘর্ষের প্রভাব পড়ছে যাত্রাবাড়ী বাস টার্মিনালে | Madaripur | Jatrabari | Ekattor TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=v59M4IjCoKY",
-      "publisherUrl": "https://www.youtube.com/watch?v=v59M4IjCoKY",
-      "publishedAt": "2026-12-21T05:44:51+00:00",
-      "source": "Ekattor TV",
-      "publisherName": "Ekattor TV",
+      "title": "নবীগঞ্জে ধানের টাকা নিয়ে দুই গ্রামের সংঘর্ষে আহত অন্তত ২০ #Habiganj #Nabiganj #ClashUpdate #rtvnews",
+      "summary": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ Jamuna Television",
+      "link": "https://www.youtube.com/shorts/Mri53FzDsgA",
+      "publisherUrl": "https://www.youtube.com/shorts/Mri53FzDsgA",
+      "publishedAt": "2026-12-21T06:00:30+00:00",
+      "source": "RTV News",
+      "publisherName": "RTV News",
       "sourceEvidence": [
-        "Ekattor TV"
+        "RTV News",
+        "DBC News",
+        "Jamuna Television"
       ],
       "sourceLinks": [
         {
-          "name": "Ekattor TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=v59M4IjCoKY"
+          "name": "RTV News · YouTube",
+          "url": "https://www.youtube.com/shorts/Mri53FzDsgA"
+        },
+        {
+          "name": "DBC News ·",
+          "url": "https://www.youtube.com/shorts/Rnjtyl8ZH5M"
+        },
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670090"
         }
       ],
       "category": "Bangladesh",
@@ -928,14 +938,60 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Ekattor TV",
-          "title": "মাদারীপুরের সংঘর্ষের প্রভাব পড়ছে যাত্রাবাড়ী বাস টার্মিনালে | Madaripur | Jatrabari | Ekattor TV",
+          "name": "RTV News",
+          "title": "নবীগঞ্জে ধানের টাকা নিয়ে দুই গ্রামের সংঘর্ষে আহত অন্তত ২০ #Habiganj #Nabiganj #ClashUpdate #rtvnews",
           "summary": "",
-          "url": "https://www.youtube.com/watch?v=v59M4IjCoKY"
+          "url": "https://www.youtube.com/shorts/Mri53FzDsgA"
+        },
+        {
+          "name": "DBC News",
+          "title": "হবিগঞ্জে ধানের টাকা নিয়ে বিরোধে দুই গ্রামের সংঘর্ষ, আহত ২০ | DBC NEWS",
+          "summary": "",
+          "url": "https://www.youtube.com/shorts/Rnjtyl8ZH5M",
+          "locationText": "নিয়ে বিরোধে দুই গ্রামে, হবিগঞ্জ"
+        },
+        {
+          "name": "Jamuna Television",
+          "title": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ - Jamuna Television",
+          "summary": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670090",
+          "incidentDateText": "২১ ডিসেম্বর ২০২৬",
+          "locationText": "রামপুর গ্রামে, উভয় গ্রামে, চিকিৎসার জন্য নবীগঞ্জ উপজেলা"
+        }
+      ],
+      "corroborationCount": 3,
+      "alertEventId": "0bff6dc3b1f3ce7c026d46eed9bf7701"
+    },
+    {
+      "title": "বেশিরভাগ ব্যাংকের অনলাইন লেনদেন বন্ধ #CyberAttack #BangladeshBanks #OnlineBanking",
+      "summary": "",
+      "link": "https://www.youtube.com/shorts/ik8UCF-vkt4",
+      "publisherUrl": "https://www.youtube.com/shorts/ik8UCF-vkt4",
+      "publishedAt": "2026-12-21T05:54:49+00:00",
+      "source": "RTV News",
+      "publisherName": "RTV News",
+      "sourceEvidence": [
+        "RTV News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "RTV News · YouTube",
+          "url": "https://www.youtube.com/shorts/ik8UCF-vkt4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "RTV News",
+          "title": "বেশিরভাগ ব্যাংকের অনলাইন লেনদেন বন্ধ #CyberAttack #BangladeshBanks #OnlineBanking",
+          "summary": "",
+          "url": "https://www.youtube.com/shorts/ik8UCF-vkt4"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "c48d5271fb198168198b6890dc846016"
+      "alertEventId": "cb4e6c752ceb4f4b4dea9aebe00042d6"
     },
     {
       "title": "সংঘর্ষের পর গোপালগঞ্জ-মাদারীপুরে থমথমে পরিস্থিতি - Jamuna Television",
@@ -1031,39 +1087,6 @@
       "alertEventId": "f3c22f1a4d059ad3851e18f8dc046e33"
     },
     {
-      "title": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ - Jamuna Television",
-      "summary": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670090",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670090",
-      "publishedAt": "2026-12-21T03:28:41+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670090"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ - Jamuna Television",
-          "summary": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670090",
-          "incidentDateText": "২১ ডিসেম্বর ২০২৬",
-          "locationText": "রামপুর গ্রামে, উভয় গ্রামে, চিকিৎসার জন্য নবীগঞ্জ উপজেলা"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0bff6dc3b1f3ce7c026d46eed9bf7701"
-    },
-    {
       "title": "তেজগাঁও শিল্পাঞ্চলে বিএফডিসির বাসে আগুন - dhakapost.com",
       "summary": "তেজগাঁও শিল্পাঞ্চলে বিএফডিসির বাসে আগুন dhakapost.com",
       "link": "https://www.dhakapost.com/national/506789",
@@ -1096,67 +1119,11 @@
           "name": "dhakapost.com",
           "title": "তেহরানে ভয়াবহ বিস্ফোরণে নিহত ২ - dhakapost.com",
           "summary": "তেহরানে ভয়াবহ বিস্ফোরণে নিহত ২ dhakapost.com",
-          "url": "https://www.dhakapost.com/international/506740",
-          "incidentDateText": "২০ ডিসেম্বর ২০২৬"
+          "url": "https://www.dhakapost.com/international/506740"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "2832f63dc746d71061a73ab2ffe45729"
-    },
-    {
-      "title": "নাটোরে ডিসিসহ পাঁচ কর্মকর্তার বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ - Ekattor Television",
-      "summary": "নাটোরে ডিসিসহ পাঁচ কর্মকর্তার বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ Ekattor Television",
-      "link": "https://ekattor.tv/news/353334",
-      "publisherUrl": "https://ekattor.tv/news/353334",
-      "publishedAt": "2026-12-20T20:44:14+00:00",
-      "source": "Ekattor Television",
-      "publisherName": "Ekattor Television",
-      "sourceEvidence": [
-        "Ekattor Television",
-        "Jago News 24",
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/news/353334"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1192203"
-        },
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ekattor Television",
-          "title": "নাটোরে ডিসিসহ পাঁচ কর্মকর্তার বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ - Ekattor Television",
-          "summary": "নাটোরে ডিসিসহ পাঁচ কর্মকর্তার বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ Ekattor Television",
-          "url": "https://ekattor.tv/news/353334",
-          "incidentDateText": "২১ ডিসেম্বর",
-          "locationText": "সদর থানা"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "নাটোর জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ",
-          "summary": "নাটোর জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ",
-          "url": "https://www.jagonews24.com/country/news/1192203"
-        },
-        {
-          "name": "Ajker Patrika",
-          "title": "নাটোরে ডিসির বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ - Ajker Patrika",
-          "summary": "নাটোরে ডিসির বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y"
-        }
-      ],
-      "corroborationCount": 3,
-      "alertEventId": "7b21399f330adb3335d5666452ea0545"
     },
     {
       "title": "এমপি গয়েশ্বর চন্দ্র রায়ের বাড়িতে লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ - dhakapost.com",
@@ -1314,6 +1281,48 @@
       "alertEventId": "bfa9257155ccc03e79dce71333e5bdcb"
     },
     {
+      "title": "নাটোর জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ",
+      "summary": "নাটোর জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ",
+      "link": "https://www.jagonews24.com/country/news/1192203",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1192203",
+      "publishedAt": "2026-12-20T16:38:31+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24",
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1192203"
+        },
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "নাটোর জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ",
+          "summary": "নাটোর জেলা প্রশাসকের বাসভবনের সামনে পেট্রোল বোমা নিক্ষেপ",
+          "url": "https://www.jagonews24.com/country/news/1192203"
+        },
+        {
+          "name": "Ajker Patrika",
+          "title": "নাটোরে ডিসির বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ - Ajker Patrika",
+          "summary": "নাটোরে ডিসির বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "7b21399f330adb3335d5666452ea0545"
+    },
+    {
       "title": "গানপাউডার ছিটিয়ে রাজশাহীতে ট্রাকে আগুন - Barta 24",
       "summary": "গানপাউডার ছিটিয়ে রাজশাহীতে ট্রাকে আগুন Barta 24",
       "link": "https://barta24.com/details/national/353346",
@@ -1407,37 +1416,6 @@
       "alertEventId": "fe92c1220dfeb3abe820fece13b46844"
     },
     {
-      "title": "আগুন-সন্ত্রাসমুক্ত শান্তিপূর্ণ বাংলাদেশ চাই - দেশ রূপান্তর",
-      "summary": "আগুন-সন্ত্রাসমুক্ত শান্তিপূর্ণ বাংলাদেশ চাই দেশ রূপান্তর",
-      "link": "https://www.deshrupantor.com/744044/%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%9A%E0%A6%BE%E0%A6%87",
-      "publisherUrl": "https://www.deshrupantor.com/744044/%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%9A%E0%A6%BE%E0%A6%87",
-      "publishedAt": "2026-12-20T12:40:14+00:00",
-      "source": "দেশ রূপান্তর",
-      "publisherName": "দেশ রূপান্তর",
-      "sourceEvidence": [
-        "দেশ রূপান্তর"
-      ],
-      "sourceLinks": [
-        {
-          "name": "দেশ রূপান্তর",
-          "url": "https://www.deshrupantor.com/744044/%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%9A%E0%A6%BE%E0%A6%87"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "দেশ রূপান্তর",
-          "title": "আগুন-সন্ত্রাসমুক্ত শান্তিপূর্ণ বাংলাদেশ চাই - দেশ রূপান্তর",
-          "summary": "আগুন-সন্ত্রাসমুক্ত শান্তিপূর্ণ বাংলাদেশ চাই দেশ রূপান্তর",
-          "url": "https://www.deshrupantor.com/744044/%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%9A%E0%A6%BE%E0%A6%87"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "6ba4333e9bb795955dd1758f49eaedd8"
-    },
-    {
       "title": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা - Risingbd.com",
       "summary": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা Risingbd.com",
       "link": "https://www.risingbd.com/bangladesh/news/676594",
@@ -1498,37 +1476,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "782c964d7cea1054d2c410d5d55d8104"
-    },
-    {
-      "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষ: ফমেক হাসপাতাল থেকে গুলিবিদ্ধ একজন পুলিশের হেফাজতে, পালিয়েছেন দুজন - Ajker Patrika",
-      "summary": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষ: ফমেক হাসপাতাল থেকে গুলিবিদ্ধ একজন পুলিশের হেফাজতে, পালিয়েছেন দুজন Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/faridpur/ajpn6k2mmnjha",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/faridpur/ajpn6k2mmnjha",
-      "publishedAt": "2026-12-20T10:01:53+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/faridpur/ajpn6k2mmnjha"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষ: ফমেক হাসপাতাল থেকে গুলিবিদ্ধ একজন পুলিশের হেফাজতে, পালিয়েছেন দুজন - Ajker Patrika",
-          "summary": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষ: ফমেক হাসপাতাল থেকে গুলিবিদ্ধ একজন পুলিশের হেফাজতে, পালিয়েছেন দুজন Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/faridpur/ajpn6k2mmnjha"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "57a914d9636171a33868c50783ee919e"
     },
     {
       "title": "‎চাঁপাইনবাবগঞ্জের শিবগঞ্জ থেকে ৩০টি ককটেল উদ্ধার করেছে এসআরবি - Jamuna Television",
