@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-21T00:38:37.204175+00:00",
-  "updatedAt": "2026-12-21T00:38:37.204175+00:00",
+  "generatedAt": "2026-12-21T00:50:46.819570+00:00",
+  "updatedAt": "2026-12-21T00:50:46.819570+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 19,
   "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
+  "directFailedSourceCount": 36,
   "fallbackOnlySourceCount": 35,
   "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 10,
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Kaler Kantho",
@@ -229,10 +229,10 @@
       "domain": "unb.com.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 502",
+      "directError": "The read operation timed out",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 21,
+      "fallbackItems": 23,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 13,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 28,
+  "candidateCount": 27,
   "alertItems": [
     {
       "title": "শার্শায় রাতে বোমাবাজি, সকালে ককটেল সদৃশ বস্তু উদ্ধার",
@@ -1244,37 +1244,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "6ba4333e9bb795955dd1758f49eaedd8"
-    },
-    {
-      "title": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা - Risingbd.com",
-      "summary": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা Risingbd.com",
-      "link": "https://www.risingbd.com/bangladesh/news/676594",
-      "publisherUrl": "https://www.risingbd.com/bangladesh/news/676594",
-      "publishedAt": "2026-12-20T12:24:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
-      "sourceEvidence": [
-        "Risingbd.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/676594"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Risingbd.com",
-          "title": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা - Risingbd.com",
-          "summary": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/676594"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "6ebe535df7c894976b1a07c561a2b613"
     },
     {
       "title": "সেই সংসদ সদস্যের বাড়িতে গুলিবর্ষণের নেতৃত্বে ছিল রায়হান - Dhaka Tribune Bangla",
