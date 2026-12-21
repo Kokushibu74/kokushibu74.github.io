@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-21T01:05:50.138932+00:00",
-  "updatedAt": "2026-12-21T01:05:50.138932+00:00",
+  "generatedAt": "2026-12-21T01:20:48.383138+00:00",
+  "updatedAt": "2026-12-21T01:20:48.383138+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 54,
   "failedSourceCount": 1,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 24,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 35,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 10,
   "sourceHealth": [
     {
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Kaler Kantho",
@@ -229,10 +229,10 @@
       "domain": "unb.com.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "The read operation timed out",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 22,
+      "fallbackItems": 23,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -407,17 +407,17 @@
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Bonik Barta",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error timed out>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 28,
+  "candidateCount": 29,
   "alertItems": [
     {
       "title": "শার্শায় রাতে বোমাবাজি, সকালে ককটেল সদৃশ বস্তু উদ্ধার",
@@ -868,11 +868,45 @@
           "title": "শার্শায় রাতে বোমাবাজি, সকালে ককটেল সদৃশ বস্তু উদ্ধার",
           "summary": "যশোরের শার্শা উপজেলার বাগআঁচড়ায় লাল স্কচটেপে মোড়ানো ককটেল সদৃশ বস্তু উদ্ধার করেছে পুলিশ। এর আগে গভীর রাতে ওই এলাকায়...",
           "url": "https://www.jagonews24.com/country/news/1192230",
-          "incidentDateText": "২০ ডিসেম্বর"
+          "incidentDateText": "২০ ডিসেম্বর",
+          "locationText": "বোমা নিক্ষেপ শার্শা থানার, নাটোর"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "88a65c1f4ffd1ee7f04eeea5c0612f05"
+    },
+    {
+      "title": "এমপি গয়েশ্বর চন্দ্র রায়ের বাড়িতে লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ - dhakapost.com",
+      "summary": "এমপি গয়েশ্বর চন্দ্র রায়ের বাড়িতে লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ dhakapost.com",
+      "link": "https://www.dhakapost.com/national/506785",
+      "publisherUrl": "https://www.dhakapost.com/national/506785",
+      "publishedAt": "2026-12-20T19:07:50+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/national/506785"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "এমপি গয়েশ্বর চন্দ্র রায়ের বাড়িতে লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ - dhakapost.com",
+          "summary": "এমপি গয়েশ্বর চন্দ্র রায়ের বাড়িতে লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ dhakapost.com",
+          "url": "https://www.dhakapost.com/national/506785",
+          "incidentTimeText": "রাত ১২টা ৪৮ মিনিটে",
+          "incidentTimeSource": "dhakapost.com"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "080334e1b4f7c6d1dfe68a93a22768be"
     },
     {
       "title": "সিরাজগঞ্জে অটোরিকশা-নসিমন সংঘর্ষে দাদি-নাতি নিহত",
@@ -1113,9 +1147,7 @@
           "name": "Jago News 24",
           "title": "নারায়ণগঞ্জে আ’লীগ-বিএনপির সংঘর্ষে আহত ১০, বাড়িঘর ভাঙচুর",
           "summary": "নারায়ণগঞ্জে আ’লীগ-বিএনপির সংঘর্ষে আহত ১০, বাড়িঘর ভাঙচুর",
-          "url": "https://www.jagonews24.com/country/news/1192183",
-          "incidentDateText": "২০ ডিসেম্বর",
-          "locationText": "চেঙ্গাকান্দি এলাকায়, ঘটনাস্থলে থাকা উপস্থিত বাজারে, ফেরার পথে বারদী ইউনিয়ন, সোনারগাঁ থানার"
+          "url": "https://www.jagonews24.com/country/news/1192183"
         }
       ],
       "corroborationCount": 1,
