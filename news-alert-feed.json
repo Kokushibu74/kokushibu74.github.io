@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-21T07:45:46.683276+00:00",
-  "updatedAt": "2026-12-21T07:45:46.683276+00:00",
+  "generatedAt": "2026-12-21T08:00:57.367559+00:00",
+  "updatedAt": "2026-12-21T08:00:57.367559+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 41,
-  "failedSourceCount": 14,
-  "directHealthySourceCount": 12,
-  "fallbackHealthySourceCount": 29,
-  "directFailedSourceCount": 43,
-  "fallbackOnlySourceCount": 29,
-  "fallbackWithItemsSourceCount": 22,
-  "fallbackZeroItemsSourceCount": 7,
+  "healthySourceCount": 45,
+  "failedSourceCount": 10,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 26,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 26,
+  "fallbackWithItemsSourceCount": 20,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -122,17 +122,17 @@
     {
       "name": "Bangla Tribune",
       "domain": "banglatribune.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Tribune",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 8,
+      "fallbackItems": 9,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -197,21 +197,6 @@
     {
       "name": "Daily Observer",
       "domain": "observerbd.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "BSS",
-      "domain": "bssnews.net",
       "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
@@ -225,6 +210,21 @@
       "healthClass": "failed"
     },
     {
+      "name": "BSS",
+      "domain": "bssnews.net",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
       "name": "UNB",
       "domain": "unb.com.bd",
       "status": "healthy",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 29,
+      "fallbackItems": 30,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -332,24 +332,9 @@
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Jamuna TV",
-      "domain": "jamuna.tv",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -360,11 +345,26 @@
       "healthClass": "failed"
     },
     {
+      "name": "Jamuna TV",
+      "domain": "jamuna.tv",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -422,24 +422,9 @@
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 14,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Desh Rupantor",
-      "domain": "deshrupantor.com",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -450,8 +435,8 @@
       "healthClass": "failed"
     },
     {
-      "name": "The Daily Ittefaq",
-      "domain": "ittefaq.com.bd",
+      "name": "Desh Rupantor",
+      "domain": "deshrupantor.com",
       "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
@@ -463,6 +448,21 @@
       "fallbackWithItems": true,
       "fallbackZeroItems": false,
       "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "The Daily Ittefaq",
+      "domain": "ittefaq.com.bd",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Ajker Patrika",
@@ -497,17 +497,17 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Naya Diganta",
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dainik Azadi",
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "BD24Live",
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Chandpur Times",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 1,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -722,126 +722,188 @@
     {
       "name": "Jamuna TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Somoy TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "DBC News YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Independent Television YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "News24 YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "RTV News YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 23,
+  "candidateCount": 19,
   "alertItems": [
+    {
+      "title": "মাইক্রোসফটের সার্ভারে নতুন ম্যালওয়্যার, সাইবার হামলার আশঙ্কায় বাংলাদেশ - SAMAKAL",
+      "summary": "মাইক্রোসফটের সার্ভারে নতুন ম্যালওয়্যার, সাইবার হামলার আশঙ্কায় বাংলাদেশ SAMAKAL",
+      "link": "https://samakal.com/bangladesh/article/389460/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6",
+      "publisherUrl": "https://samakal.com/bangladesh/article/389460/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6",
+      "publishedAt": "2026-12-21T07:47:11+00:00",
+      "source": "SAMAKAL",
+      "publisherName": "SAMAKAL",
+      "sourceEvidence": [
+        "SAMAKAL"
+      ],
+      "sourceLinks": [
+        {
+          "name": "SAMAKAL",
+          "url": "https://samakal.com/bangladesh/article/389460/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "SAMAKAL",
+          "title": "মাইক্রোসফটের সার্ভারে নতুন ম্যালওয়্যার, সাইবার হামলার আশঙ্কায় বাংলাদেশ - SAMAKAL",
+          "summary": "মাইক্রোসফটের সার্ভারে নতুন ম্যালওয়্যার, সাইবার হামলার আশঙ্কায় বাংলাদেশ SAMAKAL",
+          "url": "https://samakal.com/bangladesh/article/389460/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "22ba55a82c187a11929ceb1107b53e59"
+    },
+    {
+      "title": "বিশ্বজুড়ে সাইবার হামলা, বাংলাদেশে সীমিত পরিসরে চলছে সেবা: অর্থমন্ত্রী | Cyber Attack | Jamuna TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=JTC95WABPgo",
+      "publisherUrl": "https://www.youtube.com/watch?v=JTC95WABPgo",
+      "publishedAt": "2026-12-21T07:33:01+00:00",
+      "source": "Jamuna TV",
+      "publisherName": "Jamuna TV",
+      "sourceEvidence": [
+        "Jamuna TV"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=JTC95WABPgo"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna TV",
+          "title": "বিশ্বজুড়ে সাইবার হামলা, বাংলাদেশে সীমিত পরিসরে চলছে সেবা: অর্থমন্ত্রী | Cyber Attack | Jamuna TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=JTC95WABPgo"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "ee02ffef63e80c336ca27b790787178e"
+    },
     {
       "title": "মাতামুহুরীতে নাগরদোলায় চড়তে গিয়ে প্রাণ গেল কিশোরের",
       "summary": "কক্সবাজারের নবগঠিত মাতামুহুরী উপজেলার শাহারবিলে মসজিদের বার্ষিক সভা উপলক্ষে আয়োজিত মেলায় নাগরদোলায় চড়তে গিয়ে মর্মান্তিক দুর্ঘটনায় মো. রাশেদ (১৬) নামে এক কিশোরের মৃত্যু হয়েছে। নাগরদোলার সঙ্গে জামা পেঁচিয়ে মাথায় গুরুতর আঘাত পেয়ে তার মৃত্যু হয়। রোববার (২০ ডিসেম্বর) রাত সাড়ে ৯টার দিকে উপজেলার শাহারবিল ইউনিয়নের ২ নম্বর ওয়ার্ডের নয়াপাড়া এলাকায় এ দুর্ঘটনা ঘটে। নিহত রাশেদ […] The post মাতামুহুরীতে নাগরদোলায় চড়তে গিয়ে প্রাণ গেল কিশোরের appeared first on চট্টগ্রাম নিউজ .",
@@ -869,6 +931,8 @@
           "summary": "কক্সবাজারের নবগঠিত মাতামুহুরী উপজেলার শাহারবিলে মসজিদের বার্ষিক সভা উপলক্ষে আয়োজিত মেলায় নাগরদোলায় চড়তে গিয়ে মর্মান্তিক দুর্ঘটনায় মো. রাশেদ (১৬) নামে এক কিশোরের মৃত্যু হয়েছে। নাগরদোলার সঙ্গে জামা পেঁচিয়ে মাথায় গুরুতর আঘাত পেয়ে তার মৃত্যু হয়। রোববার (২০ ডিসেম্বর) রাত সাড়ে ৯টার দিকে উপজেলার শাহারবিল ইউনিয়নের ২ নম্বর ওয়ার্ডের নয়াপাড়া এলাকায় এ দুর্ঘটনা ঘটে। নিহত রাশেদ […] The post মাতামুহুরীতে নাগরদোলায় চড়তে গিয়ে প্রাণ গেল কিশোরের appeared first on চট্টগ্রাম নিউজ .",
           "url": "https://chattogramnews.com/archives/162728",
           "incidentDateText": "২০ ডিসেম্বর",
+          "incidentTimeText": "সকাল ১১টার দিকে",
+          "incidentTimeSource": "Chattogram News",
           "locationText": "কক্সবাজারের নবগঠিত মাতামুহুরী উপজেলার, কক্সবাজার, শাহারবিল ইউনিয়নে, নম্বর ওয়ার্ডের নয়াপাড়া এলাকায়, নিশ্চিত করে চকরিয়া থানার"
         }
       ],
@@ -971,70 +1035,6 @@
       "alertEventId": "9efd955754ae2de1eeca68e91c6eedb4"
     },
     {
-      "title": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক - Ajker Patrika",
-      "summary": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1",
-      "publishedAt": "2026-12-21T06:00:39+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক - Ajker Patrika",
-          "summary": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1",
-          "incidentDateText": "২১ ডিসেম্বর ২০২৬",
-          "locationText": "পারিলা ইউনিয়নে, রাজশাহী, ধীন পবা উপজেলার"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b07a8e0f17d41cda6e230807db2e4a24"
-    },
-    {
-      "title": "গয়েশ্বর চন্দ্র রায়ের বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপের অভিযোগ - Dhaka Tribune Bangla",
-      "summary": "গয়েশ্বর চন্দ্র রায়ের বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপের অভিযোগ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115300/%E0%A6%97%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0-%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115300/%E0%A6%97%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0-%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2",
-      "publishedAt": "2026-12-21T04:36:21+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115300/%E0%A6%97%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0-%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "গয়েশ্বর চন্দ্র রায়ের বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপের অভিযোগ - Dhaka Tribune Bangla",
-          "summary": "গয়েশ্বর চন্দ্র রায়ের বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপের অভিযোগ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115300/%E0%A6%97%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0-%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "a8d4add4d3acdb884d3689dfa04bf6fe"
-    },
-    {
       "title": "চট্টগ্রামে বাস-অটোরিকশা সংঘর্ষে নারী পোশাকশ্রমিক নিহত",
       "summary": "চট্টগ্রামে বাস-অটোরিকশা সংঘর্ষে নারী পোশাকশ্রমিক নিহত",
       "link": "https://www.jagonews24.com/national/news/1192258",
@@ -1066,20 +1066,20 @@
       "alertEventId": "f3c22f1a4d059ad3851e18f8dc046e33"
     },
     {
-      "title": "তেজগাঁও শিল্পাঞ্চলে বিএফডিসির বাসে আগুন - dhakapost.com",
-      "summary": "তেজগাঁও শিল্পাঞ্চলে বিএফডিসির বাসে আগুন dhakapost.com",
-      "link": "https://www.dhakapost.com/national/506789",
-      "publisherUrl": "https://www.dhakapost.com/national/506789",
-      "publishedAt": "2026-12-20T21:40:32+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
+      "title": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ - Jamuna Television",
+      "summary": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670090",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670090",
+      "publishedAt": "2026-12-21T03:28:41+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
       "sourceEvidence": [
-        "dhakapost.com"
+        "Jamuna Television"
       ],
       "sourceLinks": [
         {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/national/506789"
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670090"
         }
       ],
       "category": "Bangladesh",
@@ -1087,67 +1087,16 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "dhakapost.com",
-          "title": "তেজগাঁও শিল্পাঞ্চলে বিএফডিসির বাসে আগুন - dhakapost.com",
-          "summary": "তেজগাঁও শিল্পাঞ্চলে বিএফডিসির বাসে আগুন dhakapost.com",
-          "url": "https://www.dhakapost.com/national/506789",
+          "name": "Jamuna Television",
+          "title": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ - Jamuna Television",
+          "summary": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670090",
           "incidentDateText": "২১ ডিসেম্বর ২০২৬",
-          "locationText": "রাজধানীর তেজগাঁও শিল্পাঞ্চল এলাকা"
-        },
-        {
-          "name": "dhakapost.com",
-          "title": "তেহরানে ভয়াবহ বিস্ফোরণে নিহত ২ - dhakapost.com",
-          "summary": "তেহরানে ভয়াবহ বিস্ফোরণে নিহত ২ dhakapost.com",
-          "url": "https://www.dhakapost.com/international/506740",
-          "incidentDateText": "২০ ডিসেম্বর ২০২৬"
+          "locationText": "রামপুর গ্রামে, উভয় গ্রামে, চিকিৎসার জন্য নবীগঞ্জ উপজেলা"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "2832f63dc746d71061a73ab2ffe45729"
-    },
-    {
-      "title": "নাটোরে ডিসিসহ পাঁচ কর্মকর্তার বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ - Ekattor Television",
-      "summary": "নাটোরে ডিসিসহ পাঁচ কর্মকর্তার বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ Ekattor Television",
-      "link": "https://ekattor.tv/news/353334",
-      "publisherUrl": "https://ekattor.tv/news/353334",
-      "publishedAt": "2026-12-20T20:44:14+00:00",
-      "source": "Ekattor Television",
-      "publisherName": "Ekattor Television",
-      "sourceEvidence": [
-        "Ekattor Television",
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/news/353334"
-        },
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ekattor Television",
-          "title": "নাটোরে ডিসিসহ পাঁচ কর্মকর্তার বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ - Ekattor Television",
-          "summary": "নাটোরে ডিসিসহ পাঁচ কর্মকর্তার বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ Ekattor Television",
-          "url": "https://ekattor.tv/news/353334",
-          "incidentDateText": "২১ ডিসেম্বর",
-          "locationText": "সদর থানা"
-        },
-        {
-          "name": "Ajker Patrika",
-          "title": "নাটোরে ডিসির বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ - Ajker Patrika",
-          "summary": "নাটোরে ডিসির বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "7b21399f330adb3335d5666452ea0545"
+      "alertEventId": "0bff6dc3b1f3ce7c026d46eed9bf7701"
     },
     {
       "title": "এমপি গয়েশ্বর চন্দ্র রায়ের বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ - dhakapost.com",
@@ -1174,42 +1123,13 @@
           "name": "dhakapost.com",
           "title": "এমপি গয়েশ্বর চন্দ্র রায়ের বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ - dhakapost.com",
           "summary": "এমপি গয়েশ্বর চন্দ্র রায়ের বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ dhakapost.com",
-          "url": "https://www.dhakapost.com/national/506785"
+          "url": "https://www.dhakapost.com/national/506785",
+          "incidentTimeText": "রাত ১২টা ৪৮ মিনিটে",
+          "incidentTimeSource": "dhakapost.com"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "941507b8d71ff0d26b99d789d0d81ef1"
-    },
-    {
-      "title": "রাজধানীর কাফরুল থানার সামনে বাসে আগুন - Dhaka Tribune Bangla",
-      "summary": "রাজধানীর কাফরুল থানার সামনে বাসে আগুন Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115294/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%AB%E0%A6%B0%E0%A7%81%E0%A6%B2-%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115294/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%AB%E0%A6%B0%E0%A7%81%E0%A6%B2-%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
-      "publishedAt": "2026-12-20T17:42:53+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115294/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%AB%E0%A6%B0%E0%A7%81%E0%A6%B2-%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "রাজধানীর কাফরুল থানার সামনে বাসে আগুন - Dhaka Tribune Bangla",
-          "summary": "রাজধানীর কাফরুল থানার সামনে বাসে আগুন Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115294/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%AB%E0%A6%B0%E0%A7%81%E0%A6%B2-%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "db43e2484aae04ce178a49b4ca575c9a"
     },
     {
       "title": "নাটোরে জেলা প্রশাসকের বাসভবনের সামনে দুটি পেট্রোল বোমা নিক্ষেপ - Dhaka Tribune Bangla",
@@ -1243,6 +1163,37 @@
       "alertEventId": "bfa9257155ccc03e79dce71333e5bdcb"
     },
     {
+      "title": "নাটোরে ডিসির বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ - Ajker Patrika",
+      "summary": "নাটোরে ডিসির বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y",
+      "publishedAt": "2026-12-20T15:52:14+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "নাটোরে ডিসির বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ - Ajker Patrika",
+          "summary": "নাটোরে ডিসির বাসভবনের সামনে পেট্রলবোমা বিস্ফোরণ Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpfilx11ex9y"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "7b21399f330adb3335d5666452ea0545"
+    },
+    {
       "title": "গানপাউডার ছিটিয়ে রাজশাহীতে ট্রাকে আগুন - Barta 24",
       "summary": "গানপাউডার ছিটিয়ে রাজশাহীতে ট্রাকে আগুন Barta 24",
       "link": "https://barta24.com/details/national/353346",
@@ -1274,20 +1225,20 @@
       "alertEventId": "f8c15be2a134ea98eedc6c1a6a9d4a6e"
     },
     {
-      "title": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড - Ajker Patrika",
-      "summary": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/sports/cricket/ajpp21t8lox4d",
-      "publisherUrl": "https://www.ajkerpatrika.com/sports/cricket/ajpp21t8lox4d",
-      "publishedAt": "2026-12-20T14:59:11+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
+      "title": "তেহরানে ভয়াবহ বিস্ফোরণে নিহত ২ - dhakapost.com",
+      "summary": "তেহরানে ভয়াবহ বিস্ফোরণে নিহত ২ dhakapost.com",
+      "link": "https://www.dhakapost.com/international/506740",
+      "publisherUrl": "https://www.dhakapost.com/international/506740",
+      "publishedAt": "2026-12-20T14:03:01+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
       "sourceEvidence": [
-        "Ajker Patrika"
+        "dhakapost.com"
       ],
       "sourceLinks": [
         {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/sports/cricket/ajpp21t8lox4d"
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/international/506740"
         }
       ],
       "category": "Bangladesh",
@@ -1295,30 +1246,30 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Ajker Patrika",
-          "title": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড - Ajker Patrika",
-          "summary": "বাংলাদেশকে ধবলধোলাই করা দক্ষিণ আফ্রিকাকে ধসিয়ে দিল ইংল্যান্ড Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/sports/cricket/ajpp21t8lox4d"
+          "name": "dhakapost.com",
+          "title": "তেহরানে ভয়াবহ বিস্ফোরণে নিহত ২ - dhakapost.com",
+          "summary": "তেহরানে ভয়াবহ বিস্ফোরণে নিহত ২ dhakapost.com",
+          "url": "https://www.dhakapost.com/international/506740"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "4995e9e8d92051e935309b8230e516c1"
+      "alertEventId": "2832f63dc746d71061a73ab2ffe45729"
     },
     {
-      "title": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা - Risingbd.com",
-      "summary": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা Risingbd.com",
-      "link": "https://www.risingbd.com/bangladesh/news/676594",
-      "publisherUrl": "https://www.risingbd.com/bangladesh/news/676594",
-      "publishedAt": "2026-12-20T12:24:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
+      "title": "আগুন-সন্ত্রাসমুক্ত শান্তিপূর্ণ বাংলাদেশ চাই - দেশ রূপান্তর",
+      "summary": "আগুন-সন্ত্রাসমুক্ত শান্তিপূর্ণ বাংলাদেশ চাই দেশ রূপান্তর",
+      "link": "https://www.deshrupantor.com/744044/%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%9A%E0%A6%BE%E0%A6%87",
+      "publisherUrl": "https://www.deshrupantor.com/744044/%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%9A%E0%A6%BE%E0%A6%87",
+      "publishedAt": "2026-12-20T12:40:14+00:00",
+      "source": "দেশ রূপান্তর",
+      "publisherName": "দেশ রূপান্তর",
       "sourceEvidence": [
-        "Risingbd.com"
+        "দেশ রূপান্তর"
       ],
       "sourceLinks": [
         {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/676594"
+          "name": "দেশ রূপান্তর",
+          "url": "https://www.deshrupantor.com/744044/%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%9A%E0%A6%BE%E0%A6%87"
         }
       ],
       "category": "Bangladesh",
@@ -1326,87 +1277,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Risingbd.com",
-          "title": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা - Risingbd.com",
-          "summary": "কক্সবাজারে আইনজীবী সমিতির সভাপতির ওপর হামলা, কর্মবিরতি ঘোষণা Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/676594"
+          "name": "দেশ রূপান্তর",
+          "title": "আগুন-সন্ত্রাসমুক্ত শান্তিপূর্ণ বাংলাদেশ চাই - দেশ রূপান্তর",
+          "summary": "আগুন-সন্ত্রাসমুক্ত শান্তিপূর্ণ বাংলাদেশ চাই দেশ রূপান্তর",
+          "url": "https://www.deshrupantor.com/744044/%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%9A%E0%A6%BE%E0%A6%87"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "6ebe535df7c894976b1a07c561a2b613"
-    },
-    {
-      "title": "চাঁপাইনবাবগঞ্জে আখক্ষেত থেকে ৩০টি সক্রিয় ককটেল উদ্ধার - Ekattor Television",
-      "summary": "চাঁপাইনবাবগঞ্জে আখক্ষেত থেকে ৩০টি সক্রিয় ককটেল উদ্ধার Ekattor Television",
-      "link": "https://ekattor.tv/news/353295",
-      "publisherUrl": "https://ekattor.tv/news/353295",
-      "publishedAt": "2026-12-20T11:19:54+00:00",
-      "source": "Ekattor Television",
-      "publisherName": "Ekattor Television",
-      "sourceEvidence": [
-        "Ekattor Television",
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/news/353295"
-        },
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%96%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A7%A9%E0%A7%A6-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0/116957"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ekattor Television",
-          "title": "চাঁপাইনবাবগঞ্জে আখক্ষেত থেকে ৩০টি সক্রিয় ককটেল উদ্ধার - Ekattor Television",
-          "summary": "চাঁপাইনবাবগঞ্জে আখক্ষেত থেকে ৩০টি সক্রিয় ককটেল উদ্ধার Ekattor Television",
-          "url": "https://ekattor.tv/news/353295"
-        },
-        {
-          "name": "UNB",
-          "title": "চাঁপাইনবাবগঞ্জে আখক্ষেত থেকে ৩০ ককটেল উদ্ধার - United News of Bangladesh",
-          "summary": "চাঁপাইনবাবগঞ্জে আখক্ষেত থেকে ৩০ ককটেল উদ্ধার United News of Bangladesh",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%96%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A7%A9%E0%A7%A6-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0/116957"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "8396dd7165b268f914df6bc73c684647"
-    },
-    {
-      "title": "সেই সংসদ সদস্যের বাড়িতে গুলিবর্ষণের নেতৃত্বে ছিল রায়হান - Dhaka Tribune Bangla",
-      "summary": "সেই সংসদ সদস্যের বাড়িতে গুলিবর্ষণের নেতৃত্বে ছিল রায়হান Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115259/%E0%A6%B8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115259/%E0%A6%B8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2",
-      "publishedAt": "2026-12-20T10:16:22+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115259/%E0%A6%B8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "সেই সংসদ সদস্যের বাড়িতে গুলিবর্ষণের নেতৃত্বে ছিল রায়হান - Dhaka Tribune Bangla",
-          "summary": "সেই সংসদ সদস্যের বাড়িতে গুলিবর্ষণের নেতৃত্বে ছিল রায়হান Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115259/%E0%A6%B8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "782c964d7cea1054d2c410d5d55d8104"
+      "alertEventId": "6ba4333e9bb795955dd1758f49eaedd8"
     },
     {
       "title": "গোপালগঞ্জ-মাদারীপুরে সংঘর্ষ: ফমেক হাসপাতাল থেকে গুলিবিদ্ধ একজন পুলিশের হেফাজতে, পালিয়েছেন দুজন - Ajker Patrika",
@@ -1438,6 +1316,48 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "57a914d9636171a33868c50783ee919e"
+    },
+    {
+      "title": "‎চাঁপাইনবাবগঞ্জের শিবগঞ্জ থেকে ৩০টি ককটেল উদ্ধার করেছে এসআরবি - Jamuna Television",
+      "summary": "‎চাঁপাইনবাবগঞ্জের শিবগঞ্জ থেকে ৩০টি ককটেল উদ্ধার করেছে এসআরবি Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670056",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670056",
+      "publishedAt": "2026-12-20T09:58:55+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television",
+        "UNB"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670056"
+        },
+        {
+          "name": "UNB",
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%96%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A7%A9%E0%A7%A6-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0/116957"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "‎চাঁপাইনবাবগঞ্জের শিবগঞ্জ থেকে ৩০টি ককটেল উদ্ধার করেছে এসআরবি - Jamuna Television",
+          "summary": "‎চাঁপাইনবাবগঞ্জের শিবগঞ্জ থেকে ৩০টি ককটেল উদ্ধার করেছে এসআরবি Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670056"
+        },
+        {
+          "name": "UNB",
+          "title": "চাঁপাইনবাবগঞ্জে আখক্ষেত থেকে ৩০ ককটেল উদ্ধার - United News of Bangladesh",
+          "summary": "চাঁপাইনবাবগঞ্জে আখক্ষেত থেকে ৩০ ককটেল উদ্ধার United News of Bangladesh",
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%96%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A7%A9%E0%A7%A6-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0/116957"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "8396dd7165b268f914df6bc73c684647"
     },
     {
       "title": "গোপালগঞ্জে আ.লীগের গুলিতেই নিহত হতে পারেন অনেকে : স্বরাষ্ট্রমন্ত্রী - dhakapost.com",
