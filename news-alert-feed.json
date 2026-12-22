@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-22T09:00:51.899490+00:00",
-  "updatedAt": "2026-12-22T09:00:51.899490+00:00",
+  "generatedAt": "2026-12-22T09:15:50.604443+00:00",
+  "updatedAt": "2026-12-22T09:15:50.604443+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 54,
@@ -11,8 +11,8 @@
   "fallbackHealthySourceCount": 35,
   "directFailedSourceCount": 36,
   "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 28,
-  "fallbackZeroItemsSourceCount": 7,
+  "fallbackWithItemsSourceCount": 27,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 12,
+      "fallbackItems": 13,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -392,17 +392,17 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bhorer Kagoj",
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "BD24Live",
@@ -682,7 +682,7 @@
       "directError": "The read operation timed out",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 20,
+      "fallbackItems": 19,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 44,
+  "candidateCount": 42,
   "alertItems": [
     {
       "title": "সাইবার হামলার শিকার ১২টি ব্যাংক, ক্ষতি নিরূপণে কাজ করছে বাংলাদেশ ব্যাংক l BB Briefing l Jamuna TV",
@@ -904,12 +904,17 @@
       "source": "Channel 24",
       "publisherName": "Channel 24",
       "sourceEvidence": [
-        "Channel 24"
+        "Channel 24",
+        "Banglanews24"
       ],
       "sourceLinks": [
         {
           "name": "Channel 24",
           "url": "https://www.channel24bd.tv/economy/article/366492/%E0%A7%A7%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%A3%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A6%BF%E0%A6%95-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A6%A5%E0%A7%8D%E0%A6%AF-%E0%A6%AA%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95"
+        },
+        {
+          "name": "Banglanews24",
+          "url": "https://www.banglanews24.com/economics-business/news/bd/1701409.details"
         }
       ],
       "category": "Bangladesh",
@@ -921,10 +926,16 @@
           "title": "১২ বাণিজ্যিক ব্যাংকে সাইবার হামলার তথ্য পেয়েছে বাংলাদেশ ব্যাংক - Channel 24",
           "summary": "১২ বাণিজ্যিক ব্যাংকে সাইবার হামলার তথ্য পেয়েছে বাংলাদেশ ব্যাংক Channel 24",
           "url": "https://www.channel24bd.tv/economy/article/366492/%E0%A7%A7%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%A3%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A6%BF%E0%A6%95-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A6%A5%E0%A7%8D%E0%A6%AF-%E0%A6%AA%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95"
+        },
+        {
+          "name": "Banglanews24",
+          "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - Banglanews24",
+          "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক Banglanews24",
+          "url": "https://www.banglanews24.com/economics-business/news/bd/1701409.details"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "efb27fec9ed0b8e6fdfe85de2dbb40bf"
+      "corroborationCount": 2,
+      "alertEventId": "1276fc0a26eab90c4dcaf55c1cd6bdce"
     },
     {
       "title": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, নিহত ২ - Jamuna Television",
@@ -1085,37 +1096,6 @@
       "alertEventId": "df742c481326ed52b18231818d2be946"
     },
     {
-      "title": "নাটোরের গড়মাটি বাজারে ১০-১৫ মোটরসাইকেল নিয়ে দুর্বৃত্তদের ফাঁকা গুলিবর্ষণ | Natore | Independent TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=Je-h8CmzMrs",
-      "publisherUrl": "https://www.youtube.com/watch?v=Je-h8CmzMrs",
-      "publishedAt": "2026-12-22T07:21:10+00:00",
-      "source": "Independent Television",
-      "publisherName": "Independent Television",
-      "sourceEvidence": [
-        "Independent Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Independent Television · YouTube",
-          "url": "https://www.youtube.com/watch?v=Je-h8CmzMrs"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Independent Television",
-          "title": "নাটোরের গড়মাটি বাজারে ১০-১৫ মোটরসাইকেল নিয়ে দুর্বৃত্তদের ফাঁকা গুলিবর্ষণ | Natore | Independent TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=Je-h8CmzMrs"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "5508680455796d30787f19168d4bdde8"
-    },
-    {
       "title": "ভৈরবে টর্চলাইট জ্বালিয়ে দুই পক্ষের সং/ঘর্ষে আহ/ত অন্তত ১০ #Kishoreganj #ClashUpdate #rtvnews",
       "summary": "",
       "link": "https://www.youtube.com/shorts/Ymf_9r_e0kk",
@@ -1148,24 +1128,19 @@
     },
     {
       "title": "মানিকগঞ্জে খাদ্যমন্ত্রীর বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ | DBC NEWS",
-      "summary": "মানিকগঞ্জে খাদ্যমন্ত্রীর গ্রামের বাড়িতে পেট্রলবোমা নিক্ষেপ Ekattor Television",
+      "summary": "",
       "link": "https://www.youtube.com/watch?v=MT2msEvuTJo",
       "publisherUrl": "https://www.youtube.com/watch?v=MT2msEvuTJo",
       "publishedAt": "2026-12-22T06:56:55+00:00",
       "source": "DBC News",
       "publisherName": "DBC News",
       "sourceEvidence": [
-        "DBC News",
-        "Ekattor Television"
+        "DBC News"
       ],
       "sourceLinks": [
         {
           "name": "DBC News · YouTube",
           "url": "https://www.youtube.com/watch?v=MT2msEvuTJo"
-        },
-        {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/news/353428"
         }
       ],
       "category": "Bangladesh",
@@ -1177,47 +1152,10 @@
           "title": "মানিকগঞ্জে খাদ্যমন্ত্রীর বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ | DBC NEWS",
           "summary": "",
           "url": "https://www.youtube.com/watch?v=MT2msEvuTJo"
-        },
-        {
-          "name": "Ekattor Television",
-          "title": "মানিকগঞ্জে খাদ্যমন্ত্রীর গ্রামের বাড়িতে পেট্রলবোমা নিক্ষেপ - Ekattor Television",
-          "summary": "মানিকগঞ্জে খাদ্যমন্ত্রীর গ্রামের বাড়িতে পেট্রলবোমা নিক্ষেপ Ekattor Television",
-          "url": "https://ekattor.tv/news/353428"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "711602e6f99ebad424461179bfc8e33c"
-    },
-    {
-      "title": "সাইবার হামলা ঠেকাতে সমন্বিত পরিকল্পনা করবে বাংলাদেশ ব্যাংক ও ব্যাংকগুলো - SAMAKAL",
-      "summary": "সাইবার হামলা ঠেকাতে সমন্বিত পরিকল্পনা করবে বাংলাদেশ ব্যাংক ও ব্যাংকগুলো SAMAKAL",
-      "link": "https://samakal.com/bangladesh/article/389625/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A0%E0%A7%87%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%93-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B",
-      "publisherUrl": "https://samakal.com/bangladesh/article/389625/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A0%E0%A7%87%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%93-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B",
-      "publishedAt": "2026-12-22T06:21:57+00:00",
-      "source": "SAMAKAL",
-      "publisherName": "SAMAKAL",
-      "sourceEvidence": [
-        "SAMAKAL"
-      ],
-      "sourceLinks": [
-        {
-          "name": "SAMAKAL",
-          "url": "https://samakal.com/bangladesh/article/389625/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A0%E0%A7%87%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%93-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "SAMAKAL",
-          "title": "সাইবার হামলা ঠেকাতে সমন্বিত পরিকল্পনা করবে বাংলাদেশ ব্যাংক ও ব্যাংকগুলো - SAMAKAL",
-          "summary": "সাইবার হামলা ঠেকাতে সমন্বিত পরিকল্পনা করবে বাংলাদেশ ব্যাংক ও ব্যাংকগুলো SAMAKAL",
-          "url": "https://samakal.com/bangladesh/article/389625/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A0%E0%A7%87%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%93-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "213643bb48cf767e9d6d542c2da441fe"
+      "alertEventId": "43d44af5ffcec34aa61ad7ca8c1b30c3"
     },
     {
       "title": "চট্টগ্রামের বোয়ালখালীতে আগুনে পুড়লো ৩ দোকান",
@@ -1581,6 +1519,37 @@
       "alertEventId": "90b5f064bc7eb976bfdbceb0a6a79bf4"
     },
     {
+      "title": "সুদানে সোনার খনিতে ভয়াবহ ধস, নিহত ৪৩ - dhakapost.com",
+      "summary": "সুদানে সোনার খনিতে ভয়াবহ ধস, নিহত ৪৩ dhakapost.com",
+      "link": "https://www.dhakapost.com/international/507009",
+      "publisherUrl": "https://www.dhakapost.com/international/507009",
+      "publishedAt": "2026-12-21T15:17:52+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/international/507009"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "সুদানে সোনার খনিতে ভয়াবহ ধস, নিহত ৪৩ - dhakapost.com",
+          "summary": "সুদানে সোনার খনিতে ভয়াবহ ধস, নিহত ৪৩ dhakapost.com",
+          "url": "https://www.dhakapost.com/international/507009"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "2430d899af9a72bfa2dd0a829cd496da"
+    },
+    {
       "title": "বরিশালে শুভরাজ-৯ লঞ্চের সোফার রুমে আগুন - ডেইলি সান বাংলা",
       "summary": "বরিশালে শুভরাজ-৯ লঞ্চের সোফার রুমে আগুন ডেইলি সান বাংলা",
       "link": "https://bangla.daily-sun.com/bangladesh/64766/%E0%A6%AC%E0%A6%B0%E0%A6%BF%E0%A6%B6%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%B6%E0%A7%81%E0%A6%AD%E0%A6%B0%E0%A6%BE%E0%A6%9C-%E0%A7%AF-%E0%A6%B2%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%8B%E0%A6%AB%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A7%81%E0%A6%AE%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
@@ -1869,37 +1838,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "850bac8445817844cdea98c78eae5a43"
-    },
-    {
-      "title": "সাইবার হামলার তাণ্ডব, বাংলাদেশ ব্যাংকের জরুরি ঘোষণা - Jugantor",
-      "summary": "সাইবার হামলার তাণ্ডব, বাংলাদেশ ব্যাংকের জরুরি ঘোষণা Jugantor",
-      "link": "https://www.jugantor.com/videos/1202167",
-      "publisherUrl": "https://www.jugantor.com/videos/1202167",
-      "publishedAt": "2026-12-21T09:11:05+00:00",
-      "source": "Jugantor",
-      "publisherName": "Jugantor",
-      "sourceEvidence": [
-        "Jugantor"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jugantor",
-          "url": "https://www.jugantor.com/videos/1202167"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jugantor",
-          "title": "সাইবার হামলার তাণ্ডব, বাংলাদেশ ব্যাংকের জরুরি ঘোষণা - Jugantor",
-          "summary": "সাইবার হামলার তাণ্ডব, বাংলাদেশ ব্যাংকের জরুরি ঘোষণা Jugantor",
-          "url": "https://www.jugantor.com/videos/1202167"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "e371ee98178c76228fa0ad3a8a4857f6"
     }
   ]
 }
