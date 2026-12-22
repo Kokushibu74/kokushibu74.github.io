@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-22T05:40:50.306383+00:00",
-  "updatedAt": "2026-12-22T05:40:50.306383+00:00",
+  "generatedAt": "2026-12-22T05:55:47.067603+00:00",
+  "updatedAt": "2026-12-22T05:55:47.067603+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 49,
   "failedSourceCount": 6,
-  "directHealthySourceCount": 16,
-  "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 39,
-  "fallbackOnlySourceCount": 33,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 7,
+  "directHealthySourceCount": 14,
+  "fallbackHealthySourceCount": 35,
+  "directFailedSourceCount": 41,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 27,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Kaler Kantho",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 2,
+      "fallbackItems": 4,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 27,
+      "fallbackItems": 21,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -559,7 +559,7 @@
       "domain": "sangbad.net.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "feed redirected outside its publisher domain",
+      "directError": "<urlopen error timed out>",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "BD24Live",
@@ -722,17 +722,17 @@
     {
       "name": "Jamuna TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Somoy TV YouTube",
@@ -752,32 +752,32 @@
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "DBC News YouTube",
@@ -812,17 +812,17 @@
     {
       "name": "News24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "RTV News YouTube",
@@ -840,8 +840,41 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 32,
+  "candidateCount": 38,
   "alertItems": [
+    {
+      "title": "বৃদ্ধকে চাপা দিয়ে খালে পড়ল প্রাইভেট কার, চালক পলাতক",
+      "summary": "চট্টগ্রামের পটিয়ায় চট্টগ্রাম-কক্সবাজার মহাসড়কের বাইপাস সড়কে এক বৃদ্ধকে চাপা দিয়ে সড়কের পাশের খালে পড়ে গেছে একটি প্রাইভেট কার। এ ঘটনায় জাহেদুল হক (৭৫) নামে ওই বৃদ্ধ নিহত হয়েছেন। দুর্ঘটনার পর চালক পালিয়ে গেছেন। মঙ্গলবার (২২ ডিসেম্বর) ভোর সাড়ে ৫টার দিকে পৌরসদরের বাইপাস দক্ষিণঘাটা রাস্তার মাথায় এ দুর্ঘটনা ঘটে। ঘটনাস্থলের ভিডিওতে দেখা যায়, কালো রঙের কারটির […] The post বৃদ্ধকে চাপা দিয়ে খালে পড়ল প্রাইভেট কার, চালক পলাতক appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/elderly-man-killed-private-car-hit-patiya/",
+      "publisherUrl": "https://dainikazadi.net/elderly-man-killed-private-car-hit-patiya/",
+      "publishedAt": "2026-12-22T05:51:02+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/elderly-man-killed-private-car-hit-patiya/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "বৃদ্ধকে চাপা দিয়ে খালে পড়ল প্রাইভেট কার, চালক পলাতক",
+          "summary": "চট্টগ্রামের পটিয়ায় চট্টগ্রাম-কক্সবাজার মহাসড়কের বাইপাস সড়কে এক বৃদ্ধকে চাপা দিয়ে সড়কের পাশের খালে পড়ে গেছে একটি প্রাইভেট কার। এ ঘটনায় জাহেদুল হক (৭৫) নামে ওই বৃদ্ধ নিহত হয়েছেন। দুর্ঘটনার পর চালক পালিয়ে গেছেন। মঙ্গলবার (২২ ডিসেম্বর) ভোর সাড়ে ৫টার দিকে পৌরসদরের বাইপাস দক্ষিণঘাটা রাস্তার মাথায় এ দুর্ঘটনা ঘটে। ঘটনাস্থলের ভিডিওতে দেখা যায়, কালো রঙের কারটির […] The post বৃদ্ধকে চাপা দিয়ে খালে পড়ল প্রাইভেট কার, চালক পলাতক appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/elderly-man-killed-private-car-hit-patiya/",
+          "incidentDateText": "মঙ্গলবার (২২ ডিসেম্বর)",
+          "locationText": "জাহেদুল হক পটিয়া উপজেলার"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "4de836c0b8c9f03524c591c0614297bf"
+    },
     {
       "title": "সৈয়দা রিজওয়ানার বাসা লক্ষ্য করে পেট্রোলবোমা নিক্ষেপ - Dhaka Tribune Bangla",
       "summary": "সৈয়দা রিজওয়ানার বাসা লক্ষ্য করে পেট্রোলবোমা নিক্ষেপ Dhaka Tribune Bangla",
@@ -1058,6 +1091,7 @@
         "দৈনিক ইনকিলাব",
         "Jago News 24",
         "Channel 24",
+        "Banglanews24",
         "কালের কণ্ঠ"
       ],
       "sourceLinks": [
@@ -1076,6 +1110,10 @@
         {
           "name": "Channel 24",
           "url": "https://www.channel24bd.tv/national/article/366349/%E0%A6%A8%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE-%E0%A6%98%E0%A6%9F%E0%A7%87%E0%A6%A8%E0%A6%BF"
+        },
+        {
+          "name": "Banglanews24",
+          "url": "https://www.banglanews24.com/national/news/bd/1701269.details"
         },
         {
           "name": "কালের কণ্ঠ",
@@ -1111,6 +1149,12 @@
           "url": "https://www.channel24bd.tv/national/article/366349/%E0%A6%A8%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE-%E0%A6%98%E0%A6%9F%E0%A7%87%E0%A6%A8%E0%A6%BF"
         },
         {
+          "name": "Banglanews24",
+          "title": "দিল্লিতে বাংলাদেশ হাইকমিশনে অগ্নিসংযোগের ঘটনা ঘটেনি: প্রেস মিনিস্টার - Banglanews24",
+          "summary": "দিল্লিতে বাংলাদেশ হাইকমিশনে অগ্নিসংযোগের ঘটনা ঘটেনি: প্রেস মিনিস্টার Banglanews24",
+          "url": "https://www.banglanews24.com/national/news/bd/1701269.details"
+        },
+        {
           "name": "dhakapost.com",
           "title": "সাইবার হামলার ঝুঁকি : ব্যাংক ও সরকারি প্রতিষ্ঠানকে সতর্ক থাকার নির্দেশ - dhakapost.com",
           "summary": "সাইবার হামলার ঝুঁকি : ব্যাংক ও সরকারি প্রতিষ্ঠানকে সতর্ক থাকার নির্দেশ dhakapost.com",
@@ -1123,7 +1167,7 @@
           "url": "https://www.kalerkantho.com/online/national/2026/12/21/1783215"
         }
       ],
-      "corroborationCount": 5,
+      "corroborationCount": 6,
       "alertEventId": "90b5f064bc7eb976bfdbceb0a6a79bf4"
     },
     {
@@ -1260,7 +1304,8 @@
       "publisherName": "UNB",
       "sourceEvidence": [
         "UNB",
-        "BSS"
+        "BSS",
+        "Jugantor"
       ],
       "sourceLinks": [
         {
@@ -1270,6 +1315,10 @@
         {
           "name": "BSS",
           "url": "https://www.bssnews.net/bangla/news-flash/372037"
+        },
+        {
+          "name": "Jugantor",
+          "url": "https://www.jugantor.com/economics/1202107"
         }
       ],
       "category": "Bangladesh",
@@ -1287,10 +1336,16 @@
           "title": "সাইবার হামলা প্রতিরোধে আর্থিক খাতে সতর্কতামূলক ব্যবস্থা নেওয়া হয়েছে : অর্থমন্ত্রী - Bangladesh Sangbad Sangstha (BSS)",
           "summary": "সাইবার হামলা প্রতিরোধে আর্থিক খাতে সতর্কতামূলক ব্যবস্থা নেওয়া হয়েছে : অর্থমন্ত্রী Bangladesh Sangbad Sangstha (BSS)",
           "url": "https://www.bssnews.net/bangla/news-flash/372037"
+        },
+        {
+          "name": "Jugantor",
+          "title": "সাইবার হামলার শঙ্কা নিয়ে যা বলল বাংলাদেশ ব্যাংক - Jugantor",
+          "summary": "সাইবার হামলার শঙ্কা নিয়ে যা বলল বাংলাদেশ ব্যাংক Jugantor",
+          "url": "https://www.jugantor.com/economics/1202107"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "578f512d3bf7b66bca65c215fa3f5fba"
+      "corroborationCount": 3,
+      "alertEventId": "7065915191e7731c52ed81d1986c8151"
     },
     {
       "title": "বড় ধরনের সাইবার হামলা বা আর্থিক ক্ষতির তথ্য পায়নি বাংলাদেশ ব্যাংক | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
@@ -1428,6 +1483,37 @@
       "alertEventId": "7d0698a5c0e605a9539923fb125a48f6"
     },
     {
+      "title": "রাজশাহীতে গ্যারেজে রাখা একটি ট্রাকে আগুন - Dhaka Tribune Bangla",
+      "summary": "রাজশাহীতে গ্যারেজে রাখা একটি ট্রাকে আগুন Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115320/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%9C%E0%A7%87-%E0%A6%B0%E0%A6%BE%E0%A6%96%E0%A6%BE-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115320/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%9C%E0%A7%87-%E0%A6%B0%E0%A6%BE%E0%A6%96%E0%A6%BE-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
+      "publishedAt": "2026-12-21T09:55:26+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115320/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%9C%E0%A7%87-%E0%A6%B0%E0%A6%BE%E0%A6%96%E0%A6%BE-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "রাজশাহীতে গ্যারেজে রাখা একটি ট্রাকে আগুন - Dhaka Tribune Bangla",
+          "summary": "রাজশাহীতে গ্যারেজে রাখা একটি ট্রাকে আগুন Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115320/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%9C%E0%A7%87-%E0%A6%B0%E0%A6%BE%E0%A6%96%E0%A6%BE-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "850bac8445817844cdea98c78eae5a43"
+    },
+    {
       "title": "মাইক্রোসফট সার্ভারে ভয়ংকর ম্যালওয়্যার, বাংলাদেশেও সাইবার হামলার আশঙ্কা - The Daily Ittefaq",
       "summary": "মাইক্রোসফট সার্ভারে ভয়ংকর ম্যালওয়্যার, বাংলাদেশেও সাইবার হামলার আশঙ্কা The Daily Ittefaq",
       "link": "https://www.ittefaq.com.bd/827468/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%82%E0%A6%95%E0%A6%B0-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%93",
@@ -1468,6 +1554,37 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "22ba55a82c187a11929ceb1107b53e59"
+    },
+    {
+      "title": "সাইবার হামলার তাণ্ডব, বাংলাদেশ ব্যাংকের জরুরি ঘোষণা - Jugantor",
+      "summary": "সাইবার হামলার তাণ্ডব, বাংলাদেশ ব্যাংকের জরুরি ঘোষণা Jugantor",
+      "link": "https://www.jugantor.com/videos/1202167",
+      "publisherUrl": "https://www.jugantor.com/videos/1202167",
+      "publishedAt": "2026-12-21T09:11:05+00:00",
+      "source": "Jugantor",
+      "publisherName": "Jugantor",
+      "sourceEvidence": [
+        "Jugantor"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jugantor",
+          "url": "https://www.jugantor.com/videos/1202167"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jugantor",
+          "title": "সাইবার হামলার তাণ্ডব, বাংলাদেশ ব্যাংকের জরুরি ঘোষণা - Jugantor",
+          "summary": "সাইবার হামলার তাণ্ডব, বাংলাদেশ ব্যাংকের জরুরি ঘোষণা Jugantor",
+          "url": "https://www.jugantor.com/videos/1202167"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "e371ee98178c76228fa0ad3a8a4857f6"
     },
     {
       "title": "মাতামুহুরীতে নাগরদোলায় চড়তে গিয়ে প্রাণ গেল কিশোরের",
@@ -1561,6 +1678,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "8b51dc57055ae02fe22ad27eaaa69d3f"
+    },
+    {
+      "title": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক - Ajker Patrika",
+      "summary": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1",
+      "publishedAt": "2026-12-21T06:00:39+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক - Ajker Patrika",
+          "summary": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b07a8e0f17d41cda6e230807db2e4a24"
     }
   ]
 }
