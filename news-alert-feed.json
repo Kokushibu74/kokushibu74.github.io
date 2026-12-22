@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-22T01:56:08.799695+00:00",
-  "updatedAt": "2026-12-22T01:56:08.799695+00:00",
+  "generatedAt": "2026-12-22T02:05:54.775104+00:00",
+  "updatedAt": "2026-12-22T02:05:54.775104+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 17,
-  "fallbackHealthySourceCount": 38,
-  "directFailedSourceCount": 38,
-  "fallbackOnlySourceCount": 38,
-  "fallbackWithItemsSourceCount": 29,
-  "fallbackZeroItemsSourceCount": 9,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 2,
+      "fallbackItems": 1,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 17,
+      "fallbackItems": 15,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -257,17 +257,17 @@
     {
       "name": "Samakal",
       "domain": "samakal.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Post",
@@ -347,24 +347,24 @@
     {
       "name": "Jamuna TV",
       "domain": "jamuna.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 8,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 42,
+  "candidateCount": 39,
   "alertItems": [
     {
       "title": "কৃষি ব্যাংকে সাইবার হামলা, ৩ হাজারের বেশি গ্রাহকের কোটি টাকা খোয়া",
@@ -1519,17 +1519,12 @@
       "source": "The Daily Ittefaq",
       "publisherName": "The Daily Ittefaq",
       "sourceEvidence": [
-        "The Daily Ittefaq",
-        "SAMAKAL"
+        "The Daily Ittefaq"
       ],
       "sourceLinks": [
         {
           "name": "The Daily Ittefaq",
           "url": "https://www.ittefaq.com.bd/827468/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%82%E0%A6%95%E0%A6%B0-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%93"
-        },
-        {
-          "name": "SAMAKAL",
-          "url": "https://samakal.com/bangladesh/article/389460/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6"
         }
       ],
       "category": "Bangladesh",
@@ -1541,16 +1536,10 @@
           "title": "মাইক্রোসফট সার্ভারে ভয়ংকর ম্যালওয়্যার, বাংলাদেশেও সাইবার হামলার আশঙ্কা - The Daily Ittefaq",
           "summary": "মাইক্রোসফট সার্ভারে ভয়ংকর ম্যালওয়্যার, বাংলাদেশেও সাইবার হামলার আশঙ্কা The Daily Ittefaq",
           "url": "https://www.ittefaq.com.bd/827468/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%82%E0%A6%95%E0%A6%B0-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%93"
-        },
-        {
-          "name": "SAMAKAL",
-          "title": "মাইক্রোসফটের সার্ভারে নতুন ম্যালওয়্যার, সাইবার হামলার আশঙ্কায় বাংলাদেশ - SAMAKAL",
-          "summary": "মাইক্রোসফটের সার্ভারে নতুন ম্যালওয়্যার, সাইবার হামলার আশঙ্কায় বাংলাদেশ SAMAKAL",
-          "url": "https://samakal.com/bangladesh/article/389460/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "22ba55a82c187a11929ceb1107b53e59"
+      "corroborationCount": 1,
+      "alertEventId": "a1f504795b473c3f77bba2c210aa16e5"
     },
     {
       "title": "সাইবার হামলার তাণ্ডব, বাংলাদেশ ব্যাংকের জরুরি ঘোষণা - Jugantor",
@@ -1646,37 +1635,6 @@
       "alertEventId": "0dde73b94fbb38f39d648d2378d1c447"
     },
     {
-      "title": "আর্থিক প্রতিষ্ঠানে সাইবার হামলার উৎস শনাক্তে সক্ষম বাংলাদেশ: তানভীর জোহা - Jamuna Television",
-      "summary": "আর্থিক প্রতিষ্ঠানে সাইবার হামলার উৎস শনাক্তে সক্ষম বাংলাদেশ: তানভীর জোহা Jamuna Television",
-      "link": "https://www.jamuna.tv/economy/670102",
-      "publisherUrl": "https://www.jamuna.tv/economy/670102",
-      "publishedAt": "2026-12-21T06:18:36+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/economy/670102"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "আর্থিক প্রতিষ্ঠানে সাইবার হামলার উৎস শনাক্তে সক্ষম বাংলাদেশ: তানভীর জোহা - Jamuna Television",
-          "summary": "আর্থিক প্রতিষ্ঠানে সাইবার হামলার উৎস শনাক্তে সক্ষম বাংলাদেশ: তানভীর জোহা Jamuna Television",
-          "url": "https://www.jamuna.tv/economy/670102"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "8b51dc57055ae02fe22ad27eaaa69d3f"
-    },
-    {
       "title": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক - Ajker Patrika",
       "summary": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক Ajker Patrika",
       "link": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1",
@@ -1737,37 +1695,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "156709b080258a7ecd65f32f1143aeda"
-    },
-    {
-      "title": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ - Jamuna Television",
-      "summary": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670090",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670090",
-      "publishedAt": "2026-12-21T03:28:41+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670090"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ - Jamuna Television",
-          "summary": "হবিগঞ্জে ধান বিক্রির টাকা নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২০ Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670090"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0bff6dc3b1f3ce7c026d46eed9bf7701"
     },
     {
       "title": "দিল্লিতে বাংলাদেশ হাউজে অগ্নিসংযোগের ঘটনা ঘটেনি: প্রেস মিনিস্টার - Barta 24",
