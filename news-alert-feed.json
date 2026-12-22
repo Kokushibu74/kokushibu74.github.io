@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-22T07:55:45.543341+00:00",
-  "updatedAt": "2026-12-22T07:55:45.543341+00:00",
+  "generatedAt": "2026-12-22T08:05:53.148608+00:00",
+  "updatedAt": "2026-12-22T08:05:53.148608+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 44,
-  "failedSourceCount": 11,
-  "directHealthySourceCount": 11,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 20,
   "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 44,
+  "directFailedSourceCount": 35,
   "fallbackOnlySourceCount": 33,
   "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 8,
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 9,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "New Age",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 23,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -377,17 +377,17 @@
     {
       "name": "Daily Inqilab",
       "domain": "dailyinqilab.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Barta24",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 13,
+      "fallbackItems": 15,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -452,24 +452,9 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "Ajker Patrika",
-      "domain": "ajkerpatrika.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -478,6 +463,21 @@
       "fallbackWithItems": true,
       "fallbackZeroItems": false,
       "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Ajker Patrika",
+      "domain": "ajkerpatrika.com",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Manab Zamin",
@@ -497,17 +497,17 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Naya Diganta",
@@ -708,139 +708,139 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 7,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Somoy TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "DBC News YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Independent Television YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "News24 YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "RTV News YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 41,
+  "candidateCount": 43,
   "alertItems": [
     {
       "title": "নাটোরে গ্রামীণ ব্যাংকে পেট্রোল বোমা নিক্ষেপ",
@@ -976,38 +976,6 @@
       "alertEventId": "10aeff2369d371479d39c609d7e1df6d"
     },
     {
-      "title": "সাইবার হামলার শঙ্কায় বিশ্বজুড়ে ওয়েবসাইট বন্ধ, বাংলাদেশের প্রস্তুতি কতটা, ঝুঁকি কী",
-      "summary": "যুক্তরাজ্য, যুক্তরাষ্ট্র, কানাডা, অস্ট্রেলিয়াসহ নানা দেশে ঘরে ৭২ ঘণ্টা থেকে ১৪ দিনের পানি, শুকনা খাবার, ওষুধ, টর্চ এবং নগদ টাকা মজুত রাখতে বলা হচ্ছে।",
-      "link": "https://www.prothomalo.com/world/tj3a9gukl8",
-      "publisherUrl": "https://www.prothomalo.com/world/tj3a9gukl8",
-      "publishedAt": "2026-12-22T07:40:00+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
-      "sourceEvidence": [
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/world/tj3a9gukl8"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "সাইবার হামলার শঙ্কায় বিশ্বজুড়ে ওয়েবসাইট বন্ধ, বাংলাদেশের প্রস্তুতি কতটা, ঝুঁকি কী",
-          "summary": "যুক্তরাজ্য, যুক্তরাষ্ট্র, কানাডা, অস্ট্রেলিয়াসহ নানা দেশে ঘরে ৭২ ঘণ্টা থেকে ১৪ দিনের পানি, শুকনা খাবার, ওষুধ, টর্চ এবং নগদ টাকা মজুত রাখতে বলা হচ্ছে।",
-          "url": "https://www.prothomalo.com/world/tj3a9gukl8",
-          "incidentDateText": "২২ ডিসেম্বর ২০২৬"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "8014dc01391019af3ad5944e9247d772"
-    },
-    {
       "title": "দিল্লিতে বাংলাদেশের হাই কমিশনারের বাসভবনে অগ্নিসংযোগের দাবি মিথ্যা : বাংলাফ্যাক্ট - Bangladesh Sangbad Sangstha (BSS)",
       "summary": "দিল্লিতে বাংলাদেশের হাই কমিশনারের বাসভবনে অগ্নিসংযোগের দাবি মিথ্যা : বাংলাফ্যাক্ট Bangladesh Sangbad Sangstha (BSS)",
       "link": "https://www.bssnews.net/bangla/fact-check/372352",
@@ -1037,6 +1005,110 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "df742c481326ed52b18231818d2be946"
+    },
+    {
+      "title": "নাটোরের গড়মাটি বাজারে ১০-১৫ মোটরসাইকেল নিয়ে দুর্বৃত্তদের ফাঁকা গুলিবর্ষণ | Natore | Independent TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=Je-h8CmzMrs",
+      "publisherUrl": "https://www.youtube.com/watch?v=Je-h8CmzMrs",
+      "publishedAt": "2026-12-22T07:21:10+00:00",
+      "source": "Independent Television",
+      "publisherName": "Independent Television",
+      "sourceEvidence": [
+        "Independent Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Independent Television · YouTube",
+          "url": "https://www.youtube.com/watch?v=Je-h8CmzMrs"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Independent Television",
+          "title": "নাটোরের গড়মাটি বাজারে ১০-১৫ মোটরসাইকেল নিয়ে দুর্বৃত্তদের ফাঁকা গুলিবর্ষণ | Natore | Independent TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=Je-h8CmzMrs"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "5508680455796d30787f19168d4bdde8"
+    },
+    {
+      "title": "মানিকগঞ্জে খাদ্যমন্ত্রীর গ্রামের বাড়িতে পেট্রোল বোমা নিক্ষেপ | Manikganj | Jamuna TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=fV74q_SC0YM",
+      "publisherUrl": "https://www.youtube.com/watch?v=fV74q_SC0YM",
+      "publishedAt": "2026-12-22T07:15:24+00:00",
+      "source": "Jamuna TV",
+      "publisherName": "Jamuna TV",
+      "sourceEvidence": [
+        "Jamuna TV",
+        "DBC News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=fV74q_SC0YM"
+        },
+        {
+          "name": "DBC News ·",
+          "url": "https://www.youtube.com/watch?v=MT2msEvuTJo"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna TV",
+          "title": "মানিকগঞ্জে খাদ্যমন্ত্রীর গ্রামের বাড়িতে পেট্রোল বোমা নিক্ষেপ | Manikganj | Jamuna TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=fV74q_SC0YM"
+        },
+        {
+          "name": "DBC News",
+          "title": "মানিকগঞ্জে খাদ্যমন্ত্রীর বাড়ি লক্ষ্য করে পেট্রোল বোমা নিক্ষেপ | DBC NEWS",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=MT2msEvuTJo"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "43d44af5ffcec34aa61ad7ca8c1b30c3"
+    },
+    {
+      "title": "ভৈরবে টর্চলাইট জ্বালিয়ে দুই পক্ষের সং/ঘর্ষে আহ/ত অন্তত ১০ #Kishoreganj #ClashUpdate #rtvnews",
+      "summary": "",
+      "link": "https://www.youtube.com/shorts/Ymf_9r_e0kk",
+      "publisherUrl": "https://www.youtube.com/shorts/Ymf_9r_e0kk",
+      "publishedAt": "2026-12-22T07:06:09+00:00",
+      "source": "RTV News",
+      "publisherName": "RTV News",
+      "sourceEvidence": [
+        "RTV News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "RTV News · YouTube",
+          "url": "https://www.youtube.com/shorts/Ymf_9r_e0kk"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "RTV News",
+          "title": "ভৈরবে টর্চলাইট জ্বালিয়ে দুই পক্ষের সং/ঘর্ষে আহ/ত অন্তত ১০ #Kishoreganj #ClashUpdate #rtvnews",
+          "summary": "",
+          "url": "https://www.youtube.com/shorts/Ymf_9r_e0kk"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "935a6e48a444872bfca95d8b1926d6b1"
     },
     {
       "title": "সাইবার হামলা ঠেকাতে সমন্বিত পরিকল্পনা করবে বাংলাদেশ ব্যাংক ও ব্যাংকগুলো - SAMAKAL",
@@ -1125,15 +1197,42 @@
           "name": "Prothom Alo",
           "title": "নাটোরে স্লোগান দিয়ে সড়কে আগুন দেওয়ার চেষ্টা, স্থানীয়রা বাধা দিলে ছোড়া হয় গুলি",
           "summary": "নাটোরের বড়াইগ্রাম উপজেলায় নাটোর-পাবনা মহাসড়কে অগ্নিসংযোগের চেষ্টা করেছে একদল দুর্বৃত্ত। এ সময় স্থানীয় লোকজন বাধা দিতে এগিয়ে এলে দুর্বৃত্তরা এলোপাতাড়ি গুলি ছোড়ে। এ ঘটনায় দুজন গুলিবিদ্ধ হয়েছেন।",
-          "url": "https://www.prothomalo.com/bangladesh/district/rkhd9zt5hq",
-          "incidentDateText": "২২ ডিসেম্বর ২০২৬",
-          "incidentTimeText": "গতকাল রাতে",
-          "incidentTimeSource": "Prothom Alo",
-          "locationText": "গড়মাটি মুচিপাড়া এলাকায়"
+          "url": "https://www.prothomalo.com/bangladesh/district/rkhd9zt5hq"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "780199d2638a8b565ddb695e4d11008c"
+    },
+    {
+      "title": "নাটোরের বড়াইগ্রামে ট্রাকে আগুন দেয়ার চেষ্টা দুর্বৃত্তদের | DBC NEWS",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=q3bctHpa_kw",
+      "publisherUrl": "https://www.youtube.com/watch?v=q3bctHpa_kw",
+      "publishedAt": "2026-12-22T06:00:36+00:00",
+      "source": "DBC News",
+      "publisherName": "DBC News",
+      "sourceEvidence": [
+        "DBC News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "DBC News · YouTube",
+          "url": "https://www.youtube.com/watch?v=q3bctHpa_kw"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "DBC News",
+          "title": "নাটোরের বড়াইগ্রামে ট্রাকে আগুন দেয়ার চেষ্টা দুর্বৃত্তদের | DBC NEWS",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=q3bctHpa_kw"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "f1b3c27e58207d70612b1055b4d37c18"
     },
     {
       "title": "বৃদ্ধকে চাপা দিয়ে খালে পড়ল প্রাইভেট কার, চালক পলাতক",
@@ -1160,9 +1259,7 @@
           "name": "Dainik Azadi",
           "title": "বৃদ্ধকে চাপা দিয়ে খালে পড়ল প্রাইভেট কার, চালক পলাতক",
           "summary": "চট্টগ্রামের পটিয়ায় চট্টগ্রাম-কক্সবাজার মহাসড়কের বাইপাস সড়কে এক বৃদ্ধকে চাপা দিয়ে সড়কের পাশের খালে পড়ে গেছে একটি প্রাইভেট কার। এ ঘটনায় জাহেদুল হক (৭৫) নামে ওই বৃদ্ধ নিহত হয়েছেন। দুর্ঘটনার পর চালক পালিয়ে গেছেন। মঙ্গলবার (২২ ডিসেম্বর) ভোর সাড়ে ৫টার দিকে পৌরসদরের বাইপাস দক্ষিণঘাটা রাস্তার মাথায় এ দুর্ঘটনা ঘটে। ঘটনাস্থলের ভিডিওতে দেখা যায়, কালো রঙের কারটির […] The post বৃদ্ধকে চাপা দিয়ে খালে পড়ল প্রাইভেট কার, চালক পলাতক appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/elderly-man-killed-private-car-hit-patiya/",
-          "incidentDateText": "মঙ্গলবার (২২ ডিসেম্বর)",
-          "locationText": "জাহেদুল হক পটিয়া উপজেলার"
+          "url": "https://dainikazadi.net/elderly-man-killed-private-car-hit-patiya/"
         }
       ],
       "corroborationCount": 1,
@@ -1198,37 +1295,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "d72732807d74dd3a36480e00dfd64aad"
-    },
-    {
-      "title": "ঠাকুরগাঁওয়ে আগুনে ৬ দোকান-গোডাউনের মালামাল পুড়ে ছাই - ডেইলি সান বাংলা",
-      "summary": "ঠাকুরগাঁওয়ে আগুনে ৬ দোকান-গোডাউনের মালামাল পুড়ে ছাই ডেইলি সান বাংলা",
-      "link": "https://bangla.daily-sun.com/bangladesh/64804/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A7%AC-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%9B%E0%A6%BE%E0%A6%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE",
-      "publisherUrl": "https://bangla.daily-sun.com/bangladesh/64804/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A7%AC-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%9B%E0%A6%BE%E0%A6%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE",
-      "publishedAt": "2026-12-22T04:55:56+00:00",
-      "source": "ডেইলি সান বাংলা",
-      "publisherName": "ডেইলি সান বাংলা",
-      "sourceEvidence": [
-        "ডেইলি সান বাংলা"
-      ],
-      "sourceLinks": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64804/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A7%AC-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%9B%E0%A6%BE%E0%A6%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "ঠাকুরগাঁওয়ে আগুনে ৬ দোকান-গোডাউনের মালামাল পুড়ে ছাই - ডেইলি সান বাংলা",
-          "summary": "ঠাকুরগাঁওয়ে আগুনে ৬ দোকান-গোডাউনের মালামাল পুড়ে ছাই ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64804/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A7%AC-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%9B%E0%A6%BE%E0%A6%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "00318445d2941ddc4b9f4c18d069522f"
     },
     {
       "title": "সৈয়দা রিজওয়ানার বাসা লক্ষ্য করে পেট্রোলবোমা নিক্ষেপ - Dhaka Tribune Bangla",
@@ -1382,8 +1448,8 @@
       "publisherName": "dhakapost.com",
       "sourceEvidence": [
         "dhakapost.com",
+        "দৈনিক ইনকিলাব",
         "Channel 24",
-        "Banglanews24",
         "কালের কণ্ঠ"
       ],
       "sourceLinks": [
@@ -1392,12 +1458,12 @@
           "url": "https://www.dhakapost.com/national/507031"
         },
         {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/national/article/366349/%E0%A6%A8%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE-%E0%A6%98%E0%A6%9F%E0%A7%87%E0%A6%A8%E0%A6%BF"
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/977516"
         },
         {
-          "name": "Banglanews24",
-          "url": "https://www.banglanews24.com/national/news/bd/1701269.details"
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/national/article/366349/%E0%A6%A8%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE-%E0%A6%98%E0%A6%9F%E0%A7%87%E0%A6%A8%E0%A6%BF"
         },
         {
           "name": "কালের কণ্ঠ",
@@ -1415,22 +1481,16 @@
           "url": "https://www.dhakapost.com/national/507031"
         },
         {
-          "name": "dhakapost.com",
-          "title": "ধানমন্ডি ২৭-এ পরপর দুটি ককটেল বিস্ফোরণ, ট্রাফিক পুলিশ সদস্য আহত - dhakapost.com",
-          "summary": "ধানমন্ডি ২৭-এ পরপর দুটি ককটেল বিস্ফোরণ, ট্রাফিক পুলিশ সদস্য আহত dhakapost.com",
-          "url": "https://www.dhakapost.com/national/507028"
+          "name": "দৈনিক ইনকিলাব",
+          "title": "হাইকমিশনারের বাসভবনে অগ্নিসংযোগের খবর মিথ্যা : দিল্লির বাংলাদেশ হাইকমিশন - দৈনিক ইনকিলাব",
+          "summary": "হাইকমিশনারের বাসভবনে অগ্নিসংযোগের খবর মিথ্যা : দিল্লির বাংলাদেশ হাইকমিশন দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/977516"
         },
         {
           "name": "Channel 24",
           "title": "নয়াদিল্লিতে বাংলাদেশ হাইকমিশনে অগ্নিসংযোগের ঘটনা ঘটেনি - Channel 24",
           "summary": "নয়াদিল্লিতে বাংলাদেশ হাইকমিশনে অগ্নিসংযোগের ঘটনা ঘটেনি Channel 24",
           "url": "https://www.channel24bd.tv/national/article/366349/%E0%A6%A8%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE-%E0%A6%98%E0%A6%9F%E0%A7%87%E0%A6%A8%E0%A6%BF"
-        },
-        {
-          "name": "Banglanews24",
-          "title": "দিল্লিতে বাংলাদেশ হাইকমিশনে অগ্নিসংযোগের ঘটনা ঘটেনি: প্রেস মিনিস্টার - Banglanews24",
-          "summary": "দিল্লিতে বাংলাদেশ হাইকমিশনে অগ্নিসংযোগের ঘটনা ঘটেনি: প্রেস মিনিস্টার Banglanews24",
-          "url": "https://www.banglanews24.com/national/news/bd/1701269.details"
         },
         {
           "name": "dhakapost.com",
