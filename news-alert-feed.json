@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-22T04:11:17.116281+00:00",
-  "updatedAt": "2026-12-22T04:11:17.116281+00:00",
+  "generatedAt": "2026-12-22T04:25:48.130803+00:00",
+  "updatedAt": "2026-12-22T04:25:48.130803+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 47,
-  "failedSourceCount": 8,
-  "directHealthySourceCount": 11,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 19,
   "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 44,
+  "directFailedSourceCount": 36,
   "fallbackOnlySourceCount": 36,
   "fallbackWithItemsSourceCount": 27,
   "fallbackZeroItemsSourceCount": 9,
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 2,
+      "fallbackItems": 1,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -217,12 +217,12 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 0,
       "directHealthy": false,
       "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "UNB",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 20,
+      "fallbackItems": 21,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -633,6 +633,21 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 10,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "GDACS",
+      "domain": "gdacs.org",
+      "status": "healthy",
       "directStatus": "healthy",
       "directError": null,
       "fallbackStatus": "not_needed",
@@ -643,21 +658,6 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "direct_healthy"
-    },
-    {
-      "name": "GDACS",
-      "domain": "gdacs.org",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -722,126 +722,194 @@
     {
       "name": "Jamuna TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Somoy TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "DBC News YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Independent Television YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "News24 YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "RTV News YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 38,
+  "candidateCount": 37,
   "alertItems": [
+    {
+      "title": "ধামরাইয়ে ভূমি অফিস লক্ষ্য করে জোড়া পেট্রোল বোমা নিক্ষেপ, তথ্য পায়নি পুলিশ - Dhaka Tribune Bangla",
+      "summary": "ধামরাইয়ে ভূমি অফিস লক্ষ্য করে জোড়া পেট্রোল বোমা নিক্ষেপ, তথ্য পায়নি পুলিশ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115353/%E0%A6%A7%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A6%BE%E0%A6%87%E0%A7%9F%E0%A7%87-%E0%A6%AD%E0%A7%82%E0%A6%AE%E0%A6%BF-%E0%A6%85%E0%A6%AB%E0%A6%BF%E0%A6%B8-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%9C%E0%A7%8B%E0%A7%9C%E0%A6%BE-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115353/%E0%A6%A7%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A6%BE%E0%A6%87%E0%A7%9F%E0%A7%87-%E0%A6%AD%E0%A7%82%E0%A6%AE%E0%A6%BF-%E0%A6%85%E0%A6%AB%E0%A6%BF%E0%A6%B8-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%9C%E0%A7%8B%E0%A7%9C%E0%A6%BE-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE",
+      "publishedAt": "2026-12-22T04:11:28+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115353/%E0%A6%A7%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A6%BE%E0%A6%87%E0%A7%9F%E0%A7%87-%E0%A6%AD%E0%A7%82%E0%A6%AE%E0%A6%BF-%E0%A6%85%E0%A6%AB%E0%A6%BF%E0%A6%B8-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%9C%E0%A7%8B%E0%A7%9C%E0%A6%BE-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "ধামরাইয়ে ভূমি অফিস লক্ষ্য করে জোড়া পেট্রোল বোমা নিক্ষেপ, তথ্য পায়নি পুলিশ - Dhaka Tribune Bangla",
+          "summary": "ধামরাইয়ে ভূমি অফিস লক্ষ্য করে জোড়া পেট্রোল বোমা নিক্ষেপ, তথ্য পায়নি পুলিশ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115353/%E0%A6%A7%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A6%BE%E0%A6%87%E0%A7%9F%E0%A7%87-%E0%A6%AD%E0%A7%82%E0%A6%AE%E0%A6%BF-%E0%A6%85%E0%A6%AB%E0%A6%BF%E0%A6%B8-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%9C%E0%A7%8B%E0%A7%9C%E0%A6%BE-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "ধানমন্ডিতে ককটেল বিস্ফোরণে আহত এক পুলিশ সদস্য - Dhaka Tribune Bangla",
+          "summary": "ধানমন্ডিতে ককটেল বিস্ফোরণে আহত এক পুলিশ সদস্য Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115351/%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%8F%E0%A6%95-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "0a97609fd4e8dea4ad2190f9d95183da"
+    },
+    {
+      "title": "নাটোরে দুর্বৃত্তদের গুলিতে বিএনপি ও ছাত্রদল কর্মীসহ কয়েকজন আহত | Natore | BNP | News | JamunaTV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=B6K34mQo3uc",
+      "publisherUrl": "https://www.youtube.com/watch?v=B6K34mQo3uc",
+      "publishedAt": "2026-12-22T03:57:22+00:00",
+      "source": "Jamuna TV",
+      "publisherName": "Jamuna TV",
+      "sourceEvidence": [
+        "Jamuna TV"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=B6K34mQo3uc"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna TV",
+          "title": "নাটোরে দুর্বৃত্তদের গুলিতে বিএনপি ও ছাত্রদল কর্মীসহ কয়েকজন আহত | Natore | BNP | News | JamunaTV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=B6K34mQo3uc"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "48cc2c47cb9daac77a3b4b8345e75904"
+    },
     {
       "title": "সাবেক উপদেষ্টা রিজওয়ানা হাসানের বাসায় হাতবোমা নিক্ষেপ",
       "summary": "অন্তর্বর্তী সরকারের সাবেক উপদেষ্টা ও বাংলাদেশ পরিবেশ আইনজীবী সমিতির (বেলা) প্রধান নির্বাহী সৈয়দা রিজওয়ানা হাসানের বাসা লক্ষ্য করে হাতবোমা নিক্ষেপের ঘটনা ঘটেছে। রাজধানীর সেন্ট্রাল রোডে অবস্থিত তার বাসায় সোমবার (২২ ডিসেম্বর) দিবাগত রাত ১টা ১৩ মিনিটের দিকে এ হামলা হয়। হামলার পর বাসার ফটকের ওপর আগুন ধরে যায়; পরে বাসার লোকজন তা নিভিয়ে ফেলেন। এ […] The post সাবেক উপদেষ্টা রিজওয়ানা হাসানের বাসায় হাতবোমা নিক্ষেপ appeared first on দৈনিক আজাদী .",
@@ -1200,37 +1268,6 @@
       "alertEventId": "2430d899af9a72bfa2dd0a829cd496da"
     },
     {
-      "title": "ময়মনসিংহে কাভার্ড ভ্যান-ইজিবাইক সংঘর্ষে চালক নিহত, আহত ৫",
-      "summary": "ময়মনসিংহে কাভার্ড ভ্যান-ইজিবাইক সংঘর্ষে চালক নিহত, আহত ৫",
-      "link": "https://www.jagonews24.com/country/news/1192537",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1192537",
-      "publishedAt": "2026-12-21T14:42:27+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1192537"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "ময়মনসিংহে কাভার্ড ভ্যান-ইজিবাইক সংঘর্ষে চালক নিহত, আহত ৫",
-          "summary": "ময়মনসিংহে কাভার্ড ভ্যান-ইজিবাইক সংঘর্ষে চালক নিহত, আহত ৫",
-          "url": "https://www.jagonews24.com/country/news/1192537"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "1cc0c2651ea2101f4cc18ccc35c9b8d6"
-    },
-    {
       "title": "বরিশালে শুভরাজ-৯ লঞ্চের সোফার রুমে আগুন - ডেইলি সান বাংলা",
       "summary": "বরিশালে শুভরাজ-৯ লঞ্চের সোফার রুমে আগুন ডেইলি সান বাংলা",
       "link": "https://bangla.daily-sun.com/bangladesh/64766/%E0%A6%AC%E0%A6%B0%E0%A6%BF%E0%A6%B6%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%B6%E0%A7%81%E0%A6%AD%E0%A6%B0%E0%A6%BE%E0%A6%9C-%E0%A7%AF-%E0%A6%B2%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%8B%E0%A6%AB%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A7%81%E0%A6%AE%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
@@ -1333,17 +1370,12 @@
       "publisherName": "UNB",
       "sourceEvidence": [
         "UNB",
-        "BSS",
         "Jugantor"
       ],
       "sourceLinks": [
         {
           "name": "UNB",
           "url": "https://unb.com.bd/bangla/category/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%9A%E0%A6%B2%E0%A6%9B%E0%A7%87-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%96%E0%A6%BE%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BF%E0%A6%9B%E0%A7%81-%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A6%BE--%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80/116975"
-        },
-        {
-          "name": "BSS",
-          "url": "https://www.bssnews.net/bangla/news-flash/372037"
         },
         {
           "name": "Jugantor",
@@ -1361,38 +1393,27 @@
           "url": "https://unb.com.bd/bangla/category/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%9A%E0%A6%B2%E0%A6%9B%E0%A7%87-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%96%E0%A6%BE%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BF%E0%A6%9B%E0%A7%81-%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A6%BE--%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80/116975"
         },
         {
-          "name": "BSS",
-          "title": "সাইবার হামলা প্রতিরোধে আর্থিক খাতে সতর্কতামূলক ব্যবস্থা নেওয়া হয়েছে : অর্থমন্ত্রী - Bangladesh Sangbad Sangstha (BSS)",
-          "summary": "সাইবার হামলা প্রতিরোধে আর্থিক খাতে সতর্কতামূলক ব্যবস্থা নেওয়া হয়েছে : অর্থমন্ত্রী Bangladesh Sangbad Sangstha (BSS)",
-          "url": "https://www.bssnews.net/bangla/news-flash/372037"
-        },
-        {
           "name": "Jugantor",
           "title": "সাইবার হামলার শঙ্কা নিয়ে যা বলল বাংলাদেশ ব্যাংক - Jugantor",
           "summary": "সাইবার হামলার শঙ্কা নিয়ে যা বলল বাংলাদেশ ব্যাংক Jugantor",
           "url": "https://www.jugantor.com/economics/1202107"
         }
       ],
-      "corroborationCount": 3,
+      "corroborationCount": 2,
       "alertEventId": "7065915191e7731c52ed81d1986c8151"
     },
     {
-      "title": "বড় ধরনের সাইবার হামলা বা আর্থিক ক্ষতির তথ্য পায়নি বাংলাদেশ ব্যাংক | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-      "summary": "বড় ধরনের সাইবার হামলা বা আর্থিক ক্ষতির তথ্য পায়নি বাংলাদেশ ব্যাংক | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
-      "link": "https://www.bssnews.net/bangla/national/372127",
-      "publisherUrl": "https://www.bssnews.net/bangla/national/372127",
-      "publishedAt": "2026-12-21T11:57:00+00:00",
-      "source": "BSS",
-      "publisherName": "BSS",
+      "title": "বড় ধরনের সাইবার হামলা বা আর্থিক ক্ষতির তথ্য পায়নি বাংলাদেশ ব্যাংক - Daily Naya Diganta",
+      "summary": "বড় ধরনের সাইবার হামলা বা আর্থিক ক্ষতির তথ্য পায়নি বাংলাদেশ ব্যাংক Daily Naya Diganta",
+      "link": "https://dailynayadiganta.com/post/last-page/1080511",
+      "publisherUrl": "https://dailynayadiganta.com/post/last-page/1080511",
+      "publishedAt": "2026-12-21T11:55:00+00:00",
+      "source": "Daily Naya Diganta",
+      "publisherName": "Daily Naya Diganta",
       "sourceEvidence": [
-        "BSS",
         "Daily Naya Diganta"
       ],
       "sourceLinks": [
-        {
-          "name": "BSS",
-          "url": "https://www.bssnews.net/bangla/national/372127"
-        },
         {
           "name": "Daily Naya Diganta",
           "url": "https://dailynayadiganta.com/post/last-page/1080511"
@@ -1403,19 +1424,13 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "BSS",
-          "title": "বড় ধরনের সাইবার হামলা বা আর্থিক ক্ষতির তথ্য পায়নি বাংলাদেশ ব্যাংক | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-          "summary": "বড় ধরনের সাইবার হামলা বা আর্থিক ক্ষতির তথ্য পায়নি বাংলাদেশ ব্যাংক | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
-          "url": "https://www.bssnews.net/bangla/national/372127"
-        },
-        {
           "name": "Daily Naya Diganta",
           "title": "বড় ধরনের সাইবার হামলা বা আর্থিক ক্ষতির তথ্য পায়নি বাংলাদেশ ব্যাংক - Daily Naya Diganta",
           "summary": "বড় ধরনের সাইবার হামলা বা আর্থিক ক্ষতির তথ্য পায়নি বাংলাদেশ ব্যাংক Daily Naya Diganta",
           "url": "https://dailynayadiganta.com/post/last-page/1080511"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "alertEventId": "985f9deb89cd1d618c9f21bc7df5f148"
     },
     {
@@ -1744,37 +1759,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "b07a8e0f17d41cda6e230807db2e4a24"
-    },
-    {
-      "title": "ইরানের সিস্তান-বালোচিস্তানে হামলা, ৪ পাকিস্তানি নিহত - dhakapost.com",
-      "summary": "ইরানের সিস্তান-বালোচিস্তানে হামলা, ৪ পাকিস্তানি নিহত dhakapost.com",
-      "link": "https://www.dhakapost.com/international/506847",
-      "publisherUrl": "https://www.dhakapost.com/international/506847",
-      "publishedAt": "2026-12-21T05:26:24+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/international/506847"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "ইরানের সিস্তান-বালোচিস্তানে হামলা, ৪ পাকিস্তানি নিহত - dhakapost.com",
-          "summary": "ইরানের সিস্তান-বালোচিস্তানে হামলা, ৪ পাকিস্তানি নিহত dhakapost.com",
-          "url": "https://www.dhakapost.com/international/506847"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "156709b080258a7ecd65f32f1143aeda"
     }
   ]
 }
