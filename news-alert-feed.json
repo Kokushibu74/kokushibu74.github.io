@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-22T07:40:53.224115+00:00",
-  "updatedAt": "2026-12-22T07:40:53.224115+00:00",
+  "generatedAt": "2026-12-22T07:55:45.543341+00:00",
+  "updatedAt": "2026-12-22T07:55:45.543341+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 46,
-  "failedSourceCount": 9,
-  "directHealthySourceCount": 10,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 45,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 28,
+  "healthySourceCount": 44,
+  "failedSourceCount": 11,
+  "directHealthySourceCount": 11,
+  "fallbackHealthySourceCount": 33,
+  "directFailedSourceCount": 44,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 9,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "New Age",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 19,
+      "fallbackItems": 21,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 21,
+      "fallbackItems": 24,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 28,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -377,17 +377,17 @@
     {
       "name": "Daily Inqilab",
       "domain": "dailyinqilab.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Barta24",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 15,
+      "fallbackItems": 13,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ajker Patrika",
@@ -497,17 +497,17 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Naya Diganta",
@@ -678,35 +678,20 @@
       "name": "Chattogram News",
       "domain": "chattogramnews.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 20,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 2,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Daily Purbanchal",
-      "domain": "purbanchal.com",
       "status": "healthy",
       "directStatus": "healthy",
       "directError": null,
@@ -718,6 +703,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "direct_healthy"
+    },
+    {
+      "name": "Daily Purbanchal",
+      "domain": "purbanchal.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 7,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,8 +840,173 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 34,
+  "candidateCount": 41,
   "alertItems": [
+    {
+      "title": "নাটোরে গ্রামীণ ব্যাংকে পেট্রোল বোমা নিক্ষেপ",
+      "summary": "নাটোরের লালপুরে গ্রামীণ ব্যাংকের একটি শাখার ভবন লক্ষ্য করে পেট্রোল বোমা নিক্ষেপের ঘটনা ঘটেছে। এ সময় ঘটনাস্থলে ‘জয় বাংলা, জয় বঙ্গবন্ধু’...",
+      "link": "https://www.jagonews24.com/country/news/1192734",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1192734",
+      "publishedAt": "2026-12-22T07:53:06+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1192734"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "নাটোরে গ্রামীণ ব্যাংকে পেট্রোল বোমা নিক্ষেপ",
+          "summary": "নাটোরের লালপুরে গ্রামীণ ব্যাংকের একটি শাখার ভবন লক্ষ্য করে পেট্রোল বোমা নিক্ষেপের ঘটনা ঘটেছে। এ সময় ঘটনাস্থলে ‘জয় বাংলা, জয় বঙ্গবন্ধু’...",
+          "url": "https://www.jagonews24.com/country/news/1192734",
+          "incidentDateText": "মঙ্গলবার (২২ ডিসেম্বর)",
+          "locationText": "বোমা নাটোরে গ্রাম, নাটোর, শেয়ার নাটোরের লালপুরে গ্রাম, ত্রিমোহনী বাজারে, ছয় মাতার মোড় এলাকা, য় গ্রাম"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "416b30bfabea7864c46c1d01e878575e"
+    },
+    {
+      "title": "গোপালগঞ্জে দুই পক্ষের সংঘর্ষে নিহত ২",
+      "summary": "গোপালগঞ্জ সদর উপজেলার নখড়িরচর গ্রামে আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে দুইজন নিহত হয়েছেন। আহত হয়েছেন কমপক্ষে ৩৫ জন...",
+      "link": "https://www.jagonews24.com/country/news/1192732",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1192732",
+      "publishedAt": "2026-12-22T07:50:40+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1192732"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "গোপালগঞ্জে দুই পক্ষের সংঘর্ষে নিহত ২",
+          "summary": "গোপালগঞ্জ সদর উপজেলার নখড়িরচর গ্রামে আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে দুইজন নিহত হয়েছেন। আহত হয়েছেন কমপক্ষে ৩৫ জন...",
+          "url": "https://www.jagonews24.com/country/news/1192732",
+          "incidentDateText": "মঙ্গলবার (২২ ডিসেম্বর)",
+          "locationText": "শেয়ার গোপালগঞ্জ সদর উপজেলার, গোপালগঞ্জ, নখড়িরচর গ্রামে"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "44cd96dc656f6b47079034252a61ed5e"
+    },
+    {
+      "title": "মাঝরাতে অগ্নিসংযোগের চেষ্টা, বাধা দিতে গিয়ে গুলিবিদ্ধ চাচা-ভাতিজা",
+      "summary": "নাটোরের বড়াইগ্রামে নাটোর-পাবনা মহাসড়কে অগ্নিসংযোগের চেষ্টাকে কেন্দ্র করে দুজন গুলিবিদ্ধ হয়েছেন। এসময় সড়কে চলাচলরত কয়েকটি...",
+      "link": "https://www.jagonews24.com/country/news/1192730",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1192730",
+      "publishedAt": "2026-12-22T07:47:11+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1192730"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "মাঝরাতে অগ্নিসংযোগের চেষ্টা, বাধা দিতে গিয়ে গুলিবিদ্ধ চাচা-ভাতিজা",
+          "summary": "নাটোরের বড়াইগ্রামে নাটোর-পাবনা মহাসড়কে অগ্নিসংযোগের চেষ্টাকে কেন্দ্র করে দুজন গুলিবিদ্ধ হয়েছেন। এসময় সড়কে চলাচলরত কয়েকটি...",
+          "url": "https://www.jagonews24.com/country/news/1192730",
+          "incidentDateText": "সোমবার (২১ ডিসেম্বর)",
+          "locationText": "গড়মাটি মুচিপাড়া এলাকায়"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "fa03b57c4640b1c6488a7e8676086304"
+    },
+    {
+      "title": "সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ",
+      "summary": "চুয়াডাঙ্গার দর্শনা সীমান্তের আকাশে ড্রোনের উপস্থিতি ঘিরে সতর্ক অবস্থানে রয়েছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। সীমান্তের বাংলাদেশের অংশে ড্রোনটি দেখতে পেয়ে সেটি লক্ষ্য করে তিন রাউন্ড গুলি...",
+      "link": "https://www.jagonews24.com/country/news/1192728",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1192728",
+      "publishedAt": "2026-12-22T07:42:35+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1192728"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ",
+          "summary": "চুয়াডাঙ্গার দর্শনা সীমান্তের আকাশে ড্রোনের উপস্থিতি ঘিরে সতর্ক অবস্থানে রয়েছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)। সীমান্তের বাংলাদেশের অংশে ড্রোনটি দেখতে পেয়ে সেটি লক্ষ্য করে তিন রাউন্ড গুলি...",
+          "url": "https://www.jagonews24.com/country/news/1192728",
+          "incidentDateText": "সোমবার (২১ ডিসেম্বর)",
+          "incidentTimeText": "দুপুর ১২টার",
+          "incidentTimeSource": "Jago News 24"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "10aeff2369d371479d39c609d7e1df6d"
+    },
+    {
+      "title": "সাইবার হামলার শঙ্কায় বিশ্বজুড়ে ওয়েবসাইট বন্ধ, বাংলাদেশের প্রস্তুতি কতটা, ঝুঁকি কী",
+      "summary": "যুক্তরাজ্য, যুক্তরাষ্ট্র, কানাডা, অস্ট্রেলিয়াসহ নানা দেশে ঘরে ৭২ ঘণ্টা থেকে ১৪ দিনের পানি, শুকনা খাবার, ওষুধ, টর্চ এবং নগদ টাকা মজুত রাখতে বলা হচ্ছে।",
+      "link": "https://www.prothomalo.com/world/tj3a9gukl8",
+      "publisherUrl": "https://www.prothomalo.com/world/tj3a9gukl8",
+      "publishedAt": "2026-12-22T07:40:00+00:00",
+      "source": "Prothom Alo",
+      "publisherName": "Prothom Alo",
+      "sourceEvidence": [
+        "Prothom Alo"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/world/tj3a9gukl8"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Prothom Alo",
+          "title": "সাইবার হামলার শঙ্কায় বিশ্বজুড়ে ওয়েবসাইট বন্ধ, বাংলাদেশের প্রস্তুতি কতটা, ঝুঁকি কী",
+          "summary": "যুক্তরাজ্য, যুক্তরাষ্ট্র, কানাডা, অস্ট্রেলিয়াসহ নানা দেশে ঘরে ৭২ ঘণ্টা থেকে ১৪ দিনের পানি, শুকনা খাবার, ওষুধ, টর্চ এবং নগদ টাকা মজুত রাখতে বলা হচ্ছে।",
+          "url": "https://www.prothomalo.com/world/tj3a9gukl8",
+          "incidentDateText": "২২ ডিসেম্বর ২০২৬"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "8014dc01391019af3ad5944e9247d772"
+    },
     {
       "title": "দিল্লিতে বাংলাদেশের হাই কমিশনারের বাসভবনে অগ্নিসংযোগের দাবি মিথ্যা : বাংলাফ্যাক্ট - Bangladesh Sangbad Sangstha (BSS)",
       "summary": "দিল্লিতে বাংলাদেশের হাই কমিশনারের বাসভবনে অগ্নিসংযোগের দাবি মিথ্যা : বাংলাফ্যাক্ট Bangladesh Sangbad Sangstha (BSS)",
@@ -1004,6 +1169,68 @@
       "alertEventId": "4de836c0b8c9f03524c591c0614297bf"
     },
     {
+      "title": "রাজশাহীতে জামায়াত নেতার বাড়িতে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
+      "summary": "রাজশাহীতে জামায়াত নেতার বাড়িতে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115360/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%A4-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115360/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%A4-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
+      "publishedAt": "2026-12-22T05:31:41+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115360/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%A4-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "রাজশাহীতে জামায়াত নেতার বাড়িতে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
+          "summary": "রাজশাহীতে জামায়াত নেতার বাড়িতে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115360/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%A4-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "d72732807d74dd3a36480e00dfd64aad"
+    },
+    {
+      "title": "ঠাকুরগাঁওয়ে আগুনে ৬ দোকান-গোডাউনের মালামাল পুড়ে ছাই - ডেইলি সান বাংলা",
+      "summary": "ঠাকুরগাঁওয়ে আগুনে ৬ দোকান-গোডাউনের মালামাল পুড়ে ছাই ডেইলি সান বাংলা",
+      "link": "https://bangla.daily-sun.com/bangladesh/64804/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A7%AC-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%9B%E0%A6%BE%E0%A6%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE",
+      "publisherUrl": "https://bangla.daily-sun.com/bangladesh/64804/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A7%AC-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%9B%E0%A6%BE%E0%A6%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE",
+      "publishedAt": "2026-12-22T04:55:56+00:00",
+      "source": "ডেইলি সান বাংলা",
+      "publisherName": "ডেইলি সান বাংলা",
+      "sourceEvidence": [
+        "ডেইলি সান বাংলা"
+      ],
+      "sourceLinks": [
+        {
+          "name": "ডেইলি সান বাংলা",
+          "url": "https://bangla.daily-sun.com/bangladesh/64804/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A7%AC-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%9B%E0%A6%BE%E0%A6%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "ডেইলি সান বাংলা",
+          "title": "ঠাকুরগাঁওয়ে আগুনে ৬ দোকান-গোডাউনের মালামাল পুড়ে ছাই - ডেইলি সান বাংলা",
+          "summary": "ঠাকুরগাঁওয়ে আগুনে ৬ দোকান-গোডাউনের মালামাল পুড়ে ছাই ডেইলি সান বাংলা",
+          "url": "https://bangla.daily-sun.com/bangladesh/64804/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A7%AC-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%9B%E0%A6%BE%E0%A6%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "00318445d2941ddc4b9f4c18d069522f"
+    },
+    {
       "title": "সৈয়দা রিজওয়ানার বাসা লক্ষ্য করে পেট্রোলবোমা নিক্ষেপ - Dhaka Tribune Bangla",
       "summary": "সৈয়দা রিজওয়ানার বাসা লক্ষ্য করে পেট্রোলবোমা নিক্ষেপ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115352/%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%89%E0%A6%AA%E0%A6%A6%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%B0%E0%A6%BF%E0%A6%9C%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87",
@@ -1071,18 +1298,13 @@
           "name": "dhakapost.com",
           "title": "৬ দিনের মধ্যে ফের কুয়েতের মার্কিন ঘাঁটিতে হামলা ইরানের - dhakapost.com",
           "summary": "৬ দিনের মধ্যে ফের কুয়েতের মার্কিন ঘাঁটিতে হামলা ইরানের dhakapost.com",
-          "url": "https://www.dhakapost.com/international/507063",
-          "incidentDateText": "২২ ডিসেম্বর ২০২৬"
+          "url": "https://www.dhakapost.com/international/507063"
         },
         {
           "name": "dhakapost.com",
           "title": "সাবেক উপদেষ্টা রিজওয়ানার বাসার গেটে পেট্রল বোমা নিক্ষেপ - dhakapost.com",
           "summary": "সাবেক উপদেষ্টা রিজওয়ানার বাসার গেটে পেট্রল বোমা নিক্ষেপ dhakapost.com",
-          "url": "https://www.dhakapost.com/national/507038",
-          "incidentDateText": "সোমবার (২১ ডিসেম্বর)",
-          "incidentTimeText": "রাত ১২টা ৪৮ মিনিটে",
-          "incidentTimeSource": "dhakapost.com",
-          "locationText": "নিউমার্কেট থানার"
+          "url": "https://www.dhakapost.com/national/507038"
         }
       ],
       "corroborationCount": 1,
@@ -1118,37 +1340,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "7aff5b82be566d779a0529bad2a19a09"
-    },
-    {
-      "title": "বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় আগুনে দগ্ধ হয়ে নববধূর মৃত্যু - Chattogram News",
-      "summary": "বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় আগুনে দগ্ধ হয়ে নববধূর মৃত্যু Chattogram News",
-      "link": "https://chattogramnews.com/archives/162778",
-      "publisherUrl": "https://chattogramnews.com/archives/162778",
-      "publishedAt": "2026-12-22T00:48:55+00:00",
-      "source": "Chattogram News",
-      "publisherName": "Chattogram News",
-      "sourceEvidence": [
-        "Chattogram News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chattogram News",
-          "url": "https://chattogramnews.com/archives/162778"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chattogram News",
-          "title": "বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় আগুনে দগ্ধ হয়ে নববধূর মৃত্যু - Chattogram News",
-          "summary": "বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় আগুনে দগ্ধ হয়ে নববধূর মৃত্যু Chattogram News",
-          "url": "https://chattogramnews.com/archives/162778"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "5ee822d69d4ba48944bb59a377f768d8"
     },
     {
       "title": "শেয়ারবাজার ধসের গুজবে আতঙ্কিত না হওয়ার পরামর্শ বিএসইসির - dhakapost.com",
@@ -1191,7 +1382,6 @@
       "publisherName": "dhakapost.com",
       "sourceEvidence": [
         "dhakapost.com",
-        "দৈনিক ইনকিলাব",
         "Channel 24",
         "Banglanews24",
         "কালের কণ্ঠ"
@@ -1200,10 +1390,6 @@
         {
           "name": "dhakapost.com",
           "url": "https://www.dhakapost.com/national/507031"
-        },
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/news/977516"
         },
         {
           "name": "Channel 24",
@@ -1229,10 +1415,10 @@
           "url": "https://www.dhakapost.com/national/507031"
         },
         {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "হাইকমিশনারের বাসভবনে অগ্নিসংযোগের খবর মিথ্যা : দিল্লির বাংলাদেশ হাইকমিশন - দৈনিক ইনকিলাব",
-          "summary": "হাইকমিশনারের বাসভবনে অগ্নিসংযোগের খবর মিথ্যা : দিল্লির বাংলাদেশ হাইকমিশন দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/news/977516"
+          "name": "dhakapost.com",
+          "title": "ধানমন্ডি ২৭-এ পরপর দুটি ককটেল বিস্ফোরণ, ট্রাফিক পুলিশ সদস্য আহত - dhakapost.com",
+          "summary": "ধানমন্ডি ২৭-এ পরপর দুটি ককটেল বিস্ফোরণ, ট্রাফিক পুলিশ সদস্য আহত dhakapost.com",
+          "url": "https://www.dhakapost.com/national/507028"
         },
         {
           "name": "Channel 24",
@@ -1259,15 +1445,15 @@
           "url": "https://www.kalerkantho.com/online/national/2026/12/21/1783215"
         }
       ],
-      "corroborationCount": 5,
+      "corroborationCount": 4,
       "alertEventId": "90b5f064bc7eb976bfdbceb0a6a79bf4"
     },
     {
-      "title": "চসিক প্রশাসক ডা. শাহাদাত হোসেনের বাসার সামনে ককটেল বিস্ফোরণ - Chattogram News",
-      "summary": "চসিক প্রশাসক ডা. শাহাদাত হোসেনের বাসার সামনে ককটেল বিস্ফোরণ Chattogram News",
+      "title": "চসিক প্রশাসক ডা. শাহাদাত হোসেনের বাসার সামনে ককটেল বিস্ফোরণ",
+      "summary": "চট্টগ্রাম সিটি করপোরেশনের প্রশাসক ডা. শাহাদাত হোসেনের বাসার সামনে ককটেল বিস্ফোরণ ঘটিয়েছে দুর্বৃত্তরা। আজ সোমবার রাত ১০টার দিকে নগরের বাদশা মিয়া সড়কে এই ঘটনা ঘটে। তবে ঘটনার সময় বাসায় উপস্থিত ছিলেন না প্রশাসক শাহাদাত হোসেন। এই হামলার ঘটনায় কেউ হতাহত হননি। নগর পুলিশের উপকমিশনার (দক্ষিণ) হাবিবুর রহমান বলেন, মোটরসাইকেলে করে আসে দুর্বৃত্তরা। সেখান থেকে প্রশাসকের […] The post চসিক প্রশাসক ডা. শাহাদাত হোসেনের বাসার সামনে ককটেল বিস্ফোরণ appeared first on চট্টগ্রাম নিউজ .",
       "link": "https://chattogramnews.com/archives/162786",
       "publisherUrl": "https://chattogramnews.com/archives/162786",
-      "publishedAt": "2026-12-21T17:46:39+00:00",
+      "publishedAt": "2026-12-21T17:45:23+00:00",
       "source": "Chattogram News",
       "publisherName": "Chattogram News",
       "sourceEvidence": [
@@ -1285,13 +1471,44 @@
       "sourceStories": [
         {
           "name": "Chattogram News",
-          "title": "চসিক প্রশাসক ডা. শাহাদাত হোসেনের বাসার সামনে ককটেল বিস্ফোরণ - Chattogram News",
-          "summary": "চসিক প্রশাসক ডা. শাহাদাত হোসেনের বাসার সামনে ককটেল বিস্ফোরণ Chattogram News",
+          "title": "চসিক প্রশাসক ডা. শাহাদাত হোসেনের বাসার সামনে ককটেল বিস্ফোরণ",
+          "summary": "চট্টগ্রাম সিটি করপোরেশনের প্রশাসক ডা. শাহাদাত হোসেনের বাসার সামনে ককটেল বিস্ফোরণ ঘটিয়েছে দুর্বৃত্তরা। আজ সোমবার রাত ১০টার দিকে নগরের বাদশা মিয়া সড়কে এই ঘটনা ঘটে। তবে ঘটনার সময় বাসায় উপস্থিত ছিলেন না প্রশাসক শাহাদাত হোসেন। এই হামলার ঘটনায় কেউ হতাহত হননি। নগর পুলিশের উপকমিশনার (দক্ষিণ) হাবিবুর রহমান বলেন, মোটরসাইকেলে করে আসে দুর্বৃত্তরা। সেখান থেকে প্রশাসকের […] The post চসিক প্রশাসক ডা. শাহাদাত হোসেনের বাসার সামনে ককটেল বিস্ফোরণ appeared first on চট্টগ্রাম নিউজ .",
           "url": "https://chattogramnews.com/archives/162786"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "a5129cce2b293b6535dd036c3241b17d"
+    },
+    {
+      "title": "বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় আগুনে দগ্ধ হয়ে নববধূর মৃত্যু",
+      "summary": "চট্টগ্রামের বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় রান্নাঘরে চুলার আগুনে দগ্ধ নববধূ সুপ্রিতা দে(১৬) চিকিৎসাধীন অবস্থায় মারা গেছেন। সোমবার (২১ ডিসেম্বর) সকাল সাড়ে ৯টায় চট্টগ্রাম মেডিকেল কলেজ (চমেক) হাসপাতালে তার মৃত্যু হয়। চিকিৎসকরা জানিয়েছেন, আগুনে সুপ্রিতার শরীরের ৩০ শতাংশ পুড়ে গিয়েছিল। তিনি উপজেলার শ্রীপুর-খরণদ্বীপ ইউনিয়নের জ্যৈষ্টপুরা গ্রামের নয়ন দের মেয়ে। সুপ্রিতা এবারের এসএসসি পরীক্ষার্থী ছিলেন বলে […] The post বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় আগুনে দগ্ধ হয়ে নববধূর মৃত্যু appeared first on চট্টগ্রাম নিউজ .",
+      "link": "https://chattogramnews.com/archives/162778",
+      "publisherUrl": "https://chattogramnews.com/archives/162778",
+      "publishedAt": "2026-12-21T16:54:52+00:00",
+      "source": "Chattogram News",
+      "publisherName": "Chattogram News",
+      "sourceEvidence": [
+        "Chattogram News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chattogram News",
+          "url": "https://chattogramnews.com/archives/162778"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chattogram News",
+          "title": "বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় আগুনে দগ্ধ হয়ে নববধূর মৃত্যু",
+          "summary": "চট্টগ্রামের বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় রান্নাঘরে চুলার আগুনে দগ্ধ নববধূ সুপ্রিতা দে(১৬) চিকিৎসাধীন অবস্থায় মারা গেছেন। সোমবার (২১ ডিসেম্বর) সকাল সাড়ে ৯টায় চট্টগ্রাম মেডিকেল কলেজ (চমেক) হাসপাতালে তার মৃত্যু হয়। চিকিৎসকরা জানিয়েছেন, আগুনে সুপ্রিতার শরীরের ৩০ শতাংশ পুড়ে গিয়েছিল। তিনি উপজেলার শ্রীপুর-খরণদ্বীপ ইউনিয়নের জ্যৈষ্টপুরা গ্রামের নয়ন দের মেয়ে। সুপ্রিতা এবারের এসএসসি পরীক্ষার্থী ছিলেন বলে […] The post বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় আগুনে দগ্ধ হয়ে নববধূর মৃত্যু appeared first on চট্টগ্রাম নিউজ .",
+          "url": "https://chattogramnews.com/archives/162778"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "882a37a89c0443fba6940270476df2aa"
     },
     {
       "title": "সুদানে সোনার খনিতে ভয়াবহ ধস, নিহত ৪৩ - dhakapost.com",
@@ -1659,9 +1876,9 @@
     {
       "title": "মাইক্রোসফটের সার্ভারে নতুন ম্যালওয়্যার, সাইবার হামলার আশঙ্কায় বাংলাদেশ - SAMAKAL",
       "summary": "মাইক্রোসফটের সার্ভারে নতুন ম্যালওয়্যার, সাইবার হামলার আশঙ্কায় বাংলাদেশ SAMAKAL",
-      "link": "https://samakal.com/bangladesh/article/389460/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6",
-      "publisherUrl": "https://samakal.com/bangladesh/article/389460/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6",
-      "publishedAt": "2026-12-21T07:47:11+00:00",
+      "link": "https://samakal.com/index.php/bangladesh-others/article/389460/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6",
+      "publisherUrl": "https://samakal.com/index.php/bangladesh-others/article/389460/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6",
+      "publishedAt": "2026-12-21T08:36:40+00:00",
       "source": "SAMAKAL",
       "publisherName": "SAMAKAL",
       "sourceEvidence": [
@@ -1670,7 +1887,7 @@
       "sourceLinks": [
         {
           "name": "SAMAKAL",
-          "url": "https://samakal.com/bangladesh/article/389460/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6"
+          "url": "https://samakal.com/index.php/bangladesh-others/article/389460/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6"
         }
       ],
       "category": "Bangladesh",
@@ -1681,7 +1898,7 @@
           "name": "SAMAKAL",
           "title": "মাইক্রোসফটের সার্ভারে নতুন ম্যালওয়্যার, সাইবার হামলার আশঙ্কায় বাংলাদেশ - SAMAKAL",
           "summary": "মাইক্রোসফটের সার্ভারে নতুন ম্যালওয়্যার, সাইবার হামলার আশঙ্কায় বাংলাদেশ SAMAKAL",
-          "url": "https://samakal.com/bangladesh/article/389460/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6"
+          "url": "https://samakal.com/index.php/bangladesh-others/article/389460/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A6%AB%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%93%E0%A7%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6"
         }
       ],
       "corroborationCount": 1,
