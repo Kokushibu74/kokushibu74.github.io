@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-22T05:55:47.067603+00:00",
-  "updatedAt": "2026-12-22T05:55:47.067603+00:00",
+  "generatedAt": "2026-12-22T06:05:48.858517+00:00",
+  "updatedAt": "2026-12-22T06:05:48.858517+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 49,
-  "failedSourceCount": 6,
-  "directHealthySourceCount": 14,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 41,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 44,
+  "failedSourceCount": 11,
+  "directHealthySourceCount": 12,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 43,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -422,32 +422,32 @@
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 21,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Desh Rupantor",
       "domain": "deshrupantor.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "The Daily Ittefaq",
@@ -559,7 +559,7 @@
       "domain": "sangbad.net.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
+      "directError": "feed redirected outside its publisher domain",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "BD24Live",
@@ -722,32 +722,32 @@
     {
       "name": "Jamuna TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Somoy TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24 YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 38,
+  "candidateCount": 33,
   "alertItems": [
     {
       "title": "বৃদ্ধকে চাপা দিয়ে খালে পড়ল প্রাইভেট কার, চালক পলাতক",
@@ -1089,7 +1089,6 @@
       "sourceEvidence": [
         "dhakapost.com",
         "দৈনিক ইনকিলাব",
-        "Jago News 24",
         "Channel 24",
         "Banglanews24",
         "কালের কণ্ঠ"
@@ -1102,10 +1101,6 @@
         {
           "name": "দৈনিক ইনকিলাব",
           "url": "https://dailyinqilab.com/bangladesh/news/977516"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1192561"
         },
         {
           "name": "Channel 24",
@@ -1137,12 +1132,6 @@
           "url": "https://dailyinqilab.com/bangladesh/news/977516"
         },
         {
-          "name": "Jago News 24",
-          "title": "দিল্লিতে বাংলাদেশ হাউজে অগ্নিসংযোগের কোনো ঘটনা ঘটেনি: প্রেস মিনিস্টার",
-          "summary": "দিল্লিতে বাংলাদেশ হাউজে অগ্নিসংযোগের কোনো ঘটনা ঘটেনি: প্রেস মিনিস্টার",
-          "url": "https://www.jagonews24.com/national/news/1192561"
-        },
-        {
           "name": "Channel 24",
           "title": "নয়াদিল্লিতে বাংলাদেশ হাইকমিশনে অগ্নিসংযোগের ঘটনা ঘটেনি - Channel 24",
           "summary": "নয়াদিল্লিতে বাংলাদেশ হাইকমিশনে অগ্নিসংযোগের ঘটনা ঘটেনি Channel 24",
@@ -1167,39 +1156,8 @@
           "url": "https://www.kalerkantho.com/online/national/2026/12/21/1783215"
         }
       ],
-      "corroborationCount": 6,
+      "corroborationCount": 5,
       "alertEventId": "90b5f064bc7eb976bfdbceb0a6a79bf4"
-    },
-    {
-      "title": "সুদানে সোনার খনিতে ভয়াবহ ধস, নিহত ৪৩ - dhakapost.com",
-      "summary": "সুদানে সোনার খনিতে ভয়াবহ ধস, নিহত ৪৩ dhakapost.com",
-      "link": "https://www.dhakapost.com/international/507009",
-      "publisherUrl": "https://www.dhakapost.com/international/507009",
-      "publishedAt": "2026-12-21T15:17:52+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/international/507009"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "সুদানে সোনার খনিতে ভয়াবহ ধস, নিহত ৪৩ - dhakapost.com",
-          "summary": "সুদানে সোনার খনিতে ভয়াবহ ধস, নিহত ৪৩ dhakapost.com",
-          "url": "https://www.dhakapost.com/international/507009"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "2430d899af9a72bfa2dd0a829cd496da"
     },
     {
       "title": "বরিশালে শুভরাজ-৯ লঞ্চের সোফার রুমে আগুন - ডেইলি সান বাংলা",
@@ -1295,59 +1253,6 @@
       "alertEventId": "4ef48d561dc616aa93064a2a9913a646"
     },
     {
-      "title": "সাইবার হামলার শঙ্কায় সীমিতভাবে চলছে আর্থিক খাতের কিছু সেবা: অর্থমন্ত্রী - United News of Bangladesh",
-      "summary": "সাইবার হামলার শঙ্কায় সীমিতভাবে চলছে আর্থিক খাতের কিছু সেবা: অর্থমন্ত্রী United News of Bangladesh",
-      "link": "https://unb.com.bd/bangla/category/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%9A%E0%A6%B2%E0%A6%9B%E0%A7%87-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%96%E0%A6%BE%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BF%E0%A6%9B%E0%A7%81-%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A6%BE--%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80/116975",
-      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%9A%E0%A6%B2%E0%A6%9B%E0%A7%87-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%96%E0%A6%BE%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BF%E0%A6%9B%E0%A7%81-%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A6%BE--%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80/116975",
-      "publishedAt": "2026-12-21T11:59:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB",
-        "BSS",
-        "Jugantor"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%9A%E0%A6%B2%E0%A6%9B%E0%A7%87-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%96%E0%A6%BE%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BF%E0%A6%9B%E0%A7%81-%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A6%BE--%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80/116975"
-        },
-        {
-          "name": "BSS",
-          "url": "https://www.bssnews.net/bangla/news-flash/372037"
-        },
-        {
-          "name": "Jugantor",
-          "url": "https://www.jugantor.com/economics/1202107"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "সাইবার হামলার শঙ্কায় সীমিতভাবে চলছে আর্থিক খাতের কিছু সেবা: অর্থমন্ত্রী - United News of Bangladesh",
-          "summary": "সাইবার হামলার শঙ্কায় সীমিতভাবে চলছে আর্থিক খাতের কিছু সেবা: অর্থমন্ত্রী United News of Bangladesh",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B6%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%9A%E0%A6%B2%E0%A6%9B%E0%A7%87-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%96%E0%A6%BE%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BF%E0%A6%9B%E0%A7%81-%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A6%BE--%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80/116975"
-        },
-        {
-          "name": "BSS",
-          "title": "সাইবার হামলা প্রতিরোধে আর্থিক খাতে সতর্কতামূলক ব্যবস্থা নেওয়া হয়েছে : অর্থমন্ত্রী - Bangladesh Sangbad Sangstha (BSS)",
-          "summary": "সাইবার হামলা প্রতিরোধে আর্থিক খাতে সতর্কতামূলক ব্যবস্থা নেওয়া হয়েছে : অর্থমন্ত্রী Bangladesh Sangbad Sangstha (BSS)",
-          "url": "https://www.bssnews.net/bangla/news-flash/372037"
-        },
-        {
-          "name": "Jugantor",
-          "title": "সাইবার হামলার শঙ্কা নিয়ে যা বলল বাংলাদেশ ব্যাংক - Jugantor",
-          "summary": "সাইবার হামলার শঙ্কা নিয়ে যা বলল বাংলাদেশ ব্যাংক Jugantor",
-          "url": "https://www.jugantor.com/economics/1202107"
-        }
-      ],
-      "corroborationCount": 3,
-      "alertEventId": "7065915191e7731c52ed81d1986c8151"
-    },
-    {
       "title": "বড় ধরনের সাইবার হামলা বা আর্থিক ক্ষতির তথ্য পায়নি বাংলাদেশ ব্যাংক | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
       "summary": "বড় ধরনের সাইবার হামলা বা আর্থিক ক্ষতির তথ্য পায়নি বাংলাদেশ ব্যাংক | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
       "link": "https://www.bssnews.net/bangla/national/372127",
@@ -1356,17 +1261,12 @@
       "source": "BSS",
       "publisherName": "BSS",
       "sourceEvidence": [
-        "BSS",
-        "Daily Naya Diganta"
+        "BSS"
       ],
       "sourceLinks": [
         {
           "name": "BSS",
           "url": "https://www.bssnews.net/bangla/national/372127"
-        },
-        {
-          "name": "Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/last-page/1080511"
         }
       ],
       "category": "Bangladesh",
@@ -1380,14 +1280,14 @@
           "url": "https://www.bssnews.net/bangla/national/372127"
         },
         {
-          "name": "Daily Naya Diganta",
-          "title": "বড় ধরনের সাইবার হামলা বা আর্থিক ক্ষতির তথ্য পায়নি বাংলাদেশ ব্যাংক - Daily Naya Diganta",
-          "summary": "বড় ধরনের সাইবার হামলা বা আর্থিক ক্ষতির তথ্য পায়নি বাংলাদেশ ব্যাংক Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/last-page/1080511"
+          "name": "BSS",
+          "title": "সাইবার হামলা প্রতিরোধে আর্থিক খাতে সতর্কতামূলক ব্যবস্থা নেওয়া হয়েছে : অর্থমন্ত্রী - Bangladesh Sangbad Sangstha (BSS)",
+          "summary": "সাইবার হামলা প্রতিরোধে আর্থিক খাতে সতর্কতামূলক ব্যবস্থা নেওয়া হয়েছে : অর্থমন্ত্রী Bangladesh Sangbad Sangstha (BSS)",
+          "url": "https://www.bssnews.net/bangla/news-flash/372037"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "985f9deb89cd1d618c9f21bc7df5f148"
+      "corroborationCount": 1,
+      "alertEventId": "578f512d3bf7b66bca65c215fa3f5fba"
     },
     {
       "title": "খুলনায় থামছে না হত্যা-গুলিবর্ষণ, আতঙ্কে নগরবাসী - United News of Bangladesh",
@@ -1581,10 +1481,16 @@
           "title": "সাইবার হামলার তাণ্ডব, বাংলাদেশ ব্যাংকের জরুরি ঘোষণা - Jugantor",
           "summary": "সাইবার হামলার তাণ্ডব, বাংলাদেশ ব্যাংকের জরুরি ঘোষণা Jugantor",
           "url": "https://www.jugantor.com/videos/1202167"
+        },
+        {
+          "name": "Jugantor",
+          "title": "সাইবার হামলার শঙ্কা নিয়ে যা বলল বাংলাদেশ ব্যাংক - Jugantor",
+          "summary": "সাইবার হামলার শঙ্কা নিয়ে যা বলল বাংলাদেশ ব্যাংক Jugantor",
+          "url": "https://www.jugantor.com/economics/1202107"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "e371ee98178c76228fa0ad3a8a4857f6"
+      "alertEventId": "7065915191e7731c52ed81d1986c8151"
     },
     {
       "title": "মাতামুহুরীতে নাগরদোলায় চড়তে গিয়ে প্রাণ গেল কিশোরের",
@@ -1678,37 +1584,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "8b51dc57055ae02fe22ad27eaaa69d3f"
-    },
-    {
-      "title": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক - Ajker Patrika",
-      "summary": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1",
-      "publishedAt": "2026-12-21T06:00:39+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক - Ajker Patrika",
-          "summary": "রাজশাহীতে দুর্বৃত্তের আগুনে পুড়ল গ্যারেজে থাকা ট্রাক Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/rajshahi/ajpcszbjuf7g1"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b07a8e0f17d41cda6e230807db2e4a24"
     }
   ]
 }
