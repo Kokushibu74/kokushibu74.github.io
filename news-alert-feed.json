@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-22T13:30:49.615812+00:00",
-  "updatedAt": "2026-12-22T13:30:49.615812+00:00",
+  "generatedAt": "2026-12-22T13:45:55.439403+00:00",
+  "updatedAt": "2026-12-22T13:45:55.439403+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
-  "directHealthySourceCount": 20,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
+  "directHealthySourceCount": 19,
   "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 35,
+  "directFailedSourceCount": 36,
   "fallbackOnlySourceCount": 33,
   "fallbackWithItemsSourceCount": 26,
   "fallbackZeroItemsSourceCount": 7,
@@ -167,32 +167,32 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 20,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Observer",
@@ -302,17 +302,17 @@
     {
       "name": "Daily Sun",
       "domain": "daily-sun.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 18,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Somoy News",
@@ -422,17 +422,17 @@
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 24,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Desh Rupantor",
@@ -529,7 +529,7 @@
       "domain": "dailyjanakantha.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dhaka Courier",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 9,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -842,6 +842,68 @@
   ],
   "candidateCount": 47,
   "alertItems": [
+    {
+      "title": "গোপালগঞ্জে যৌথবাহিনীর টহল দলের ওপর হামলা, বিজিবির ২ সদস্যসহ আহত ৩",
+      "summary": "গোপালগঞ্জ জেলা শহরের লঞ্চঘাট এলাকায় যৌথবাহিনীর নিয়মিত টহল দলের ওপর হামলা ও ইট-পাটকেল নিক্ষেপের ঘটনা ঘটেছে। এতে বিজিবির...",
+      "link": "https://www.jagonews24.com/national/news/1192909",
+      "publisherUrl": "https://www.jagonews24.com/national/news/1192909",
+      "publishedAt": "2026-12-22T13:45:14+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1192909"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "গোপালগঞ্জে যৌথবাহিনীর টহল দলের ওপর হামলা, বিজিবির ২ সদস্যসহ আহত ৩",
+          "summary": "গোপালগঞ্জ জেলা শহরের লঞ্চঘাট এলাকায় যৌথবাহিনীর নিয়মিত টহল দলের ওপর হামলা ও ইট-পাটকেল নিক্ষেপের ঘটনা ঘটেছে। এতে বিজিবির...",
+          "url": "https://www.jagonews24.com/national/news/1192909"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "13f3465d5a68c824dc15c977e20f4e4d"
+    },
+    {
+      "title": "পটকা ফাটিয়ে জাতীয়তাবাদী শক্তিকে ভয় দেখানো যাবে না: শামীম",
+      "summary": "চসিক প্রশাসক ডা. শাহাদাত হোসেনের বাসভবনের সামনে ককটেল বিস্ফোরণের প্রতিবাদে চট্টগ্রামে বিএনপির সমাবেশ। জড়িতদের দ্রুত আইনের আওতায় আনার দাবি।",
+      "link": "https://www.jagonews24.com/politics/news/1192907",
+      "publisherUrl": "https://www.jagonews24.com/politics/news/1192907",
+      "publishedAt": "2026-12-22T13:39:47+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/politics/news/1192907"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "পটকা ফাটিয়ে জাতীয়তাবাদী শক্তিকে ভয় দেখানো যাবে না: শামীম",
+          "summary": "চসিক প্রশাসক ডা. শাহাদাত হোসেনের বাসভবনের সামনে ককটেল বিস্ফোরণের প্রতিবাদে চট্টগ্রামে বিএনপির সমাবেশ। জড়িতদের দ্রুত আইনের আওতায় আনার দাবি।",
+          "url": "https://www.jagonews24.com/politics/news/1192907"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "d9f8653db069b8e06d2590dbfaf8fce2"
+    },
     {
       "title": "১২টি ব্যাংকে সাইবার হামলার তথ্য পেয়েছে বাংলাদেশ ব্যাংক, তদন্ত শুরু | Cyber Attack | NEWS24",
       "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক কালের কণ্ঠ",
@@ -1026,10 +1088,16 @@
           "title": "অর্থমন্ত্রী: সাইবার হামলা নিয়ে গ্রাহকদের আতঙ্কিত হওয়ার কিছু নেই - Dhaka Tribune Bangla",
           "summary": "অর্থমন্ত্রী: সাইবার হামলা নিয়ে গ্রাহকদের আতঙ্কিত হওয়ার কিছু নেই Dhaka Tribune Bangla",
           "url": "https://bangla.dhakatribune.com/bangladesh/115370/%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%A4%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A4"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "সৈয়দা রিজওয়ানার বাসা লক্ষ্য করে পেট্রোলবোমা নিক্ষেপ - Dhaka Tribune Bangla",
+          "summary": "সৈয়দা রিজওয়ানার বাসা লক্ষ্য করে পেট্রোলবোমা নিক্ষেপ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115352/%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%95-%E0%A6%89%E0%A6%AA%E0%A6%A6%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%B0%E0%A6%BF%E0%A6%9C%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE-%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%B0%E0%A7%87"
         }
       ],
       "corroborationCount": 2,
-      "alertEventId": "b52108e9364d9f8223de9f44a105e768"
+      "alertEventId": "8ce7261c9cf201c80eaa924251b8681c"
     },
     {
       "title": "শফিকুল আলমের গ্রামের বাড়িতে পেট্রল ঢেলে অগ্নিসংযোগের চেষ্টা",
@@ -1408,30 +1476,20 @@
       "alertEventId": "f089a6ecbcb04854b24617161ce6e528"
     },
     {
-      "title": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে সংঘর্ষে নিহত ২ - ডেইলি সান বাংলা",
-      "summary": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে সংঘর্ষে নিহত ২ ডেইলি সান বাংলা",
-      "link": "https://bangla.daily-sun.com/district-news/64810/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%A7%E0%A6%BF%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%AF-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8",
-      "publisherUrl": "https://bangla.daily-sun.com/district-news/64810/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%A7%E0%A6%BF%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%AF-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8",
-      "publishedAt": "2026-12-22T08:44:07+00:00",
-      "source": "ডেইলি সান বাংলা",
-      "publisherName": "ডেইলি সান বাংলা",
+      "title": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, নিহত ২ - Jamuna Television",
+      "summary": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, নিহত ২ Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670180",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670180",
+      "publishedAt": "2026-12-22T07:58:53+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
       "sourceEvidence": [
-        "ডেইলি সান বাংলা",
-        "Jamuna Television",
-        "The Financial Express"
+        "Jamuna Television"
       ],
       "sourceLinks": [
         {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/district-news/64810/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%A7%E0%A6%BF%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%AF-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8"
-        },
-        {
           "name": "Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/670180"
-        },
-        {
-          "name": "The Financial Express",
-          "url": "https://bangla.thefinancialexpress.com.bd/national/gopalgnje-adhiptz-bistar-niye-sngghrsh-niht-2"
         }
       ],
       "category": "Bangladesh",
@@ -1439,26 +1497,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "ডেইলি সান বাংলা",
-          "title": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে সংঘর্ষে নিহত ২ - ডেইলি সান বাংলা",
-          "summary": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে সংঘর্ষে নিহত ২ ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/district-news/64810/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%A7%E0%A6%BF%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%AF-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8"
-        },
-        {
           "name": "Jamuna Television",
           "title": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, নিহত ২ - Jamuna Television",
           "summary": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, নিহত ২ Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/670180"
-        },
-        {
-          "name": "The Financial Express",
-          "title": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে সংঘর্ষ, নিহত ২ - The Financial Express",
-          "summary": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে সংঘর্ষ, নিহত ২ The Financial Express",
-          "url": "https://bangla.thefinancialexpress.com.bd/national/gopalgnje-adhiptz-bistar-niye-sngghrsh-niht-2"
         }
       ],
-      "corroborationCount": 3,
-      "alertEventId": "41d56d50bd3af4ed93c66233d1e58ea0"
+      "corroborationCount": 1,
+      "alertEventId": "192975feccab29fa17e42324069defc4"
     },
     {
       "title": "দিল্লিতে বাংলাদেশের হাই কমিশনারের বাসভবনে অগ্নিসংযোগের দাবি মিথ্যা : বাংলাফ্যাক্ট - Bangladesh Sangbad Sangstha (BSS)",
@@ -1523,6 +1569,54 @@
       "alertEventId": "213643bb48cf767e9d6d542c2da441fe"
     },
     {
+      "title": "সীতাকুণ্ডে মহাসড়কে আগুন জ্বালিয়ে অবরোধের চেষ্টা, ককটেল বিস্ফোরণ - dhakapost.com",
+      "summary": "সীতাকুণ্ডে মহাসড়কে আগুন জ্বালিয়ে অবরোধের চেষ্টা, ককটেল বিস্ফোরণ dhakapost.com",
+      "link": "https://www.dhakapost.com/national/507103",
+      "publisherUrl": "https://www.dhakapost.com/national/507103",
+      "publishedAt": "2026-12-22T05:51:48+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com",
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/national/507103"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115351/%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%8F%E0%A6%95-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "সীতাকুণ্ডে মহাসড়কে আগুন জ্বালিয়ে অবরোধের চেষ্টা, ককটেল বিস্ফোরণ - dhakapost.com",
+          "summary": "সীতাকুণ্ডে মহাসড়কে আগুন জ্বালিয়ে অবরোধের চেষ্টা, ককটেল বিস্ফোরণ dhakapost.com",
+          "url": "https://www.dhakapost.com/national/507103"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "ধানমন্ডিতে ককটেল বিস্ফোরণে আহত এক পুলিশ সদস্য - Dhaka Tribune Bangla",
+          "summary": "ধানমন্ডিতে ককটেল বিস্ফোরণে আহত এক পুলিশ সদস্য Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115351/%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%8F%E0%A6%95-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF"
+        },
+        {
+          "name": "dhakapost.com",
+          "title": "৬ দিনের মধ্যে ফের কুয়েতের মার্কিন ঘাঁটিতে হামলা ইরানের - dhakapost.com",
+          "summary": "৬ দিনের মধ্যে ফের কুয়েতের মার্কিন ঘাঁটিতে হামলা ইরানের dhakapost.com",
+          "url": "https://www.dhakapost.com/international/507063"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "f93dd88c8116abd9b4a0c343ae385fe8"
+    },
+    {
       "title": "বৃদ্ধকে চাপা দিয়ে খালে পড়ল প্রাইভেট কার, চালক পলাতক",
       "summary": "চট্টগ্রামের পটিয়ায় চট্টগ্রাম-কক্সবাজার মহাসড়কের বাইপাস সড়কে এক বৃদ্ধকে চাপা দিয়ে সড়কের পাশের খালে পড়ে গেছে একটি প্রাইভেট কার। এ ঘটনায় জাহেদুল হক (৭৫) নামে ওই বৃদ্ধ নিহত হয়েছেন। দুর্ঘটনার পর চালক পালিয়ে গেছেন। মঙ্গলবার (২২ ডিসেম্বর) ভোর সাড়ে ৫টার দিকে পৌরসদরের বাইপাস দক্ষিণঘাটা রাস্তার মাথায় এ দুর্ঘটনা ঘটে। ঘটনাস্থলের ভিডিওতে দেখা যায়, কালো রঙের কারটির […] The post বৃদ্ধকে চাপা দিয়ে খালে পড়ল প্রাইভেট কার, চালক পলাতক appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/elderly-man-killed-private-car-hit-patiya/",
@@ -1585,105 +1679,6 @@
       "alertEventId": "d72732807d74dd3a36480e00dfd64aad"
     },
     {
-      "title": "ঠাকুরগাঁওয়ে আগুনে ৬ দোকান-গোডাউনের মালামাল পুড়ে ছাই - ডেইলি সান বাংলা",
-      "summary": "ঠাকুরগাঁওয়ে আগুনে ৬ দোকান-গোডাউনের মালামাল পুড়ে ছাই ডেইলি সান বাংলা",
-      "link": "https://bangla.daily-sun.com/bangladesh/64804/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A7%AC-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%9B%E0%A6%BE%E0%A6%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE",
-      "publisherUrl": "https://bangla.daily-sun.com/bangladesh/64804/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A7%AC-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%9B%E0%A6%BE%E0%A6%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE",
-      "publishedAt": "2026-12-22T04:55:56+00:00",
-      "source": "ডেইলি সান বাংলা",
-      "publisherName": "ডেইলি সান বাংলা",
-      "sourceEvidence": [
-        "ডেইলি সান বাংলা"
-      ],
-      "sourceLinks": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64804/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A7%AC-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%9B%E0%A6%BE%E0%A6%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "ঠাকুরগাঁওয়ে আগুনে ৬ দোকান-গোডাউনের মালামাল পুড়ে ছাই - ডেইলি সান বাংলা",
-          "summary": "ঠাকুরগাঁওয়ে আগুনে ৬ দোকান-গোডাউনের মালামাল পুড়ে ছাই ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64804/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87-%E0%A7%AC-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%97%E0%A7%8B%E0%A6%A1%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%9B%E0%A6%BE%E0%A6%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "00318445d2941ddc4b9f4c18d069522f"
-    },
-    {
-      "title": "ধানমন্ডিতে ককটেল বিস্ফোরণে আহত এক পুলিশ সদস্য - Dhaka Tribune Bangla",
-      "summary": "ধানমন্ডিতে ককটেল বিস্ফোরণে আহত এক পুলিশ সদস্য Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115351/%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%8F%E0%A6%95-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115351/%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%8F%E0%A6%95-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF",
-      "publishedAt": "2026-12-22T03:56:27+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115351/%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%8F%E0%A6%95-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "ধানমন্ডিতে ককটেল বিস্ফোরণে আহত এক পুলিশ সদস্য - Dhaka Tribune Bangla",
-          "summary": "ধানমন্ডিতে ককটেল বিস্ফোরণে আহত এক পুলিশ সদস্য Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115351/%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%8F%E0%A6%95-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0a97609fd4e8dea4ad2190f9d95183da"
-    },
-    {
-      "title": "৬ দিনের মধ্যে ফের কুয়েতের মার্কিন ঘাঁটিতে হামলা ইরানের - dhakapost.com",
-      "summary": "৬ দিনের মধ্যে ফের কুয়েতের মার্কিন ঘাঁটিতে হামলা ইরানের dhakapost.com",
-      "link": "https://www.dhakapost.com/international/507063",
-      "publisherUrl": "https://www.dhakapost.com/international/507063",
-      "publishedAt": "2026-12-22T03:00:05+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/international/507063"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "৬ দিনের মধ্যে ফের কুয়েতের মার্কিন ঘাঁটিতে হামলা ইরানের - dhakapost.com",
-          "summary": "৬ দিনের মধ্যে ফের কুয়েতের মার্কিন ঘাঁটিতে হামলা ইরানের dhakapost.com",
-          "url": "https://www.dhakapost.com/international/507063"
-        },
-        {
-          "name": "dhakapost.com",
-          "title": "সাবেক উপদেষ্টা রিজওয়ানার বাসার গেটে পেট্রল বোমা নিক্ষেপ - dhakapost.com",
-          "summary": "সাবেক উপদেষ্টা রিজওয়ানার বাসার গেটে পেট্রল বোমা নিক্ষেপ dhakapost.com",
-          "url": "https://www.dhakapost.com/national/507038"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "8229ce77f672189cac3a226e3ba311a3"
-    },
-    {
       "title": "সাইবার হামলার ঝুঁকি এড়াতে বাংলাদেশের ব্যাংকগুলোকে ৮ নির্দেশনা - Daily Observer",
       "summary": "সাইবার হামলার ঝুঁকি এড়াতে বাংলাদেশের ব্যাংকগুলোকে ৮ নির্দেশনা Daily Observer",
       "link": "https://bn.observerbd.com/news/154656",
@@ -1715,11 +1710,11 @@
       "alertEventId": "7aff5b82be566d779a0529bad2a19a09"
     },
     {
-      "title": "শেয়ারবাজার ধসের গুজবে আতঙ্কিত না হওয়ার পরামর্শ বিএসইসির - dhakapost.com",
-      "summary": "শেয়ারবাজার ধসের গুজবে আতঙ্কিত না হওয়ার পরামর্শ বিএসইসির dhakapost.com",
-      "link": "https://www.dhakapost.com/economy/507032",
-      "publisherUrl": "https://www.dhakapost.com/economy/507032",
-      "publishedAt": "2026-12-21T19:02:53+00:00",
+      "title": "সাবেক উপদেষ্টা রিজওয়ানার বাসার গেটে পেট্রল বোমা নিক্ষেপ - dhakapost.com",
+      "summary": "সাবেক উপদেষ্টা রিজওয়ানার বাসার গেটে পেট্রল বোমা নিক্ষেপ dhakapost.com",
+      "link": "https://www.dhakapost.com/national/507038",
+      "publisherUrl": "https://www.dhakapost.com/national/507038",
+      "publishedAt": "2026-12-21T20:44:09+00:00",
       "source": "dhakapost.com",
       "publisherName": "dhakapost.com",
       "sourceEvidence": [
@@ -1728,7 +1723,7 @@
       "sourceLinks": [
         {
           "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/economy/507032"
+          "url": "https://www.dhakapost.com/national/507038"
         }
       ],
       "category": "Bangladesh",
@@ -1737,13 +1732,19 @@
       "sourceStories": [
         {
           "name": "dhakapost.com",
-          "title": "শেয়ারবাজার ধসের গুজবে আতঙ্কিত না হওয়ার পরামর্শ বিএসইসির - dhakapost.com",
-          "summary": "শেয়ারবাজার ধসের গুজবে আতঙ্কিত না হওয়ার পরামর্শ বিএসইসির dhakapost.com",
-          "url": "https://www.dhakapost.com/economy/507032"
+          "title": "সাবেক উপদেষ্টা রিজওয়ানার বাসার গেটে পেট্রল বোমা নিক্ষেপ - dhakapost.com",
+          "summary": "সাবেক উপদেষ্টা রিজওয়ানার বাসার গেটে পেট্রল বোমা নিক্ষেপ dhakapost.com",
+          "url": "https://www.dhakapost.com/national/507038"
+        },
+        {
+          "name": "dhakapost.com",
+          "title": "ধানমন্ডি ২৭-এ পরপর দুটি ককটেল বিস্ফোরণ, ট্রাফিক পুলিশ সদস্য আহত - dhakapost.com",
+          "summary": "ধানমন্ডি ২৭-এ পরপর দুটি ককটেল বিস্ফোরণ, ট্রাফিক পুলিশ সদস্য আহত dhakapost.com",
+          "url": "https://www.dhakapost.com/national/507028"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "663e61ad6e870fda2dd9ebc6723058e1"
+      "alertEventId": "ab50ddb7f2fdcf7e8997434475da37d2"
     },
     {
       "title": "হাইকমিশনারের বাসভবনে অগ্নিসংযোগের খবর মিথ্যা : দিল্লির বাংলাদেশ হাইকমিশন - দৈনিক ইনকিলাব",
@@ -1754,17 +1755,12 @@
       "source": "দৈনিক ইনকিলাব",
       "publisherName": "দৈনিক ইনকিলাব",
       "sourceEvidence": [
-        "দৈনিক ইনকিলাব",
-        "Channel 24"
+        "দৈনিক ইনকিলাব"
       ],
       "sourceLinks": [
         {
           "name": "দৈনিক ইনকিলাব",
           "url": "https://dailyinqilab.com/bangladesh/news/977516"
-        },
-        {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/national/article/366349/%E0%A6%A8%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE-%E0%A6%98%E0%A6%9F%E0%A7%87%E0%A6%A8%E0%A6%BF"
         }
       ],
       "category": "Bangladesh",
@@ -1776,16 +1772,41 @@
           "title": "হাইকমিশনারের বাসভবনে অগ্নিসংযোগের খবর মিথ্যা : দিল্লির বাংলাদেশ হাইকমিশন - দৈনিক ইনকিলাব",
           "summary": "হাইকমিশনারের বাসভবনে অগ্নিসংযোগের খবর মিথ্যা : দিল্লির বাংলাদেশ হাইকমিশন দৈনিক ইনকিলাব",
           "url": "https://dailyinqilab.com/bangladesh/news/977516"
-        },
-        {
-          "name": "Channel 24",
-          "title": "নয়াদিল্লিতে বাংলাদেশ হাইকমিশনে অগ্নিসংযোগের ঘটনা ঘটেনি - Channel 24",
-          "summary": "নয়াদিল্লিতে বাংলাদেশ হাইকমিশনে অগ্নিসংযোগের ঘটনা ঘটেনি Channel 24",
-          "url": "https://www.channel24bd.tv/national/article/366349/%E0%A6%A8%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE-%E0%A6%98%E0%A6%9F%E0%A7%87%E0%A6%A8%E0%A6%BF"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "71e6373b470a6d723cf2d35a2d3a7d41"
+      "corroborationCount": 1,
+      "alertEventId": "d159d90f0c0096e4817a49e36326a308"
+    },
+    {
+      "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - Barta 24",
+      "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক Barta 24",
+      "link": "https://barta24.com/details/national/353518",
+      "publisherUrl": "https://barta24.com/details/national/353518",
+      "publishedAt": "2026-12-21T18:10:00+00:00",
+      "source": "Barta 24",
+      "publisherName": "Barta 24",
+      "sourceEvidence": [
+        "Barta 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/national/353518"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Barta 24",
+          "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - Barta 24",
+          "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক Barta 24",
+          "url": "https://barta24.com/details/national/353518"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1276fc0a26eab90c4dcaf55c1cd6bdce"
     },
     {
       "title": "চসিক প্রশাসক ডা. শাহাদাত হোসেনের বাসার সামনে ককটেল বিস্ফোরণ",
@@ -1817,37 +1838,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "a5129cce2b293b6535dd036c3241b17d"
-    },
-    {
-      "title": "ধানমন্ডি ২৭-এ পরপর দুটি ককটেল বিস্ফোরণ, ট্রাফিক পুলিশ সদস্য আহত - dhakapost.com",
-      "summary": "ধানমন্ডি ২৭-এ পরপর দুটি ককটেল বিস্ফোরণ, ট্রাফিক পুলিশ সদস্য আহত dhakapost.com",
-      "link": "https://www.dhakapost.com/national/507028",
-      "publisherUrl": "https://www.dhakapost.com/national/507028",
-      "publishedAt": "2026-12-21T17:14:15+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/national/507028"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "ধানমন্ডি ২৭-এ পরপর দুটি ককটেল বিস্ফোরণ, ট্রাফিক পুলিশ সদস্য আহত - dhakapost.com",
-          "summary": "ধানমন্ডি ২৭-এ পরপর দুটি ককটেল বিস্ফোরণ, ট্রাফিক পুলিশ সদস্য আহত dhakapost.com",
-          "url": "https://www.dhakapost.com/national/507028"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ab50ddb7f2fdcf7e8997434475da37d2"
     },
     {
       "title": "বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় আগুনে দগ্ধ হয়ে নববধূর মৃত্যু",
