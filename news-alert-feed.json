@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-22T01:10:43.558351+00:00",
-  "updatedAt": "2026-12-22T01:10:43.558351+00:00",
+  "generatedAt": "2026-12-22T01:25:53.027861+00:00",
+  "updatedAt": "2026-12-22T01:25:53.027861+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 50,
+  "failedSourceCount": 5,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 31,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 31,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 1,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "New Age",
@@ -392,17 +392,17 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bhorer Kagoj",
@@ -557,32 +557,32 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Post",
@@ -633,16 +633,16 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 10,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "GDACS",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 41,
+  "candidateCount": 39,
   "alertItems": [
+    {
+      "title": "কৃষি ব্যাংকে সাইবার হামলা, ৩ হাজারের বেশি গ্রাহকের কোটি টাকা খোয়া",
+      "summary": "দেশের ব্যাংক খাতে সাইবার হামলার ঘটনায় বড় ধরনের ক্ষতির মুখে পড়েছে রাষ্ট্রায়ত্ত বাংলাদেশ কৃষি ব্যাংক। হ্যাকারদের হামলায় ব্যাংকটির তিন হাজারের বেশি...",
+      "link": "https://www.jagonews24.com/economy/news/1192608",
+      "publisherUrl": "https://www.jagonews24.com/economy/news/1192608",
+      "publishedAt": "2026-12-22T01:19:15+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/economy/news/1192608"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "কৃষি ব্যাংকে সাইবার হামলা, ৩ হাজারের বেশি গ্রাহকের কোটি টাকা খোয়া",
+          "summary": "দেশের ব্যাংক খাতে সাইবার হামলার ঘটনায় বড় ধরনের ক্ষতির মুখে পড়েছে রাষ্ট্রায়ত্ত বাংলাদেশ কৃষি ব্যাংক। হ্যাকারদের হামলায় ব্যাংকটির তিন হাজারের বেশি...",
+          "url": "https://www.jagonews24.com/economy/news/1192608"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b985b420d7d6a027c6688d3e493c4ba2"
+    },
     {
       "title": "ডিজিটাল সেবা বন্ধ বা সীমিত করেছে দুই ডজনের বেশি ব্যাংক",
       "summary": "সাইবার হামলার ঝুঁকিতে দেশের দুই ডজনের বেশি ব্যাংকের ডিজিটাল ব্যাংকিং সেবা বন্ধ বা সীমিত রাখার মধ্যে নিরাপত্তা নিশ্চিত না হওয়া পর্যন্ত এসব সেবা চালু না করার নির্দেশনা দিয়েছে বাংলাদেশ ব্যাংক। গতকাল সোমবার কেন্দ্রীয় ব্যাংকের মুখপাত্র ও নির্বাহী পরিচালক আরিফ হোসেন খান সাংবাদিকদের বলেন, গ্রাহকদের সাময়িক ভোগান্তি হলেও বড় ধরনের ক্ষতি এড়াতে নিরাপত্তাকে সর্বোচ্চ গুরুত্ব দেওয়া […] The post ডিজিটাল সেবা বন্ধ বা সীমিত করেছে দুই ডজনের বেশি ব্যাংক appeared first on দৈনিক আজাদী .",
@@ -986,8 +1017,7 @@
         "দৈনিক ইনকিলাব",
         "Jago News 24",
         "Channel 24",
-        "Banglanews24",
-        "কালের কণ্ঠ"
+        "Banglanews24"
       ],
       "sourceLinks": [
         {
@@ -1009,10 +1039,6 @@
         {
           "name": "Banglanews24",
           "url": "https://www.banglanews24.com/national/news/bd/1701269.details"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/21/1783215"
         }
       ],
       "category": "Bangladesh",
@@ -1055,58 +1081,10 @@
           "title": "সাইবার হামলার ঝুঁকি : ব্যাংক ও সরকারি প্রতিষ্ঠানকে সতর্ক থাকার নির্দেশ - dhakapost.com",
           "summary": "সাইবার হামলার ঝুঁকি : ব্যাংক ও সরকারি প্রতিষ্ঠানকে সতর্ক থাকার নির্দেশ dhakapost.com",
           "url": "https://www.dhakapost.com/national/506971"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "দিল্লিতে বাংলাদেশ হাইকমিশনারের বাসভবনে অগ্নিসংযোগের খবর মিথ্যা - কালের কণ্ঠ",
-          "summary": "দিল্লিতে বাংলাদেশ হাইকমিশনারের বাসভবনে অগ্নিসংযোগের খবর মিথ্যা কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/21/1783215"
         }
       ],
-      "corroborationCount": 6,
-      "alertEventId": "90b5f064bc7eb976bfdbceb0a6a79bf4"
-    },
-    {
-      "title": "‘দিল্লিতে বাংলাদেশ হাইকমিশনারের বাসভবনে আগুনের খবর মিথ্যা’ - কালের কণ্ঠ",
-      "summary": "‘দিল্লিতে বাংলাদেশ হাইকমিশনারের বাসভবনে আগুনের খবর মিথ্যা’ কালের কণ্ঠ",
-      "link": "https://www.kalerkantho.com/print-edition/news/2026/12/22/1783431",
-      "publisherUrl": "https://www.kalerkantho.com/print-edition/news/2026/12/22/1783431",
-      "publishedAt": "2026-12-21T18:00:00+00:00",
-      "source": "কালের কণ্ঠ",
-      "publisherName": "কালের কণ্ঠ",
-      "sourceEvidence": [
-        "কালের কণ্ঠ",
-        "ডেইলি সান বাংলা"
-      ],
-      "sourceLinks": [
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/print-edition/news/2026/12/22/1783431"
-        },
-        {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/diplomacy/64764/%E0%A6%A8%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%AE%E0%A6%BF%E0%A6%A5%E0%A7%8D%E0%A6%AF%E0%A6%BE"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "‘দিল্লিতে বাংলাদেশ হাইকমিশনারের বাসভবনে আগুনের খবর মিথ্যা’ - কালের কণ্ঠ",
-          "summary": "‘দিল্লিতে বাংলাদেশ হাইকমিশনারের বাসভবনে আগুনের খবর মিথ্যা’ কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/print-edition/news/2026/12/22/1783431"
-        },
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "নয়াদিল্লিতে বাংলাদেশের হাইকমিশনারের বাসভবনে আগুনের দাবি মিথ্যা - ডেইলি সান বাংলা",
-          "summary": "নয়াদিল্লিতে বাংলাদেশের হাইকমিশনারের বাসভবনে আগুনের দাবি মিথ্যা ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/diplomacy/64764/%E0%A6%A8%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%AE%E0%A6%BF%E0%A6%A5%E0%A7%8D%E0%A6%AF%E0%A6%BE"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "cbbf67f9924c314d4df1333d378775c6"
+      "corroborationCount": 5,
+      "alertEventId": "3962d21e220223352f24d9cebe5ef2df"
     },
     {
       "title": "সুদানে সোনার খনিতে ভয়াবহ ধস, নিহত ৪৩ - dhakapost.com",
@@ -1211,6 +1189,37 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "b10e8dafab2b06550c250eecfed2f08d"
+    },
+    {
+      "title": "নয়াদিল্লিতে বাংলাদেশের হাইকমিশনারের বাসভবনে আগুনের দাবি মিথ্যা - ডেইলি সান বাংলা",
+      "summary": "নয়াদিল্লিতে বাংলাদেশের হাইকমিশনারের বাসভবনে আগুনের দাবি মিথ্যা ডেইলি সান বাংলা",
+      "link": "https://bangla.daily-sun.com/diplomacy/64764/%E0%A6%A8%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%AE%E0%A6%BF%E0%A6%A5%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+      "publisherUrl": "https://bangla.daily-sun.com/diplomacy/64764/%E0%A6%A8%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%AE%E0%A6%BF%E0%A6%A5%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+      "publishedAt": "2026-12-21T12:49:22+00:00",
+      "source": "ডেইলি সান বাংলা",
+      "publisherName": "ডেইলি সান বাংলা",
+      "sourceEvidence": [
+        "ডেইলি সান বাংলা"
+      ],
+      "sourceLinks": [
+        {
+          "name": "ডেইলি সান বাংলা",
+          "url": "https://bangla.daily-sun.com/diplomacy/64764/%E0%A6%A8%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%AE%E0%A6%BF%E0%A6%A5%E0%A7%8D%E0%A6%AF%E0%A6%BE"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "ডেইলি সান বাংলা",
+          "title": "নয়াদিল্লিতে বাংলাদেশের হাইকমিশনারের বাসভবনে আগুনের দাবি মিথ্যা - ডেইলি সান বাংলা",
+          "summary": "নয়াদিল্লিতে বাংলাদেশের হাইকমিশনারের বাসভবনে আগুনের দাবি মিথ্যা ডেইলি সান বাংলা",
+          "url": "https://bangla.daily-sun.com/diplomacy/64764/%E0%A6%A8%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%AE%E0%A6%BF%E0%A6%A5%E0%A7%8D%E0%A6%AF%E0%A6%BE"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "cbbf67f9924c314d4df1333d378775c6"
     },
     {
       "title": "বড় ধরনের সাইবার হামলা বা আর্থিক ক্ষতির তথ্য পায়নি বাংলাদেশ ব্যাংক - bd-pratidin.com",
@@ -1737,37 +1746,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "0bff6dc3b1f3ce7c026d46eed9bf7701"
-    },
-    {
-      "title": "দিল্লিতে বাংলাদেশ হাউজে অগ্নিসংযোগের ঘটনা ঘটেনি: প্রেস মিনিস্টার - Barta 24",
-      "summary": "দিল্লিতে বাংলাদেশ হাউজে অগ্নিসংযোগের ঘটনা ঘটেনি: প্রেস মিনিস্টার Barta 24",
-      "link": "https://barta24.com/details/national/353454",
-      "publisherUrl": "https://barta24.com/details/national/353454",
-      "publishedAt": "2026-12-21T02:20:00+00:00",
-      "source": "Barta 24",
-      "publisherName": "Barta 24",
-      "sourceEvidence": [
-        "Barta 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Barta 24",
-          "url": "https://barta24.com/details/national/353454"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Barta 24",
-          "title": "দিল্লিতে বাংলাদেশ হাউজে অগ্নিসংযোগের ঘটনা ঘটেনি: প্রেস মিনিস্টার - Barta 24",
-          "summary": "দিল্লিতে বাংলাদেশ হাউজে অগ্নিসংযোগের ঘটনা ঘটেনি: প্রেস মিনিস্টার Barta 24",
-          "url": "https://barta24.com/details/national/353454"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "03cc6128e330abcb2fea39480f7dcf23"
     }
   ]
 }
