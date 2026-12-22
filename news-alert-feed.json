@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-22T05:05:45.502345+00:00",
-  "updatedAt": "2026-12-22T05:05:45.502345+00:00",
+  "generatedAt": "2026-12-22T05:16:07.317307+00:00",
+  "updatedAt": "2026-12-22T05:16:07.317307+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 47,
-  "failedSourceCount": 8,
-  "directHealthySourceCount": 11,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 44,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 29,
-  "fallbackZeroItemsSourceCount": 7,
+  "healthySourceCount": 51,
+  "failedSourceCount": 4,
+  "directHealthySourceCount": 14,
+  "fallbackHealthySourceCount": 37,
+  "directFailedSourceCount": 41,
+  "fallbackOnlySourceCount": 37,
+  "fallbackWithItemsSourceCount": 28,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 19,
+      "fallbackItems": 20,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "The Business Post",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error timed out>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -678,35 +678,20 @@
       "name": "Chattogram News",
       "domain": "chattogramnews.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 20,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 2,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Daily Purbanchal",
-      "domain": "purbanchal.com",
       "status": "healthy",
       "directStatus": "healthy",
       "directError": null,
@@ -718,6 +703,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "direct_healthy"
+    },
+    {
+      "name": "Daily Purbanchal",
+      "domain": "purbanchal.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 7,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -737,17 +737,17 @@
     {
       "name": "Somoy TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Channel 24 YouTube",
@@ -767,17 +767,17 @@
     {
       "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "DBC News YouTube",
@@ -812,17 +812,17 @@
     {
       "name": "News24 YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "RTV News YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 34,
+  "candidateCount": 35,
   "alertItems": [
     {
       "title": "ধামরাইয়ে ভূমি অফিস লক্ষ্য করে জোড়া পেট্রোল বোমা নিক্ষেপ, তথ্য পায়নি পুলিশ - Dhaka Tribune Bangla",
@@ -953,37 +953,6 @@
       "alertEventId": "7aff5b82be566d779a0529bad2a19a09"
     },
     {
-      "title": "বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় আগুনে দগ্ধ হয়ে নববধূর মৃত্যু - Chattogram News",
-      "summary": "বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় আগুনে দগ্ধ হয়ে নববধূর মৃত্যু Chattogram News",
-      "link": "https://chattogramnews.com/archives/162778",
-      "publisherUrl": "https://chattogramnews.com/archives/162778",
-      "publishedAt": "2026-12-22T00:48:55+00:00",
-      "source": "Chattogram News",
-      "publisherName": "Chattogram News",
-      "sourceEvidence": [
-        "Chattogram News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chattogram News",
-          "url": "https://chattogramnews.com/archives/162778"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chattogram News",
-          "title": "বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় আগুনে দগ্ধ হয়ে নববধূর মৃত্যু - Chattogram News",
-          "summary": "বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় আগুনে দগ্ধ হয়ে নববধূর মৃত্যু Chattogram News",
-          "url": "https://chattogramnews.com/archives/162778"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "5ee822d69d4ba48944bb59a377f768d8"
-    },
-    {
       "title": "চট্টগ্রাম সিটি প্রশাসক শাহাদাতের বাসভবনে ককটেল নিক্ষেপ",
       "summary": "চট্টগ্রাম সিটি প্রশাসক শাহাদাতের বাসভবনে ককটেল নিক্ষেপ",
       "link": "https://www.jagonews24.com/national/news/1192588",
@@ -1017,13 +986,27 @@
         },
         {
           "name": "Chattogram News",
-          "title": "চসিক প্রশাসক ডা. শাহাদাত হোসেনের বাসার সামনে ককটেল বিস্ফোরণ - Chattogram News",
-          "summary": "চসিক প্রশাসক ডা. শাহাদাত হোসেনের বাসার সামনে ককটেল বিস্ফোরণ Chattogram News",
-          "url": "https://chattogramnews.com/archives/162786"
+          "title": "চসিক প্রশাসক ডা. শাহাদাত হোসেনের বাসার সামনে ককটেল বিস্ফোরণ",
+          "summary": "চট্টগ্রাম সিটি করপোরেশনের প্রশাসক ডা. শাহাদাত হোসেনের বাসার সামনে ককটেল বিস্ফোরণ ঘটিয়েছে দুর্বৃত্তরা। আজ সোমবার রাত ১০টার দিকে নগরের বাদশা মিয়া সড়কে এই ঘটনা ঘটে। তবে ঘটনার সময় বাসায় উপস্থিত ছিলেন না প্রশাসক শাহাদাত হোসেন। এই হামলার ঘটনায় কেউ হতাহত হননি। নগর পুলিশের উপকমিশনার (দক্ষিণ) হাবিবুর রহমান বলেন, মোটরসাইকেলে করে আসে দুর্বৃত্তরা। সেখান থেকে প্রশাসকের […] The post চসিক প্রশাসক ডা. শাহাদাত হোসেনের বাসার সামনে ককটেল বিস্ফোরণ appeared first on চট্টগ্রাম নিউজ .",
+          "url": "https://chattogramnews.com/archives/162786",
+          "incidentDateText": "২১ ডিসেম্বর ২০২৬",
+          "incidentTimeText": "রাত ১০টার দিকে",
+          "incidentTimeSource": "Chattogram News",
+          "locationText": "আক্রান্তদের চিকিৎসা দিতে উপজেলা"
+        },
+        {
+          "name": "Chattogram News",
+          "title": "বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় আগুনে দগ্ধ হয়ে নববধূর মৃত্যু",
+          "summary": "চট্টগ্রামের বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় রান্নাঘরে চুলার আগুনে দগ্ধ নববধূ সুপ্রিতা দে(১৬) চিকিৎসাধীন অবস্থায় মারা গেছেন। সোমবার (২১ ডিসেম্বর) সকাল সাড়ে ৯টায় চট্টগ্রাম মেডিকেল কলেজ (চমেক) হাসপাতালে তার মৃত্যু হয়। চিকিৎসকরা জানিয়েছেন, আগুনে সুপ্রিতার শরীরের ৩০ শতাংশ পুড়ে গিয়েছিল। তিনি উপজেলার শ্রীপুর-খরণদ্বীপ ইউনিয়নের জ্যৈষ্টপুরা গ্রামের নয়ন দের মেয়ে। সুপ্রিতা এবারের এসএসসি পরীক্ষার্থী ছিলেন বলে […] The post বোয়ালখালীতে বিয়ের ১০ দিনের মাথায় আগুনে দগ্ধ হয়ে নববধূর মৃত্যু appeared first on চট্টগ্রাম নিউজ .",
+          "url": "https://chattogramnews.com/archives/162778",
+          "incidentDateText": "বৃহস্পতিবার (১৭ ডিসেম্বর)",
+          "incidentTimeText": "রাত ১০টার দিকে",
+          "incidentTimeSource": "Chattogram News",
+          "locationText": "সুপ্রিতা দে বোয়ালখালী উপজেলার, খরণদ্বীপ ইউনিয়নের জ্যৈষ্ঠপুরা গ্রামে, আক্রান্তদের চিকিৎসা দিতে উপজেলা"
         }
       ],
       "corroborationCount": 2,
-      "alertEventId": "a5129cce2b293b6535dd036c3241b17d"
+      "alertEventId": "882a37a89c0443fba6940270476df2aa"
     },
     {
       "title": "দিল্লিতে বাংলাদেশ হাইকমিশনে অগ্নিসংযোগের ঘটনা ঘটেনি : প্রেস মিনিস্টার - dhakapost.com",
@@ -1533,6 +1516,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "e371ee98178c76228fa0ad3a8a4857f6"
+    },
+    {
+      "title": "মাতামুহুরীতে নাগরদোলায় চড়তে গিয়ে প্রাণ গেল কিশোরের",
+      "summary": "কক্সবাজারের নবগঠিত মাতামুহুরী উপজেলার শাহারবিলে মসজিদের বার্ষিক সভা উপলক্ষে আয়োজিত মেলায় নাগরদোলায় চড়তে গিয়ে মর্মান্তিক দুর্ঘটনায় মো. রাশেদ (১৬) নামে এক কিশোরের মৃত্যু হয়েছে। নাগরদোলার সঙ্গে জামা পেঁচিয়ে মাথায় গুরুতর আঘাত পেয়ে তার মৃত্যু হয়। রোববার (২০ ডিসেম্বর) রাত সাড়ে ৯টার দিকে উপজেলার শাহারবিল ইউনিয়নের ২ নম্বর ওয়ার্ডের নয়াপাড়া এলাকায় এ দুর্ঘটনা ঘটে। নিহত রাশেদ […] The post মাতামুহুরীতে নাগরদোলায় চড়তে গিয়ে প্রাণ গেল কিশোরের appeared first on চট্টগ্রাম নিউজ .",
+      "link": "https://chattogramnews.com/archives/162728",
+      "publisherUrl": "https://chattogramnews.com/archives/162728",
+      "publishedAt": "2026-12-21T07:22:08+00:00",
+      "source": "Chattogram News",
+      "publisherName": "Chattogram News",
+      "sourceEvidence": [
+        "Chattogram News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chattogram News",
+          "url": "https://chattogramnews.com/archives/162728"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chattogram News",
+          "title": "মাতামুহুরীতে নাগরদোলায় চড়তে গিয়ে প্রাণ গেল কিশোরের",
+          "summary": "কক্সবাজারের নবগঠিত মাতামুহুরী উপজেলার শাহারবিলে মসজিদের বার্ষিক সভা উপলক্ষে আয়োজিত মেলায় নাগরদোলায় চড়তে গিয়ে মর্মান্তিক দুর্ঘটনায় মো. রাশেদ (১৬) নামে এক কিশোরের মৃত্যু হয়েছে। নাগরদোলার সঙ্গে জামা পেঁচিয়ে মাথায় গুরুতর আঘাত পেয়ে তার মৃত্যু হয়। রোববার (২০ ডিসেম্বর) রাত সাড়ে ৯টার দিকে উপজেলার শাহারবিল ইউনিয়নের ২ নম্বর ওয়ার্ডের নয়াপাড়া এলাকায় এ দুর্ঘটনা ঘটে। নিহত রাশেদ […] The post মাতামুহুরীতে নাগরদোলায় চড়তে গিয়ে প্রাণ গেল কিশোরের appeared first on চট্টগ্রাম নিউজ .",
+          "url": "https://chattogramnews.com/archives/162728"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1898161b1230010f016d21094d32f9c8"
     },
     {
       "title": "সিরাজগঞ্জে সড়ক দুর্ঘটনায় দাদির সঙ্গে প্রাণ গেল বিশ্ববিদ্যালয় শিক্ষার্থীর - Risingbd.com",
