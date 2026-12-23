@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-23T10:40:47.911175+00:00",
-  "updatedAt": "2026-12-23T10:40:47.911175+00:00",
+  "generatedAt": "2026-12-23T10:56:07.585799+00:00",
+  "updatedAt": "2026-12-23T10:56:07.585799+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 55,
   "failedSourceCount": 0,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 28,
-  "fallbackZeroItemsSourceCount": 8,
+  "directHealthySourceCount": 17,
+  "fallbackHealthySourceCount": 38,
+  "directFailedSourceCount": 38,
+  "fallbackOnlySourceCount": 38,
+  "fallbackWithItemsSourceCount": 29,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 23,
+      "fallbackItems": 21,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -424,7 +424,7 @@
       "domain": "bonikbarta.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
+      "directError": "The read operation timed out",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 19,
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error timed out>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 4,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,23 +840,23 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 43,
+  "candidateCount": 44,
   "alertItems": [
     {
-      "title": "জাজিরায় হামলা-ভাঙচুর, ঢাকা-শরীয়তপুর রুটে বাস চলাচল বন্ধ - Risingbd.com",
-      "summary": "জাজিরায় হামলা-ভাঙচুর, ঢাকা-শরীয়তপুর রুটে বাস চলাচল বন্ধ Risingbd.com",
-      "link": "https://www.risingbd.com/bangladesh/news/677061",
-      "publisherUrl": "https://www.risingbd.com/bangladesh/news/677061",
-      "publishedAt": "2026-12-23T10:29:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
+      "title": "গাইবান্ধায় মহাসড়ক অবরোধের চেষ্টা; ছত্রভঙ্গ করলো পুলিশ | Gaibandha | Clash | News | JamunaTV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=tl2DA-Pgwyg",
+      "publisherUrl": "https://www.youtube.com/watch?v=tl2DA-Pgwyg",
+      "publishedAt": "2026-12-23T10:45:39+00:00",
+      "source": "Jamuna TV",
+      "publisherName": "Jamuna TV",
       "sourceEvidence": [
-        "Risingbd.com"
+        "Jamuna TV"
       ],
       "sourceLinks": [
         {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/677061"
+          "name": "Jamuna TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=tl2DA-Pgwyg"
         }
       ],
       "category": "Bangladesh",
@@ -864,14 +864,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Risingbd.com",
-          "title": "জাজিরায় হামলা-ভাঙচুর, ঢাকা-শরীয়তপুর রুটে বাস চলাচল বন্ধ - Risingbd.com",
-          "summary": "জাজিরায় হামলা-ভাঙচুর, ঢাকা-শরীয়তপুর রুটে বাস চলাচল বন্ধ Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/677061"
+          "name": "Jamuna TV",
+          "title": "গাইবান্ধায় মহাসড়ক অবরোধের চেষ্টা; ছত্রভঙ্গ করলো পুলিশ | Gaibandha | Clash | News | JamunaTV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=tl2DA-Pgwyg"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "61a23c2f8fc73e589028518f08c1f531"
+      "alertEventId": "2ac069c905a1422a5d81ea2559519785"
     },
     {
       "title": "সাইবার হামলার শিকার ১৪ প্রতিষ্ঠানের ১৩টির সার্ভার অচল: বাংলাদেশ ব্যাংক - Daily Observer",
@@ -1142,6 +1142,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "7f8a2314783e2d103268534d8dc87c91"
+    },
+    {
+      "title": "আফগানিস্তানে পাকিস্তানের বিমান বাহিনীর হামলায় নিহত ১২ - dhakapost.com",
+      "summary": "আফগানিস্তানে পাকিস্তানের বিমান বাহিনীর হামলায় নিহত ১২ dhakapost.com",
+      "link": "https://www.dhakapost.com/international/507412",
+      "publisherUrl": "https://www.dhakapost.com/international/507412",
+      "publishedAt": "2026-12-23T07:38:33+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/international/507412"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "আফগানিস্তানে পাকিস্তানের বিমান বাহিনীর হামলায় নিহত ১২ - dhakapost.com",
+          "summary": "আফগানিস্তানে পাকিস্তানের বিমান বাহিনীর হামলায় নিহত ১২ dhakapost.com",
+          "url": "https://www.dhakapost.com/international/507412"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "5d92865a866069b98b6616b6e561559a"
     },
     {
       "title": "সিলেটে রেলস্টেশনে দাঁড়িয়ে থাকা ট্রেনে আগুন",
