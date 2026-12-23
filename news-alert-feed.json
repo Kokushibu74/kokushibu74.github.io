@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-23T17:10:53.564387+00:00",
-  "updatedAt": "2026-12-23T17:10:53.564387+00:00",
+  "generatedAt": "2026-12-23T17:20:57.574437+00:00",
+  "updatedAt": "2026-12-23T17:20:57.574437+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 48,
@@ -11,8 +11,8 @@
   "fallbackHealthySourceCount": 29,
   "directFailedSourceCount": 36,
   "fallbackOnlySourceCount": 29,
-  "fallbackWithItemsSourceCount": 21,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackWithItemsSourceCount": 23,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
@@ -227,17 +227,17 @@
     {
       "name": "UNB",
       "domain": "unb.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 27,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Risingbd",
@@ -287,54 +287,9 @@
     {
       "name": "Bangladesh Pratidin",
       "domain": "bd-pratidin.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Daily Sun",
-      "domain": "daily-sun.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 29,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Somoy News",
-      "domain": "somoynews.tv",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
-    },
-    {
-      "name": "Channel 24",
-      "domain": "channel24bd.tv",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
+      "directError": "HTTP 403",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -343,6 +298,51 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Daily Sun",
+      "domain": "daily-sun.com",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
+    },
+    {
+      "name": "Somoy News",
+      "domain": "somoynews.tv",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
+    },
+    {
+      "name": "Channel 24",
+      "domain": "channel24bd.tv",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "syntax error: line 1, column 0",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV",
@@ -362,24 +362,9 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "Daily Inqilab",
-      "domain": "dailyinqilab.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -388,6 +373,21 @@
       "fallbackWithItems": true,
       "fallbackZeroItems": false,
       "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Daily Inqilab",
+      "domain": "dailyinqilab.com",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Barta24",
@@ -422,32 +422,32 @@
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Desh Rupantor",
       "domain": "deshrupantor.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "The Daily Ittefaq",
@@ -467,32 +467,32 @@
     {
       "name": "Ajker Patrika",
       "domain": "ajkerpatrika.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Azadi",
@@ -692,17 +692,17 @@
     {
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 4,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 33,
+  "candidateCount": 31,
   "alertItems": [
     {
       "title": "মিরসরাইয়ে আগুনে পুড়ে ছাই দুটি দোকান, ক্ষতি সাড়ে ৭ লাখ টাকা",
@@ -917,17 +917,12 @@
       "source": "Bangla Tribune",
       "publisherName": "Bangla Tribune",
       "sourceEvidence": [
-        "Bangla Tribune",
-        "কালের কণ্ঠ"
+        "Bangla Tribune"
       ],
       "sourceLinks": [
         {
           "name": "Bangla Tribune",
           "url": "https://www.banglatribune.com/business/989390/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%B9%E0%A6%BF%E0%A6%B8%E0%A6%BE%E0%A6%AC-%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%8B"
-        },
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/business/2026/12/23/1784156"
         }
       ],
       "category": "Bangladesh",
@@ -941,19 +936,13 @@
           "url": "https://www.banglatribune.com/business/989390/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%B9%E0%A6%BF%E0%A6%B8%E0%A6%BE%E0%A6%AC-%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%8B"
         },
         {
-          "name": "কালের কণ্ঠ",
-          "title": "সাইবার হামলায় ব্যাংকগুলোর ক্ষতির হিসাব চাইল বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
-          "summary": "সাইবার হামলায় ব্যাংকগুলোর ক্ষতির হিসাব চাইল বাংলাদেশ ব্যাংক কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/business/2026/12/23/1784156"
-        },
-        {
           "name": "Bangla Tribune",
           "title": "সাইবার হামলায় গ্রাহকের হারানো টাকা ফেরত দেবে কে, স্পষ্ট করলো বাংলাদেশ ব্যাংক - Bangla Tribune",
           "summary": "সাইবার হামলায় গ্রাহকের হারানো টাকা ফেরত দেবে কে, স্পষ্ট করলো বাংলাদেশ ব্যাংক Bangla Tribune",
           "url": "https://www.banglatribune.com/business/989356/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8B-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AB%E0%A7%87%E0%A6%B0%E0%A6%A4-%E0%A6%A6%E0%A7%87%E0%A6%AC%E0%A7%87-%E0%A6%95%E0%A7%87"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "alertEventId": "ae81d7b90fc32dc3abc6f49b856fee80"
     },
     {
@@ -1020,6 +1009,46 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "98647f01b655b607b2a78d69da600344"
+    },
+    {
+      "title": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত যুবকের মৃত্যু - United News of Bangladesh",
+      "summary": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত যুবকের মৃত্যু United News of Bangladesh",
+      "link": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81/116999",
+      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81/116999",
+      "publishedAt": "2026-12-23T13:35:00+00:00",
+      "source": "UNB",
+      "publisherName": "UNB",
+      "sourceEvidence": [
+        "UNB"
+      ],
+      "sourceLinks": [
+        {
+          "name": "UNB",
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81/116999"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "UNB",
+          "title": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত যুবকের মৃত্যু - United News of Bangladesh",
+          "summary": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত যুবকের মৃত্যু United News of Bangladesh",
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81/116999",
+          "incidentDateText": "বুধবার (২৩ ডিসেম্বর)",
+          "incidentTimeText": "সকাল ১০টার দিকে",
+          "incidentTimeSource": "UNB"
+        },
+        {
+          "name": "UNB",
+          "title": "কেরানীগঞ্জে বো/মা তৈরির সময় বি/স্ফো/রণ, যুবকের কবজি বিচ্ছিন্ন | Bomb Blast - United News of Bangladesh",
+          "summary": "কেরানীগঞ্জে বো/মা তৈরির সময় বি/স্ফো/রণ, যুবকের কবজি বিচ্ছিন্ন | Bomb Blast United News of Bangladesh",
+          "url": "https://unb.com.bd/video/10404/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A7%8B-%E0%A6%AE%E0%A6%BE-%E0%A6%A4%E0%A7%88%E0%A6%B0%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%9F-%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B-%E0%A6%B0%E0%A6%A3,-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%AC%E0%A6%9C%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A8---Bomb-Blast---UNB"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b13d8ed4b4e6365305f99a3e8214a0ff"
     },
     {
       "title": "গোপালগঞ্জে হামলায় আহত বিএনপি কর্মী ঢাকায় মারা গেছেন",
@@ -1160,17 +1189,12 @@
       "source": "Daily Observer",
       "publisherName": "Daily Observer",
       "sourceEvidence": [
-        "Daily Observer",
-        "দৈনিক ইনকিলাব"
+        "Daily Observer"
       ],
       "sourceLinks": [
         {
           "name": "Daily Observer",
           "url": "https://bn.observerbd.com/news/154840"
-        },
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/economy/news/978059"
         }
       ],
       "category": "Bangladesh",
@@ -1182,16 +1206,10 @@
           "title": "সাইবার হামলার শিকার ১৪ প্রতিষ্ঠানের ১৩টির সার্ভার অচল: বাংলাদেশ ব্যাংক - Daily Observer",
           "summary": "সাইবার হামলার শিকার ১৪ প্রতিষ্ঠানের ১৩টির সার্ভার অচল: বাংলাদেশ ব্যাংক Daily Observer",
           "url": "https://bn.observerbd.com/news/154840"
-        },
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "সাইবার হামলার শিকার ১৪টি প্রতিষ্ঠানের মধ্যে ১৩টির সার্ভার ডাউন পেয়েছে বাংলাদেশ ব্যাংক - দৈনিক ইনকিলাব",
-          "summary": "সাইবার হামলার শিকার ১৪টি প্রতিষ্ঠানের মধ্যে ১৩টির সার্ভার ডাউন পেয়েছে বাংলাদেশ ব্যাংক দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/economy/news/978059"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "471fbbc30f7185971e0e703e407fe98a"
+      "corroborationCount": 1,
+      "alertEventId": "0eaa4c4f9d27f477f1f94c9572281ba7"
     },
     {
       "title": "সাইবার হামলা: খোয়া যাওয়া টাকা ‘ব্যাংকিং চ্যানেলেই আছে’, বলছে বাংলাদেশ ব্যাংক - bdnews24.com",
@@ -1547,6 +1565,37 @@
       "alertEventId": "0d3e9f5624835b0e043bb01414119bb0"
     },
     {
+      "title": "দিল্লি-হাসিনা: প্রতিহিংসার আগুনে পুড়ছে বাংলাদেশ - Manab Zamin",
+      "summary": "দিল্লি-হাসিনা: প্রতিহিংসার আগুনে পুড়ছে বাংলাদেশ Manab Zamin",
+      "link": "https://www.mzamin.com/article/72950",
+      "publisherUrl": "https://www.mzamin.com/article/72950",
+      "publishedAt": "2026-12-23T03:33:59+00:00",
+      "source": "Manab Zamin",
+      "publisherName": "Manab Zamin",
+      "sourceEvidence": [
+        "Manab Zamin"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Manab Zamin",
+          "url": "https://www.mzamin.com/article/72950"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Manab Zamin",
+          "title": "দিল্লি-হাসিনা: প্রতিহিংসার আগুনে পুড়ছে বাংলাদেশ - Manab Zamin",
+          "summary": "দিল্লি-হাসিনা: প্রতিহিংসার আগুনে পুড়ছে বাংলাদেশ Manab Zamin",
+          "url": "https://www.mzamin.com/article/72950"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "d4cb4c8e0a1ebff5ee43608988643a2d"
+    },
+    {
       "title": "বাংলাদেশে সাইবার হামলায় ৫৭২১ আইপি শনাক্ত - Jugantor",
       "summary": "বাংলাদেশে সাইবার হামলায় ৫৭২১ আইপি শনাক্ত Jugantor",
       "link": "https://www.jugantor.com/economics/1203011",
@@ -1578,68 +1627,6 @@
       "alertEventId": "c8294f2e69707d296ab0c6b64d369cd5"
     },
     {
-      "title": "সাতক্ষীরায় বিএনপির দলীয় কার্যালয়ে অগ্নিসংযোগের অভিযোগ - Barta 24",
-      "summary": "সাতক্ষীরায় বিএনপির দলীয় কার্যালয়ে অগ্নিসংযোগের অভিযোগ Barta 24",
-      "link": "https://barta24.com/details/national/353684",
-      "publisherUrl": "https://barta24.com/details/national/353684",
-      "publishedAt": "2026-12-22T21:12:00+00:00",
-      "source": "Barta 24",
-      "publisherName": "Barta 24",
-      "sourceEvidence": [
-        "Barta 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Barta 24",
-          "url": "https://barta24.com/details/national/353684"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Barta 24",
-          "title": "সাতক্ষীরায় বিএনপির দলীয় কার্যালয়ে অগ্নিসংযোগের অভিযোগ - Barta 24",
-          "summary": "সাতক্ষীরায় বিএনপির দলীয় কার্যালয়ে অগ্নিসংযোগের অভিযোগ Barta 24",
-          "url": "https://barta24.com/details/national/353684"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "799d0d626d82e58d6591784ae9a05dbb"
-    },
-    {
-      "title": "সিলেটে প্রবাসীকল্যাণমন্ত্রীর বাসায় বিস্ফোরণ - ডেইলি সান বাংলা",
-      "summary": "সিলেটে প্রবাসীকল্যাণমন্ত্রীর বাসায় বিস্ফোরণ ডেইলি সান বাংলা",
-      "link": "https://bangla.daily-sun.com/bangladesh/64840",
-      "publisherUrl": "https://bangla.daily-sun.com/bangladesh/64840",
-      "publishedAt": "2026-12-22T20:33:24+00:00",
-      "source": "ডেইলি সান বাংলা",
-      "publisherName": "ডেইলি সান বাংলা",
-      "sourceEvidence": [
-        "ডেইলি সান বাংলা"
-      ],
-      "sourceLinks": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64840"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "সিলেটে প্রবাসীকল্যাণমন্ত্রীর বাসায় বিস্ফোরণ - ডেইলি সান বাংলা",
-          "summary": "সিলেটে প্রবাসীকল্যাণমন্ত্রীর বাসায় বিস্ফোরণ ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64840"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "e861aeb61f1ee78a56f5a6e6eedba608"
-    },
-    {
       "title": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহারের প্রমাণ পেল সরকার - Risingbd.com",
       "summary": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহারের প্রমাণ পেল সরকার Risingbd.com",
       "link": "https://www.risingbd.com/national/news/676979",
@@ -1669,37 +1656,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "c65b285a426aca712213eaf26d374532"
-    },
-    {
-      "title": "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে বাংলাদেশ ব্যাংকের তদন্ত - দৈনিক ইনকিলাব",
-      "summary": "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে বাংলাদেশ ব্যাংকের তদন্ত দৈনিক ইনকিলাব",
-      "link": "https://dailyinqilab.com/bangladesh/article/977821",
-      "publisherUrl": "https://dailyinqilab.com/bangladesh/article/977821",
-      "publishedAt": "2026-12-22T18:03:27+00:00",
-      "source": "দৈনিক ইনকিলাব",
-      "publisherName": "দৈনিক ইনকিলাব",
-      "sourceEvidence": [
-        "দৈনিক ইনকিলাব"
-      ],
-      "sourceLinks": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/article/977821"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে বাংলাদেশ ব্যাংকের তদন্ত - দৈনিক ইনকিলাব",
-          "summary": "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে বাংলাদেশ ব্যাংকের তদন্ত দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/article/977821"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "559438f5fd7e321d17e47943ed8081c0"
     },
     {
       "title": "বাংলাদেশে সাইবার হামলায় ৫৭২১ আইপি শনাক্ত - The Daily Ittefaq",
