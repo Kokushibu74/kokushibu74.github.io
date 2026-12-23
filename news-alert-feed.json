@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-23T05:05:54.474616+00:00",
-  "updatedAt": "2026-12-23T05:05:54.474616+00:00",
+  "generatedAt": "2026-12-23T05:16:07.312463+00:00",
+  "updatedAt": "2026-12-23T05:16:07.312463+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 50,
   "failedSourceCount": 5,
-  "directHealthySourceCount": 15,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 40,
-  "fallbackOnlySourceCount": 35,
+  "directHealthySourceCount": 16,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 39,
+  "fallbackOnlySourceCount": 34,
   "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -137,17 +137,17 @@
     {
       "name": "Dhaka Tribune",
       "domain": "dhakatribune.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "The Business Standard",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 2,
+      "fallbackItems": 3,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Post",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 3,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -752,32 +752,32 @@
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "DBC News YouTube",
@@ -797,21 +797,6 @@
     {
       "name": "Independent Television YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
-      "fallbackStatus": "not_needed",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "News24 YouTube",
-      "domain": "youtube.com",
       "status": "healthy",
       "directStatus": "healthy",
       "directError": null,
@@ -823,6 +808,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "direct_healthy"
+    },
+    {
+      "name": "News24 YouTube",
+      "domain": "youtube.com",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
+      "fallbackStatus": "not_needed",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "RTV News YouTube",
@@ -840,8 +840,85 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 38,
+  "candidateCount": 41,
   "alertItems": [
+    {
+      "title": "সিলেটে প্রবাসী কল্যাণমন্ত্রীর বাসার সামনে দুটি ক/ক/টে/ল বিস্ফোরণ | Sylhet | Minister | Ekattor TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=F00BxJ3hm2A",
+      "publisherUrl": "https://www.youtube.com/watch?v=F00BxJ3hm2A",
+      "publishedAt": "2026-12-23T04:58:35+00:00",
+      "source": "Ekattor TV",
+      "publisherName": "Ekattor TV",
+      "sourceEvidence": [
+        "Ekattor TV",
+        "Independent Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ekattor TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=F00BxJ3hm2A"
+        },
+        {
+          "name": "Independent Television ·",
+          "url": "https://www.youtube.com/watch?v=FNViQyI4JcE"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ekattor TV",
+          "title": "সিলেটে প্রবাসী কল্যাণমন্ত্রীর বাসার সামনে দুটি ক/ক/টে/ল বিস্ফোরণ | Sylhet | Minister | Ekattor TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=F00BxJ3hm2A"
+        },
+        {
+          "name": "Independent Television",
+          "title": "সিলেটে প্রবাসীকল্যাণ মন্ত্রী আরিফুল হক চৌধুরীর বাসায় চকলেট বোমা নিক্ষেপ | Sylhet | Independent TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=FNViQyI4JcE"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "5f7fc97c06d3e7489f329ec762725af1"
+    },
+    {
+      "title": "হবিগঞ্জের মাধবপুরে বাস-ট্রাকের সংঘর্ষ, নিহত ২ - Jamuna Television",
+      "summary": "হবিগঞ্জের মাধবপুরে বাস-ট্রাকের সংঘর্ষ, নিহত ২ Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670222",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670222",
+      "publishedAt": "2026-12-23T04:47:11+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670222"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "হবিগঞ্জের মাধবপুরে বাস-ট্রাকের সংঘর্ষ, নিহত ২ - Jamuna Television",
+          "summary": "হবিগঞ্জের মাধবপুরে বাস-ট্রাকের সংঘর্ষ, নিহত ২ Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670222",
+          "incidentDateText": "বুধবার (২৩ ডিসেম্বর)",
+          "incidentTimeText": "সকাল ৬টার দিকে",
+          "incidentTimeSource": "Jamuna Television",
+          "locationText": "আন্দিউড়া ইউনিয়নে, ব্রাহ্মণবাড়িয়া জেলার সরাইল উপজেলার, ব্রাহ্মণবাড়িয়া, বাড়িউড়া গ্রামে, শায়েস্তাগঞ্জ হাইওয়ে থানা, সিলেট, ঢাকা"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "ade99be8253c8788d3ac68538462eae0"
+    },
     {
       "title": "একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ",
       "summary": "ধানের স্তূপের জায়গাটুকু এখন কালো ছাইয়ে ঢাকা। পোড়া ধানের শিষ আর খড়ের অবশিষ্টাংশের ভেতর থেকে তখনো বেরিয়ে আসছে ধোঁয়া। অল্প দূরে ছোট একটি কুঁড়েঘর। সেখানে স্ত্রী, দুই সন্তান ও মাকে নিয়ে বসবাস করেন কৃষক মো. সরোয়ার উদ্দিন। যে জমিতে ছয় মাসের পরিশ্রমে ফলানো ধান স্তূপ করে রেখেছিলেন, সেখানে এখন শুধু ছাই। মাত্র ১৪ দিন আগে […] The post একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ appeared first on দৈনিক আজাদী .",
@@ -876,43 +953,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "0d3e9f5624835b0e043bb01414119bb0"
-    },
-    {
-      "title": "মন্ত্রী আরিফুল হক চৌধুরীর বাড়ির সামনে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
-      "summary": "মন্ত্রী আরিফুল হক চৌধুরীর বাড়ির সামনে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115417/%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%86%E0%A6%B0%E0%A6%BF%E0%A6%AB%E0%A7%81%E0%A6%B2-%E0%A6%B9%E0%A6%95-%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115417/%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%86%E0%A6%B0%E0%A6%BF%E0%A6%AB%E0%A7%81%E0%A6%B2-%E0%A6%B9%E0%A6%95-%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2",
-      "publishedAt": "2026-12-23T03:58:54+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115417/%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%86%E0%A6%B0%E0%A6%BF%E0%A6%AB%E0%A7%81%E0%A6%B2-%E0%A6%B9%E0%A6%95-%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "মন্ত্রী আরিফুল হক চৌধুরীর বাড়ির সামনে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
-          "summary": "মন্ত্রী আরিফুল হক চৌধুরীর বাড়ির সামনে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115417/%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%86%E0%A6%B0%E0%A6%BF%E0%A6%AB%E0%A7%81%E0%A6%B2-%E0%A6%B9%E0%A6%95-%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "রাজধানীর মিরপুরে দুটি বাসে আগুন - Dhaka Tribune Bangla",
-          "summary": "রাজধানীর মিরপুরে দুটি বাসে আগুন Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115416/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0f67f1dbdf71b106f6d6ecc6b1a33f7b"
     },
     {
       "title": "সিলেটে শ্রমমন্ত্রীর বাসায় চার সেকেন্ডের ব্যবধানে দুটি বিস্ফোরণ, প্রতিবাদে বিএনপির বিক্ষোভ",
@@ -1277,12 +1317,17 @@
       "source": "bdnews24.com",
       "publisherName": "bdnews24.com",
       "sourceEvidence": [
-        "bdnews24.com"
+        "bdnews24.com",
+        "Jamuna Television"
       ],
       "sourceLinks": [
         {
           "name": "bdnews24.com",
           "url": "https://bangla.bdnews24.com/bangladesh/z98ebx6qmx"
+        },
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670203"
         }
       ],
       "category": "Bangladesh",
@@ -1296,30 +1341,41 @@
           "url": "https://bangla.bdnews24.com/bangladesh/z98ebx6qmx"
         },
         {
+          "name": "Jamuna Television",
+          "title": "গোপালগঞ্জে যৌথ বাহিনীর টহলে হামলা, বিজিবির ২ সদস্যসহ আহত ৩ - Jamuna Television",
+          "summary": "গোপালগঞ্জে যৌথ বাহিনীর টহলে হামলা, বিজিবির ২ সদস্যসহ আহত ৩ Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670203"
+        },
+        {
           "name": "bdnews24.com",
           "title": "সাইবার হামলার ক্ষতি খতিয়ে দেখতে ১২ ব্যাংকে যাচ্ছে বাংলাদেশ ব্যাংকের দল - bdnews24.com",
           "summary": "সাইবার হামলার ক্ষতি খতিয়ে দেখতে ১২ ব্যাংকে যাচ্ছে বাংলাদেশ ব্যাংকের দল bdnews24.com",
           "url": "https://bangla.bdnews24.com/bangladesh/hj1vow5tkg"
         }
       ],
-      "corroborationCount": 1,
+      "corroborationCount": 2,
       "alertEventId": "7bb4335175d8e0bcce9b1874058a314c"
     },
     {
-      "title": "সাইবার হামলার শিকার দেশের ১৪ আর্থিক প্রতিষ্ঠানের তালিকা প্রকাশ - Dhaka Tribune Bangla",
-      "summary": "সাইবার হামলার শিকার দেশের ১৪ আর্থিক প্রতিষ্ঠানের তালিকা প্রকাশ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/economy/115405/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A7%A7%E0%A7%AA-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0",
-      "publisherUrl": "https://bangla.dhakatribune.com/economy/115405/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A7%A7%E0%A7%AA-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2026-12-22T13:30:00+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
+      "title": "সাইবার হামলার শিকার ১৪ বাংলাদেশি প্রতিষ্ঠান : বাংলাদেশ ব্যাংক | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+      "summary": "সাইবার হামলার শিকার ১৪ বাংলাদেশি প্রতিষ্ঠান : বাংলাদেশ ব্যাংক | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
+      "link": "https://www.bssnews.net/bangla/news-flash/372569",
+      "publisherUrl": "https://www.bssnews.net/bangla/news-flash/372569",
+      "publishedAt": "2026-12-22T14:11:00+00:00",
+      "source": "BSS",
+      "publisherName": "BSS",
       "sourceEvidence": [
-        "Dhaka Tribune Bangla"
+        "BSS",
+        "Channel 24"
       ],
       "sourceLinks": [
         {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/economy/115405/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A7%A7%E0%A7%AA-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0"
+          "name": "BSS",
+          "url": "https://www.bssnews.net/bangla/news-flash/372569"
+        },
+        {
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/economy/article/366569/%E0%A7%A7%E0%A7%AA-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6"
         }
       ],
       "category": "Bangladesh",
@@ -1327,38 +1383,26 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Dhaka Tribune Bangla",
-          "title": "সাইবার হামলার শিকার দেশের ১৪ আর্থিক প্রতিষ্ঠানের তালিকা প্রকাশ - Dhaka Tribune Bangla",
-          "summary": "সাইবার হামলার শিকার দেশের ১৪ আর্থিক প্রতিষ্ঠানের তালিকা প্রকাশ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/economy/115405/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A7%A7%E0%A7%AA-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0"
+          "name": "BSS",
+          "title": "সাইবার হামলার শিকার ১৪ বাংলাদেশি প্রতিষ্ঠান : বাংলাদেশ ব্যাংক | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+          "summary": "সাইবার হামলার শিকার ১৪ বাংলাদেশি প্রতিষ্ঠান : বাংলাদেশ ব্যাংক | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
+          "url": "https://www.bssnews.net/bangla/news-flash/372569"
         },
         {
-          "name": "Dhaka Tribune Bangla",
-          "title": "শফিকুল আলমের গ্রামের বাড়িতে অগ্নিসংযোগের অভিযোগ - Dhaka Tribune Bangla",
-          "summary": "শফিকুল আলমের গ্রামের বাড়িতে অগ্নিসংযোগের অভিযোগ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115392/%E0%A6%B6%E0%A6%AB%E0%A6%BF%E0%A6%95%E0%A7%81%E0%A6%B2-%E0%A6%86%E0%A6%B2%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97"
+          "name": "Channel 24",
+          "title": "সাইবার হামলা: বাংলাদেশ ব্যাংকে প্রতিবেদন জমা ১৪ ব্যাংক ও আর্থিক প্রতিষ্ঠানের - Channel 24",
+          "summary": "সাইবার হামলা: বাংলাদেশ ব্যাংকে প্রতিবেদন জমা ১৪ ব্যাংক ও আর্থিক প্রতিষ্ঠানের Channel 24",
+          "url": "https://www.channel24bd.tv/economy/article/366569/%E0%A7%A7%E0%A7%AA-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6"
         },
         {
-          "name": "Dhaka Tribune Bangla",
-          "title": "খাদ্যমন্ত্রীর গ্রামের বাড়িতে পেট্রোল বোমা নিক্ষেপ - Dhaka Tribune Bangla",
-          "summary": "খাদ্যমন্ত্রীর গ্রামের বাড়িতে পেট্রোল বোমা নিক্ষেপ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115380/%E0%A6%96%E0%A6%BE%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "রাজধানীর মগবাজারে ফ্লাইওভার থেকে ককটেল নিক্ষেপ - Dhaka Tribune Bangla",
-          "summary": "রাজধানীর মগবাজারে ফ্লাইওভার থেকে ককটেল নিক্ষেপ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115378/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A6%97%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AB%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%93%E0%A6%AD%E0%A6%BE%E0%A6%B0-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "অর্থমন্ত্রী: সাইবার হামলা নিয়ে গ্রাহকদের আতঙ্কিত হওয়ার কিছু নেই - Dhaka Tribune Bangla",
-          "summary": "অর্থমন্ত্রী: সাইবার হামলা নিয়ে গ্রাহকদের আতঙ্কিত হওয়ার কিছু নেই Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115370/%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%A4%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A4"
+          "name": "BSS",
+          "title": "দিল্লিতে বাংলাদেশের হাই কমিশনারের বাসভবনে অগ্নিসংযোগের দাবি মিথ্যা : বাংলাফ্যাক্ট - Bangladesh Sangbad Sangstha (BSS)",
+          "summary": "দিল্লিতে বাংলাদেশের হাই কমিশনারের বাসভবনে অগ্নিসংযোগের দাবি মিথ্যা : বাংলাফ্যাক্ট Bangladesh Sangbad Sangstha (BSS)",
+          "url": "https://www.bssnews.net/bangla/fact-check/372352"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "b52108e9364d9f8223de9f44a105e768"
+      "corroborationCount": 2,
+      "alertEventId": "df742c481326ed52b18231818d2be946"
     },
     {
       "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
@@ -1370,9 +1414,9 @@
       "publisherName": "কালের কণ্ঠ",
       "sourceEvidence": [
         "কালের কণ্ঠ",
-        "Dhaka Tribune Bangla",
         "ডেইলি সান বাংলা",
         "dhakapost.com",
+        "Channel 24",
         "Banglanews24",
         "SAMAKAL"
       ],
@@ -1382,16 +1426,16 @@
           "url": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665"
         },
         {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/economy/115402/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%95%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A6%A4%E0%A7%87-%E0%A7%A7%E0%A7%A8"
-        },
-        {
           "name": "ডেইলি সান বাংলা",
           "url": "https://bangla.daily-sun.com/bangladesh/64820"
         },
         {
           "name": "dhakapost.com",
           "url": "https://www.dhakapost.com/economy/507148"
+        },
+        {
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/economy/article/366492/%E0%A7%A7%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%A3%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A6%BF%E0%A6%95-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A6%A5%E0%A7%8D%E0%A6%AF-%E0%A6%AA%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95"
         },
         {
           "name": "Banglanews24",
@@ -1413,12 +1457,6 @@
           "url": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665"
         },
         {
-          "name": "Dhaka Tribune Bangla",
-          "title": "সাইবার হামলা: গ্রাহকের ক্ষতি হয়েছে কি-না দেখতে ১২ ব্যাংকে তদন্ত শুরু - Dhaka Tribune Bangla",
-          "summary": "সাইবার হামলা: গ্রাহকের ক্ষতি হয়েছে কি-না দেখতে ১২ ব্যাংকে তদন্ত শুরু Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/economy/115402/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%95%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A6%A4%E0%A7%87-%E0%A7%A7%E0%A7%A8"
-        },
-        {
           "name": "ডেইলি সান বাংলা",
           "title": "১২ ব্যাংকে সাইবার হামলার ক্ষয়ক্ষতি খতিয়ে দেখছে বাংলাদেশ ব্যাংক - ডেইলি সান বাংলা",
           "summary": "১২ ব্যাংকে সাইবার হামলার ক্ষয়ক্ষতি খতিয়ে দেখছে বাংলাদেশ ব্যাংক ডেইলি সান বাংলা",
@@ -1429,6 +1467,12 @@
           "title": "সাইবার হামলার ঘটনায় ১২ ব্যাংকে তদন্ত করছে বাংলাদেশ ব্যাংক - dhakapost.com",
           "summary": "সাইবার হামলার ঘটনায় ১২ ব্যাংকে তদন্ত করছে বাংলাদেশ ব্যাংক dhakapost.com",
           "url": "https://www.dhakapost.com/economy/507148"
+        },
+        {
+          "name": "Channel 24",
+          "title": "১২ বাণিজ্যিক ব্যাংকে সাইবার হামলার তথ্য পেয়েছে বাংলাদেশ ব্যাংক - Channel 24",
+          "summary": "১২ বাণিজ্যিক ব্যাংকে সাইবার হামলার তথ্য পেয়েছে বাংলাদেশ ব্যাংক Channel 24",
+          "url": "https://www.channel24bd.tv/economy/article/366492/%E0%A7%A7%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%A3%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A6%BF%E0%A6%95-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A6%A5%E0%A7%8D%E0%A6%AF-%E0%A6%AA%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95"
         },
         {
           "name": "Banglanews24",
@@ -1445,6 +1489,37 @@
       ],
       "corroborationCount": 6,
       "alertEventId": "213643bb48cf767e9d6d542c2da441fe"
+    },
+    {
+      "title": "সাইবার হামলার ঝুঁকি বাড়লেও গ্রাহকের আমানত সুরক্ষিত: বাংলাদেশ ব্যাংক - Channel 24",
+      "summary": "সাইবার হামলার ঝুঁকি বাড়লেও গ্রাহকের আমানত সুরক্ষিত: বাংলাদেশ ব্যাংক Channel 24",
+      "link": "https://www.channel24bd.tv/national/article/366553/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%9D%E0%A7%81%E0%A6%81%E0%A6%95%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2%E0%A7%87%E0%A6%93-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%A4-%E0%A6%B8%E0%A7%81%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4:-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95",
+      "publisherUrl": "https://www.channel24bd.tv/national/article/366553/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%9D%E0%A7%81%E0%A6%81%E0%A6%95%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2%E0%A7%87%E0%A6%93-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%A4-%E0%A6%B8%E0%A7%81%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4:-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95",
+      "publishedAt": "2026-12-22T12:22:00+00:00",
+      "source": "Channel 24",
+      "publisherName": "Channel 24",
+      "sourceEvidence": [
+        "Channel 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/national/article/366553/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%9D%E0%A7%81%E0%A6%81%E0%A6%95%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2%E0%A7%87%E0%A6%93-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%A4-%E0%A6%B8%E0%A7%81%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4:-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Channel 24",
+          "title": "সাইবার হামলার ঝুঁকি বাড়লেও গ্রাহকের আমানত সুরক্ষিত: বাংলাদেশ ব্যাংক - Channel 24",
+          "summary": "সাইবার হামলার ঝুঁকি বাড়লেও গ্রাহকের আমানত সুরক্ষিত: বাংলাদেশ ব্যাংক Channel 24",
+          "url": "https://www.channel24bd.tv/national/article/366553/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%9D%E0%A7%81%E0%A6%81%E0%A6%95%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2%E0%A7%87%E0%A6%93-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%A4-%E0%A6%B8%E0%A7%81%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4:-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "ef516d42cd434f1f6fe32e63ce8e377c"
     },
     {
       "title": "সাইবার হামলার ঝুঁকি থাকলেও গ্রাহকের অর্থ নিরাপদ: বাংলাদেশ ব্যাংক - Daily Observer",
@@ -1486,12 +1561,22 @@
       "source": "Risingbd.com",
       "publisherName": "Risingbd.com",
       "sourceEvidence": [
-        "Risingbd.com"
+        "Risingbd.com",
+        "Jamuna Television",
+        "Channel 24"
       ],
       "sourceLinks": [
         {
           "name": "Risingbd.com",
           "url": "https://www.risingbd.com/bangladesh/news/676892"
+        },
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670190"
+        },
+        {
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/countries/article/366504/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
         }
       ],
       "category": "Bangladesh",
@@ -1503,10 +1588,22 @@
           "title": "গাজীপুরে ঝুট ব্যবসা নিয়ে সংঘর্ষ, গুলিতে শ্রমিকদল নেতা নিহত - Risingbd.com",
           "summary": "গাজীপুরে ঝুট ব্যবসা নিয়ে সংঘর্ষ, গুলিতে শ্রমিকদল নেতা নিহত Risingbd.com",
           "url": "https://www.risingbd.com/bangladesh/news/676892"
+        },
+        {
+          "name": "Jamuna Television",
+          "title": "গাজীপুরে দুই পক্ষের সংঘর্ষে শ্রমিকদল নেতা নিহত - Jamuna Television",
+          "summary": "গাজীপুরে দুই পক্ষের সংঘর্ষে শ্রমিকদল নেতা নিহত Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670190"
+        },
+        {
+          "name": "Channel 24",
+          "title": "গাজীপুরে দুই পক্ষের সংঘর্ষে নিহত শ্রমিকদল নেতা, গুলিবিদ্ধ ২ - Channel 24",
+          "summary": "গাজীপুরে দুই পক্ষের সংঘর্ষে নিহত শ্রমিকদল নেতা, গুলিবিদ্ধ ২ Channel 24",
+          "url": "https://www.channel24bd.tv/countries/article/366504/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "75683b1cdb1deec620556427dd6720dc"
+      "corroborationCount": 3,
+      "alertEventId": "55ab533529c3ae8601977f41455d1082"
     },
     {
       "title": "পটিয়া বাইপাসে প্রাইভেট কার চাপায় বৃদ্ধ নিহত",
@@ -1538,6 +1635,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "6a9f14c36290841329f6e9fc6ad5b973"
+    },
+    {
+      "title": "মাদারীপুরে যাত্রীবাহী বাস ও মোটরসাইকেলের মুখোমুখি সংঘর্ষে নিহত ১ - Jamuna Television",
+      "summary": "মাদারীপুরে যাত্রীবাহী বাস ও মোটরসাইকেলের মুখোমুখি সংঘর্ষে নিহত ১ Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670188",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670188",
+      "publishedAt": "2026-12-22T09:38:55+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670188"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "মাদারীপুরে যাত্রীবাহী বাস ও মোটরসাইকেলের মুখোমুখি সংঘর্ষে নিহত ১ - Jamuna Television",
+          "summary": "মাদারীপুরে যাত্রীবাহী বাস ও মোটরসাইকেলের মুখোমুখি সংঘর্ষে নিহত ১ Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670188"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "f089a6ecbcb04854b24617161ce6e528"
     },
     {
       "title": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে হামলায় নিহত ২ - dhakapost.com",
@@ -1579,12 +1707,17 @@
       "source": "ডেইলি সান বাংলা",
       "publisherName": "ডেইলি সান বাংলা",
       "sourceEvidence": [
-        "ডেইলি সান বাংলা"
+        "ডেইলি সান বাংলা",
+        "Jamuna Television"
       ],
       "sourceLinks": [
         {
           "name": "ডেইলি সান বাংলা",
           "url": "https://bangla.daily-sun.com/bangladesh/64810"
+        },
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670180"
         }
       ],
       "category": "Bangladesh",
@@ -1596,72 +1729,16 @@
           "title": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে সংঘর্ষে নিহত ২ - ডেইলি সান বাংলা",
           "summary": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে সংঘর্ষে নিহত ২ ডেইলি সান বাংলা",
           "url": "https://bangla.daily-sun.com/bangladesh/64810"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "41d56d50bd3af4ed93c66233d1e58ea0"
-    },
-    {
-      "title": "দিল্লিতে বাংলাদেশের হাই কমিশনারের বাসভবনে অগ্নিসংযোগের দাবি মিথ্যা : বাংলাফ্যাক্ট - Bangladesh Sangbad Sangstha (BSS)",
-      "summary": "দিল্লিতে বাংলাদেশের হাই কমিশনারের বাসভবনে অগ্নিসংযোগের দাবি মিথ্যা : বাংলাফ্যাক্ট Bangladesh Sangbad Sangstha (BSS)",
-      "link": "https://www.bssnews.net/bangla/fact-check/372352",
-      "publisherUrl": "https://www.bssnews.net/bangla/fact-check/372352",
-      "publishedAt": "2026-12-22T07:26:00+00:00",
-      "source": "BSS",
-      "publisherName": "BSS",
-      "sourceEvidence": [
-        "BSS"
-      ],
-      "sourceLinks": [
+        },
         {
-          "name": "BSS",
-          "url": "https://www.bssnews.net/bangla/fact-check/372352"
+          "name": "Jamuna Television",
+          "title": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, নিহত ২ - Jamuna Television",
+          "summary": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষ, নিহত ২ Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670180"
         }
       ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "BSS",
-          "title": "দিল্লিতে বাংলাদেশের হাই কমিশনারের বাসভবনে অগ্নিসংযোগের দাবি মিথ্যা : বাংলাফ্যাক্ট - Bangladesh Sangbad Sangstha (BSS)",
-          "summary": "দিল্লিতে বাংলাদেশের হাই কমিশনারের বাসভবনে অগ্নিসংযোগের দাবি মিথ্যা : বাংলাফ্যাক্ট Bangladesh Sangbad Sangstha (BSS)",
-          "url": "https://www.bssnews.net/bangla/fact-check/372352"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "df742c481326ed52b18231818d2be946"
-    },
-    {
-      "title": "রাজশাহীতে জামায়াত নেতার বাড়িতে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
-      "summary": "রাজশাহীতে জামায়াত নেতার বাড়িতে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115360/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%A4-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115360/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%A4-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
-      "publishedAt": "2026-12-22T05:31:41+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115360/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%A4-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "রাজশাহীতে জামায়াত নেতার বাড়িতে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
-          "summary": "রাজশাহীতে জামায়াত নেতার বাড়িতে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115360/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%A4-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "d72732807d74dd3a36480e00dfd64aad"
+      "corroborationCount": 2,
+      "alertEventId": "192975feccab29fa17e42324069defc4"
     }
   ]
 }
