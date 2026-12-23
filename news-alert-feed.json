@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-23T04:10:49.426691+00:00",
-  "updatedAt": "2026-12-23T04:10:49.426691+00:00",
+  "generatedAt": "2026-12-23T04:25:52.703685+00:00",
+  "updatedAt": "2026-12-23T04:25:52.703685+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 46,
-  "failedSourceCount": 9,
-  "directHealthySourceCount": 13,
-  "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 42,
-  "fallbackOnlySourceCount": 33,
+  "healthySourceCount": 43,
+  "failedSourceCount": 12,
+  "directHealthySourceCount": 12,
+  "fallbackHealthySourceCount": 31,
+  "directFailedSourceCount": 43,
+  "fallbackOnlySourceCount": 31,
   "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jugantor",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 23,
+      "fallbackItems": 24,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -377,17 +377,17 @@
     {
       "name": "Daily Inqilab",
       "domain": "dailyinqilab.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Barta24",
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Azadi",
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Courier",
@@ -752,17 +752,17 @@
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV YouTube",
@@ -840,8 +840,43 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 35,
+  "candidateCount": 36,
   "alertItems": [
+    {
+      "title": "একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ",
+      "summary": "ধানের স্তূপের জায়গাটুকু এখন কালো ছাইয়ে ঢাকা। পোড়া ধানের শিষ আর খড়ের অবশিষ্টাংশের ভেতর থেকে তখনো বেরিয়ে আসছে ধোঁয়া। অল্প দূরে ছোট একটি কুঁড়েঘর। সেখানে স্ত্রী, দুই সন্তান ও মাকে নিয়ে বসবাস করেন কৃষক মো. সরোয়ার উদ্দিন। যে জমিতে ছয় মাসের পরিশ্রমে ফলানো ধান স্তূপ করে রেখেছিলেন, সেখানে এখন শুধু ছাই। মাত্র ১৪ দিন আগে […] The post একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/paddy-stack-fire-chattogram/",
+      "publisherUrl": "https://dainikazadi.net/paddy-stack-fire-chattogram/",
+      "publishedAt": "2026-12-23T04:00:22+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/paddy-stack-fire-chattogram/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ",
+          "summary": "ধানের স্তূপের জায়গাটুকু এখন কালো ছাইয়ে ঢাকা। পোড়া ধানের শিষ আর খড়ের অবশিষ্টাংশের ভেতর থেকে তখনো বেরিয়ে আসছে ধোঁয়া। অল্প দূরে ছোট একটি কুঁড়েঘর। সেখানে স্ত্রী, দুই সন্তান ও মাকে নিয়ে বসবাস করেন কৃষক মো. সরোয়ার উদ্দিন। যে জমিতে ছয় মাসের পরিশ্রমে ফলানো ধান স্তূপ করে রেখেছিলেন, সেখানে এখন শুধু ছাই। মাত্র ১৪ দিন আগে […] The post একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/paddy-stack-fire-chattogram/",
+          "incidentDateText": "২০ ডিসেম্বর",
+          "incidentTimeText": "দুপুর ২টার দিকে",
+          "incidentTimeSource": "Dainik Azadi",
+          "locationText": "আরেক প্রান্তের মিরসরাই উপজেলা, রাউজান উপজেলার, ঘটনায় তিনি থানা, হলদিয়ার উত্তর সর্তা এলাকা, রাউজান উপজেলা, কৃষি অফিস ফটিকছড়ি উপজেলা"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "0d3e9f5624835b0e043bb01414119bb0"
+    },
     {
       "title": "রাজধানীর মিরপুরে দুটি বাসে আগুন - Dhaka Tribune Bangla",
       "summary": "রাজধানীর মিরপুরে দুটি বাসে আগুন Dhaka Tribune Bangla",
@@ -1010,17 +1045,12 @@
       "source": "Risingbd.com",
       "publisherName": "Risingbd.com",
       "sourceEvidence": [
-        "Risingbd.com",
-        "Banglanews24"
+        "Risingbd.com"
       ],
       "sourceLinks": [
         {
           "name": "Risingbd.com",
           "url": "https://www.risingbd.com/national/news/676979"
-        },
-        {
-          "name": "Banglanews24",
-          "url": "https://www.banglanews24.com/information-technology/news/bd/1701550.details"
         }
       ],
       "category": "Bangladesh",
@@ -1032,16 +1062,10 @@
           "title": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহারের প্রমাণ পেল সরকার - Risingbd.com",
           "summary": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহারের প্রমাণ পেল সরকার Risingbd.com",
           "url": "https://www.risingbd.com/national/news/676979"
-        },
-        {
-          "name": "Banglanews24",
-          "title": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহার, জানাল সরকার - Banglanews24",
-          "summary": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহার, জানাল সরকার Banglanews24",
-          "url": "https://www.banglanews24.com/information-technology/news/bd/1701550.details"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "2e65abf4cbf91005c7908fd9a69b7e21"
+      "corroborationCount": 1,
+      "alertEventId": "c65b285a426aca712213eaf26d374532"
     },
     {
       "title": "মাদারীপুরের কালকিনিতে বসতঘরে বোমা বিস্ফোরণ - Risingbd.com",
@@ -1116,12 +1140,6 @@
           "incidentDateText": "মঙ্গলবার (২২ ডিসেম্বর)",
           "incidentTimeText": "রাত ৯টা ৪৮ মিনিটে",
           "incidentTimeSource": "dhakapost.com"
-        },
-        {
-          "name": "dhakapost.com",
-          "title": "সাইবার হামলায় টাকা হারালে দায় ব্যাংক-আর্থিক প্রতিষ্ঠানের, গ্রাহকের নয় - dhakapost.com",
-          "summary": "সাইবার হামলায় টাকা হারালে দায় ব্যাংক-আর্থিক প্রতিষ্ঠানের, গ্রাহকের নয় dhakapost.com",
-          "url": "https://www.dhakapost.com/economy/507258"
         },
         {
           "name": "dhakapost.com",
@@ -1242,8 +1260,7 @@
       "publisherName": "Channel 24",
       "sourceEvidence": [
         "Channel 24",
-        "Dhaka Tribune Bangla",
-        "Banglanews24"
+        "Dhaka Tribune Bangla"
       ],
       "sourceLinks": [
         {
@@ -1253,10 +1270,6 @@
         {
           "name": "Dhaka Tribune Bangla",
           "url": "https://bangla.dhakatribune.com/economy/115405/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A7%A7%E0%A7%AA-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0"
-        },
-        {
-          "name": "Banglanews24",
-          "url": "https://www.banglanews24.com/economics-business/news/bd/1701409.details"
         }
       ],
       "category": "Bangladesh",
@@ -1286,16 +1299,10 @@
           "title": "১২ বাণিজ্যিক ব্যাংকে সাইবার হামলার তথ্য পেয়েছে বাংলাদেশ ব্যাংক - Channel 24",
           "summary": "১২ বাণিজ্যিক ব্যাংকে সাইবার হামলার তথ্য পেয়েছে বাংলাদেশ ব্যাংক Channel 24",
           "url": "https://www.channel24bd.tv/economy/article/366492/%E0%A7%A7%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%A3%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A6%BF%E0%A6%95-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A6%A5%E0%A7%8D%E0%A6%AF-%E0%A6%AA%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95"
-        },
-        {
-          "name": "Banglanews24",
-          "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - Banglanews24",
-          "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক Banglanews24",
-          "url": "https://www.banglanews24.com/economics-business/news/bd/1701409.details"
         }
       ],
-      "corroborationCount": 3,
-      "alertEventId": "1276fc0a26eab90c4dcaf55c1cd6bdce"
+      "corroborationCount": 2,
+      "alertEventId": "efb27fec9ed0b8e6fdfe85de2dbb40bf"
     },
     {
       "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
@@ -1309,7 +1316,8 @@
         "কালের কণ্ঠ",
         "Dhaka Tribune Bangla",
         "ডেইলি সান বাংলা",
-        "dhakapost.com"
+        "dhakapost.com",
+        "SAMAKAL"
       ],
       "sourceLinks": [
         {
@@ -1327,6 +1335,10 @@
         {
           "name": "dhakapost.com",
           "url": "https://www.dhakapost.com/economy/507148"
+        },
+        {
+          "name": "SAMAKAL",
+          "url": "https://samakal.com/bangladesh/article/389625/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A0%E0%A7%87%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%93-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B"
         }
       ],
       "category": "Bangladesh",
@@ -1356,10 +1368,16 @@
           "title": "সাইবার হামলার ঘটনায় ১২ ব্যাংকে তদন্ত করছে বাংলাদেশ ব্যাংক - dhakapost.com",
           "summary": "সাইবার হামলার ঘটনায় ১২ ব্যাংকে তদন্ত করছে বাংলাদেশ ব্যাংক dhakapost.com",
           "url": "https://www.dhakapost.com/economy/507148"
+        },
+        {
+          "name": "SAMAKAL",
+          "title": "সাইবার হামলা ঠেকাতে সমন্বিত পরিকল্পনা করবে বাংলাদেশ ব্যাংক ও ব্যাংকগুলো - SAMAKAL",
+          "summary": "সাইবার হামলা ঠেকাতে সমন্বিত পরিকল্পনা করবে বাংলাদেশ ব্যাংক ও ব্যাংকগুলো SAMAKAL",
+          "url": "https://samakal.com/bangladesh/article/389625/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A0%E0%A7%87%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%93-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B"
         }
       ],
-      "corroborationCount": 4,
-      "alertEventId": "fec950e92403a7d0d3d4f8249c92ad0f"
+      "corroborationCount": 5,
+      "alertEventId": "213643bb48cf767e9d6d542c2da441fe"
     },
     {
       "title": "সাইবার হামলার ঝুঁকি থাকলেও গ্রাহকের অর্থ নিরাপদ: বাংলাদেশ ব্যাংক - Daily Observer",
@@ -1448,6 +1466,48 @@
       "alertEventId": "8ce7261c9cf201c80eaa924251b8681c"
     },
     {
+      "title": "গাজীপুরে দুই পক্ষের সংঘর্ষে শ্রমিকদল নেতা নিহত - Jamuna Television",
+      "summary": "গাজীপুরে দুই পক্ষের সংঘর্ষে শ্রমিকদল নেতা নিহত Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670190",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670190",
+      "publishedAt": "2026-12-22T09:56:01+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television",
+        "Channel 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670190"
+        },
+        {
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/countries/article/366504/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "গাজীপুরে দুই পক্ষের সংঘর্ষে শ্রমিকদল নেতা নিহত - Jamuna Television",
+          "summary": "গাজীপুরে দুই পক্ষের সংঘর্ষে শ্রমিকদল নেতা নিহত Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670190"
+        },
+        {
+          "name": "Channel 24",
+          "title": "গাজীপুরে দুই পক্ষের সংঘর্ষে নিহত শ্রমিকদল নেতা, গুলিবিদ্ধ ২ - Channel 24",
+          "summary": "গাজীপুরে দুই পক্ষের সংঘর্ষে নিহত শ্রমিকদল নেতা, গুলিবিদ্ধ ২ Channel 24",
+          "url": "https://www.channel24bd.tv/countries/article/366504/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "55ab533529c3ae8601977f41455d1082"
+    },
+    {
       "title": "পটিয়া বাইপাসে প্রাইভেট কার চাপায় বৃদ্ধ নিহত",
       "summary": "পটিয়ার বাইপাস সড়কে প্রাইভেট কারের চাপায় জাহেদুল হক (৭৫) নামে এক বৃদ্ধ নিহত হয়েছেন। মঙ্গলবার (২২ ডিসেম্বর) ভোর সাড়ে ৫টার দিকে পৌর এলাকায় বাইপাস দক্ষিণঘাটা রাস্তার মাথায় এই মর্মান্তিক দুর্ঘটনা ঘটে। নিহত জাহেদুল হক ভাটিখাইন ইউনিয়নের ২ নম্বর ওয়ার্ডের কাচারিভিটা এলাকার প্রয়াত আবদুর রশিদের ছেলে। তিনি স্থানীয় ইউপি সদস্য নজরুল ইসলামের আপন চাচা। পরিবার ও […] The post পটিয়া বাইপাসে প্রাইভেট কার চাপায় বৃদ্ধ নিহত appeared first on চট্টগ্রাম নিউজ .",
       "link": "https://chattogramnews.com/archives/162802",
@@ -1510,20 +1570,20 @@
       "alertEventId": "af9b4ee8ff4ecca5f403bb3ece092c4a"
     },
     {
-      "title": "গাজীপুরে দুই পক্ষের সংঘর্ষে নিহত শ্রমিকদল নেতা, গুলিবিদ্ধ ২ - Channel 24",
-      "summary": "গাজীপুরে দুই পক্ষের সংঘর্ষে নিহত শ্রমিকদল নেতা, গুলিবিদ্ধ ২ Channel 24",
-      "link": "https://www.channel24bd.tv/countries/article/366504/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publisherUrl": "https://www.channel24bd.tv/countries/article/366504/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publishedAt": "2026-12-22T09:16:00+00:00",
-      "source": "Channel 24",
-      "publisherName": "Channel 24",
+      "title": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে সংঘর্ষে নিহত ২ - ডেইলি সান বাংলা",
+      "summary": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে সংঘর্ষে নিহত ২ ডেইলি সান বাংলা",
+      "link": "https://bangla.daily-sun.com/bangladesh/64810",
+      "publisherUrl": "https://bangla.daily-sun.com/bangladesh/64810",
+      "publishedAt": "2026-12-22T08:44:07+00:00",
+      "source": "ডেইলি সান বাংলা",
+      "publisherName": "ডেইলি সান বাংলা",
       "sourceEvidence": [
-        "Channel 24"
+        "ডেইলি সান বাংলা"
       ],
       "sourceLinks": [
         {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/366504/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+          "name": "ডেইলি সান বাংলা",
+          "url": "https://bangla.daily-sun.com/bangladesh/64810"
         }
       ],
       "category": "Bangladesh",
@@ -1531,14 +1591,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Channel 24",
-          "title": "গাজীপুরে দুই পক্ষের সংঘর্ষে নিহত শ্রমিকদল নেতা, গুলিবিদ্ধ ২ - Channel 24",
-          "summary": "গাজীপুরে দুই পক্ষের সংঘর্ষে নিহত শ্রমিকদল নেতা, গুলিবিদ্ধ ২ Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/366504/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%A3-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+          "name": "ডেইলি সান বাংলা",
+          "title": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে সংঘর্ষে নিহত ২ - ডেইলি সান বাংলা",
+          "summary": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে সংঘর্ষে নিহত ২ ডেইলি সান বাংলা",
+          "url": "https://bangla.daily-sun.com/bangladesh/64810"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "55ab533529c3ae8601977f41455d1082"
+      "alertEventId": "41d56d50bd3af4ed93c66233d1e58ea0"
     },
     {
       "title": "রাজশাহীতে জামায়াত নেতার বাড়িতে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
