@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-23T15:16:18.557824+00:00",
-  "updatedAt": "2026-12-23T15:16:18.557824+00:00",
+  "generatedAt": "2026-12-23T15:26:02.397205+00:00",
+  "updatedAt": "2026-12-23T15:26:02.397205+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
-  "directHealthySourceCount": 17,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 38,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 50,
+  "failedSourceCount": 5,
+  "directHealthySourceCount": 18,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 37,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -137,17 +137,17 @@
     {
       "name": "Dhaka Tribune",
       "domain": "dhakatribune.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "The Business Standard",
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Observer",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 29,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -242,17 +242,17 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Samakal",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 20,
+      "fallbackItems": 18,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 23,
+      "fallbackItems": 24,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -437,21 +437,6 @@
     {
       "name": "Desh Rupantor",
       "domain": "deshrupantor.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "The Daily Ittefaq",
-      "domain": "ittefaq.com.bd",
       "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
@@ -465,11 +450,11 @@
       "healthClass": "fallback_with_items"
     },
     {
-      "name": "Ajker Patrika",
-      "domain": "ajkerpatrika.com",
+      "name": "The Daily Ittefaq",
+      "domain": "ittefaq.com.bd",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -480,19 +465,34 @@
       "healthClass": "failed"
     },
     {
-      "name": "Manab Zamin",
-      "domain": "mzamin.com",
-      "status": "failed",
+      "name": "Ajker Patrika",
+      "domain": "ajkerpatrika.com",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Manab Zamin",
+      "domain": "mzamin.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -559,7 +559,7 @@
       "domain": "sangbad.net.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "feed redirected outside its publisher domain",
+      "directError": "<urlopen error timed out>",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -692,32 +692,32 @@
     {
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 4,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 7,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 34,
+  "candidateCount": 25,
   "alertItems": [
     {
       "title": "কোটালীপাড়া–উজিরপুর সংযোগ সড়ক কেটে দিলেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীরা",
@@ -1033,37 +1033,6 @@
       "alertEventId": "e488523bf0929bbf3826d3e8721e286c"
     },
     {
-      "title": "ফেনীতে বাংলাদেশ শিশু একাডেমির স্টোর রুমে আগুন, নাশকতার অভিযোগ - Risingbd.com",
-      "summary": "ফেনীতে বাংলাদেশ শিশু একাডেমির স্টোর রুমে আগুন, নাশকতার অভিযোগ Risingbd.com",
-      "link": "https://www.risingbd.com/bangladesh/news/677080",
-      "publisherUrl": "https://www.risingbd.com/bangladesh/news/677080",
-      "publishedAt": "2026-12-23T11:35:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
-      "sourceEvidence": [
-        "Risingbd.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/677080"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Risingbd.com",
-          "title": "ফেনীতে বাংলাদেশ শিশু একাডেমির স্টোর রুমে আগুন, নাশকতার অভিযোগ - Risingbd.com",
-          "summary": "ফেনীতে বাংলাদেশ শিশু একাডেমির স্টোর রুমে আগুন, নাশকতার অভিযোগ Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/677080"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f05682a7b0f15cd0a024354514c96bad"
-    },
-    {
       "title": "সরকারি-প্রতিরক্ষা নথির ছদ্মবেশে বাংলাদেশে সাইবার হামলার ফাঁদ - Jugantor",
       "summary": "সরকারি-প্রতিরক্ষা নথির ছদ্মবেশে বাংলাদেশে সাইবার হামলার ফাঁদ Jugantor",
       "link": "https://www.jugantor.com/national/1203193",
@@ -1093,37 +1062,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "d065a7d710bed5a77046d243c2c91270"
-    },
-    {
-      "title": "৩০ বাসে হামলা-ভাঙচুর: ঢাকা-শরীয়তপুর রুটে বাস চলাচল বন্ধ - Dhaka Tribune Bangla",
-      "summary": "৩০ বাসে হামলা-ভাঙচুর: ঢাকা-শরীয়তপুর রুটে বাস চলাচল বন্ধ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115448/%E0%A7%A9%E0%A7%A6-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A6%9A%E0%A7%81%E0%A6%B0-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%B0%E0%A7%81%E0%A6%9F%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8-%E0%A6%9A%E0%A6%B2%E0%A6%BE%E0%A6%9A%E0%A6%B2",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115448/%E0%A7%A9%E0%A7%A6-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A6%9A%E0%A7%81%E0%A6%B0-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%B0%E0%A7%81%E0%A6%9F%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8-%E0%A6%9A%E0%A6%B2%E0%A6%BE%E0%A6%9A%E0%A6%B2",
-      "publishedAt": "2026-12-23T10:39:50+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115448/%E0%A7%A9%E0%A7%A6-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A6%9A%E0%A7%81%E0%A6%B0-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%B0%E0%A7%81%E0%A6%9F%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8-%E0%A6%9A%E0%A6%B2%E0%A6%BE%E0%A6%9A%E0%A6%B2"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "৩০ বাসে হামলা-ভাঙচুর: ঢাকা-শরীয়তপুর রুটে বাস চলাচল বন্ধ - Dhaka Tribune Bangla",
-          "summary": "৩০ বাসে হামলা-ভাঙচুর: ঢাকা-শরীয়তপুর রুটে বাস চলাচল বন্ধ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115448/%E0%A7%A9%E0%A7%A6-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A6%9A%E0%A7%81%E0%A6%B0-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%B0%E0%A7%81%E0%A6%9F%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8-%E0%A6%9A%E0%A6%B2%E0%A6%BE%E0%A6%9A%E0%A6%B2"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "78cb9477dbfe1f311e354eb60f0110ad"
     },
     {
       "title": "সাইবার হামলার শিকার ১৪ প্রতিষ্ঠানের ১৩টির সার্ভার অচল: বাংলাদেশ ব্যাংক - Daily Observer",
@@ -1197,80 +1135,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "4ee5d10da0261c0001feb09ef1212670"
-    },
-    {
-      "title": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে জুলাই স্মৃতিস্তম্ভে আগুন - Dhaka Tribune Bangla",
-      "summary": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে জুলাই স্মৃতিস্তম্ভে আগুন Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115440/%E0%A6%9C%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%80%E0%A6%B0%E0%A6%A8%E0%A6%97%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%9C%E0%A7%81%E0%A6%B2%E0%A6%BE%E0%A6%87-%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AE%E0%A7%8D%E0%A6%AD%E0%A7%87",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115440/%E0%A6%9C%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%80%E0%A6%B0%E0%A6%A8%E0%A6%97%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%9C%E0%A7%81%E0%A6%B2%E0%A6%BE%E0%A6%87-%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AE%E0%A7%8D%E0%A6%AD%E0%A7%87",
-      "publishedAt": "2026-12-23T09:23:14+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115440/%E0%A6%9C%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%80%E0%A6%B0%E0%A6%A8%E0%A6%97%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%9C%E0%A7%81%E0%A6%B2%E0%A6%BE%E0%A6%87-%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AE%E0%A7%8D%E0%A6%AD%E0%A7%87"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে জুলাই স্মৃতিস্তম্ভে আগুন - Dhaka Tribune Bangla",
-          "summary": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে জুলাই স্মৃতিস্তম্ভে আগুন Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115440/%E0%A6%9C%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%80%E0%A6%B0%E0%A6%A8%E0%A6%97%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%9C%E0%A7%81%E0%A6%B2%E0%A6%BE%E0%A6%87-%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AE%E0%A7%8D%E0%A6%AD%E0%A7%87"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "মন্ত্রী আরিফুল হক চৌধুরীর বাড়ির সামনে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
-          "summary": "মন্ত্রী আরিফুল হক চৌধুরীর বাড়ির সামনে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115417/%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%86%E0%A6%B0%E0%A6%BF%E0%A6%AB%E0%A7%81%E0%A6%B2-%E0%A6%B9%E0%A6%95-%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "রাজধানীর মিরপুরে দু’টি বাসে আগুন - Dhaka Tribune Bangla",
-          "summary": "রাজধানীর মিরপুরে দু’টি বাসে আগুন Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115416/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0f67f1dbdf71b106f6d6ecc6b1a33f7b"
-    },
-    {
-      "title": "ফেনী শিশু একাডেমিতে অগ্নিকাণ্ড, পাঁচ লাখ টাকার ক্ষয়ক্ষতির আশঙ্কা - Dhaka Tribune Bangla",
-      "summary": "ফেনী শিশু একাডেমিতে অগ্নিকাণ্ড, পাঁচ লাখ টাকার ক্ষয়ক্ষতির আশঙ্কা Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115437/%E0%A6%AB%E0%A7%87%E0%A6%A8%E0%A7%80-%E0%A6%B6%E0%A6%BF%E0%A6%B6%E0%A7%81-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1-%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A-%E0%A6%B2%E0%A6%BE%E0%A6%96-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115437/%E0%A6%AB%E0%A7%87%E0%A6%A8%E0%A7%80-%E0%A6%B6%E0%A6%BF%E0%A6%B6%E0%A7%81-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1-%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A-%E0%A6%B2%E0%A6%BE%E0%A6%96-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0",
-      "publishedAt": "2026-12-23T09:03:10+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115437/%E0%A6%AB%E0%A7%87%E0%A6%A8%E0%A7%80-%E0%A6%B6%E0%A6%BF%E0%A6%B6%E0%A7%81-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1-%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A-%E0%A6%B2%E0%A6%BE%E0%A6%96-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "ফেনী শিশু একাডেমিতে অগ্নিকাণ্ড, পাঁচ লাখ টাকার ক্ষয়ক্ষতির আশঙ্কা - Dhaka Tribune Bangla",
-          "summary": "ফেনী শিশু একাডেমিতে অগ্নিকাণ্ড, পাঁচ লাখ টাকার ক্ষয়ক্ষতির আশঙ্কা Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115437/%E0%A6%AB%E0%A7%87%E0%A6%A8%E0%A7%80-%E0%A6%B6%E0%A6%BF%E0%A6%B6%E0%A7%81-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1-%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A-%E0%A6%B2%E0%A6%BE%E0%A6%96-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "5d25451320f38208643c6771d2d468e7"
     },
     {
       "title": "আফগানিস্তানে পাকিস্তানের বিমান বাহিনীর হামলায় ১৯ জন নিহত - dhakapost.com",
@@ -1459,37 +1323,6 @@
       "alertEventId": "ade99be8253c8788d3ac68538462eae0"
     },
     {
-      "title": "কুমিল্লায় টহলরত পুলিশের ওপর হামলা, আহত ৩ - Dhaka Tribune Bangla",
-      "summary": "কুমিল্লায় টহলরত পুলিশের ওপর হামলা, আহত ৩ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115418/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%B9%E0%A6%B2%E0%A6%B0%E0%A6%A4-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115418/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%B9%E0%A6%B2%E0%A6%B0%E0%A6%A4-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9",
-      "publishedAt": "2026-12-23T04:25:46+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115418/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%B9%E0%A6%B2%E0%A6%B0%E0%A6%A4-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "কুমিল্লায় টহলরত পুলিশের ওপর হামলা, আহত ৩ - Dhaka Tribune Bangla",
-          "summary": "কুমিল্লায় টহলরত পুলিশের ওপর হামলা, আহত ৩ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115418/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A6%B9%E0%A6%B2%E0%A6%B0%E0%A6%A4-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "cbe4541efb48fa7cc5bb4d04490cc2c7"
-    },
-    {
       "title": "একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ",
       "summary": "ধানের স্তূপের জায়গাটুকু এখন কালো ছাইয়ে ঢাকা। পোড়া ধানের শিষ আর খড়ের অবশিষ্টাংশের ভেতর থেকে তখনো বেরিয়ে আসছে ধোঁয়া। অল্প দূরে ছোট একটি কুঁড়েঘর। সেখানে স্ত্রী, দুই সন্তান ও মাকে নিয়ে বসবাস করেন কৃষক মো. সরোয়ার উদ্দিন। যে জমিতে ছয় মাসের পরিশ্রমে ফলানো ধান স্তূপ করে রেখেছিলেন, সেখানে এখন শুধু ছাই। মাত্র ১৪ দিন আগে […] The post একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/paddy-stack-fire-chattogram/",
@@ -1519,6 +1352,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "0d3e9f5624835b0e043bb01414119bb0"
+    },
+    {
+      "title": "দিল্লি-হাসিনা: প্রতিহিংসার আগুনে পুড়ছে বাংলাদেশ - Manab Zamin",
+      "summary": "দিল্লি-হাসিনা: প্রতিহিংসার আগুনে পুড়ছে বাংলাদেশ Manab Zamin",
+      "link": "https://www.mzamin.com/article/72950",
+      "publisherUrl": "https://www.mzamin.com/article/72950",
+      "publishedAt": "2026-12-23T03:33:59+00:00",
+      "source": "Manab Zamin",
+      "publisherName": "Manab Zamin",
+      "sourceEvidence": [
+        "Manab Zamin"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Manab Zamin",
+          "url": "https://www.mzamin.com/article/72950"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Manab Zamin",
+          "title": "দিল্লি-হাসিনা: প্রতিহিংসার আগুনে পুড়ছে বাংলাদেশ - Manab Zamin",
+          "summary": "দিল্লি-হাসিনা: প্রতিহিংসার আগুনে পুড়ছে বাংলাদেশ Manab Zamin",
+          "url": "https://www.mzamin.com/article/72950"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "d4cb4c8e0a1ebff5ee43608988643a2d"
     },
     {
       "title": "বাংলাদেশে সাইবার হামলায় ৫৭২১ আইপি শনাক্ত - Jugantor",
@@ -1583,48 +1447,6 @@
       "alertEventId": "e861aeb61f1ee78a56f5a6e6eedba608"
     },
     {
-      "title": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহারের প্রমাণ পেল সরকার - Risingbd.com",
-      "summary": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহারের প্রমাণ পেল সরকার Risingbd.com",
-      "link": "https://www.risingbd.com/national/news/676979",
-      "publisherUrl": "https://www.risingbd.com/national/news/676979",
-      "publishedAt": "2026-12-22T18:52:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
-      "sourceEvidence": [
-        "Risingbd.com",
-        "Banglanews24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/national/news/676979"
-        },
-        {
-          "name": "Banglanews24",
-          "url": "https://www.banglanews24.com/information-technology/news/bd/1701550.details"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Risingbd.com",
-          "title": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহারের প্রমাণ পেল সরকার - Risingbd.com",
-          "summary": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহারের প্রমাণ পেল সরকার Risingbd.com",
-          "url": "https://www.risingbd.com/national/news/676979"
-        },
-        {
-          "name": "Banglanews24",
-          "title": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহার, জানাল সরকার - Banglanews24",
-          "summary": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহার, জানাল সরকার Banglanews24",
-          "url": "https://www.banglanews24.com/information-technology/news/bd/1701550.details"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "2e65abf4cbf91005c7908fd9a69b7e21"
-    },
-    {
       "title": "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে বাংলাদেশ ব্যাংকের তদন্ত - দৈনিক ইনকিলাব",
       "summary": "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে বাংলাদেশ ব্যাংকের তদন্ত দৈনিক ইনকিলাব",
       "link": "https://dailyinqilab.com/bangladesh/article/977821",
@@ -1656,37 +1478,6 @@
       "alertEventId": "559438f5fd7e321d17e47943ed8081c0"
     },
     {
-      "title": "বাংলাদেশে সাইবার হামলায় ৫৭২১ আইপি শনাক্ত - The Daily Ittefaq",
-      "summary": "বাংলাদেশে সাইবার হামলায় ৫৭২১ আইপি শনাক্ত The Daily Ittefaq",
-      "link": "https://www.ittefaq.com.bd/827757/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A7%AB%E0%A7%AD%E0%A7%A8%E0%A7%A7-%E0%A6%86%E0%A6%87%E0%A6%AA%E0%A6%BF-%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%A4",
-      "publisherUrl": "https://www.ittefaq.com.bd/827757/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A7%AB%E0%A7%AD%E0%A7%A8%E0%A7%A7-%E0%A6%86%E0%A6%87%E0%A6%AA%E0%A6%BF-%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%A4",
-      "publishedAt": "2026-12-22T17:50:52+00:00",
-      "source": "The Daily Ittefaq",
-      "publisherName": "The Daily Ittefaq",
-      "sourceEvidence": [
-        "The Daily Ittefaq"
-      ],
-      "sourceLinks": [
-        {
-          "name": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/827757/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A7%AB%E0%A7%AD%E0%A7%A8%E0%A7%A7-%E0%A6%86%E0%A6%87%E0%A6%AA%E0%A6%BF-%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%A4"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "The Daily Ittefaq",
-          "title": "বাংলাদেশে সাইবার হামলায় ৫৭২১ আইপি শনাক্ত - The Daily Ittefaq",
-          "summary": "বাংলাদেশে সাইবার হামলায় ৫৭২১ আইপি শনাক্ত The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/827757/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A7%AB%E0%A7%AD%E0%A7%A8%E0%A7%A7-%E0%A6%86%E0%A6%87%E0%A6%AA%E0%A6%BF-%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%A4"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "448fd8d25a0af36475fa0fcf12408792"
-    },
-    {
       "title": "মিরপুরে যাত্রীবাহী বাসে আগুন - dhakapost.com",
       "summary": "মিরপুরে যাত্রীবাহী বাসে আগুন dhakapost.com",
       "link": "https://www.dhakapost.com/national/507288",
@@ -1712,16 +1503,41 @@
           "title": "মিরপুরে যাত্রীবাহী বাসে আগুন - dhakapost.com",
           "summary": "মিরপুরে যাত্রীবাহী বাসে আগুন dhakapost.com",
           "url": "https://www.dhakapost.com/national/507288"
-        },
-        {
-          "name": "dhakapost.com",
-          "title": "কোটালীপাড়া থেকে মিছিল নিয়ে উজিরপুরে হামলা, ক্লিনিক-দোকানে আগুন - dhakapost.com",
-          "summary": "কোটালীপাড়া থেকে মিছিল নিয়ে উজিরপুরে হামলা, ক্লিনিক-দোকানে আগুন dhakapost.com",
-          "url": "https://www.dhakapost.com/country/507272"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "fbdc51ca93fadac3bdb832c77f13b0d8"
+      "alertEventId": "b1cb042588a417de5f5df3efe4901a54"
+    },
+    {
+      "title": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহার, জানাল সরকার - Banglanews24",
+      "summary": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহার, জানাল সরকার Banglanews24",
+      "link": "https://www.banglanews24.com/information-technology/news/bd/1701550.details",
+      "publisherUrl": "https://www.banglanews24.com/information-technology/news/bd/1701550.details",
+      "publishedAt": "2026-12-22T16:03:48+00:00",
+      "source": "Banglanews24",
+      "publisherName": "Banglanews24",
+      "sourceEvidence": [
+        "Banglanews24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Banglanews24",
+          "url": "https://www.banglanews24.com/information-technology/news/bd/1701550.details"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Banglanews24",
+          "title": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহার, জানাল সরকার - Banglanews24",
+          "summary": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহার, জানাল সরকার Banglanews24",
+          "url": "https://www.banglanews24.com/information-technology/news/bd/1701550.details"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "2e65abf4cbf91005c7908fd9a69b7e21"
     }
   ]
 }
