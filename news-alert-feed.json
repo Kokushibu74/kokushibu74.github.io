@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-23T11:56:03.363546+00:00",
-  "updatedAt": "2026-12-23T11:56:03.363546+00:00",
+  "generatedAt": "2026-12-23T12:10:56.480274+00:00",
+  "updatedAt": "2026-12-23T12:10:56.480274+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 18,
-  "fallbackHealthySourceCount": 37,
-  "directFailedSourceCount": 37,
-  "fallbackOnlySourceCount": 37,
-  "fallbackWithItemsSourceCount": 29,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 15,
+      "fallbackItems": 16,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 27,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -242,17 +242,17 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Samakal",
@@ -543,31 +543,31 @@
       "name": "Dainik Azadi",
       "domain": "dainikazadi.net",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
-      "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "directError": "<urlopen error timed out>",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Courier",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 3,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
@@ -843,6 +843,90 @@
   "candidateCount": 42,
   "alertItems": [
     {
+      "title": "সাইবার হামলায় গ্রাহকের টাকা বেহাত হলে ব্যাংক দেবে: বাংলাদেশ ব্যাংক - Banglanews24",
+      "summary": "সাইবার হামলায় গ্রাহকের টাকা বেহাত হলে ব্যাংক দেবে: বাংলাদেশ ব্যাংক Banglanews24",
+      "link": "https://www.banglanews24.com/economics-business/news/bd/1701677.details",
+      "publisherUrl": "https://www.banglanews24.com/economics-business/news/bd/1701677.details",
+      "publishedAt": "2026-12-23T11:57:23+00:00",
+      "source": "Banglanews24",
+      "publisherName": "Banglanews24",
+      "sourceEvidence": [
+        "Banglanews24",
+        "Jugantor",
+        "DBC News",
+        "bdnews24.com",
+        "Prothom Alo"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Banglanews24",
+          "url": "https://www.banglanews24.com/economics-business/news/bd/1701677.details"
+        },
+        {
+          "name": "Jugantor",
+          "url": "https://www.jugantor.com/job-seek/1203187"
+        },
+        {
+          "name": "DBC News ·",
+          "url": "https://www.youtube.com/watch?v=Gd3ydnMrdcY"
+        },
+        {
+          "name": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/business/pf1lsfkydr"
+        },
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/business/zhht9cj5np"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Banglanews24",
+          "title": "সাইবার হামলায় গ্রাহকের টাকা বেহাত হলে ব্যাংক দেবে: বাংলাদেশ ব্যাংক - Banglanews24",
+          "summary": "সাইবার হামলায় গ্রাহকের টাকা বেহাত হলে ব্যাংক দেবে: বাংলাদেশ ব্যাংক Banglanews24",
+          "url": "https://www.banglanews24.com/economics-business/news/bd/1701677.details"
+        },
+        {
+          "name": "Jugantor",
+          "title": "সাইবার হামলায় খোয়া যাওয়া টাকা কোথায়, জানাল বাংলাদেশ ব্যাংক - Jugantor",
+          "summary": "সাইবার হামলায় খোয়া যাওয়া টাকা কোথায়, জানাল বাংলাদেশ ব্যাংক Jugantor",
+          "url": "https://www.jugantor.com/job-seek/1203187"
+        },
+        {
+          "name": "DBC News",
+          "title": "সাইবার হামলায় গ্রাহকের ভুলে আমানত খোয়া গেলে দায় নিজের: বাংলাদেশ ব্যাংক | DBC NEWS",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=Gd3ydnMrdcY"
+        },
+        {
+          "name": "bdnews24.com",
+          "title": "সাইবার হামলা: খোয়া যাওয়া টাকা ‘ব্যাংকিং চ্যানেলেই আছে’, বলছে বাংলাদেশ ব্যাংক - bdnews24.com",
+          "summary": "সাইবার হামলা: খোয়া যাওয়া টাকা ‘ব্যাংকিং চ্যানেলেই আছে’, বলছে বাংলাদেশ ব্যাংক bdnews24.com",
+          "url": "https://bangla.bdnews24.com/business/pf1lsfkydr",
+          "incidentDateText": "২৯ নভেম্বর"
+        },
+        {
+          "name": "Prothom Alo",
+          "title": "সাইবার হামলার ঘটনায় বাংলাদেশ ব্যাংকের তদন্ত শুরু",
+          "summary": "",
+          "url": "https://www.prothomalo.com/video/business/zhht9cj5np",
+          "incidentDateText": "২৩ ডিসেম্বর ২০২৬"
+        },
+        {
+          "name": "Prothom Alo",
+          "title": "সাইবার হামলার ঘটনায় বাংলাদেশ ব্যাংকের তদন্ত শুরু",
+          "summary": "",
+          "url": "https://www.prothomalo.com/video/business/vnool46aqc",
+          "incidentDateText": "২৩ ডিসেম্বর ২০২৬"
+        }
+      ],
+      "corroborationCount": 5,
+      "alertEventId": "064c64204aeace2c2718b14ef0a18cfa"
+    },
+    {
       "title": "সরকারি-প্রতিরক্ষা নথির ছদ্মবেশে বাংলাদেশে সাইবার হামলার ফাঁদ - Jugantor",
       "summary": "সরকারি-প্রতিরক্ষা নথির ছদ্মবেশে বাংলাদেশে সাইবার হামলার ফাঁদ Jugantor",
       "link": "https://www.jugantor.com/national/1203193",
@@ -887,12 +971,6 @@
           "incidentDateText": "২৩ ডিসেম্বর ২০২৬"
         },
         {
-          "name": "Jugantor",
-          "title": "সাইবার হামলায় খোয়া যাওয়া টাকা কোথায়, জানাল বাংলাদেশ ব্যাংক - Jugantor",
-          "summary": "সাইবার হামলায় খোয়া যাওয়া টাকা কোথায়, জানাল বাংলাদেশ ব্যাংক Jugantor",
-          "url": "https://www.jugantor.com/job-seek/1203187"
-        },
-        {
           "name": "Jago News 24",
           "title": "সাইবার হামলার শিকার ১৪ প্রতিষ্ঠানের ১৩টির সার্ভার অচল: বাংলাদেশ ব্যাংক",
           "summary": "সাইবার হামলার শিকার ১৪ প্রতিষ্ঠানের ১৩টির সার্ভার অচল: বাংলাদেশ ব্যাংক",
@@ -911,12 +989,17 @@
       "source": "Daily Observer",
       "publisherName": "Daily Observer",
       "sourceEvidence": [
-        "Daily Observer"
+        "Daily Observer",
+        "দৈনিক ইনকিলাব"
       ],
       "sourceLinks": [
         {
           "name": "Daily Observer",
           "url": "https://bn.observerbd.com/news/154840"
+        },
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/economy/news/978059"
         }
       ],
       "category": "Bangladesh",
@@ -928,102 +1011,16 @@
           "title": "সাইবার হামলার শিকার ১৪ প্রতিষ্ঠানের ১৩টির সার্ভার অচল: বাংলাদেশ ব্যাংক - Daily Observer",
           "summary": "সাইবার হামলার শিকার ১৪ প্রতিষ্ঠানের ১৩টির সার্ভার অচল: বাংলাদেশ ব্যাংক Daily Observer",
           "url": "https://bn.observerbd.com/news/154840"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0eaa4c4f9d27f477f1f94c9572281ba7"
-    },
-    {
-      "title": "সাইবার হামলায় গ্রাহকের ভুলে আমানত খোয়া গেলে দায় নিজের: বাংলাদেশ ব্যাংক | DBC NEWS",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=Gd3ydnMrdcY",
-      "publisherUrl": "https://www.youtube.com/watch?v=Gd3ydnMrdcY",
-      "publishedAt": "2026-12-23T10:10:24+00:00",
-      "source": "DBC News",
-      "publisherName": "DBC News",
-      "sourceEvidence": [
-        "DBC News",
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "DBC News · YouTube",
-          "url": "https://www.youtube.com/watch?v=Gd3ydnMrdcY"
         },
         {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/video/business/zhht9cj5np"
-        },
-        {
-          "name": "DBC News ·",
-          "url": "https://www.youtube.com/watch?v=1pBrtgdz0og"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "DBC News",
-          "title": "সাইবার হামলায় গ্রাহকের ভুলে আমানত খোয়া গেলে দায় নিজের: বাংলাদেশ ব্যাংক | DBC NEWS",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=Gd3ydnMrdcY"
-        },
-        {
-          "name": "Prothom Alo",
-          "title": "সাইবার হামলার ঘটনায় বাংলাদেশ ব্যাংকের তদন্ত শুরু",
-          "summary": "",
-          "url": "https://www.prothomalo.com/video/business/zhht9cj5np",
-          "incidentDateText": "২৩ ডিসেম্বর ২০২৬"
-        },
-        {
-          "name": "DBC News",
-          "title": "সাইবার হামলা নিয়ে বাংলাদেশ ব্যাংকের ব্রিফিং | DBC NEWS",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=1pBrtgdz0og"
-        },
-        {
-          "name": "Prothom Alo",
-          "title": "সাইবার হামলার ঘটনায় বাংলাদেশ ব্যাংকের তদন্ত শুরু",
-          "summary": "",
-          "url": "https://www.prothomalo.com/video/business/vnool46aqc",
-          "incidentDateText": "২৩ ডিসেম্বর ২০২৬"
+          "name": "দৈনিক ইনকিলাব",
+          "title": "সাইবার হামলার শিকার ১৪টি প্রতিষ্ঠানের মধ্যে ১৩টির সার্ভার ডাউন পেয়েছে বাংলাদেশ ব্যাংক - দৈনিক ইনকিলাব",
+          "summary": "সাইবার হামলার শিকার ১৪টি প্রতিষ্ঠানের মধ্যে ১৩টির সার্ভার ডাউন পেয়েছে বাংলাদেশ ব্যাংক দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/economy/news/978059"
         }
       ],
       "corroborationCount": 2,
-      "alertEventId": "064c64204aeace2c2718b14ef0a18cfa"
-    },
-    {
-      "title": "সাইবার হামলা: খোয়া যাওয়া টাকা ‘ব্যাংকিং চ্যানেলেই আছে’, বলছে বাংলাদেশ ব্যাংক - bdnews24.com",
-      "summary": "সাইবার হামলা: খোয়া যাওয়া টাকা ‘ব্যাংকিং চ্যানেলেই আছে’, বলছে বাংলাদেশ ব্যাংক bdnews24.com",
-      "link": "https://bangla.bdnews24.com/business/pf1lsfkydr",
-      "publisherUrl": "https://bangla.bdnews24.com/business/pf1lsfkydr",
-      "publishedAt": "2026-12-23T09:42:00+00:00",
-      "source": "bdnews24.com",
-      "publisherName": "bdnews24.com",
-      "sourceEvidence": [
-        "bdnews24.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/business/pf1lsfkydr"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "bdnews24.com",
-          "title": "সাইবার হামলা: খোয়া যাওয়া টাকা ‘ব্যাংকিং চ্যানেলেই আছে’, বলছে বাংলাদেশ ব্যাংক - bdnews24.com",
-          "summary": "সাইবার হামলা: খোয়া যাওয়া টাকা ‘ব্যাংকিং চ্যানেলেই আছে’, বলছে বাংলাদেশ ব্যাংক bdnews24.com",
-          "url": "https://bangla.bdnews24.com/business/pf1lsfkydr",
-          "incidentDateText": "২৯ নভেম্বর"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "4ee5d10da0261c0001feb09ef1212670"
+      "alertEventId": "471fbbc30f7185971e0e703e407fe98a"
     },
     {
       "title": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে জুলাই স্মৃতিস্তম্ভে আগুন - Dhaka Tribune Bangla",
@@ -1162,8 +1159,8 @@
       "alertEventId": "7f8a2314783e2d103268534d8dc87c91"
     },
     {
-      "title": "আফগানিস্তানে পাকিস্তানের বিমান বাহিনীর হামলায় নিহত ১২ - dhakapost.com",
-      "summary": "আফগানিস্তানে পাকিস্তানের বিমান বাহিনীর হামলায় নিহত ১২ dhakapost.com",
+      "title": "আফগানিস্তানে পাকিস্তানের বিমান বাহিনীর হামলায় ১৯ জন নিহত - dhakapost.com",
+      "summary": "আফগানিস্তানে পাকিস্তানের বিমান বাহিনীর হামলায় ১৯ জন নিহত dhakapost.com",
       "link": "https://www.dhakapost.com/international/507412",
       "publisherUrl": "https://www.dhakapost.com/international/507412",
       "publishedAt": "2026-12-23T07:38:33+00:00",
@@ -1184,13 +1181,13 @@
       "sourceStories": [
         {
           "name": "dhakapost.com",
-          "title": "আফগানিস্তানে পাকিস্তানের বিমান বাহিনীর হামলায় নিহত ১২ - dhakapost.com",
-          "summary": "আফগানিস্তানে পাকিস্তানের বিমান বাহিনীর হামলায় নিহত ১২ dhakapost.com",
+          "title": "আফগানিস্তানে পাকিস্তানের বিমান বাহিনীর হামলায় ১৯ জন নিহত - dhakapost.com",
+          "summary": "আফগানিস্তানে পাকিস্তানের বিমান বাহিনীর হামলায় ১৯ জন নিহত dhakapost.com",
           "url": "https://www.dhakapost.com/international/507412"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "5d92865a866069b98b6616b6e561559a"
+      "alertEventId": "cc5afc30240439a0f02c01991709037d"
     },
     {
       "title": "সিলেটে রেলস্টেশনে দাঁড়িয়ে থাকা ট্রেনে আগুন",
@@ -1410,6 +1407,37 @@
       "alertEventId": "cbe4541efb48fa7cc5bb4d04490cc2c7"
     },
     {
+      "title": "একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ",
+      "summary": "ধানের স্তূপের জায়গাটুকু এখন কালো ছাইয়ে ঢাকা। পোড়া ধানের শিষ আর খড়ের অবশিষ্টাংশের ভেতর থেকে তখনো বেরিয়ে আসছে ধোঁয়া। অল্প দূরে ছোট একটি কুঁড়েঘর। সেখানে স্ত্রী, দুই সন্তান ও মাকে নিয়ে বসবাস করেন কৃষক মো. সরোয়ার উদ্দিন। যে জমিতে ছয় মাসের পরিশ্রমে ফলানো ধান স্তূপ করে রেখেছিলেন, সেখানে এখন শুধু ছাই। মাত্র ১৪ দিন আগে […] The post একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/paddy-stack-fire-chattogram/",
+      "publisherUrl": "https://dainikazadi.net/paddy-stack-fire-chattogram/",
+      "publishedAt": "2026-12-23T04:00:22+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/paddy-stack-fire-chattogram/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ",
+          "summary": "ধানের স্তূপের জায়গাটুকু এখন কালো ছাইয়ে ঢাকা। পোড়া ধানের শিষ আর খড়ের অবশিষ্টাংশের ভেতর থেকে তখনো বেরিয়ে আসছে ধোঁয়া। অল্প দূরে ছোট একটি কুঁড়েঘর। সেখানে স্ত্রী, দুই সন্তান ও মাকে নিয়ে বসবাস করেন কৃষক মো. সরোয়ার উদ্দিন। যে জমিতে ছয় মাসের পরিশ্রমে ফলানো ধান স্তূপ করে রেখেছিলেন, সেখানে এখন শুধু ছাই। মাত্র ১৪ দিন আগে […] The post একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/paddy-stack-fire-chattogram/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "0d3e9f5624835b0e043bb01414119bb0"
+    },
+    {
       "title": "বাংলাদেশে সাইবার হামলায় ৫৭২১ আইপি শনাক্ত - Jugantor",
       "summary": "বাংলাদেশে সাইবার হামলায় ৫৭২১ আইপি শনাক্ত Jugantor",
       "link": "https://www.jugantor.com/economics/1203011",
@@ -1472,25 +1500,30 @@
       "alertEventId": "e861aeb61f1ee78a56f5a6e6eedba608"
     },
     {
-      "title": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহারের প্রমাণ পেল সরকার - Risingbd.com",
-      "summary": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহারের প্রমাণ পেল সরকার Risingbd.com",
-      "link": "https://www.risingbd.com/national/news/676979",
-      "publisherUrl": "https://www.risingbd.com/national/news/676979",
-      "publishedAt": "2026-12-22T18:52:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
+      "title": "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে বাংলাদেশ ব্যাংকের তদন্ত - দৈনিক ইনকিলাব",
+      "summary": "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে বাংলাদেশ ব্যাংকের তদন্ত দৈনিক ইনকিলাব",
+      "link": "https://dailyinqilab.com/bangladesh/article/977821",
+      "publisherUrl": "https://dailyinqilab.com/bangladesh/article/977821",
+      "publishedAt": "2026-12-22T18:03:27+00:00",
+      "source": "দৈনিক ইনকিলাব",
+      "publisherName": "দৈনিক ইনকিলাব",
       "sourceEvidence": [
-        "Risingbd.com",
-        "Banglanews24"
+        "দৈনিক ইনকিলাব",
+        "dhakapost.com",
+        "Dhaka Tribune Bangla"
       ],
       "sourceLinks": [
         {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/national/news/676979"
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/article/977821"
         },
         {
-          "name": "Banglanews24",
-          "url": "https://www.banglanews24.com/information-technology/news/bd/1701550.details"
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/economy/507252"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/economy/115402/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%95%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A6%A4%E0%A7%87-%E0%A7%A7%E0%A7%A8"
         }
       ],
       "category": "Bangladesh",
@@ -1498,20 +1531,26 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Risingbd.com",
-          "title": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহারের প্রমাণ পেল সরকার - Risingbd.com",
-          "summary": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহারের প্রমাণ পেল সরকার Risingbd.com",
-          "url": "https://www.risingbd.com/national/news/676979"
+          "name": "দৈনিক ইনকিলাব",
+          "title": "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে বাংলাদেশ ব্যাংকের তদন্ত - দৈনিক ইনকিলাব",
+          "summary": "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে বাংলাদেশ ব্যাংকের তদন্ত দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/article/977821"
         },
         {
-          "name": "Banglanews24",
-          "title": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহার, জানাল সরকার - Banglanews24",
-          "summary": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহার, জানাল সরকার Banglanews24",
-          "url": "https://www.banglanews24.com/information-technology/news/bd/1701550.details"
+          "name": "dhakapost.com",
+          "title": "সাইবার হামলায় ১২ ব্যাংক, এক আর্থিক প্রতিষ্ঠান ও ‘নগদ’ ক্ষতিগ্রস্ত - dhakapost.com",
+          "summary": "সাইবার হামলায় ১২ ব্যাংক, এক আর্থিক প্রতিষ্ঠান ও ‘নগদ’ ক্ষতিগ্রস্ত dhakapost.com",
+          "url": "https://www.dhakapost.com/economy/507252"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "সাইবার হামলা: গ্রাহকের ক্ষতি হয়েছে কি-না দেখতে ১২ ব্যাংকে তদন্ত শুরু - Dhaka Tribune Bangla",
+          "summary": "সাইবার হামলা: গ্রাহকের ক্ষতি হয়েছে কি-না দেখতে ১২ ব্যাংকে তদন্ত শুরু Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/economy/115402/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%95%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A6%A4%E0%A7%87-%E0%A7%A7%E0%A7%A8"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "2e65abf4cbf91005c7908fd9a69b7e21"
+      "corroborationCount": 3,
+      "alertEventId": "c91819ef68dd08b7bfe2e259a56bc862"
     },
     {
       "title": "মিরপুরে যাত্রীবাহী বাসে আগুন - dhakapost.com",
@@ -1551,16 +1590,58 @@
           "title": "সাইবার হামলায় টাকা হারালে দায় ব্যাংক-আর্থিক প্রতিষ্ঠানের, গ্রাহকের নয় - dhakapost.com",
           "summary": "সাইবার হামলায় টাকা হারালে দায় ব্যাংক-আর্থিক প্রতিষ্ঠানের, গ্রাহকের নয় dhakapost.com",
           "url": "https://www.dhakapost.com/economy/507258"
-        },
-        {
-          "name": "dhakapost.com",
-          "title": "সাইবার হামলায় ১২ ব্যাংক, এক আর্থিক প্রতিষ্ঠান ও ‘নগদ’ ক্ষতিগ্রস্ত - dhakapost.com",
-          "summary": "সাইবার হামলায় ১২ ব্যাংক, এক আর্থিক প্রতিষ্ঠান ও ‘নগদ’ ক্ষতিগ্রস্ত dhakapost.com",
-          "url": "https://www.dhakapost.com/economy/507252"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "9d34f413d11dfa7213af2483a37a9cd1"
+      "alertEventId": "a01514883c3ebab512f9757e980cc309"
+    },
+    {
+      "title": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহার, জানাল সরকার - Banglanews24",
+      "summary": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহার, জানাল সরকার Banglanews24",
+      "link": "https://www.banglanews24.com/information-technology/news/bd/1701550.details",
+      "publisherUrl": "https://www.banglanews24.com/information-technology/news/bd/1701550.details",
+      "publishedAt": "2026-12-22T16:03:48+00:00",
+      "source": "Banglanews24",
+      "publisherName": "Banglanews24",
+      "sourceEvidence": [
+        "Banglanews24",
+        "Channel 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Banglanews24",
+          "url": "https://www.banglanews24.com/information-technology/news/bd/1701550.details"
+        },
+        {
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/economy/article/366569/%E0%A7%A7%E0%A7%AA-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Banglanews24",
+          "title": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহার, জানাল সরকার - Banglanews24",
+          "summary": "বাংলাদেশে সাইবার হামলায় এআই ব্যবহার, জানাল সরকার Banglanews24",
+          "url": "https://www.banglanews24.com/information-technology/news/bd/1701550.details"
+        },
+        {
+          "name": "Channel 24",
+          "title": "সাইবার হামলা: বাংলাদেশ ব্যাংকে প্রতিবেদন জমা ১৪ ব্যাংক ও আর্থিক প্রতিষ্ঠানের - Channel 24",
+          "summary": "সাইবার হামলা: বাংলাদেশ ব্যাংকে প্রতিবেদন জমা ১৪ ব্যাংক ও আর্থিক প্রতিষ্ঠানের Channel 24",
+          "url": "https://www.channel24bd.tv/economy/article/366569/%E0%A7%A7%E0%A7%AA-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6"
+        },
+        {
+          "name": "Channel 24",
+          "title": "সাইবার হামলার ঝুঁকি বাড়লেও গ্রাহকের আমানত সুরক্ষিত: বাংলাদেশ ব্যাংক - Channel 24",
+          "summary": "সাইবার হামলার ঝুঁকি বাড়লেও গ্রাহকের আমানত সুরক্ষিত: বাংলাদেশ ব্যাংক Channel 24",
+          "url": "https://www.channel24bd.tv/national/article/366553/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%9D%E0%A7%81%E0%A6%81%E0%A6%95%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2%E0%A7%87%E0%A6%93-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%A4-%E0%A6%B8%E0%A7%81%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4:-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "ef516d42cd434f1f6fe32e63ce8e377c"
     },
     {
       "title": "গোপালগঞ্জে হামলায় ‘২ বিজিবি ও ১ পুলিশ সদস্য আহত’ - bdnews24.com",
@@ -1614,17 +1695,12 @@
       "publisherName": "BSS",
       "sourceEvidence": [
         "BSS",
-        "Channel 24",
         "Dhaka Tribune Bangla"
       ],
       "sourceLinks": [
         {
           "name": "BSS",
           "url": "https://www.bssnews.net/bangla/news-flash/372569"
-        },
-        {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/economy/article/366569/%E0%A7%A7%E0%A7%AA-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6"
         },
         {
           "name": "Dhaka Tribune Bangla",
@@ -1642,19 +1718,13 @@
           "url": "https://www.bssnews.net/bangla/news-flash/372569"
         },
         {
-          "name": "Channel 24",
-          "title": "সাইবার হামলা: বাংলাদেশ ব্যাংকে প্রতিবেদন জমা ১৪ ব্যাংক ও আর্থিক প্রতিষ্ঠানের - Channel 24",
-          "summary": "সাইবার হামলা: বাংলাদেশ ব্যাংকে প্রতিবেদন জমা ১৪ ব্যাংক ও আর্থিক প্রতিষ্ঠানের Channel 24",
-          "url": "https://www.channel24bd.tv/economy/article/366569/%E0%A7%A7%E0%A7%AA-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6"
-        },
-        {
           "name": "Dhaka Tribune Bangla",
           "title": "সাইবার হামলার শিকার দেশের ১৪ আর্থিক প্রতিষ্ঠানের তালিকা প্রকাশ - Dhaka Tribune Bangla",
           "summary": "সাইবার হামলার শিকার দেশের ১৪ আর্থিক প্রতিষ্ঠানের তালিকা প্রকাশ Dhaka Tribune Bangla",
           "url": "https://bangla.dhakatribune.com/economy/115405/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A7%A7%E0%A7%AA-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0"
         }
       ],
-      "corroborationCount": 3,
+      "corroborationCount": 2,
       "alertEventId": "cc6d6db42460ef7f81f925e9ac2c3fcc"
     },
     {
@@ -1687,110 +1757,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "0dd2455e20d172ace328a8cda8a22805"
-    },
-    {
-      "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
-      "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক কালের কণ্ঠ",
-      "link": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665",
-      "publisherUrl": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665",
-      "publishedAt": "2026-12-22T12:49:17+00:00",
-      "source": "কালের কণ্ঠ",
-      "publisherName": "কালের কণ্ঠ",
-      "sourceEvidence": [
-        "কালের কণ্ঠ",
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/economy/115402/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%95%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A6%A4%E0%A7%87-%E0%A7%A7%E0%A7%A8"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
-          "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "সাইবার হামলা: গ্রাহকের ক্ষতি হয়েছে কি-না দেখতে ১২ ব্যাংকে তদন্ত শুরু - Dhaka Tribune Bangla",
-          "summary": "সাইবার হামলা: গ্রাহকের ক্ষতি হয়েছে কি-না দেখতে ১২ ব্যাংকে তদন্ত শুরু Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/economy/115402/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%95%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A6%A4%E0%A7%87-%E0%A7%A7%E0%A7%A8"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "c91819ef68dd08b7bfe2e259a56bc862"
-    },
-    {
-      "title": "সাইবার হামলার ঝুঁকি বাড়লেও গ্রাহকের আমানত সুরক্ষিত: বাংলাদেশ ব্যাংক - Channel 24",
-      "summary": "সাইবার হামলার ঝুঁকি বাড়লেও গ্রাহকের আমানত সুরক্ষিত: বাংলাদেশ ব্যাংক Channel 24",
-      "link": "https://www.channel24bd.tv/national/article/366553/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%9D%E0%A7%81%E0%A6%81%E0%A6%95%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2%E0%A7%87%E0%A6%93-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%A4-%E0%A6%B8%E0%A7%81%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4:-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95",
-      "publisherUrl": "https://www.channel24bd.tv/national/article/366553/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%9D%E0%A7%81%E0%A6%81%E0%A6%95%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2%E0%A7%87%E0%A6%93-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%A4-%E0%A6%B8%E0%A7%81%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4:-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95",
-      "publishedAt": "2026-12-22T12:22:00+00:00",
-      "source": "Channel 24",
-      "publisherName": "Channel 24",
-      "sourceEvidence": [
-        "Channel 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/national/article/366553/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%9D%E0%A7%81%E0%A6%81%E0%A6%95%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2%E0%A7%87%E0%A6%93-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%A4-%E0%A6%B8%E0%A7%81%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4:-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Channel 24",
-          "title": "সাইবার হামলার ঝুঁকি বাড়লেও গ্রাহকের আমানত সুরক্ষিত: বাংলাদেশ ব্যাংক - Channel 24",
-          "summary": "সাইবার হামলার ঝুঁকি বাড়লেও গ্রাহকের আমানত সুরক্ষিত: বাংলাদেশ ব্যাংক Channel 24",
-          "url": "https://www.channel24bd.tv/national/article/366553/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%9D%E0%A7%81%E0%A6%81%E0%A6%95%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2%E0%A7%87%E0%A6%93-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%A4-%E0%A6%B8%E0%A7%81%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4:-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ef516d42cd434f1f6fe32e63ce8e377c"
-    },
-    {
-      "title": "সাইবার হামলার ঝুঁকি থাকলেও গ্রাহকের অর্থ নিরাপদ: বাংলাদেশ ব্যাংক - Daily Observer",
-      "summary": "সাইবার হামলার ঝুঁকি থাকলেও গ্রাহকের অর্থ নিরাপদ: বাংলাদেশ ব্যাংক Daily Observer",
-      "link": "https://bn.observerbd.com/news/154735",
-      "publisherUrl": "https://bn.observerbd.com/news/154735",
-      "publishedAt": "2026-12-22T12:04:00+00:00",
-      "source": "Daily Observer",
-      "publisherName": "Daily Observer",
-      "sourceEvidence": [
-        "Daily Observer"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Daily Observer",
-          "url": "https://bn.observerbd.com/news/154735"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Daily Observer",
-          "title": "সাইবার হামলার ঝুঁকি থাকলেও গ্রাহকের অর্থ নিরাপদ: বাংলাদেশ ব্যাংক - Daily Observer",
-          "summary": "সাইবার হামলার ঝুঁকি থাকলেও গ্রাহকের অর্থ নিরাপদ: বাংলাদেশ ব্যাংক Daily Observer",
-          "url": "https://bn.observerbd.com/news/154735"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "3439b24011cf01164f030fa5ba79c4c7"
     }
   ]
 }
