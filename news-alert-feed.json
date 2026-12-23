@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-23T09:56:14.364540+00:00",
-  "updatedAt": "2026-12-23T09:56:14.364540+00:00",
+  "generatedAt": "2026-12-23T10:06:00.601714+00:00",
+  "updatedAt": "2026-12-23T10:06:00.601714+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 18,
-  "fallbackHealthySourceCount": 37,
-  "directFailedSourceCount": 37,
-  "fallbackOnlySourceCount": 37,
-  "fallbackWithItemsSourceCount": 29,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 35,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 27,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 25,
+      "fallbackItems": 24,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -422,17 +422,17 @@
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 17,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Desh Rupantor",
@@ -633,16 +633,16 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 16,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "GDACS",
@@ -693,31 +693,31 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 3,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 4,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 43,
+  "candidateCount": 42,
   "alertItems": [
     {
       "title": "সাইবার হামলা: খোয়া যাওয়া টাকা ‘ব্যাংকিং চ্যানেলেই আছে’, বলছে বাংলাদেশ ব্যাংক - bdnews24.com",
@@ -1207,37 +1207,6 @@
       "alertEventId": "07a76330c0773a59da18066b245d8fb8"
     },
     {
-      "title": "মতলব উত্তরে বিদ্যুৎস্পৃষ্ট হয়ে প্রাণ গেল শিক্ষকের",
-      "summary": "চাঁদপুরের মতলব উত্তর উপজেলায় বিদ্যুৎস্পৃষ্ট হয়ে রুবেল হোসেন তপাদার নামে এক শিক্ষকের আকস্মিক মৃত্যু হয়েছে। বুধবার (২৩ ডিসেম্বর) রাত ১২টার দিকে৷ মতলব উত্তর উপজেলার মোহনপুরে বৈদ্যুতিক দুর্ঘটনায় তাঁর মৃত্যু হয়। তাঁর এমন আকস্মিক প্রয়াণে সহকর্মী, বন্ধু, শিক্ষার্থী ওও শুভাকাঙ্ক্ষীদের মধ্যে শোকের ছায়া নেমে এসেছে। রুবেল হোসেন তপাদার উপজেলার বদরপুর আহমদিয়া ফাজিল মাদ্রাসার ইংরেজি বিভাগের প্রভাষক ...",
-      "link": "https://chandpurtimes.com/%e0%a6%ae%e0%a6%a4%e0%a6%b2%e0%a6%ac-%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a6%b0%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%a6%e0%a7%8d%e0%a6%af%e0%a7%81%e0%a7%8e%e0%a6%b8%e0%a7%8d%e0%a6%aa%e0%a7%83-4/",
-      "publisherUrl": "https://chandpurtimes.com/%e0%a6%ae%e0%a6%a4%e0%a6%b2%e0%a6%ac-%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a6%b0%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%a6%e0%a7%8d%e0%a6%af%e0%a7%81%e0%a7%8e%e0%a6%b8%e0%a7%8d%e0%a6%aa%e0%a7%83-4/",
-      "publishedAt": "2026-12-23T05:57:41+00:00",
-      "source": "Chandpur Times",
-      "publisherName": "Chandpur Times",
-      "sourceEvidence": [
-        "Chandpur Times"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chandpur Times",
-          "url": "https://chandpurtimes.com/%e0%a6%ae%e0%a6%a4%e0%a6%b2%e0%a6%ac-%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a6%b0%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%a6%e0%a7%8d%e0%a6%af%e0%a7%81%e0%a7%8e%e0%a6%b8%e0%a7%8d%e0%a6%aa%e0%a7%83-4/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chandpur Times",
-          "title": "মতলব উত্তরে বিদ্যুৎস্পৃষ্ট হয়ে প্রাণ গেল শিক্ষকের",
-          "summary": "চাঁদপুরের মতলব উত্তর উপজেলায় বিদ্যুৎস্পৃষ্ট হয়ে রুবেল হোসেন তপাদার নামে এক শিক্ষকের আকস্মিক মৃত্যু হয়েছে। বুধবার (২৩ ডিসেম্বর) রাত ১২টার দিকে৷ মতলব উত্তর উপজেলার মোহনপুরে বৈদ্যুতিক দুর্ঘটনায় তাঁর মৃত্যু হয়। তাঁর এমন আকস্মিক প্রয়াণে সহকর্মী, বন্ধু, শিক্ষার্থী ওও শুভাকাঙ্ক্ষীদের মধ্যে শোকের ছায়া নেমে এসেছে। রুবেল হোসেন তপাদার উপজেলার বদরপুর আহমদিয়া ফাজিল মাদ্রাসার ইংরেজি বিভাগের প্রভাষক ...",
-          "url": "https://chandpurtimes.com/%e0%a6%ae%e0%a6%a4%e0%a6%b2%e0%a6%ac-%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a6%b0%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%a6%e0%a7%8d%e0%a6%af%e0%a7%81%e0%a7%8e%e0%a6%b8%e0%a7%8d%e0%a6%aa%e0%a7%83-4/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "4c65d73bf44275e67a5c449dde155e58"
-    },
-    {
       "title": "হবিগঞ্জে বাস-ট্রাক সংঘর্ষে নিহত ২",
       "summary": "হবিগঞ্জে বাস-ট্রাক সংঘর্ষে নিহত ২",
       "link": "https://www.jagonews24.com/country/news/1193034",
@@ -1549,6 +1518,12 @@
         },
         {
           "name": "dhakapost.com",
+          "title": "কোটালীপাড়া থেকে মিছিল নিয়ে উজিরপুরে হামলা, ক্লিনিক-দোকানে আগুন - dhakapost.com",
+          "summary": "কোটালীপাড়া থেকে মিছিল নিয়ে উজিরপুরে হামলা, ক্লিনিক-দোকানে আগুন dhakapost.com",
+          "url": "https://www.dhakapost.com/country/507272"
+        },
+        {
+          "name": "dhakapost.com",
           "title": "সাইবার হামলায় টাকা হারালে দায় ব্যাংক-আর্থিক প্রতিষ্ঠানের, গ্রাহকের নয় - dhakapost.com",
           "summary": "সাইবার হামলায় টাকা হারালে দায় ব্যাংক-আর্থিক প্রতিষ্ঠানের, গ্রাহকের নয় dhakapost.com",
           "url": "https://www.dhakapost.com/economy/507258"
@@ -1710,37 +1685,6 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "cc6d6db42460ef7f81f925e9ac2c3fcc"
-    },
-    {
-      "title": "সিলেটে গভীর রাতে কর্মসংস্থানমন্ত্রীর বাসার সামনে বিস্ফোরণ - Daily Bonik Barta",
-      "summary": "সিলেটে গভীর রাতে কর্মসংস্থানমন্ত্রীর বাসার সামনে বিস্ফোরণ Daily Bonik Barta",
-      "link": "https://bonikbarta.com/bangladesh/U6qIhwDcs17dR7gD",
-      "publisherUrl": "https://bonikbarta.com/bangladesh/U6qIhwDcs17dR7gD",
-      "publishedAt": "2026-12-22T13:57:00+00:00",
-      "source": "Daily Bonik Barta",
-      "publisherName": "Daily Bonik Barta",
-      "sourceEvidence": [
-        "Daily Bonik Barta"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Daily Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/U6qIhwDcs17dR7gD"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Daily Bonik Barta",
-          "title": "সিলেটে গভীর রাতে কর্মসংস্থানমন্ত্রীর বাসার সামনে বিস্ফোরণ - Daily Bonik Barta",
-          "summary": "সিলেটে গভীর রাতে কর্মসংস্থানমন্ত্রীর বাসার সামনে বিস্ফোরণ Daily Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/U6qIhwDcs17dR7gD"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "64f10ffb0df418c71dd8828fdda399ef"
     },
     {
       "title": "শফিকুল আলমের গ্রামের বাড়িতে অগ্নিসংযোগের অভিযোগ - Dhaka Tribune Bangla",
