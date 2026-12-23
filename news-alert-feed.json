@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-23T19:56:04.287219+00:00",
-  "updatedAt": "2026-12-23T19:56:04.287219+00:00",
+  "generatedAt": "2026-12-23T20:10:55.279244+00:00",
+  "updatedAt": "2026-12-23T20:10:55.279244+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 18,
-  "fallbackHealthySourceCount": 37,
-  "directFailedSourceCount": 37,
-  "fallbackOnlySourceCount": 37,
-  "fallbackWithItemsSourceCount": 29,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 51,
+  "failedSourceCount": 4,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Kaler Kantho",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 19,
+      "fallbackItems": 18,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -227,17 +227,17 @@
     {
       "name": "UNB",
       "domain": "unb.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 28,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Risingbd",
@@ -332,17 +332,17 @@
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jamuna TV",
@@ -543,16 +543,16 @@
       "name": "Dainik Azadi",
       "domain": "dainikazadi.net",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Sangbad",
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Post",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 36,
+  "candidateCount": 31,
   "alertItems": [
     {
       "title": "রাজশাহীতে টার্মিনালে দাঁড়িয়ে থাকা বাসে আগুন - Dhaka Tribune Bangla",
@@ -951,8 +951,7 @@
       "sourceEvidence": [
         "Dhaka Tribune Bangla",
         "Bangla Tribune",
-        "কালের কণ্ঠ",
-        "Jugantor"
+        "কালের কণ্ঠ"
       ],
       "sourceLinks": [
         {
@@ -966,10 +965,6 @@
         {
           "name": "কালের কণ্ঠ",
           "url": "https://www.kalerkantho.com/online/business/2026/12/23/1784156"
-        },
-        {
-          "name": "Jugantor",
-          "url": "https://www.jugantor.com/job-seek/1203187"
         }
       ],
       "category": "Bangladesh",
@@ -1001,19 +996,13 @@
           "url": "https://www.banglatribune.com/business/989356/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8B-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AB%E0%A7%87%E0%A6%B0%E0%A6%A4-%E0%A6%A6%E0%A7%87%E0%A6%AC%E0%A7%87-%E0%A6%95%E0%A7%87"
         },
         {
-          "name": "Jugantor",
-          "title": "সাইবার হামলায় খোয়া যাওয়া টাকা কোথায়, জানাল বাংলাদেশ ব্যাংক - Jugantor",
-          "summary": "সাইবার হামলায় খোয়া যাওয়া টাকা কোথায়, জানাল বাংলাদেশ ব্যাংক Jugantor",
-          "url": "https://www.jugantor.com/job-seek/1203187"
-        },
-        {
           "name": "Dhaka Tribune Bangla",
           "title": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে জুলাই স্মৃতিস্তম্ভে আগুন - Dhaka Tribune Bangla",
           "summary": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে জুলাই স্মৃতিস্তম্ভে আগুন Dhaka Tribune Bangla",
           "url": "https://bangla.dhakatribune.com/bangladesh/115440/%E0%A6%9C%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%80%E0%A6%B0%E0%A6%A8%E0%A6%97%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%9C%E0%A7%81%E0%A6%B2%E0%A6%BE%E0%A6%87-%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AE%E0%A7%8D%E0%A6%AD%E0%A7%87"
         }
       ],
-      "corroborationCount": 4,
+      "corroborationCount": 3,
       "alertEventId": "55398d95aec8e34f5ccd2746eaee0d9a"
     },
     {
@@ -1114,74 +1103,6 @@
       "alertEventId": "218127a74ac6a604b74340a2cf5c8ecd"
     },
     {
-      "title": "কোটালীপাড়া–উজিরপুর সংযোগ সড়ক কেটে দিলেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীরা",
-      "summary": "সড়কের পাশে গাছ কাটতে বাধা দেওয়ায় বরিশালের উজিরপুরের পশ্চিম সাতলা বাজারে হামলা ও অগ্নিসংযোগ করেছিলেন গোপালগঞ্জের কোটালীপাড়া থেকে আসা কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীরা।",
-      "link": "https://www.prothomalo.com/bangladesh/district/x8hl3we1xs",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/x8hl3we1xs",
-      "publishedAt": "2026-12-23T14:54:30+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
-      "sourceEvidence": [
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/x8hl3we1xs"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "কোটালীপাড়া–উজিরপুর সংযোগ সড়ক কেটে দিলেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীরা",
-          "summary": "সড়কের পাশে গাছ কাটতে বাধা দেওয়ায় বরিশালের উজিরপুরের পশ্চিম সাতলা বাজারে হামলা ও অগ্নিসংযোগ করেছিলেন গোপালগঞ্জের কোটালীপাড়া থেকে আসা কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীরা।",
-          "url": "https://www.prothomalo.com/bangladesh/district/x8hl3we1xs"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "98647f01b655b607b2a78d69da600344"
-    },
-    {
-      "title": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত যুবকের মৃত্যু - United News of Bangladesh",
-      "summary": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত যুবকের মৃত্যু United News of Bangladesh",
-      "link": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81/116999",
-      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81/116999",
-      "publishedAt": "2026-12-23T13:35:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81/116999"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত যুবকের মৃত্যু - United News of Bangladesh",
-          "summary": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত যুবকের মৃত্যু United News of Bangladesh",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81/116999"
-        },
-        {
-          "name": "UNB",
-          "title": "কেরানীগঞ্জে বো/মা তৈরির সময় বি/স্ফো/রণ, যুবকের কবজি বিচ্ছিন্ন | Bomb Blast - United News of Bangladesh",
-          "summary": "কেরানীগঞ্জে বো/মা তৈরির সময় বি/স্ফো/রণ, যুবকের কবজি বিচ্ছিন্ন | Bomb Blast United News of Bangladesh",
-          "url": "https://unb.com.bd/video/10404/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A7%8B-%E0%A6%AE%E0%A6%BE-%E0%A6%A4%E0%A7%88%E0%A6%B0%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%9F-%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B-%E0%A6%B0%E0%A6%A3,-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%AC%E0%A6%9C%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A8---Bomb-Blast---UNB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b13d8ed4b4e6365305f99a3e8214a0ff"
-    },
-    {
       "title": "গোপালগঞ্জে হামলায় আহত বিএনপি কর্মী ঢাকায় মারা গেছেন",
       "summary": "গোপালগঞ্জে হামলায় আহত বিএনপি কর্মী ঢাকায় মারা গেছেন",
       "link": "https://www.jagonews24.com/national/news/1193196",
@@ -1242,37 +1163,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "f05682a7b0f15cd0a024354514c96bad"
-    },
-    {
-      "title": "সরকারি-প্রতিরক্ষা নথির ছদ্মবেশে বাংলাদেশে সাইবার হামলার ফাঁদ - Jugantor",
-      "summary": "সরকারি-প্রতিরক্ষা নথির ছদ্মবেশে বাংলাদেশে সাইবার হামলার ফাঁদ Jugantor",
-      "link": "https://www.jugantor.com/national/1203193",
-      "publisherUrl": "https://www.jugantor.com/national/1203193",
-      "publishedAt": "2026-12-23T11:30:12+00:00",
-      "source": "Jugantor",
-      "publisherName": "Jugantor",
-      "sourceEvidence": [
-        "Jugantor"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jugantor",
-          "url": "https://www.jugantor.com/national/1203193"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jugantor",
-          "title": "সরকারি-প্রতিরক্ষা নথির ছদ্মবেশে বাংলাদেশে সাইবার হামলার ফাঁদ - Jugantor",
-          "summary": "সরকারি-প্রতিরক্ষা নথির ছদ্মবেশে বাংলাদেশে সাইবার হামলার ফাঁদ Jugantor",
-          "url": "https://www.jugantor.com/national/1203193"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "d065a7d710bed5a77046d243c2c91270"
     },
     {
       "title": "৩০ বাসে হামলা-ভাঙচুর: ঢাকা-শরীয়তপুর রুটে বাস চলাচল বন্ধ - Dhaka Tribune Bangla",
@@ -1664,6 +1554,37 @@
       "alertEventId": "ade99be8253c8788d3ac68538462eae0"
     },
     {
+      "title": "একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ",
+      "summary": "ধানের স্তূপের জায়গাটুকু এখন কালো ছাইয়ে ঢাকা। পোড়া ধানের শিষ আর খড়ের অবশিষ্টাংশের ভেতর থেকে তখনো বেরিয়ে আসছে ধোঁয়া। অল্প দূরে ছোট একটি কুঁড়েঘর। সেখানে স্ত্রী, দুই সন্তান ও মাকে নিয়ে বসবাস করেন কৃষক মো. সরোয়ার উদ্দিন। যে জমিতে ছয় মাসের পরিশ্রমে ফলানো ধান স্তূপ করে রেখেছিলেন, সেখানে এখন শুধু ছাই। মাত্র ১৪ দিন আগে […] The post একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/paddy-stack-fire-chattogram/",
+      "publisherUrl": "https://dainikazadi.net/paddy-stack-fire-chattogram/",
+      "publishedAt": "2026-12-23T04:00:22+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/paddy-stack-fire-chattogram/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ",
+          "summary": "ধানের স্তূপের জায়গাটুকু এখন কালো ছাইয়ে ঢাকা। পোড়া ধানের শিষ আর খড়ের অবশিষ্টাংশের ভেতর থেকে তখনো বেরিয়ে আসছে ধোঁয়া। অল্প দূরে ছোট একটি কুঁড়েঘর। সেখানে স্ত্রী, দুই সন্তান ও মাকে নিয়ে বসবাস করেন কৃষক মো. সরোয়ার উদ্দিন। যে জমিতে ছয় মাসের পরিশ্রমে ফলানো ধান স্তূপ করে রেখেছিলেন, সেখানে এখন শুধু ছাই। মাত্র ১৪ দিন আগে […] The post একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/paddy-stack-fire-chattogram/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "0d3e9f5624835b0e043bb01414119bb0"
+    },
+    {
       "title": "মন্ত্রী আরিফুল হক চৌধুরীর বাড়ির সামনে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
       "summary": "মন্ত্রী আরিফুল হক চৌধুরীর বাড়ির সামনে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115417/%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80-%E0%A6%86%E0%A6%B0%E0%A6%BF%E0%A6%AB%E0%A7%81%E0%A6%B2-%E0%A6%B9%E0%A6%95-%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2",
@@ -1699,37 +1620,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "0f67f1dbdf71b106f6d6ecc6b1a33f7b"
-    },
-    {
-      "title": "বাংলাদেশে সাইবার হামলায় ৫৭২১ আইপি শনাক্ত - Jugantor",
-      "summary": "বাংলাদেশে সাইবার হামলায় ৫৭২১ আইপি শনাক্ত Jugantor",
-      "link": "https://www.jugantor.com/economics/1203011",
-      "publisherUrl": "https://www.jugantor.com/economics/1203011",
-      "publishedAt": "2026-12-23T03:25:57+00:00",
-      "source": "Jugantor",
-      "publisherName": "Jugantor",
-      "sourceEvidence": [
-        "Jugantor"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jugantor",
-          "url": "https://www.jugantor.com/economics/1203011"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jugantor",
-          "title": "বাংলাদেশে সাইবার হামলায় ৫৭২১ আইপি শনাক্ত - Jugantor",
-          "summary": "বাংলাদেশে সাইবার হামলায় ৫৭২১ আইপি শনাক্ত Jugantor",
-          "url": "https://www.jugantor.com/economics/1203011"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "c8294f2e69707d296ab0c6b64d369cd5"
     },
     {
       "title": "সিলেটে প্রবাসীকল্যাণমন্ত্রীর বাসায় বিস্ফোরণ - ডেইলি সান বাংলা",
