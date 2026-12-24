@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-24T13:05:59.175722+00:00",
-  "updatedAt": "2026-12-24T13:05:59.175722+00:00",
+  "generatedAt": "2026-12-24T13:20:53.256851+00:00",
+  "updatedAt": "2026-12-24T13:20:53.256851+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 51,
-  "failedSourceCount": 4,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 31,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 31,
-  "fallbackWithItemsSourceCount": 23,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 35,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 28,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jugantor",
@@ -122,17 +122,17 @@
     {
       "name": "Bangla Tribune",
       "domain": "banglatribune.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Dhaka Tribune",
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 20,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "New Age",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 29,
+      "fallbackItems": 30,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -272,17 +272,17 @@
     {
       "name": "Dhaka Post",
       "domain": "dhakapost.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bangladesh Pratidin",
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Post",
@@ -633,16 +633,16 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 10,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "GDACS",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 31,
+  "candidateCount": 35,
   "alertItems": [
+    {
+      "title": "একাত্তরের চোখে নাটোরে লাইনচ্যুত দ্রুতযান এক্সপ্রেসের বগি | Train Derailment | Ekattor TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=LxgpOsqepJk",
+      "publisherUrl": "https://www.youtube.com/watch?v=LxgpOsqepJk",
+      "publishedAt": "2026-12-24T13:13:04+00:00",
+      "source": "Ekattor TV",
+      "publisherName": "Ekattor TV",
+      "sourceEvidence": [
+        "Ekattor TV"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ekattor TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=LxgpOsqepJk"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ekattor TV",
+          "title": "একাত্তরের চোখে নাটোরে লাইনচ্যুত দ্রুতযান এক্সপ্রেসের বগি | Train Derailment | Ekattor TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=LxgpOsqepJk"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "aef8471b9479109633e95862a7127dfc"
+    },
     {
       "title": "বাবার হাত ধরে সড়ক পার হচ্ছিল সাত বছরের জোবায়ের, ট্রাকের চাপায় প্রাণ গেল দুজনেরই",
       "summary": "নারায়ণগঞ্জ শহরের চাষাঢ়ায় জেলা পরিষদের ডাকবাংলোর সামনে এ দুর্ঘটনা ঘটে।",
@@ -1027,51 +1058,6 @@
       "alertEventId": "4b849727c4eeb0fc08095eba696008e3"
     },
     {
-      "title": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন | Coxsbazar News | Rohingya Camp | Ekattor TV",
-      "summary": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video Ekattor Television",
-      "link": "https://www.youtube.com/watch?v=MtWms2jqkMc",
-      "publisherUrl": "https://www.youtube.com/watch?v=MtWms2jqkMc",
-      "publishedAt": "2026-12-24T12:05:31+00:00",
-      "source": "Ekattor TV",
-      "publisherName": "Ekattor TV",
-      "sourceEvidence": [
-        "Ekattor TV",
-        "Ekattor Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ekattor TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=MtWms2jqkMc"
-        },
-        {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/video/613"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ekattor TV",
-          "title": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন | Coxsbazar News | Rohingya Camp | Ekattor TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=MtWms2jqkMc"
-        },
-        {
-          "name": "Ekattor Television",
-          "title": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video - Ekattor Television",
-          "summary": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video Ekattor Television",
-          "url": "https://ekattor.tv/video/613",
-          "incidentDateText": "বৃহস্পতিবার (২৪ ডিসেম্বর)",
-          "incidentTimeText": "সকাল ১০টার দিকে",
-          "incidentTimeSource": "Ekattor Television"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "03c6af3af22c8b28779db0c6197fe486"
-    },
-    {
       "title": "বরগুনায় কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে বিএনপি-পুলিশের সংঘর্ষ, অগ্নিসংযোগ",
       "summary": "বরগুনায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে বিএনপি ও পুলিশের দফায় দফায় সংঘর্ষ হয়েছে। বৃহস্পতিবার বেলা সাড়ে ১১টা থেকে ২টা পর্যন্ত সদর রোডসহ বিভিন্ন স্থানে এই সংঘর্ষের ঘটনা ঘটে।",
       "link": "https://www.prothomalo.com/bangladesh/district/uix2ptyaji",
@@ -1101,7 +1087,8 @@
           "name": "Prothom Alo",
           "title": "বরগুনায় কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে বিএনপি-পুলিশের সংঘর্ষ, অগ্নিসংযোগ",
           "summary": "বরগুনায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে বিএনপি ও পুলিশের দফায় দফায় সংঘর্ষ হয়েছে। বৃহস্পতিবার বেলা সাড়ে ১১টা থেকে ২টা পর্যন্ত সদর রোডসহ বিভিন্ন স্থানে এই সংঘর্ষের ঘটনা ঘটে।",
-          "url": "https://www.prothomalo.com/bangladesh/district/uix2ptyaji"
+          "url": "https://www.prothomalo.com/bangladesh/district/uix2ptyaji",
+          "incidentDateText": "২৪ ডিসেম্বর ২০২৬"
         },
         {
           "name": "Dainik Azadi",
@@ -1269,6 +1256,48 @@
       "alertEventId": "acabff9970f6b72ff4570fb80ac2a8ed"
     },
     {
+      "title": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video - Ekattor Television",
+      "summary": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video Ekattor Television",
+      "link": "https://ekattor.tv/video/613",
+      "publisherUrl": "https://ekattor.tv/video/613",
+      "publishedAt": "2026-12-24T08:11:20+00:00",
+      "source": "Ekattor Television",
+      "publisherName": "Ekattor Television",
+      "sourceEvidence": [
+        "Ekattor Television",
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ekattor Television",
+          "url": "https://ekattor.tv/video/613"
+        },
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/ukhiya-kutupalong-registered-camp-fire/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ekattor Television",
+          "title": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video - Ekattor Television",
+          "summary": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video Ekattor Television",
+          "url": "https://ekattor.tv/video/613"
+        },
+        {
+          "name": "Dainik Azadi",
+          "title": "উখিয়ার রেজিস্ট্রার ক্যাম্পে অগ্নিকাণ্ড, নিয়ন্ত্রণে ফায়ার সার্ভিস",
+          "summary": "কক্সবাজারের উখিয়ার কুতুপালং রেজিস্ট্রার ক্যাম্পে ভয়াবহ অগ্নিকাণ্ডের ঘটনা ঘটেছে। বৃহস্পতিবার (২৪ ডিসেম্বর) সকালে উপজেলার রাজাপালং ইউনিয়নের কুতুপালং রেজিস্ট্রার ক্যাম্পের ডি-৪ ব্লকে এ আগুনের সূত্রপাত হয়। খবর পেয়ে ফায়ার সার্ভিসের তিনটি ইউনিট ঘটনাস্থলে পৌঁছে আগুন নিয়ন্ত্রণে কাজ শুরু করেছে। উখিয়া ফায়ার সার্ভিস ও সিভিল ডিফেন্স স্টেশনের স্টেশন কর্মকর্তা মো. সাইদুল ইসলাম অগ্নিকাণ্ডের বিষয়টি নিশ্চিত করেছেন। তিনি […] The post উখিয়ার রেজিস্ট্রার ক্যাম্পে অগ্নিকাণ্ড, নিয়ন্ত্রণে ফায়ার সার্ভিস appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/ukhiya-kutupalong-registered-camp-fire/"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "6dfca26475ab7b5c87799ff8a62f47b7"
+    },
+    {
       "title": "উখিয়ার রোহিঙ্গা ক্যাম্পে ভয়াবহ আগুন, নিয়ন্ত্রণে ৭টি ইউনিট",
       "summary": "কক্সবাজারের উখিয়ায় রোহিঙ্গা ক্যাম্পে ভয়াবহ অগ্নিকাণ্ডের ঘটনা ঘটেছে। আগুন নিয়ন্ত্রণে কাজ করছে ফায়ার সার্ভিসের ৭টি ইউনিট। শেষ খবর পাওয়া পর্যন্ত আগুন এখনো নিয়ন্ত্রণে আনা সম্ভব হয়নি। বৃহস্পতিবার (২৪ ডিসেম্বর) সকাল ১০টার দিকে কুতুপালং-এর রেজিস্ট্রার্ড রোহিঙ্গা ক্যাম্পে এ আগুনের সূত্রপাত হয়। তবে হতাহত কিংবা কীভাবে আগুনের সূত্রপাত তা জানাতে পারেনি ফায়ার সার্ভিস। কুতুপালং রাজাপালং ইউনিয়ন পরিষদের […] The post উখিয়ার রোহিঙ্গা ক্যাম্পে ভয়াবহ আগুন, নিয়ন্ত্রণে ৭টি ইউনিট appeared first on চট্টগ্রাম নিউজ .",
       "link": "https://chattogramnews.com/archives/162968",
@@ -1393,37 +1422,6 @@
       "alertEventId": "10dea6b50e61844f473fc768794f93b7"
     },
     {
-      "title": "উখিয়ার রেজিস্ট্রার ক্যাম্পে অগ্নিকাণ্ড, নিয়ন্ত্রণে ফায়ার সার্ভিস",
-      "summary": "কক্সবাজারের উখিয়ার কুতুপালং রেজিস্ট্রার ক্যাম্পে ভয়াবহ অগ্নিকাণ্ডের ঘটনা ঘটেছে। বৃহস্পতিবার (২৪ ডিসেম্বর) সকালে উপজেলার রাজাপালং ইউনিয়নের কুতুপালং রেজিস্ট্রার ক্যাম্পের ডি-৪ ব্লকে এ আগুনের সূত্রপাত হয়। খবর পেয়ে ফায়ার সার্ভিসের তিনটি ইউনিট ঘটনাস্থলে পৌঁছে আগুন নিয়ন্ত্রণে কাজ শুরু করেছে। উখিয়া ফায়ার সার্ভিস ও সিভিল ডিফেন্স স্টেশনের স্টেশন কর্মকর্তা মো. সাইদুল ইসলাম অগ্নিকাণ্ডের বিষয়টি নিশ্চিত করেছেন। তিনি […] The post উখিয়ার রেজিস্ট্রার ক্যাম্পে অগ্নিকাণ্ড, নিয়ন্ত্রণে ফায়ার সার্ভিস appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/ukhiya-kutupalong-registered-camp-fire/",
-      "publisherUrl": "https://dainikazadi.net/ukhiya-kutupalong-registered-camp-fire/",
-      "publishedAt": "2026-12-24T06:13:49+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/ukhiya-kutupalong-registered-camp-fire/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "উখিয়ার রেজিস্ট্রার ক্যাম্পে অগ্নিকাণ্ড, নিয়ন্ত্রণে ফায়ার সার্ভিস",
-          "summary": "কক্সবাজারের উখিয়ার কুতুপালং রেজিস্ট্রার ক্যাম্পে ভয়াবহ অগ্নিকাণ্ডের ঘটনা ঘটেছে। বৃহস্পতিবার (২৪ ডিসেম্বর) সকালে উপজেলার রাজাপালং ইউনিয়নের কুতুপালং রেজিস্ট্রার ক্যাম্পের ডি-৪ ব্লকে এ আগুনের সূত্রপাত হয়। খবর পেয়ে ফায়ার সার্ভিসের তিনটি ইউনিট ঘটনাস্থলে পৌঁছে আগুন নিয়ন্ত্রণে কাজ শুরু করেছে। উখিয়া ফায়ার সার্ভিস ও সিভিল ডিফেন্স স্টেশনের স্টেশন কর্মকর্তা মো. সাইদুল ইসলাম অগ্নিকাণ্ডের বিষয়টি নিশ্চিত করেছেন। তিনি […] The post উখিয়ার রেজিস্ট্রার ক্যাম্পে অগ্নিকাণ্ড, নিয়ন্ত্রণে ফায়ার সার্ভিস appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/ukhiya-kutupalong-registered-camp-fire/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "6dfca26475ab7b5c87799ff8a62f47b7"
-    },
-    {
       "title": "পটিয়ায় ঈগল বাসের ধাক্কায় নিহত ১",
       "summary": "চট্টগ্রাম-কক্সবাজার মহাসড়কের পটিয়া উপজেলার মনসা চৌমুহনী এলাকায় ঈগল পরিবহনের একটি বাসের সঙ্গে সিএনজিচালিত অটোরিকশার মুখোমুখি সংঘর্ষে শওকত আলম (২৪) নামে এক যুবক নিহত হয়েছেন। এ ঘটনায় অটোরিকশাচালকসহ দুজন গুরুতর আহত হয়েছেন। তাঁদের উদ্ধার করে চট্টগ্রাম মেডিকেল কলেজ (চমেক) হাসপাতালে পাঠানো হয়েছে। আজ বৃহস্পতিবার সকাল সোয়া ৯টার দিকে এ দুর্ঘটনা ঘটে। সংঘর্ষে অটোরিকশাটি দুমড়েমুচড়ে যায়। নিহত […] The post পটিয়ায় ঈগল বাসের ধাক্কায় নিহত ১ appeared first on চট্টগ্রাম নিউজ .",
       "link": "https://chattogramnews.com/archives/162951",
@@ -1453,6 +1451,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "c6972bff5da4f7b80c60eaacecda75bb"
+    },
+    {
+      "title": "বরগুনায় আ.লীগের সঙ্গে পুলিশ-বিএনপির সংঘর্ষ, রণক্ষেত্র শহর - The Financial Express",
+      "summary": "বরগুনায় আ.লীগের সঙ্গে পুলিশ-বিএনপির সংঘর্ষ, রণক্ষেত্র শহর The Financial Express",
+      "link": "https://bangla.thefinancialexpress.com.bd/national/brgunay-aleeger-snge-pulis-bienpir-sngghrsh-rnkshetr-shr",
+      "publisherUrl": "https://bangla.thefinancialexpress.com.bd/national/brgunay-aleeger-snge-pulis-bienpir-sngghrsh-rnkshetr-shr",
+      "publishedAt": "2026-12-23T20:53:00+00:00",
+      "source": "The Financial Express",
+      "publisherName": "The Financial Express",
+      "sourceEvidence": [
+        "The Financial Express"
+      ],
+      "sourceLinks": [
+        {
+          "name": "The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/national/brgunay-aleeger-snge-pulis-bienpir-sngghrsh-rnkshetr-shr"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "The Financial Express",
+          "title": "বরগুনায় আ.লীগের সঙ্গে পুলিশ-বিএনপির সংঘর্ষ, রণক্ষেত্র শহর - The Financial Express",
+          "summary": "বরগুনায় আ.লীগের সঙ্গে পুলিশ-বিএনপির সংঘর্ষ, রণক্ষেত্র শহর The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/national/brgunay-aleeger-snge-pulis-bienpir-sngghrsh-rnkshetr-shr"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "84f94f2528b0fd45fea4f52605773f38"
     },
     {
       "title": "নারায়ণগঞ্জে ট্রান্সফরমার বিস্ফোরণে আটতলা ভবনে অগ্নিকাণ্ড - Risingbd.com",
@@ -1486,6 +1515,37 @@
       "alertEventId": "81666d403bd9fbe8202fcca00e42c90a"
     },
     {
+      "title": "রাজশাহীতে টার্মিনালে দাঁড়িয়ে থাকা বাসে আগুন - Dhaka Tribune Bangla",
+      "summary": "রাজশাহীতে টার্মিনালে দাঁড়িয়ে থাকা বাসে আগুন Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115478/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%A6%E0%A6%BE%E0%A6%81%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115478/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%A6%E0%A6%BE%E0%A6%81%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
+      "publishedAt": "2026-12-23T18:53:33+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115478/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%A6%E0%A6%BE%E0%A6%81%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "রাজশাহীতে টার্মিনালে দাঁড়িয়ে থাকা বাসে আগুন - Dhaka Tribune Bangla",
+          "summary": "রাজশাহীতে টার্মিনালে দাঁড়িয়ে থাকা বাসে আগুন Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115478/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%A6%E0%A6%BE%E0%A6%81%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "cdd12a6590366cc0cc2f76a043defff6"
+    },
+    {
       "title": "সাইবার হামলার ক্ষয়ক্ষতির হিসাব চেয়ে কেন্দ্রীয় ব্যাংকের চিঠি - Dhaka Tribune Bangla",
       "summary": "সাইবার হামলার ক্ষয়ক্ষতির হিসাব চেয়ে কেন্দ্রীয় ব্যাংকের চিঠি Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/economy/115477/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%9F%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%B9%E0%A6%BF%E0%A6%B8%E0%A6%BE%E0%A6%AC-%E0%A6%9A%E0%A7%87%E0%A7%9F%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A7%9F",
@@ -1495,12 +1555,17 @@
       "publisherName": "Dhaka Tribune Bangla",
       "sourceEvidence": [
         "Dhaka Tribune Bangla",
+        "Bangla Tribune",
         "কালের কণ্ঠ"
       ],
       "sourceLinks": [
         {
           "name": "Dhaka Tribune Bangla",
           "url": "https://bangla.dhakatribune.com/economy/115477/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%9F%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%B9%E0%A6%BF%E0%A6%B8%E0%A6%BE%E0%A6%AC-%E0%A6%9A%E0%A7%87%E0%A7%9F%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A7%9F"
+        },
+        {
+          "name": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/business/989390/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%B9%E0%A6%BF%E0%A6%B8%E0%A6%BE%E0%A6%AC-%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%8B"
         },
         {
           "name": "কালের কণ্ঠ",
@@ -1524,14 +1589,26 @@
           "url": "https://bangla.dhakatribune.com/bangladesh/115476/%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AB%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%93%E0%A6%AD%E0%A6%BE%E0%A6%B0-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87"
         },
         {
+          "name": "Bangla Tribune",
+          "title": "সাইবার হামলায় ব্যাংকগুলোর ক্ষতির হিসাব চাইলো বাংলাদেশ ব্যাংক, প্রতিবেদন দিতে হবে দুই কর্মদিবসে - Bangla Tribune",
+          "summary": "সাইবার হামলায় ব্যাংকগুলোর ক্ষতির হিসাব চাইলো বাংলাদেশ ব্যাংক, প্রতিবেদন দিতে হবে দুই কর্মদিবসে Bangla Tribune",
+          "url": "https://www.banglatribune.com/business/989390/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A7%8B%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%B9%E0%A6%BF%E0%A6%B8%E0%A6%BE%E0%A6%AC-%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%8B"
+        },
+        {
           "name": "কালের কণ্ঠ",
           "title": "সাইবার হামলায় ব্যাংকগুলোর ক্ষতির হিসাব চাইল বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
           "summary": "সাইবার হামলায় ব্যাংকগুলোর ক্ষতির হিসাব চাইল বাংলাদেশ ব্যাংক কালের কণ্ঠ",
           "url": "https://www.kalerkantho.com/online/business/2026/12/23/1784156"
+        },
+        {
+          "name": "Bangla Tribune",
+          "title": "সাইবার হামলায় গ্রাহকের হারানো টাকা ফেরত দেবে কে, স্পষ্ট করলো বাংলাদেশ ব্যাংক - Bangla Tribune",
+          "summary": "সাইবার হামলায় গ্রাহকের হারানো টাকা ফেরত দেবে কে, স্পষ্ট করলো বাংলাদেশ ব্যাংক Bangla Tribune",
+          "url": "https://www.banglatribune.com/business/989356/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8B-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AB%E0%A7%87%E0%A6%B0%E0%A6%A4-%E0%A6%A6%E0%A7%87%E0%A6%AC%E0%A7%87-%E0%A6%95%E0%A7%87"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "c547d3144534739721dd35ad5b91e90d"
+      "corroborationCount": 3,
+      "alertEventId": "ae81d7b90fc32dc3abc6f49b856fee80"
     },
     {
       "title": "মিরসরাইয়ে আগুনে পুড়ে ছাই দুটি দোকান, ক্ষতি সাড়ে ৭ লাখ টাকা",
@@ -1565,10 +1642,10 @@
       "alertEventId": "03e35661a23b17baf842c4cafa397e79"
     },
     {
-      "title": "সাইবার হামলায় দেশের বাইরে টাকা পাচার হয়নি: অর্থমন্ত্রী",
-      "summary": "অর্থমন্ত্রী আমির খসরু মাহমুদ চৌধুরী বলেছেন, ‘সাইবার হামলায় দেশের বাইরে কোনো টাকা পাচার হয়নি। হ্যাকিংয়ের মাধ্যমে অভ্যন্তরীণ কিছু টাকা খোয়া গেছে। চিন্তার কিছু নেই।’ বাংলাদেশ হাউস বিল্ডিং ফাইন্যান্স করপোরেশনের বার্ষিক ব্যবস্থাপক সম্মেলনে বুধবার (২৩ ডিসেম্বর) এ কথা জানান তিনি। এ সময় বিশ্বের অনেক দেশের তুলনায় বাংলাদেশের ব্যাংকিং সিকিউরিটি ব্যবস্থা ভালো বলে দাবি করেন অর্থমন্ত্রী। তিনি ...",
-      "link": "https://chandpurtimes.com/%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%ac%e0%a6%be%e0%a6%b0-%e0%a6%b9%e0%a6%be%e0%a6%ae%e0%a6%b2%e0%a6%be%e0%a7%9f-%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a7%87%e0%a6%b0-%e0%a6%ac%e0%a6%be%e0%a6%87%e0%a6%b0/",
-      "publisherUrl": "https://chandpurtimes.com/%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%ac%e0%a6%be%e0%a6%b0-%e0%a6%b9%e0%a6%be%e0%a6%ae%e0%a6%b2%e0%a6%be%e0%a7%9f-%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a7%87%e0%a6%b0-%e0%a6%ac%e0%a6%be%e0%a6%87%e0%a6%b0/",
+      "title": "সাইবার হামলায় দেশের বাইরে টাকা পাচার হয়নি: অর্থমন্ত্রী - Chandpur Times",
+      "summary": "সাইবার হামলায় দেশের বাইরে টাকা পাচার হয়নি: অর্থমন্ত্রী Chandpur Times",
+      "link": "https://chandpurtimes.com/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%B0/",
+      "publisherUrl": "https://chandpurtimes.com/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%B0/",
       "publishedAt": "2026-12-23T15:54:54+00:00",
       "source": "Chandpur Times",
       "publisherName": "Chandpur Times",
@@ -1578,7 +1655,7 @@
       "sourceLinks": [
         {
           "name": "Chandpur Times",
-          "url": "https://chandpurtimes.com/%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%ac%e0%a6%be%e0%a6%b0-%e0%a6%b9%e0%a6%be%e0%a6%ae%e0%a6%b2%e0%a6%be%e0%a7%9f-%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a7%87%e0%a6%b0-%e0%a6%ac%e0%a6%be%e0%a6%87%e0%a6%b0/"
+          "url": "https://chandpurtimes.com/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%B0/"
         }
       ],
       "category": "Bangladesh",
@@ -1587,13 +1664,13 @@
       "sourceStories": [
         {
           "name": "Chandpur Times",
-          "title": "সাইবার হামলায় দেশের বাইরে টাকা পাচার হয়নি: অর্থমন্ত্রী",
-          "summary": "অর্থমন্ত্রী আমির খসরু মাহমুদ চৌধুরী বলেছেন, ‘সাইবার হামলায় দেশের বাইরে কোনো টাকা পাচার হয়নি। হ্যাকিংয়ের মাধ্যমে অভ্যন্তরীণ কিছু টাকা খোয়া গেছে। চিন্তার কিছু নেই।’ বাংলাদেশ হাউস বিল্ডিং ফাইন্যান্স করপোরেশনের বার্ষিক ব্যবস্থাপক সম্মেলনে বুধবার (২৩ ডিসেম্বর) এ কথা জানান তিনি। এ সময় বিশ্বের অনেক দেশের তুলনায় বাংলাদেশের ব্যাংকিং সিকিউরিটি ব্যবস্থা ভালো বলে দাবি করেন অর্থমন্ত্রী। তিনি ...",
-          "url": "https://chandpurtimes.com/%e0%a6%b8%e0%a6%be%e0%a6%87%e0%a6%ac%e0%a6%be%e0%a6%b0-%e0%a6%b9%e0%a6%be%e0%a6%ae%e0%a6%b2%e0%a6%be%e0%a7%9f-%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a7%87%e0%a6%b0-%e0%a6%ac%e0%a6%be%e0%a6%87%e0%a6%b0/"
+          "title": "সাইবার হামলায় দেশের বাইরে টাকা পাচার হয়নি: অর্থমন্ত্রী - Chandpur Times",
+          "summary": "সাইবার হামলায় দেশের বাইরে টাকা পাচার হয়নি: অর্থমন্ত্রী Chandpur Times",
+          "url": "https://chandpurtimes.com/%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%B0/"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "218127a74ac6a604b74340a2cf5c8ecd"
+      "alertEventId": "267dd9f81d365fb87c930db976a8d1fb"
     },
     {
       "title": "গাজীপুরে সড়ক দুর্ঘটনায় নিহতদের পরিবার ও আহতরা পেল ২ কোটি ১৬ লাখ টাকা - ডেইলি সান বাংলা",
