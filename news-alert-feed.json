@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-24T23:41:06.336670+00:00",
-  "updatedAt": "2026-12-24T23:41:06.336670+00:00",
+  "generatedAt": "2026-12-24T23:55:48.293475+00:00",
+  "updatedAt": "2026-12-24T23:55:48.293475+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
-  "directHealthySourceCount": 19,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 20,
   "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 36,
+  "directFailedSourceCount": 35,
   "fallbackOnlySourceCount": 33,
   "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 8,
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 3,
+      "fallbackItems": 2,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -212,24 +212,9 @@
     {
       "name": "BSS",
       "domain": "bssnews.net",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "UNB",
-      "domain": "unb.com.bd",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -238,6 +223,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "UNB",
+      "domain": "unb.com.bd",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 20,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Risingbd",
@@ -362,24 +362,9 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 415",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Daily Inqilab",
-      "domain": "dailyinqilab.com",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -388,6 +373,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Daily Inqilab",
+      "domain": "dailyinqilab.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Barta24",
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -559,7 +559,7 @@
       "domain": "sangbad.net.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "feed redirected outside its publisher domain",
+      "directError": "<urlopen error timed out>",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 10,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -874,6 +874,37 @@
       "alertEventId": "13bd81e39e2e83a58e2e69bb7e02971d"
     },
     {
+      "title": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ - দৈনিক ইনকিলাব",
+      "summary": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ দৈনিক ইনকিলাব",
+      "link": "https://dailyinqilab.com/bangladesh/article/978757",
+      "publisherUrl": "https://dailyinqilab.com/bangladesh/article/978757",
+      "publishedAt": "2026-12-24T18:11:23+00:00",
+      "source": "দৈনিক ইনকিলাব",
+      "publisherName": "দৈনিক ইনকিলাব",
+      "sourceEvidence": [
+        "দৈনিক ইনকিলাব"
+      ],
+      "sourceLinks": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/article/978757"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ - দৈনিক ইনকিলাব",
+          "summary": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/article/978757"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9f4e5f9f07ae50e88731ef9e078cea52"
+    },
+    {
       "title": "যাত্রীবাহী ট্রেনের পাঁচ বগি লাইনচ্যুত, দুর্ঘটনা নাকি নাশকতা? | Natore | Bangladesh Railway | Rtv",
       "summary": "নাটোরে নাশকতার কারণে ট্রেন দুর্ঘটনা: ১২ ট্রেনের যাত্রা বাতিল Banglanews24",
       "link": "https://www.youtube.com/watch?v=offul-YIptw",
@@ -909,88 +940,11 @@
           "name": "Banglanews24",
           "title": "নাটোরে নাশকতার কারণে ট্রেন দুর্ঘটনা: ১২ ট্রেনের যাত্রা বাতিল - Banglanews24",
           "summary": "নাটোরে নাশকতার কারণে ট্রেন দুর্ঘটনা: ১২ ট্রেনের যাত্রা বাতিল Banglanews24",
-          "url": "https://banglanews24.com/saradesh/news/bd/1701867.details",
-          "incidentDateText": "২৪ ডিসেম্বর",
-          "locationText": "ট্রেনের যাত্রা বাতিল উপজেলা, নাটোর, পঞ্চগড়, বাংলাদেশ"
+          "url": "https://banglanews24.com/saradesh/news/bd/1701867.details"
         }
       ],
       "corroborationCount": 2,
       "alertEventId": "3610fd63817af93a1c3ff767912034b1"
-    },
-    {
-      "title": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক - Ekattor Television",
-      "summary": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক Ekattor Television",
-      "link": "https://ekattor.tv/news/353661",
-      "publisherUrl": "https://ekattor.tv/news/353661",
-      "publishedAt": "2026-12-24T15:35:35+00:00",
-      "source": "Ekattor Television",
-      "publisherName": "Ekattor Television",
-      "sourceEvidence": [
-        "Ekattor Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/news/353661"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ekattor Television",
-          "title": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক - Ekattor Television",
-          "summary": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক Ekattor Television",
-          "url": "https://ekattor.tv/news/353661"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f8fe3979141fa8fdeb7c6878fe751cc7"
-    },
-    {
-      "title": "বরগুনায় সংঘর্ষ, পুলিশসহ আহত ৪০|1343099 - bd-pratidin.com",
-      "summary": "বরগুনায় সংঘর্ষ, পুলিশসহ আহত ৪০|1343099 bd-pratidin.com",
-      "link": "https://www.bd-pratidin.com/printnews/1343099",
-      "publisherUrl": "https://www.bd-pratidin.com/printnews/1343099",
-      "publishedAt": "2026-12-24T13:55:00+00:00",
-      "source": "bd-pratidin.com",
-      "publisherName": "bd-pratidin.com",
-      "sourceEvidence": [
-        "bd-pratidin.com",
-        "Bonik Barta"
-      ],
-      "sourceLinks": [
-        {
-          "name": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1343099"
-        },
-        {
-          "name": "Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/W9ETUrUO5Wzt4YDR"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "bd-pratidin.com",
-          "title": "বরগুনায় সংঘর্ষ, পুলিশসহ আহত ৪০|1343099 - bd-pratidin.com",
-          "summary": "বরগুনায় সংঘর্ষ, পুলিশসহ আহত ৪০|1343099 bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1343099"
-        },
-        {
-          "name": "Bonik Barta",
-          "title": "বরগুনায় পুলিশের সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ - Bonik Barta",
-          "summary": "বরগুনায় পুলিশের সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/W9ETUrUO5Wzt4YDR",
-          "incidentDateText": "২৫ ডিসেম্বর ২০২৬",
-          "locationText": "সীমান্ত এলাকা"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "9f3e2d6dc7536e4a2b48e3d4e88882c9"
     },
     {
       "title": "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে আগুন - Dhaka Tribune Bangla",
@@ -1079,20 +1033,20 @@
       "alertEventId": "3dddfecede8997129e676bd8b6731587"
     },
     {
-      "title": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-      "summary": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
-      "link": "https://www.bssnews.net/bangla/national/373034",
-      "publisherUrl": "https://www.bssnews.net/bangla/national/373034",
-      "publishedAt": "2026-12-24T10:35:00+00:00",
-      "source": "BSS",
-      "publisherName": "BSS",
+      "title": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন - United News of Bangladesh",
+      "summary": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন United News of Bangladesh",
+      "link": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005",
+      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005",
+      "publishedAt": "2026-12-24T11:12:00+00:00",
+      "source": "UNB",
+      "publisherName": "UNB",
       "sourceEvidence": [
-        "BSS"
+        "UNB"
       ],
       "sourceLinks": [
         {
-          "name": "BSS",
-          "url": "https://www.bssnews.net/bangla/national/373034"
+          "name": "UNB",
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005"
         }
       ],
       "category": "Bangladesh",
@@ -1100,14 +1054,17 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "BSS",
-          "title": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-          "summary": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
-          "url": "https://www.bssnews.net/bangla/national/373034"
+          "name": "UNB",
+          "title": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন - United News of Bangladesh",
+          "summary": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন United News of Bangladesh",
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005",
+          "incidentDateText": "বৃহস্পতিবার (২৪ ডিসেম্বর)",
+          "incidentTimeText": "সকাল ১১টার দিকে",
+          "incidentTimeSource": "UNB"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "d1f76b9cb9195ebced7e5db543e07abc"
+      "alertEventId": "6cc3f160fd35756b95e1d2a5dbf8f03e"
     },
     {
       "title": "পাকিস্তানে জানাজার নামাজে আত্মঘাতী হামলা, নিহত অন্তত ২৭ - dhakapost.com",
@@ -1141,20 +1098,20 @@
       "alertEventId": "fc0e42d460610022b70ccd51d7fc18d7"
     },
     {
-      "title": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video - Ekattor Television",
-      "summary": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video Ekattor Television",
-      "link": "https://ekattor.tv/video/613",
-      "publisherUrl": "https://ekattor.tv/video/613",
-      "publishedAt": "2026-12-24T08:11:20+00:00",
-      "source": "Ekattor Television",
-      "publisherName": "Ekattor Television",
+      "title": "ট্রাম্পের দাবি যুক্তরাষ্ট্র ও ইসরায়েলের ইরানে আবার হামলার তাৎক্ষণিক পরিকল্পনা নেই | Trump | UNB - United News of Bangladesh",
+      "summary": "ট্রাম্পের দাবি যুক্তরাষ্ট্র ও ইসরায়েলের ইরানে আবার হামলার তাৎক্ষণিক পরিকল্পনা নেই | Trump | UNB United News of Bangladesh",
+      "link": "https://unb.com.bd/video/10420/%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0-%E0%A6%93-%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A7%8E%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE-%E0%A6%A8%E0%A7%87%E0%A6%87---Trump---UNB",
+      "publisherUrl": "https://unb.com.bd/video/10420/%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0-%E0%A6%93-%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A7%8E%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE-%E0%A6%A8%E0%A7%87%E0%A6%87---Trump---UNB",
+      "publishedAt": "2026-12-24T09:12:00+00:00",
+      "source": "UNB",
+      "publisherName": "UNB",
       "sourceEvidence": [
-        "Ekattor Television"
+        "UNB"
       ],
       "sourceLinks": [
         {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/video/613"
+          "name": "UNB",
+          "url": "https://unb.com.bd/video/10420/%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0-%E0%A6%93-%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A7%8E%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE-%E0%A6%A8%E0%A7%87%E0%A6%87---Trump---UNB"
         }
       ],
       "category": "Bangladesh",
@@ -1162,14 +1119,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Ekattor Television",
-          "title": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video - Ekattor Television",
-          "summary": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video Ekattor Television",
-          "url": "https://ekattor.tv/video/613"
+          "name": "UNB",
+          "title": "ট্রাম্পের দাবি যুক্তরাষ্ট্র ও ইসরায়েলের ইরানে আবার হামলার তাৎক্ষণিক পরিকল্পনা নেই | Trump | UNB - United News of Bangladesh",
+          "summary": "ট্রাম্পের দাবি যুক্তরাষ্ট্র ও ইসরায়েলের ইরানে আবার হামলার তাৎক্ষণিক পরিকল্পনা নেই | Trump | UNB United News of Bangladesh",
+          "url": "https://unb.com.bd/video/10420/%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0-%E0%A6%93-%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A7%8E%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE-%E0%A6%A8%E0%A7%87%E0%A6%87---Trump---UNB"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "03c6af3af22c8b28779db0c6197fe486"
+      "alertEventId": "44c6da1f5344f1c849d7a67ee71a5ef3"
     },
     {
       "title": "নলডাঙ্গায় ট্রেন দুর্ঘটনা : পশ্চিমাঞ্চলের ১২ ট্রেনের যাত্রা বাতিল - dhakapost.com",
@@ -1296,6 +1253,37 @@
       "alertEventId": "35c7599a8824d68c78cd284bfea420af"
     },
     {
+      "title": "সাইবার হামলায় গ্রাহকের আমানত সুরক্ষিত, দাবি বাংলাদেশ ব্যাংকের - দৈনিক ইনকিলাব",
+      "summary": "সাইবার হামলায় গ্রাহকের আমানত সুরক্ষিত, দাবি বাংলাদেশ ব্যাংকের দৈনিক ইনকিলাব",
+      "link": "https://dailyinqilab.com/economy/news/978464",
+      "publisherUrl": "https://dailyinqilab.com/economy/news/978464",
+      "publishedAt": "2026-12-24T07:10:44+00:00",
+      "source": "দৈনিক ইনকিলাব",
+      "publisherName": "দৈনিক ইনকিলাব",
+      "sourceEvidence": [
+        "দৈনিক ইনকিলাব"
+      ],
+      "sourceLinks": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/economy/news/978464"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "সাইবার হামলায় গ্রাহকের আমানত সুরক্ষিত, দাবি বাংলাদেশ ব্যাংকের - দৈনিক ইনকিলাব",
+          "summary": "সাইবার হামলায় গ্রাহকের আমানত সুরক্ষিত, দাবি বাংলাদেশ ব্যাংকের দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/economy/news/978464"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "10dea6b50e61844f473fc768794f93b7"
+    },
+    {
       "title": "মাদারীপুরে সংঘর্ষের গুলিতে আহত কিশোরের মৃত্যু - Banglanews24",
       "summary": "মাদারীপুরে সংঘর্ষের গুলিতে আহত কিশোরের মৃত্যু Banglanews24",
       "link": "https://banglanews24.com/politics/news/bd/1701809.details",
@@ -1325,6 +1313,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "7ae5f3a7cd3fb88041d53aad8c29f6fa"
+    },
+    {
+      "title": "বরগুনায় পুলিশের সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ - Bonik Barta",
+      "summary": "বরগুনায় পুলিশের সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ Bonik Barta",
+      "link": "https://bonikbarta.com/bangladesh/W9ETUrUO5Wzt4YDR",
+      "publisherUrl": "https://bonikbarta.com/bangladesh/W9ETUrUO5Wzt4YDR",
+      "publishedAt": "2026-12-24T06:41:00+00:00",
+      "source": "Bonik Barta",
+      "publisherName": "Bonik Barta",
+      "sourceEvidence": [
+        "Bonik Barta"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/W9ETUrUO5Wzt4YDR"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Bonik Barta",
+          "title": "বরগুনায় পুলিশের সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ - Bonik Barta",
+          "summary": "বরগুনায় পুলিশের সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/W9ETUrUO5Wzt4YDR"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9f3e2d6dc7536e4a2b48e3d4e88882c9"
     },
     {
       "title": "পটিয়ায় ঈগল বাসের ধাক্কায় নিহত ১",
