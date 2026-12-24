@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-24T06:55:54.248532+00:00",
-  "updatedAt": "2026-12-24T06:55:54.248532+00:00",
+  "generatedAt": "2026-12-24T07:06:14.422845+00:00",
+  "updatedAt": "2026-12-24T07:06:14.422845+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 46,
-  "failedSourceCount": 9,
-  "directHealthySourceCount": 12,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 43,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 7,
+  "healthySourceCount": 47,
+  "failedSourceCount": 8,
+  "directHealthySourceCount": 10,
+  "fallbackHealthySourceCount": 37,
+  "directFailedSourceCount": 45,
+  "fallbackOnlySourceCount": 37,
+  "fallbackWithItemsSourceCount": 29,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Daily Observer",
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 18,
+      "fallbackItems": 14,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -693,31 +693,31 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 3,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 7,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -842,6 +842,38 @@
   ],
   "candidateCount": 34,
   "alertItems": [
+    {
+      "title": "মাদারীপুরে আ’লীগের সংঘর্ষ: চারদিন পর গুলিবিদ্ধ কিশোরের মৃত্যু",
+      "summary": "মাদারীপুরের রাজৈরের উত্তর টেকেরহাট এলাকায় গত ১৯ ডিসেম্বর কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের সঙ্গে আইনশৃঙ্খলা...",
+      "link": "https://www.jagonews24.com/country/news/1193398",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1193398",
+      "publishedAt": "2026-12-24T07:04:03+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1193398"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "মাদারীপুরে আ’লীগের সংঘর্ষ: চারদিন পর গুলিবিদ্ধ কিশোরের মৃত্যু",
+          "summary": "মাদারীপুরের রাজৈরের উত্তর টেকেরহাট এলাকায় গত ১৯ ডিসেম্বর কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের সঙ্গে আইনশৃঙ্খলা...",
+          "url": "https://www.jagonews24.com/country/news/1193398",
+          "incidentDateText": "১৯ ডিসেম্বর"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "faaab7caa33d73b8c26c37550edff1fa"
+    },
     {
       "title": "এক ব্যাংক থেকেই প্রায় ৪ হাজার এমএফএস হিসাবে অর্থ স্থানান্তর",
       "summary": "সাইবার হামলায় কয়েকটি ব্যাংকের গ্রাহকের অর্থ এমএফএসে সরিয়ে নগদ উত্তোলন করা হয়েছে। ১৪টি প্রতিষ্ঠান শনাক্ত ও ১৩টির সার্ভারে বিঘ্ন পাওয়া গেছে বলে জানিয়েছে বাংলাদেশ ব্যাংক।",
@@ -1185,8 +1217,7 @@
           "name": "Jago News 24",
           "title": "রাজশাহীতে টার্মিনালে দাঁড়িয়ে থাকা বাসে আগুন, পুড়ে ছাই সুইটির স্বপ্ন",
           "summary": "রাজশাহীতে টার্মিনালে দাঁড়িয়ে থাকা বাসে আগুন, পুড়ে ছাই সুইটির স্বপ্ন",
-          "url": "https://www.jagonews24.com/country/news/1193301",
-          "incidentDateText": "বুধবার (২৩ ডিসেম্বর)"
+          "url": "https://www.jagonews24.com/country/news/1193301"
         }
       ],
       "corroborationCount": 1,
@@ -1455,16 +1486,10 @@
           "title": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত যুবকের মৃত্যু - United News of Bangladesh",
           "summary": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত যুবকের মৃত্যু United News of Bangladesh",
           "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81/116999"
-        },
-        {
-          "name": "UNB",
-          "title": "কেরানীগঞ্জে বো/মা তৈরির সময় বি/স্ফো/রণ, যুবকের কবজি বিচ্ছিন্ন | Bomb Blast | UNB - United News of Bangladesh",
-          "summary": "কেরানীগঞ্জে বো/মা তৈরির সময় বি/স্ফো/রণ, যুবকের কবজি বিচ্ছিন্ন | Bomb Blast | UNB United News of Bangladesh",
-          "url": "https://unb.com.bd/video/10404/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A7%8B-%E0%A6%AE%E0%A6%BE-%E0%A6%A4%E0%A7%88%E0%A6%B0%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%9F-%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B-%E0%A6%B0%E0%A6%A3,-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%AC%E0%A6%9C%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A8---Bomb-Blast---UNB"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "2bd41a77b1076a8e967549bd8a927230"
+      "alertEventId": "10bf06793464e9ef74ce9894cf330f41"
     },
     {
       "title": "ফেনীতে বাংলাদেশ শিশু একাডেমির স্টোর রুমে আগুন, নাশকতার অভিযোগ - Risingbd.com",
