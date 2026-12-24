@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-24T09:31:33.062309+00:00",
-  "updatedAt": "2026-12-24T09:31:33.062309+00:00",
+  "generatedAt": "2026-12-24T09:35:56.981004+00:00",
+  "updatedAt": "2026-12-24T09:35:56.981004+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 7,
+  "healthySourceCount": 47,
+  "failedSourceCount": 8,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 27,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 27,
+  "fallbackWithItemsSourceCount": 21,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 12,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "New Age",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 26,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -257,17 +257,17 @@
     {
       "name": "Samakal",
       "domain": "samakal.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Post",
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -377,17 +377,17 @@
     {
       "name": "Daily Inqilab",
       "domain": "dailyinqilab.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Barta24",
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -512,24 +512,9 @@
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Daily Janakantha",
-      "domain": "dailyjanakantha.com",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -538,6 +523,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Daily Janakantha",
+      "domain": "dailyjanakantha.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dainik Azadi",
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "BD24Live",
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Chandpur Times",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 15,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 41,
+  "candidateCount": 36,
   "alertItems": [
     {
       "title": "বরগুনায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে বিএনপির সংঘর্ষ | Barguna Clash | Ekattor TV",
@@ -860,10 +860,6 @@
           "url": "https://www.youtube.com/watch?v=Sqv0J--RAXo"
         },
         {
-          "name": "Ekattor TV ·",
-          "url": "https://www.youtube.com/watch?v=10qUHtGfEIU"
-        },
-        {
           "name": "Jago News 24",
           "url": "https://www.jagonews24.com/country/news/1193436"
         }
@@ -877,12 +873,6 @@
           "title": "বরগুনায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে বিএনপির সংঘর্ষ | Barguna Clash | Ekattor TV",
           "summary": "",
           "url": "https://www.youtube.com/watch?v=Sqv0J--RAXo"
-        },
-        {
-          "name": "Ekattor TV",
-          "title": "জেলা বিএনপির কার্যালয় ভা'ঙচুর | Barguna clash | Ekattor TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=10qUHtGfEIU"
         },
         {
           "name": "Jago News 24",
@@ -928,39 +918,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "2370e4f675db115990b4ae22151e9c73"
-    },
-    {
-      "title": "পেরেকবিদ্ধ তক্তা ফেলে পথরোধ করে দুই ট্রাকে আগুন",
-      "summary": "নাটোরের লালপুরে একরাতে তিনটি স্থানে সহিংস ঘটনার খবর পাওয়া গেছে। কোথাও ককটেল বিস্ফোরণ, কোথাও ফাঁকা গুলি আবার কোথাও পাথরবোঝাই দুটি ট্রাকে অগ্নিসংযোগ করেছে দুর্বৃত্তরা...",
-      "link": "https://www.jagonews24.com/country/news/1193447",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1193447",
-      "publishedAt": "2026-12-24T09:06:35+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1193447"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "পেরেকবিদ্ধ তক্তা ফেলে পথরোধ করে দুই ট্রাকে আগুন",
-          "summary": "নাটোরের লালপুরে একরাতে তিনটি স্থানে সহিংস ঘটনার খবর পাওয়া গেছে। কোথাও ককটেল বিস্ফোরণ, কোথাও ফাঁকা গুলি আবার কোথাও পাথরবোঝাই দুটি ট্রাকে অগ্নিসংযোগ করেছে দুর্বৃত্তরা...",
-          "url": "https://www.jagonews24.com/country/news/1193447",
-          "incidentDateText": "বৃহস্পতিবার (২৪ ডিসেম্বর)",
-          "locationText": "লালপুর ইউনিয়নের মাধবপুর গ্রামে, খায়েরের বটতলা বাঁধাপুকুর এলাকায়"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ee3d5967e8307027348057eb89e1eb70"
     },
     {
       "title": "মতিঝিলে আওয়ামী সন্ত্রাসীদের চারটি ককটেল বিস্ফোরণ | Dhaka | Motijheel | Somoy TV",
@@ -1071,13 +1028,17 @@
           "name": "Ekattor Television",
           "title": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video - Ekattor Television",
           "summary": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video Ekattor Television",
-          "url": "https://ekattor.tv/video/613"
+          "url": "https://ekattor.tv/video/613",
+          "incidentDateText": "বৃহস্পতিবার (২৪ ডিসেম্বর)",
+          "incidentTimeText": "সকাল ১০টার দিকে",
+          "incidentTimeSource": "Ekattor Television"
         },
         {
           "name": "Dainik Azadi",
           "title": "উখিয়ার রেজিস্ট্রার ক্যাম্পে অগ্নিকাণ্ড, নিয়ন্ত্রণে ফায়ার সার্ভিস",
           "summary": "কক্সবাজারের উখিয়ার কুতুপালং রেজিস্ট্রার ক্যাম্পে ভয়াবহ অগ্নিকাণ্ডের ঘটনা ঘটেছে। বৃহস্পতিবার (২৪ ডিসেম্বর) সকালে উপজেলার রাজাপালং ইউনিয়নের কুতুপালং রেজিস্ট্রার ক্যাম্পের ডি-৪ ব্লকে এ আগুনের সূত্রপাত হয়। খবর পেয়ে ফায়ার সার্ভিসের তিনটি ইউনিট ঘটনাস্থলে পৌঁছে আগুন নিয়ন্ত্রণে কাজ শুরু করেছে। উখিয়া ফায়ার সার্ভিস ও সিভিল ডিফেন্স স্টেশনের স্টেশন কর্মকর্তা মো. সাইদুল ইসলাম অগ্নিকাণ্ডের বিষয়টি নিশ্চিত করেছেন। তিনি […] The post উখিয়ার রেজিস্ট্রার ক্যাম্পে অগ্নিকাণ্ড, নিয়ন্ত্রণে ফায়ার সার্ভিস appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/ukhiya-kutupalong-registered-camp-fire/"
+          "url": "https://dainikazadi.net/ukhiya-kutupalong-registered-camp-fire/",
+          "incidentDateText": "বৃহস্পতিবার (২৪ ডিসেম্বর)"
         }
       ],
       "corroborationCount": 2,
@@ -1206,48 +1167,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "35c7599a8824d68c78cd284bfea420af"
-    },
-    {
-      "title": "সাইবার হামলায় গ্রাহকের আমানত সুরক্ষিত, দাবি বাংলাদেশ ব্যাংকের - দৈনিক ইনকিলাব",
-      "summary": "সাইবার হামলায় গ্রাহকের আমানত সুরক্ষিত, দাবি বাংলাদেশ ব্যাংকের দৈনিক ইনকিলাব",
-      "link": "https://dailyinqilab.com/economy/news/978464",
-      "publisherUrl": "https://dailyinqilab.com/economy/news/978464",
-      "publishedAt": "2026-12-24T07:10:44+00:00",
-      "source": "দৈনিক ইনকিলাব",
-      "publisherName": "দৈনিক ইনকিলাব",
-      "sourceEvidence": [
-        "দৈনিক ইনকিলাব",
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/economy/news/978464"
-        },
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/video/business/bbuvk1n5v6"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "সাইবার হামলায় গ্রাহকের আমানত সুরক্ষিত, দাবি বাংলাদেশ ব্যাংকের - দৈনিক ইনকিলাব",
-          "summary": "সাইবার হামলায় গ্রাহকের আমানত সুরক্ষিত, দাবি বাংলাদেশ ব্যাংকের দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/economy/news/978464"
-        },
-        {
-          "name": "Prothom Alo",
-          "title": "সাইবার হামলায় ক্ষতির হিসাব চেয়ে বাংলাদেশ ব্যাংকের চিঠি",
-          "summary": "",
-          "url": "https://www.prothomalo.com/video/business/bbuvk1n5v6"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "7806aaed57021c6a88e301f741c6f94c"
     },
     {
       "title": "জামালপুর জেলা খাদ্য নিয়ন্ত্রক কার্যালয়ের প্রধান ফটকে আগুন",
@@ -1405,6 +1324,37 @@
       "alertEventId": "c6972bff5da4f7b80c60eaacecda75bb"
     },
     {
+      "title": "সাইবার হামলায় ক্ষতির হিসাব চেয়ে বাংলাদেশ ব্যাংকের চিঠি",
+      "summary": "",
+      "link": "https://www.prothomalo.com/video/business/bbuvk1n5v6",
+      "publisherUrl": "https://www.prothomalo.com/video/business/bbuvk1n5v6",
+      "publishedAt": "2026-12-24T05:45:00+00:00",
+      "source": "Prothom Alo",
+      "publisherName": "Prothom Alo",
+      "sourceEvidence": [
+        "Prothom Alo"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/video/business/bbuvk1n5v6"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Prothom Alo",
+          "title": "সাইবার হামলায় ক্ষতির হিসাব চেয়ে বাংলাদেশ ব্যাংকের চিঠি",
+          "summary": "",
+          "url": "https://www.prothomalo.com/video/business/bbuvk1n5v6"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "7806aaed57021c6a88e301f741c6f94c"
+    },
+    {
       "title": "সিলেটে টার্মিনালে দাঁড় করিয়ে রাখা দুটি বাসে আগুন",
       "summary": "",
       "link": "https://www.prothomalo.com/video/bangladesh/k94nvyzc56",
@@ -1434,37 +1384,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "070b03b9fb16a0b05c09d6c06594f985"
-    },
-    {
-      "title": "রেললাইন উপড়ে ফেলায় নাটোরে ট্রেন দুর্ঘটনা",
-      "summary": "রেললাইন উপড়ে ফেলায় নাটোরে ট্রেন দুর্ঘটনা",
-      "link": "https://www.jagonews24.com/country/news/1193340",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1193340",
-      "publishedAt": "2026-12-24T04:39:29+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1193340"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "রেললাইন উপড়ে ফেলায় নাটোরে ট্রেন দুর্ঘটনা",
-          "summary": "রেললাইন উপড়ে ফেলায় নাটোরে ট্রেন দুর্ঘটনা",
-          "url": "https://www.jagonews24.com/country/news/1193340"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "c8f0d7cac8f6d1b6cc25778e2acf2250"
     },
     {
       "title": "নাটোরে ট্রেনের পাঁচটি বগি লাইনচ্যুত, উত্তরবঙ্গের সঙ্গে সারা দেশের রেল যোগাযোগ বন্ধ",
@@ -1731,17 +1650,12 @@
       "source": "Banglanews24",
       "publisherName": "Banglanews24",
       "sourceEvidence": [
-        "Banglanews24",
-        "bdnews24.com"
+        "Banglanews24"
       ],
       "sourceLinks": [
         {
           "name": "Banglanews24",
           "url": "https://www.banglanews24.com/economics-business/news/bd/1701677.details"
-        },
-        {
-          "name": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/business/pf1lsfkydr"
         }
       ],
       "category": "Bangladesh",
@@ -1753,16 +1667,10 @@
           "title": "সাইবার হামলায় গ্রাহকের টাকা বেহাত হলে ব্যাংক দেবে: বাংলাদেশ ব্যাংক - Banglanews24",
           "summary": "সাইবার হামলায় গ্রাহকের টাকা বেহাত হলে ব্যাংক দেবে: বাংলাদেশ ব্যাংক Banglanews24",
           "url": "https://www.banglanews24.com/economics-business/news/bd/1701677.details"
-        },
-        {
-          "name": "bdnews24.com",
-          "title": "সাইবার হামলা: খোয়া যাওয়া টাকা ‘ব্যাংকিং চ্যানেলেই আছে’, বলছে বাংলাদেশ ব্যাংক - bdnews24.com",
-          "summary": "সাইবার হামলা: খোয়া যাওয়া টাকা ‘ব্যাংকিং চ্যানেলেই আছে’, বলছে বাংলাদেশ ব্যাংক bdnews24.com",
-          "url": "https://bangla.bdnews24.com/business/pf1lsfkydr"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "4ee5d10da0261c0001feb09ef1212670"
+      "corroborationCount": 1,
+      "alertEventId": "15a365fd9660bddb3b59dd16e820774d"
     },
     {
       "title": "ফেনীতে বাংলাদেশ শিশু একাডেমির স্টোর রুমে আগুন, নাশকতার অভিযোগ - Risingbd.com",
