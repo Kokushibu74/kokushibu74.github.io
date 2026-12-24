@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-24T01:25:54.593294+00:00",
-  "updatedAt": "2026-12-24T01:25:54.593294+00:00",
+  "generatedAt": "2026-12-24T01:40:46.830953+00:00",
+  "updatedAt": "2026-12-24T01:40:46.830953+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 51,
-  "failedSourceCount": 4,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
   "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 32,
+  "fallbackHealthySourceCount": 35,
   "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 32,
-  "fallbackWithItemsSourceCount": 24,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 27,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -227,17 +227,17 @@
     {
       "name": "UNB",
       "domain": "unb.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 18,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Risingbd",
@@ -257,17 +257,17 @@
     {
       "name": "Samakal",
       "domain": "samakal.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Dhaka Post",
@@ -437,32 +437,32 @@
     {
       "name": "Desh Rupantor",
       "domain": "deshrupantor.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Ajker Patrika",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 3,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
@@ -752,17 +752,17 @@
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 32,
+  "candidateCount": 33,
   "alertItems": [
     {
       "title": "রাজশাহীতে টার্মিনালে দাঁড়িয়ে থাকা বাসে আগুন, পুড়ে ছাই সুইটির স্বপ্ন",
@@ -1086,6 +1086,43 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "218127a74ac6a604b74340a2cf5c8ecd"
+    },
+    {
+      "title": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত যুবকের মৃত্যু - United News of Bangladesh",
+      "summary": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত যুবকের মৃত্যু United News of Bangladesh",
+      "link": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81/116999",
+      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81/116999",
+      "publishedAt": "2026-12-23T13:35:00+00:00",
+      "source": "UNB",
+      "publisherName": "UNB",
+      "sourceEvidence": [
+        "UNB"
+      ],
+      "sourceLinks": [
+        {
+          "name": "UNB",
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81/116999"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "UNB",
+          "title": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত যুবকের মৃত্যু - United News of Bangladesh",
+          "summary": "কেরানীগঞ্জে ককটেল বিস্ফোরণে আহত যুবকের মৃত্যু United News of Bangladesh",
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81/116999"
+        },
+        {
+          "name": "UNB",
+          "title": "কেরানীগঞ্জে বো/মা তৈরির সময় বি/স্ফো/রণ, যুবকের কবজি বিচ্ছিন্ন | Bomb Blast - United News of Bangladesh",
+          "summary": "কেরানীগঞ্জে বো/মা তৈরির সময় বি/স্ফো/রণ, যুবকের কবজি বিচ্ছিন্ন | Bomb Blast United News of Bangladesh",
+          "url": "https://unb.com.bd/video/10404/%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A7%8B-%E0%A6%AE%E0%A6%BE-%E0%A6%A4%E0%A7%88%E0%A6%B0%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%9F-%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B-%E0%A6%B0%E0%A6%A3,-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%AC%E0%A6%9C%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A8---Bomb-Blast---UNB"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b13d8ed4b4e6365305f99a3e8214a0ff"
     },
     {
       "title": "ফেনীতে বাংলাদেশ শিশু একাডেমির স্টোর রুমে আগুন, নাশকতার অভিযোগ - Risingbd.com",
@@ -1500,37 +1537,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "ade99be8253c8788d3ac68538462eae0"
-    },
-    {
-      "title": "একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ",
-      "summary": "ধানের স্তূপের জায়গাটুকু এখন কালো ছাইয়ে ঢাকা। পোড়া ধানের শিষ আর খড়ের অবশিষ্টাংশের ভেতর থেকে তখনো বেরিয়ে আসছে ধোঁয়া। অল্প দূরে ছোট একটি কুঁড়েঘর। সেখানে স্ত্রী, দুই সন্তান ও মাকে নিয়ে বসবাস করেন কৃষক মো. সরোয়ার উদ্দিন। যে জমিতে ছয় মাসের পরিশ্রমে ফলানো ধান স্তূপ করে রেখেছিলেন, সেখানে এখন শুধু ছাই। মাত্র ১৪ দিন আগে […] The post একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/paddy-stack-fire-chattogram/",
-      "publisherUrl": "https://dainikazadi.net/paddy-stack-fire-chattogram/",
-      "publishedAt": "2026-12-23T04:00:22+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/paddy-stack-fire-chattogram/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ",
-          "summary": "ধানের স্তূপের জায়গাটুকু এখন কালো ছাইয়ে ঢাকা। পোড়া ধানের শিষ আর খড়ের অবশিষ্টাংশের ভেতর থেকে তখনো বেরিয়ে আসছে ধোঁয়া। অল্প দূরে ছোট একটি কুঁড়েঘর। সেখানে স্ত্রী, দুই সন্তান ও মাকে নিয়ে বসবাস করেন কৃষক মো. সরোয়ার উদ্দিন। যে জমিতে ছয় মাসের পরিশ্রমে ফলানো ধান স্তূপ করে রেখেছিলেন, সেখানে এখন শুধু ছাই। মাত্র ১৪ দিন আগে […] The post একের পর এক কৃষকের ধানে আগুন দিচ্ছে কারা, নাশকতা নাকি বিরোধ appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/paddy-stack-fire-chattogram/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0d3e9f5624835b0e043bb01414119bb0"
     },
     {
       "title": "মন্ত্রী আরিফুল হক চৌধুরীর বাড়ির সামনে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
