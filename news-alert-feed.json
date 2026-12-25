@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-25T09:14:45.482580+00:00",
-  "updatedAt": "2026-12-25T09:14:45.482580+00:00",
+  "generatedAt": "2026-12-25T09:25:52.557771+00:00",
+  "updatedAt": "2026-12-25T09:25:52.557771+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 26,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 28,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -242,17 +242,17 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Samakal",
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 2,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 20,
+  "candidateCount": 18,
   "alertItems": [
     {
       "title": "সাতক্ষীরার কালিগঞ্জে কৃষকদল নেতার বাড়িতে ককটেল হামলা #satkhira #cocktail #boom #jamunatv",
@@ -1003,22 +1003,17 @@
       "alertEventId": "8b15b999539324ee5c7fe150754c93f0"
     },
     {
-      "title": "শরীয়তপুরে সড়কের পাশে রাখা দুই বাসে গভীর রাতে অগ্নিসংযোগ",
-      "summary": "রাতে দরজা-জানালা বন্ধ করে সড়কের পাশে বাস দুটি রেখে আশপাশে নিজেদের বাড়িতে যান পরিবহনশ্রমিকেরা। গভীর রাতে বাস দুটিতে আগুন লাগে।",
-      "link": "https://www.prothomalo.com/bangladesh/district/94qxm2j7kv",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/94qxm2j7kv",
-      "publishedAt": "2026-12-25T05:05:38+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
+      "title": "শরীয়তপুরে থেমে থাকা দুই বাসে আগুন",
+      "summary": "শরীয়তপুরে থেমে থাকা দুই বাসে আগুন",
+      "link": "https://www.jagonews24.com/country/news/1193664",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1193664",
+      "publishedAt": "2026-12-25T03:02:59+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
       "sourceEvidence": [
-        "Prothom Alo",
         "Jago News 24"
       ],
       "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/94qxm2j7kv"
-        },
         {
           "name": "Jago News 24",
           "url": "https://www.jagonews24.com/country/news/1193664"
@@ -1028,14 +1023,6 @@
       "alertScope": "bangladesh",
       "isBreaking": true,
       "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "শরীয়তপুরে সড়কের পাশে রাখা দুই বাসে গভীর রাতে অগ্নিসংযোগ",
-          "summary": "রাতে দরজা-জানালা বন্ধ করে সড়কের পাশে বাস দুটি রেখে আশপাশে নিজেদের বাড়িতে যান পরিবহনশ্রমিকেরা। গভীর রাতে বাস দুটিতে আগুন লাগে।",
-          "url": "https://www.prothomalo.com/bangladesh/district/94qxm2j7kv",
-          "incidentDateText": "২৫ ডিসেম্বর ২০২৬",
-          "locationText": "গোলার বাজার এলাকা, বলে জানান নড়িয়া থানার"
-        },
         {
           "name": "Jago News 24",
           "title": "শরীয়তপুরে থেমে থাকা দুই বাসে আগুন",
@@ -1047,7 +1034,7 @@
           "locationText": "গোলার বাজার এলাকায়, নড়িয়া থানার, মধ্যরাতে গোলার বাজারে"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "alertEventId": "6f5ea44aa3eec1f7e4a2b7a3eec1a2c9"
     },
     {
@@ -1172,43 +1159,11 @@
           "name": "Ekattor Television",
           "title": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক - Ekattor Television",
           "summary": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক Ekattor Television",
-          "url": "https://ekattor.tv/news/353661",
-          "incidentDateText": "২৪ ডিসেম্বর"
+          "url": "https://ekattor.tv/news/353661"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "f8fe3979141fa8fdeb7c6878fe751cc7"
-    },
-    {
-      "title": "বরগুনায় সংঘর্ষ, পুলিশসহ আহত ৪০|1343099 - bd-pratidin.com",
-      "summary": "বরগুনায় সংঘর্ষ, পুলিশসহ আহত ৪০|1343099 bd-pratidin.com",
-      "link": "https://www.bd-pratidin.com/printnews/1343099",
-      "publisherUrl": "https://www.bd-pratidin.com/printnews/1343099",
-      "publishedAt": "2026-12-24T13:55:00+00:00",
-      "source": "bd-pratidin.com",
-      "publisherName": "bd-pratidin.com",
-      "sourceEvidence": [
-        "bd-pratidin.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1343099"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "bd-pratidin.com",
-          "title": "বরগুনায় সংঘর্ষ, পুলিশসহ আহত ৪০|1343099 - bd-pratidin.com",
-          "summary": "বরগুনায় সংঘর্ষ, পুলিশসহ আহত ৪০|1343099 bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1343099"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "26ea2858f7ccee973d63378370a817fd"
     },
     {
       "title": "কক্সবাজারে ২ ঘণ্টার ব্যবধানে দুই রোহিঙ্গা ক্যাম্পে আগুন, পুড়ল ৬৩০ বসতি - Ajker Patrika",
@@ -1235,7 +1190,10 @@
           "name": "Ajker Patrika",
           "title": "কক্সবাজারে ২ ঘণ্টার ব্যবধানে দুই রোহিঙ্গা ক্যাম্পে আগুন, পুড়ল ৬৩০ বসতি - Ajker Patrika",
           "summary": "কক্সবাজারে ২ ঘণ্টার ব্যবধানে দুই রোহিঙ্গা ক্যাম্পে আগুন, পুড়ল ৬৩০ বসতি Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/coxs-bazar/ajp6dqb3qqrn7"
+          "url": "https://www.ajkerpatrika.com/bangladesh/coxs-bazar/ajp6dqb3qqrn7",
+          "incidentDateText": "২৪ ডিসেম্বর ২০২৬",
+          "incidentTimeText": "বিকেল ৫টার দিকে",
+          "incidentTimeSource": "Ajker Patrika"
         }
       ],
       "corroborationCount": 1,
