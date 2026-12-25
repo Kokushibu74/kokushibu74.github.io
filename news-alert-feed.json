@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-25T14:55:51.757217+00:00",
-  "updatedAt": "2026-12-25T14:55:51.757217+00:00",
+  "generatedAt": "2026-12-25T15:10:47.572611+00:00",
+  "updatedAt": "2026-12-25T15:10:47.572611+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
   "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 33,
+  "fallbackHealthySourceCount": 36,
   "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 33,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 6,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 28,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -137,17 +137,17 @@
     {
       "name": "Dhaka Tribune",
       "domain": "dhakatribune.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "The Business Standard",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 19,
+      "fallbackItems": 18,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -317,17 +317,17 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Channel 24",
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "The Business Post",
@@ -633,16 +633,16 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 10,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "GDACS",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 3,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,8 +840,88 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 28,
+  "candidateCount": 29,
   "alertItems": [
+    {
+      "title": "ভূমি অফিসে দুর্বৃত্তের আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র",
+      "summary": "নরসিংদীর পলাশে ভূমি অফিসে অগ্নিসংযোগের ঘটনা ঘটেছে। এতে অফিসে থাকা গুরুত্বপূর্ণ নথিপত্র, প্রয়োজনীয় কাগজপত্র, কম্পিউটারসহ বেশ কিছু আসবাবপত্র পুড়ে ক্ষতিগ্রস্ত...",
+      "link": "https://www.jagonews24.com/country/news/1193870",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1193870",
+      "publishedAt": "2026-12-25T14:58:24+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24",
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1193870"
+        },
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "ভূমি অফিসে দুর্বৃত্তের আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র",
+          "summary": "নরসিংদীর পলাশে ভূমি অফিসে অগ্নিসংযোগের ঘটনা ঘটেছে। এতে অফিসে থাকা গুরুত্বপূর্ণ নথিপত্র, প্রয়োজনীয় কাগজপত্র, কম্পিউটারসহ বেশ কিছু আসবাবপত্র পুড়ে ক্ষতিগ্রস্ত...",
+          "url": "https://www.jagonews24.com/country/news/1193870",
+          "incidentDateText": "বৃহস্পতিবার (২৪ ডিসেম্বর)",
+          "incidentTimeText": "রাত আনুমানিক ৩টার দিকে",
+          "incidentTimeSource": "Jago News 24",
+          "locationText": "ডাংগা ইউনিয়ন, পলাশ থানার, এঘটনায় থানায়"
+        },
+        {
+          "name": "Ajker Patrika",
+          "title": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র - Ajker Patrika",
+          "summary": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp",
+          "incidentDateText": "২৫ ডিসেম্বর ২০২৬",
+          "incidentTimeText": "রাত ৩টার দিকে",
+          "incidentTimeSource": "Ajker Patrika"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "780a3c238a4a75a20fdc823c4d0ab30b"
+    },
+    {
+      "title": "বরগুনায় কার্যক্রম নিষিদ্ধ দলের নেতার বাড়িতে আগুন #barguna #bargunanews #ekattortv",
+      "summary": "",
+      "link": "https://www.youtube.com/shorts/VorRxWNnf5A",
+      "publisherUrl": "https://www.youtube.com/shorts/VorRxWNnf5A",
+      "publishedAt": "2026-12-25T14:56:21+00:00",
+      "source": "Ekattor TV",
+      "publisherName": "Ekattor TV",
+      "sourceEvidence": [
+        "Ekattor TV"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ekattor TV · YouTube",
+          "url": "https://www.youtube.com/shorts/VorRxWNnf5A"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ekattor TV",
+          "title": "বরগুনায় কার্যক্রম নিষিদ্ধ দলের নেতার বাড়িতে আগুন #barguna #bargunanews #ekattortv",
+          "summary": "",
+          "url": "https://www.youtube.com/shorts/VorRxWNnf5A"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "c8520234c3b691b589383f9428d5fd32"
+    },
     {
       "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে প্রাণ গেল বিএনপি কর্মীর | DBC NEWS",
       "summary": "শরীয়তপুরের নড়িয়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের মিছিল থেকে নিক্ষেপ করা ককটেলের বিস্ফোরণে বিএনপির এক কর্মী নিহত হয়েছেন।",
@@ -887,20 +967,25 @@
       "alertEventId": "67f02ccb28148cae738b61df2ef86996"
     },
     {
-      "title": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র - Ajker Patrika",
-      "summary": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp",
-      "publishedAt": "2026-12-25T14:49:55+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
+      "title": "ফটিকছড়িতে মসজিদ চালু নিয়ে সংঘর্ষে বিএনপি নেতা নাছির উদ্দিন নিহত#ChattogramNews #Fatikchhari",
+      "summary": "",
+      "link": "https://www.youtube.com/shorts/q08zK4K70dw",
+      "publisherUrl": "https://www.youtube.com/shorts/q08zK4K70dw",
+      "publishedAt": "2026-12-25T14:49:02+00:00",
+      "source": "RTV News",
+      "publisherName": "RTV News",
       "sourceEvidence": [
-        "Ajker Patrika"
+        "RTV News",
+        "Jamuna TV"
       ],
       "sourceLinks": [
         {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp"
+          "name": "RTV News · YouTube",
+          "url": "https://www.youtube.com/shorts/q08zK4K70dw"
+        },
+        {
+          "name": "Jamuna TV ·",
+          "url": "https://www.youtube.com/watch?v=bIKVAeS-4Qo"
         }
       ],
       "category": "Bangladesh",
@@ -908,17 +993,20 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Ajker Patrika",
-          "title": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র - Ajker Patrika",
-          "summary": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp",
-          "incidentDateText": "২৫ ডিসেম্বর ২০২৬",
-          "incidentTimeText": "রাত ৩টার দিকে",
-          "incidentTimeSource": "Ajker Patrika"
+          "name": "RTV News",
+          "title": "ফটিকছড়িতে মসজিদ চালু নিয়ে সংঘর্ষে বিএনপি নেতা নাছির উদ্দিন নিহত#ChattogramNews #Fatikchhari",
+          "summary": "",
+          "url": "https://www.youtube.com/shorts/q08zK4K70dw"
+        },
+        {
+          "name": "Jamuna TV",
+          "title": "চার বছর ধরে বন্ধ মসজিদ খুলতেই সংঘর্ষ; বিএনপি কর্মী নিহত | Chattogram Clash | News | Jamuna TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=bIKVAeS-4Qo"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "780a3c238a4a75a20fdc823c4d0ab30b"
+      "corroborationCount": 2,
+      "alertEventId": "74aa520df30a52336c06f0a0e5660019"
     },
     {
       "title": "কক্সবাজারে আগুনের পর ট্রাঙ্কে মিলল আড়াই বছরের শিশুর মরদেহ",
@@ -952,48 +1040,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "e718d866ff52bd8ea2b99c5c640d9aa1"
-    },
-    {
-      "title": "চার বছর ধরে বন্ধ মসজিদ খুলতেই সংঘর্ষ; বিএনপি কর্মী নিহত | Chattogram Clash | News | Jamuna TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=bIKVAeS-4Qo",
-      "publisherUrl": "https://www.youtube.com/watch?v=bIKVAeS-4Qo",
-      "publishedAt": "2026-12-25T14:00:32+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
-      "sourceEvidence": [
-        "Jamuna TV",
-        "RTV News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=bIKVAeS-4Qo"
-        },
-        {
-          "name": "RTV News ·",
-          "url": "https://www.youtube.com/shorts/Ycd4yNsFcg8"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna TV",
-          "title": "চার বছর ধরে বন্ধ মসজিদ খুলতেই সংঘর্ষ; বিএনপি কর্মী নিহত | Chattogram Clash | News | Jamuna TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=bIKVAeS-4Qo"
-        },
-        {
-          "name": "RTV News",
-          "title": "ফটিকছড়িতে মসজিদ খোলা কেন্দ্র করে সংঘর্ষে বিএনপি নেতা নি/হত #BangladeshNews #Fatikchhari #Chattogram",
-          "summary": "",
-          "url": "https://www.youtube.com/shorts/Ycd4yNsFcg8"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "907849eafdb7ba3911d86444fc113e20"
     },
     {
       "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ. লীগের সঙ্গে বিএনপির দফায় দফায় সংঘর্ষ | Shariatpur| AL| BNP| Jamuna TV",
@@ -1058,37 +1104,6 @@
       "alertEventId": "a3e0076643c068d2784d893241942cb6"
     },
     {
-      "title": "সাইবার হামলায় লুট হওয়া অর্থ দেশের বাইরে যায়নি: আমীর খসরু #BangladeshNews #AmirKhosru",
-      "summary": "",
-      "link": "https://www.youtube.com/shorts/X-5EDTDo6eo",
-      "publisherUrl": "https://www.youtube.com/shorts/X-5EDTDo6eo",
-      "publishedAt": "2026-12-25T12:25:00+00:00",
-      "source": "RTV News",
-      "publisherName": "RTV News",
-      "sourceEvidence": [
-        "RTV News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "RTV News · YouTube",
-          "url": "https://www.youtube.com/shorts/X-5EDTDo6eo"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "RTV News",
-          "title": "সাইবার হামলায় লুট হওয়া অর্থ দেশের বাইরে যায়নি: আমীর খসরু #BangladeshNews #AmirKhosru",
-          "summary": "",
-          "url": "https://www.youtube.com/shorts/X-5EDTDo6eo"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "5fac83c9822c596a86d9bebd933edb22"
-    },
-    {
       "title": "বাংলাদেশ আমদানি না করায় ভারতে পেঁয়াজের দামে ধস, আন্দোলনে চাষিরা - Channel 24",
       "summary": "বাংলাদেশ আমদানি না করায় ভারতে পেঁয়াজের দামে ধস, আন্দোলনে চাষিরা Channel 24",
       "link": "https://www.channel24bd.tv/international/article/367079/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%86%E0%A6%AE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%81%E0%A7%9F%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A7%E0%A6%B8-%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B7%E0%A6%BF%E0%A6%B0%E0%A6%BE",
@@ -1118,6 +1133,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "88dc1f2b2cfe06b3b5f09cfbdb886d50"
+    },
+    {
+      "title": "চট্টগ্রামে এমপি এরশাদ উল্লাহর বাসার সামনে ককটেল নিক্ষেপ - Dhaka Tribune Bangla",
+      "summary": "চট্টগ্রামে এমপি এরশাদ উল্লাহর বাসার সামনে ককটেল নিক্ষেপ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115582/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF-%E0%A6%8F%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A6-%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B9%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115582/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF-%E0%A6%8F%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A6-%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B9%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2",
+      "publishedAt": "2026-12-25T11:05:49+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115582/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF-%E0%A6%8F%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A6-%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B9%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "চট্টগ্রামে এমপি এরশাদ উল্লাহর বাসার সামনে ককটেল নিক্ষেপ - Dhaka Tribune Bangla",
+          "summary": "চট্টগ্রামে এমপি এরশাদ উল্লাহর বাসার সামনে ককটেল নিক্ষেপ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115582/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF-%E0%A6%8F%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A6-%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B9%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1fd81bcb549fd8b8edaaba3aee83e779"
     },
     {
       "title": "ফটিকছড়িতে মসজিদ নিয়ে দ্বন্দ্ব, সংঘর্ষে বিএনপি নেতা নিহত, ওসিসহ আহত অনেকে",
@@ -1160,68 +1206,6 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "33e99e3ad2187ed91438d10467dfe1e8"
-    },
-    {
-      "title": "নাটোরে আবার ট্রেন লাইনচ্যুত, উত্তরাঞ্চলের সঙ্গে রেল যোগাযোগ বন্ধ",
-      "summary": "নাটোরের নলডাঙ্গায় আবার ট্রেন লাইনচ্যুত হয়েছে। এতে উত্তরাঞ্চলের সঙ্গে সারা দেশের রেল যোগাযোগ বন্ধ হয়ে গেছে।",
-      "link": "https://www.prothomalo.com/bangladesh/district/68eqh7ka8k",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/68eqh7ka8k",
-      "publishedAt": "2026-12-25T11:01:06+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
-      "sourceEvidence": [
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/68eqh7ka8k"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "নাটোরে আবার ট্রেন লাইনচ্যুত, উত্তরাঞ্চলের সঙ্গে রেল যোগাযোগ বন্ধ",
-          "summary": "নাটোরের নলডাঙ্গায় আবার ট্রেন লাইনচ্যুত হয়েছে। এতে উত্তরাঞ্চলের সঙ্গে সারা দেশের রেল যোগাযোগ বন্ধ হয়ে গেছে।",
-          "url": "https://www.prothomalo.com/bangladesh/district/68eqh7ka8k"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b85ce30ecebc60fda070714251d64563"
-    },
-    {
-      "title": "মানিকগঞ্জে সাবেক এমপি মমতাজের গ্রামের বাড়িতে হামলা–ভাঙচুর ও অগ্নিসংযোগ",
-      "summary": "",
-      "link": "https://www.prothomalo.com/bangladesh/district/jjgstotw4f",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/jjgstotw4f",
-      "publishedAt": "2026-12-25T10:55:07+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
-      "sourceEvidence": [
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/jjgstotw4f"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "মানিকগঞ্জে সাবেক এমপি মমতাজের গ্রামের বাড়িতে হামলা–ভাঙচুর ও অগ্নিসংযোগ",
-          "summary": "",
-          "url": "https://www.prothomalo.com/bangladesh/district/jjgstotw4f"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "efa42fc692524932773cf3a70b319d24"
     },
     {
       "title": "বাংলাদেশ আমদানি না করায় পেঁয়াজের দামে ধস, আন্দোলনের হুমকি ভারতের চাষিদের - Jugantor",
@@ -1348,37 +1332,6 @@
       "alertEventId": "cd52c534720ac9ec1d3bf6dbb2222c79"
     },
     {
-      "title": "নাটোরে একই স্থানে ফের ট্রেন লাইনচ্যুত, বন্ধ উত্তরাঞ্চলের রেল যোগাযোগ - dhakapost.com",
-      "summary": "নাটোরে একই স্থানে ফের ট্রেন লাইনচ্যুত, বন্ধ উত্তরাঞ্চলের রেল যোগাযোগ dhakapost.com",
-      "link": "https://www.dhakapost.com/country/507927",
-      "publisherUrl": "https://www.dhakapost.com/country/507927",
-      "publishedAt": "2026-12-25T10:03:38+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/507927"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "নাটোরে একই স্থানে ফের ট্রেন লাইনচ্যুত, বন্ধ উত্তরাঞ্চলের রেল যোগাযোগ - dhakapost.com",
-          "summary": "নাটোরে একই স্থানে ফের ট্রেন লাইনচ্যুত, বন্ধ উত্তরাঞ্চলের রেল যোগাযোগ dhakapost.com",
-          "url": "https://www.dhakapost.com/country/507927"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "8dbcbcc0354bf58f39a4dfad90ddc088"
-    },
-    {
       "title": "বাংলাদেশ আমদানি না করায় ভারতে পেঁয়াজের দামে ভয়াবহ ধস - dhakapost.com",
       "summary": "বাংলাদেশ আমদানি না করায় ভারতে পেঁয়াজের দামে ভয়াবহ ধস dhakapost.com",
       "link": "https://www.dhakapost.com/international/507926",
@@ -1441,6 +1394,37 @@
       "alertEventId": "6ee8f68681e995bad557cdd43e979a4d"
     },
     {
+      "title": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা - Dhaka Tribune Bangla",
+      "summary": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE",
+      "publishedAt": "2026-12-25T08:04:40+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা - Dhaka Tribune Bangla",
+          "summary": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "ab1862d900e2d3873b9344c75e2d3f0c"
+    },
+    {
       "title": "রাঙ্গুনিয়ায় বাস-মোটরসাইকেল সংঘর্ষে যুবক নিহত",
       "summary": "রাঙ্গুনিয়ায় পাহাড়িকা পরিবহনের একটি বাসের সঙ্গে মোটরসাইকেলের মুখোমুখি সংঘর্ষে জোবায়ের (২৫) নামের এক যুবক নিহত হয়েছেন। এ ঘটনায় আরও দুজন গুরুতর আহত হয়েছেন। শুক্রবার (২৫ ডিসেম্বর) সকাল ১০টার দিকে চট্টগ্রাম-রাঙামাটি আঞ্চলিক মহাসড়কের রাণীরহাট ঠান্ডাছড়ি গ্যাস পাম্প এলাকায় এ দুর্ঘটনা ঘটে। নিহত জোবায়ের রাঙ্গুনিয়ার ৫ নম্বর পারুয়া ইউনিয়নের জঙ্গল পারুয়া এলাকার ৬ নম্বর ওয়ার্ডের বাসিন্দা বলে […] The post রাঙ্গুনিয়ায় বাস-মোটরসাইকেল সংঘর্ষে যুবক নিহত appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/rangunia-bus-motorcycle-collision-youth-killed/",
@@ -1470,6 +1454,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "4b5b63b245f9df5e5d7f6c11acf01648"
+    },
+    {
+      "title": "শরীয়তপুরে গভীর রাতে ২ বাসে অগ্নিসংযোগ - Dhaka Tribune Bangla",
+      "summary": "শরীয়তপুরে গভীর রাতে ২ বাসে অগ্নিসংযোগ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115562/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%97%E0%A6%AD%E0%A7%80%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115562/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%97%E0%A6%AD%E0%A7%80%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97",
+      "publishedAt": "2026-12-25T05:34:54+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115562/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%97%E0%A6%AD%E0%A7%80%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "শরীয়তপুরে গভীর রাতে ২ বাসে অগ্নিসংযোগ - Dhaka Tribune Bangla",
+          "summary": "শরীয়তপুরে গভীর রাতে ২ বাসে অগ্নিসংযোগ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115562/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%97%E0%A6%AD%E0%A7%80%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "5c220f4a4132250ec84b50cf2e0ead86"
     },
     {
       "title": "ব্যারিস্টার ফুয়াদের বাড়িতে হামলার প্রতিবাদে বরিশালে বিক্ষোভ-মশাল মিছিল - dhakapost.com",
@@ -1627,20 +1642,20 @@
       "alertEventId": "f8fe3979141fa8fdeb7c6878fe751cc7"
     },
     {
-      "title": "ঢাকা-মাওয়া এক্সপ্রেসওয়েতে মোটরসাইকেল দুর্ঘটনা, নিহত ১ - Barta 24",
-      "summary": "ঢাকা-মাওয়া এক্সপ্রেসওয়েতে মোটরসাইকেল দুর্ঘটনা, নিহত ১ Barta 24",
-      "link": "https://barta24.com/details/national/353934",
-      "publisherUrl": "https://barta24.com/details/national/353934",
-      "publishedAt": "2026-12-24T14:57:00+00:00",
-      "source": "Barta 24",
-      "publisherName": "Barta 24",
+      "title": "খুলনায় ওয়ার্ড বিএনপির কার্যালয়ে পেট্রোল ঢেলে আগুন - Dhaka Tribune Bangla",
+      "summary": "খুলনায় ওয়ার্ড বিএনপির কার্যালয়ে পেট্রোল ঢেলে আগুন Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115545/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%A2%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115545/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%A2%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
+      "publishedAt": "2026-12-24T15:32:53+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
       "sourceEvidence": [
-        "Barta 24"
+        "Dhaka Tribune Bangla"
       ],
       "sourceLinks": [
         {
-          "name": "Barta 24",
-          "url": "https://barta24.com/details/national/353934"
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115545/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%A2%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
         }
       ],
       "category": "Bangladesh",
@@ -1648,14 +1663,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Barta 24",
-          "title": "ঢাকা-মাওয়া এক্সপ্রেসওয়েতে মোটরসাইকেল দুর্ঘটনা, নিহত ১ - Barta 24",
-          "summary": "ঢাকা-মাওয়া এক্সপ্রেসওয়েতে মোটরসাইকেল দুর্ঘটনা, নিহত ১ Barta 24",
-          "url": "https://barta24.com/details/national/353934"
+          "name": "Dhaka Tribune Bangla",
+          "title": "খুলনায় ওয়ার্ড বিএনপির কার্যালয়ে পেট্রোল ঢেলে আগুন - Dhaka Tribune Bangla",
+          "summary": "খুলনায় ওয়ার্ড বিএনপির কার্যালয়ে পেট্রোল ঢেলে আগুন Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115545/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%A2%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "af3dd236eb9452e6bea800e206db6518"
+      "alertEventId": "2b4ba006083b87b740d673df97abd8aa"
     }
   ]
 }
