@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-25T10:20:58.225442+00:00",
-  "updatedAt": "2026-12-25T10:20:58.225442+00:00",
+  "generatedAt": "2026-12-25T10:36:00.824108+00:00",
+  "updatedAt": "2026-12-25T10:36:00.824108+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 32,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 32,
-  "fallbackWithItemsSourceCount": 24,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 18,
+  "fallbackHealthySourceCount": 37,
+  "directFailedSourceCount": 37,
+  "fallbackOnlySourceCount": 37,
+  "fallbackWithItemsSourceCount": 28,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -272,17 +272,17 @@
     {
       "name": "Dhaka Post",
       "domain": "dhakapost.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bangladesh Pratidin",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 27,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 27,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -437,17 +437,17 @@
     {
       "name": "Desh Rupantor",
       "domain": "deshrupantor.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "The Daily Ittefaq",
@@ -467,17 +467,17 @@
     {
       "name": "Ajker Patrika",
       "domain": "ajkerpatrika.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Manab Zamin",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error timed out>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 2,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,8 +840,76 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 16,
+  "candidateCount": 10,
   "alertItems": [
+    {
+      "title": "মাদারীপুরে দু’পক্ষের সংঘর্ষে টেঁটাবিদ্ধসহ আহত ১৬",
+      "summary": "মাদারীপুরে জমি নিয়ে বিরোধের জেরে দু’পক্ষের সংঘর্ষে দুইজন টেঁটাবিদ্ধসহ ১৬ জন আহত হয়েছেন। এদের মধ্যে তিনজনকে গুরুতর অবস্থায় ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে...",
+      "link": "https://www.jagonews24.com/country/news/1193785",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1193785",
+      "publishedAt": "2026-12-25T10:32:57+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1193785"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "মাদারীপুরে দু’পক্ষের সংঘর্ষে টেঁটাবিদ্ধসহ আহত ১৬",
+          "summary": "মাদারীপুরে জমি নিয়ে বিরোধের জেরে দু’পক্ষের সংঘর্ষে দুইজন টেঁটাবিদ্ধসহ ১৬ জন আহত হয়েছেন। এদের মধ্যে তিনজনকে গুরুতর অবস্থায় ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে...",
+          "url": "https://www.jagonews24.com/country/news/1193785",
+          "incidentDateText": "শুক্রবার (২৫ ডিসেম্বর)",
+          "locationText": "কালিকাপুর ইউনিয়নে, মাদারীপুর, মাদারীপুর সদর উপজেলার, চরনাচনা গ্রামে"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9fdabf91bebadf79781477b87e516e84"
+    },
+    {
+      "title": "পটুয়াখালীতে আ’লীগ-ছাত্রলীগের আট নেতার বাড়িতে হামলা-ভাঙচুর",
+      "summary": "পটুয়াখালীতে আওয়ামী লীগ ও ছাত্রলীগের আট নেতার বসতবাড়িতে হামলা, ভাঙচুর ও লুটপাটের অভিযোগ উঠেছে...",
+      "link": "https://www.jagonews24.com/country/news/1193783",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1193783",
+      "publishedAt": "2026-12-25T10:25:26+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1193783"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "পটুয়াখালীতে আ’লীগ-ছাত্রলীগের আট নেতার বাড়িতে হামলা-ভাঙচুর",
+          "summary": "পটুয়াখালীতে আওয়ামী লীগ ও ছাত্রলীগের আট নেতার বসতবাড়িতে হামলা, ভাঙচুর ও লুটপাটের অভিযোগ উঠেছে...",
+          "url": "https://www.jagonews24.com/country/news/1193783",
+          "incidentDateText": "বৃহস্পতিবার (২৪ ডিসেম্বর)",
+          "incidentTimeText": "রাত ১০টার দিকে",
+          "incidentTimeSource": "Jago News 24",
+          "locationText": "পর থেকে সদর উপজেলার, বিভিন্ন এলাকায়, করে লোকজন বিভিন্ন এলাকায়, পৌরসভার বড় চৌরাস্তা এলাকায়, মাদারবুনিয়া ইউনিয়নের চালিতাবুনিয়া গ্রামে"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "d8169f496e4e0415426750c5704304b3"
+    },
     {
       "title": "এমপি এরশাদ উল্লাহর বাসার সামনে ‘ককটেল হামলা’",
       "summary": "চট্টগ্রাম মহানগর বিএনপির আহ্বায়ক ও চট্টগ্রাম-৮ আসনের সংসদ সদস্য এরশাদ উল্লাহর পাঁচলাইশের বাসার সামনে ককটেল হামলার ঘটনা...",
@@ -903,37 +971,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "34e76a61057cc02155d30a91fa669383"
-    },
-    {
-      "title": "সাতক্ষীরার কালিগঞ্জে কৃষকদল নেতার বাড়িতে ককটেল হামলা #satkhira #cocktail #boom #jamunatv",
-      "summary": "",
-      "link": "https://www.youtube.com/shorts/p7WDFTdqoDY",
-      "publisherUrl": "https://www.youtube.com/shorts/p7WDFTdqoDY",
-      "publishedAt": "2026-12-25T09:08:05+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
-      "sourceEvidence": [
-        "Jamuna TV"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/shorts/p7WDFTdqoDY"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna TV",
-          "title": "সাতক্ষীরার কালিগঞ্জে কৃষকদল নেতার বাড়িতে ককটেল হামলা #satkhira #cocktail #boom #jamunatv",
-          "summary": "",
-          "url": "https://www.youtube.com/shorts/p7WDFTdqoDY"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "3d6b635fc44ac2c07d483563b659d094"
     },
     {
       "title": "লকডাউন সংঘর্ষ প্রাণহানি: কোন পথে গোপালগঞ্জ?",
@@ -1129,224 +1166,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "dafcd858ab2579746c9adf40c4932f0b"
-    },
-    {
-      "title": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ - দৈনিক ইনকিলাব",
-      "summary": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ দৈনিক ইনকিলাব",
-      "link": "https://dailyinqilab.com/bangladesh/article/978757",
-      "publisherUrl": "https://dailyinqilab.com/bangladesh/article/978757",
-      "publishedAt": "2026-12-24T18:11:23+00:00",
-      "source": "দৈনিক ইনকিলাব",
-      "publisherName": "দৈনিক ইনকিলাব",
-      "sourceEvidence": [
-        "দৈনিক ইনকিলাব"
-      ],
-      "sourceLinks": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/article/978757"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ - দৈনিক ইনকিলাব",
-          "summary": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/article/978757"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "9f4e5f9f07ae50e88731ef9e078cea52"
-    },
-    {
-      "title": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক - Ekattor Television",
-      "summary": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক Ekattor Television",
-      "link": "https://ekattor.tv/news/353661",
-      "publisherUrl": "https://ekattor.tv/news/353661",
-      "publishedAt": "2026-12-24T15:35:35+00:00",
-      "source": "Ekattor Television",
-      "publisherName": "Ekattor Television",
-      "sourceEvidence": [
-        "Ekattor Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/news/353661"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ekattor Television",
-          "title": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক - Ekattor Television",
-          "summary": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক Ekattor Television",
-          "url": "https://ekattor.tv/news/353661",
-          "incidentDateText": "২৪ ডিসেম্বর"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f8fe3979141fa8fdeb7c6878fe751cc7"
-    },
-    {
-      "title": "বরগুনায় সংঘর্ষ, পুলিশসহ আহত ৪০|1343099 - bd-pratidin.com",
-      "summary": "বরগুনায় সংঘর্ষ, পুলিশসহ আহত ৪০|1343099 bd-pratidin.com",
-      "link": "https://www.bd-pratidin.com/printnews/1343099",
-      "publisherUrl": "https://www.bd-pratidin.com/printnews/1343099",
-      "publishedAt": "2026-12-24T13:55:00+00:00",
-      "source": "bd-pratidin.com",
-      "publisherName": "bd-pratidin.com",
-      "sourceEvidence": [
-        "bd-pratidin.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1343099"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "bd-pratidin.com",
-          "title": "বরগুনায় সংঘর্ষ, পুলিশসহ আহত ৪০|1343099 - bd-pratidin.com",
-          "summary": "বরগুনায় সংঘর্ষ, পুলিশসহ আহত ৪০|1343099 bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1343099"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "26ea2858f7ccee973d63378370a817fd"
-    },
-    {
-      "title": "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে আগুন - Dhaka Tribune Bangla",
-      "summary": "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে আগুন Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115525/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AB%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115525/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AB%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
-      "publishedAt": "2026-12-24T12:14:41+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115525/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AB%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে আগুন - Dhaka Tribune Bangla",
-          "summary": "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে আগুন Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115525/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AB%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "42ea88401172fdd86e3d63b7fc298c86"
-    },
-    {
-      "title": "বরগুনায় আ. লীগের সাথে সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, পুলিশসহ আহত অনেকে - Jamuna Television",
-      "summary": "বরগুনায় আ. লীগের সাথে সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, পুলিশসহ আহত অনেকে Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670312",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670312",
-      "publishedAt": "2026-12-24T11:54:21+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670312"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "বরগুনায় আ. লীগের সাথে সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, পুলিশসহ আহত অনেকে - Jamuna Television",
-          "summary": "বরগুনায় আ. লীগের সাথে সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, পুলিশসহ আহত অনেকে Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670312"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0b4604de287ad0726333ea31cb7753e4"
-    },
-    {
-      "title": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন - United News of Bangladesh",
-      "summary": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন United News of Bangladesh",
-      "link": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005",
-      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005",
-      "publishedAt": "2026-12-24T11:12:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন - United News of Bangladesh",
-          "summary": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন United News of Bangladesh",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "6cc3f160fd35756b95e1d2a5dbf8f03e"
-    },
-    {
-      "title": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-      "summary": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
-      "link": "https://www.bssnews.net/bangla/national/373034",
-      "publisherUrl": "https://www.bssnews.net/bangla/national/373034",
-      "publishedAt": "2026-12-24T10:35:00+00:00",
-      "source": "BSS",
-      "publisherName": "BSS",
-      "sourceEvidence": [
-        "BSS"
-      ],
-      "sourceLinks": [
-        {
-          "name": "BSS",
-          "url": "https://www.bssnews.net/bangla/national/373034"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "BSS",
-          "title": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-          "summary": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
-          "url": "https://www.bssnews.net/bangla/national/373034"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "d1f76b9cb9195ebced7e5db543e07abc"
     }
   ]
 }
