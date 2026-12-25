@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-25T03:36:01.166639+00:00",
-  "updatedAt": "2026-12-25T03:36:01.166639+00:00",
+  "generatedAt": "2026-12-25T03:45:53.251568+00:00",
+  "updatedAt": "2026-12-25T03:45:53.251568+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 47,
-  "failedSourceCount": 8,
-  "directHealthySourceCount": 11,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 44,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 28,
+  "healthySourceCount": 46,
+  "failedSourceCount": 9,
+  "directHealthySourceCount": 12,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 43,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 26,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -212,17 +212,17 @@
     {
       "name": "BSS",
       "domain": "bssnews.net",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "UNB",
@@ -332,17 +332,17 @@
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jamuna TV",
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -693,31 +693,31 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 2,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 10,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -752,17 +752,17 @@
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV YouTube",
@@ -1008,37 +1008,6 @@
       "alertEventId": "ce2f553bcd434ec9232e46a70919567c"
     },
     {
-      "title": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ - দৈনিক ইনকিলাব",
-      "summary": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ দৈনিক ইনকিলাব",
-      "link": "https://dailyinqilab.com/bangladesh/article/978757",
-      "publisherUrl": "https://dailyinqilab.com/bangladesh/article/978757",
-      "publishedAt": "2026-12-24T18:11:23+00:00",
-      "source": "দৈনিক ইনকিলাব",
-      "publisherName": "দৈনিক ইনকিলাব",
-      "sourceEvidence": [
-        "দৈনিক ইনকিলাব"
-      ],
-      "sourceLinks": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/article/978757"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ - দৈনিক ইনকিলাব",
-          "summary": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/article/978757"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "9f4e5f9f07ae50e88731ef9e078cea52"
-    },
-    {
       "title": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক - Ekattor Television",
       "summary": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক Ekattor Television",
       "link": "https://ekattor.tv/news/353661",
@@ -1063,7 +1032,8 @@
           "name": "Ekattor Television",
           "title": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক - Ekattor Television",
           "summary": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক Ekattor Television",
-          "url": "https://ekattor.tv/news/353661"
+          "url": "https://ekattor.tv/news/353661",
+          "incidentDateText": "২৪ ডিসেম্বর"
         }
       ],
       "corroborationCount": 1,
@@ -1179,6 +1149,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "6cc3f160fd35756b95e1d2a5dbf8f03e"
+    },
+    {
+      "title": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+      "summary": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
+      "link": "https://www.bssnews.net/bangla/national/373034",
+      "publisherUrl": "https://www.bssnews.net/bangla/national/373034",
+      "publishedAt": "2026-12-24T10:35:00+00:00",
+      "source": "BSS",
+      "publisherName": "BSS",
+      "sourceEvidence": [
+        "BSS"
+      ],
+      "sourceLinks": [
+        {
+          "name": "BSS",
+          "url": "https://www.bssnews.net/bangla/national/373034"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "BSS",
+          "title": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+          "summary": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
+          "url": "https://www.bssnews.net/bangla/national/373034"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "d1f76b9cb9195ebced7e5db543e07abc"
     },
     {
       "title": "পাকিস্তানে জানাজার নামাজে আত্মঘাতী হামলা, নিহত অন্তত ২৭ - dhakapost.com",
