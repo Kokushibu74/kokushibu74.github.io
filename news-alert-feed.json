@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-25T12:00:53.291102+00:00",
-  "updatedAt": "2026-12-25T12:00:53.291102+00:00",
+  "generatedAt": "2026-12-25T12:15:55.449409+00:00",
+  "updatedAt": "2026-12-25T12:15:55.449409+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 44,
-  "failedSourceCount": 11,
+  "healthySourceCount": 43,
+  "failedSourceCount": 12,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 24,
+  "fallbackHealthySourceCount": 23,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 24,
-  "fallbackWithItemsSourceCount": 18,
-  "fallbackZeroItemsSourceCount": 6,
+  "fallbackOnlySourceCount": 23,
+  "fallbackWithItemsSourceCount": 20,
+  "fallbackZeroItemsSourceCount": 3,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jugantor",
@@ -107,21 +107,6 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Bangla Tribune",
-      "domain": "banglatribune.com",
       "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
@@ -133,6 +118,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Bangla Tribune",
+      "domain": "banglatribune.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Dhaka Tribune",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 23,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -272,17 +272,17 @@
     {
       "name": "Dhaka Post",
       "domain": "dhakapost.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bangladesh Pratidin",
@@ -302,9 +302,24 @@
     {
       "name": "Daily Sun",
       "domain": "daily-sun.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 25,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Somoy News",
+      "domain": "somoynews.tv",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -313,21 +328,6 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
-    },
-    {
-      "name": "Somoy News",
-      "domain": "somoynews.tv",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Channel 24",
@@ -362,24 +362,9 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "Daily Inqilab",
-      "domain": "dailyinqilab.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -388,6 +373,21 @@
       "fallbackWithItems": true,
       "fallbackZeroItems": false,
       "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Daily Inqilab",
+      "domain": "dailyinqilab.com",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Barta24",
@@ -422,24 +422,9 @@
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Desh Rupantor",
-      "domain": "deshrupantor.com",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -448,6 +433,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Desh Rupantor",
+      "domain": "deshrupantor.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "The Daily Ittefaq",
@@ -467,36 +467,6 @@
     {
       "name": "Ajker Patrika",
       "domain": "ajkerpatrika.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Manab Zamin",
-      "domain": "mzamin.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Dainik Amader Shomoy",
-      "domain": "dainikamadershomoy.com",
       "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
@@ -508,6 +478,36 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Manab Zamin",
+      "domain": "mzamin.com",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
+    },
+    {
+      "name": "Dainik Amader Shomoy",
+      "domain": "dainikamadershomoy.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Naya Diganta",
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "BD24Live",
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Chandpur Times",
@@ -1362,6 +1362,99 @@
       "alertEventId": "d8169f496e4e0415426750c5704304b3"
     },
     {
+      "title": "শরীয়তপুরে ঢাকাগামী ফেম পরিবহনের দুই বাসে আগুন | Shariatpur | Awamileague - United News of Bangladesh",
+      "summary": "শরীয়তপুরে ঢাকাগামী ফেম পরিবহনের দুই বাসে আগুন | Shariatpur | Awamileague United News of Bangladesh",
+      "link": "https://unb.com.bd/video/10435/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%AB%E0%A7%87%E0%A6%AE-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B9%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8---Shariatpur---Awamileague---UNB",
+      "publisherUrl": "https://unb.com.bd/video/10435/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%AB%E0%A7%87%E0%A6%AE-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B9%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8---Shariatpur---Awamileague---UNB",
+      "publishedAt": "2026-12-25T10:12:00+00:00",
+      "source": "UNB",
+      "publisherName": "UNB",
+      "sourceEvidence": [
+        "UNB"
+      ],
+      "sourceLinks": [
+        {
+          "name": "UNB",
+          "url": "https://unb.com.bd/video/10435/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%AB%E0%A7%87%E0%A6%AE-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B9%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8---Shariatpur---Awamileague---UNB"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "UNB",
+          "title": "শরীয়তপুরে ঢাকাগামী ফেম পরিবহনের দুই বাসে আগুন | Shariatpur | Awamileague - United News of Bangladesh",
+          "summary": "শরীয়তপুরে ঢাকাগামী ফেম পরিবহনের দুই বাসে আগুন | Shariatpur | Awamileague United News of Bangladesh",
+          "url": "https://unb.com.bd/video/10435/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%AB%E0%A7%87%E0%A6%AE-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B9%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8---Shariatpur---Awamileague---UNB"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "cd52c534720ac9ec1d3bf6dbb2222c79"
+    },
+    {
+      "title": "নাটোরে একই স্থানে ফের ট্রেন লাইনচ্যুত, বন্ধ উত্তরাঞ্চলের রেল যোগাযোগ - dhakapost.com",
+      "summary": "নাটোরে একই স্থানে ফের ট্রেন লাইনচ্যুত, বন্ধ উত্তরাঞ্চলের রেল যোগাযোগ dhakapost.com",
+      "link": "https://www.dhakapost.com/country/507927",
+      "publisherUrl": "https://www.dhakapost.com/country/507927",
+      "publishedAt": "2026-12-25T10:03:38+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/country/507927"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "নাটোরে একই স্থানে ফের ট্রেন লাইনচ্যুত, বন্ধ উত্তরাঞ্চলের রেল যোগাযোগ - dhakapost.com",
+          "summary": "নাটোরে একই স্থানে ফের ট্রেন লাইনচ্যুত, বন্ধ উত্তরাঞ্চলের রেল যোগাযোগ dhakapost.com",
+          "url": "https://www.dhakapost.com/country/507927"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "8dbcbcc0354bf58f39a4dfad90ddc088"
+    },
+    {
+      "title": "বাংলাদেশ আমদানি না করায় ভারতে পেঁয়াজের দামে ভয়াবহ ধস - dhakapost.com",
+      "summary": "বাংলাদেশ আমদানি না করায় ভারতে পেঁয়াজের দামে ভয়াবহ ধস dhakapost.com",
+      "link": "https://www.dhakapost.com/international/507926",
+      "publisherUrl": "https://www.dhakapost.com/international/507926",
+      "publishedAt": "2026-12-25T10:01:14+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/international/507926"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "বাংলাদেশ আমদানি না করায় ভারতে পেঁয়াজের দামে ভয়াবহ ধস - dhakapost.com",
+          "summary": "বাংলাদেশ আমদানি না করায় ভারতে পেঁয়াজের দামে ভয়াবহ ধস dhakapost.com",
+          "url": "https://www.dhakapost.com/international/507926"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "116cdcafbdbe87a0049a5a4a373a5900"
+    },
+    {
       "title": "কেরানীগঞ্জে ১২টি আইইডি ও ১৪টি ক'ক'টেলসহ ৮ কেজি বিস্ফোরক উ/দ্ধার #DhakaCrime #Keraniganj #rtvnews",
       "summary": "",
       "link": "https://www.youtube.com/shorts/o7ja8_OLdBc",
@@ -1391,37 +1484,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "34e76a61057cc02155d30a91fa669383"
-    },
-    {
-      "title": "আমদানি করছে না বাংলাদেশ: মহারাষ্ট্রে পেঁয়াজের দামে ধস, আন্দোলনের হুমকি চাষিদের - Ajker Patrika",
-      "summary": "আমদানি করছে না বাংলাদেশ: মহারাষ্ট্রে পেঁয়াজের দামে ধস, আন্দোলনের হুমকি চাষিদের Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/international/india/ajp0n3sbd7czg",
-      "publisherUrl": "https://www.ajkerpatrika.com/international/india/ajp0n3sbd7czg",
-      "publishedAt": "2026-12-25T09:20:18+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/international/india/ajp0n3sbd7czg"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "আমদানি করছে না বাংলাদেশ: মহারাষ্ট্রে পেঁয়াজের দামে ধস, আন্দোলনের হুমকি চাষিদের - Ajker Patrika",
-          "summary": "আমদানি করছে না বাংলাদেশ: মহারাষ্ট্রে পেঁয়াজের দামে ধস, আন্দোলনের হুমকি চাষিদের Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/international/india/ajp0n3sbd7czg"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "6ee8f68681e995bad557cdd43e979a4d"
     },
     {
       "title": "লকডাউন সংঘর্ষ প্রাণহানি: কোন পথে গোপালগঞ্জ?",
@@ -1548,20 +1610,20 @@
       "alertEventId": "8b15b999539324ee5c7fe150754c93f0"
     },
     {
-      "title": "মাদারীপুরে চার টেঁটাবিদ্ধসহ আহত ১৬, গুরুতর অবস্থায় দুজন ঢাকায় - Bonik Barta",
-      "summary": "মাদারীপুরে চার টেঁটাবিদ্ধসহ আহত ১৬, গুরুতর অবস্থায় দুজন ঢাকায় Bonik Barta",
-      "link": "https://www.bonikbarta.com/bangladesh/DjOECCcYarrIb2mY",
-      "publisherUrl": "https://www.bonikbarta.com/bangladesh/DjOECCcYarrIb2mY",
-      "publishedAt": "2026-12-24T18:45:00+00:00",
-      "source": "Bonik Barta",
-      "publisherName": "Bonik Barta",
+      "title": "শরীয়তপুরে দাঁড়িয়ে থাকা দুই বাসে আগুন - dhakapost.com",
+      "summary": "শরীয়তপুরে দাঁড়িয়ে থাকা দুই বাসে আগুন dhakapost.com",
+      "link": "https://www.dhakapost.com/country/507880",
+      "publisherUrl": "https://www.dhakapost.com/country/507880",
+      "publishedAt": "2026-12-25T05:12:25+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
       "sourceEvidence": [
-        "Bonik Barta"
+        "dhakapost.com"
       ],
       "sourceLinks": [
         {
-          "name": "Bonik Barta",
-          "url": "https://www.bonikbarta.com/bangladesh/DjOECCcYarrIb2mY"
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/country/507880"
         }
       ],
       "category": "Bangladesh",
@@ -1569,30 +1631,30 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Bonik Barta",
-          "title": "মাদারীপুরে চার টেঁটাবিদ্ধসহ আহত ১৬, গুরুতর অবস্থায় দুজন ঢাকায় - Bonik Barta",
-          "summary": "মাদারীপুরে চার টেঁটাবিদ্ধসহ আহত ১৬, গুরুতর অবস্থায় দুজন ঢাকায় Bonik Barta",
-          "url": "https://www.bonikbarta.com/bangladesh/DjOECCcYarrIb2mY"
+          "name": "dhakapost.com",
+          "title": "শরীয়তপুরে দাঁড়িয়ে থাকা দুই বাসে আগুন - dhakapost.com",
+          "summary": "শরীয়তপুরে দাঁড়িয়ে থাকা দুই বাসে আগুন dhakapost.com",
+          "url": "https://www.dhakapost.com/country/507880"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "dededbd52db1a58b142033413774f3bb"
+      "alertEventId": "81b345762e86401f451c086f0d51c629"
     },
     {
-      "title": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ - দৈনিক ইনকিলাব",
-      "summary": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ দৈনিক ইনকিলাব",
-      "link": "https://dailyinqilab.com/bangladesh/article/978757",
-      "publisherUrl": "https://dailyinqilab.com/bangladesh/article/978757",
-      "publishedAt": "2026-12-24T18:11:23+00:00",
-      "source": "দৈনিক ইনকিলাব",
-      "publisherName": "দৈনিক ইনকিলাব",
+      "title": "ব্যারিস্টার ফুয়াদের বাড়িতে হামলার প্রতিবাদে বরিশালে বিক্ষোভ-মশাল মিছিল - dhakapost.com",
+      "summary": "ব্যারিস্টার ফুয়াদের বাড়িতে হামলার প্রতিবাদে বরিশালে বিক্ষোভ-মশাল মিছিল dhakapost.com",
+      "link": "https://www.dhakapost.com/country/507859",
+      "publisherUrl": "https://www.dhakapost.com/country/507859",
+      "publishedAt": "2026-12-25T01:59:55+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
       "sourceEvidence": [
-        "দৈনিক ইনকিলাব"
+        "dhakapost.com"
       ],
       "sourceLinks": [
         {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/article/978757"
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/country/507859"
         }
       ],
       "category": "Bangladesh",
@@ -1600,76 +1662,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ - দৈনিক ইনকিলাব",
-          "summary": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/article/978757"
+          "name": "dhakapost.com",
+          "title": "ব্যারিস্টার ফুয়াদের বাড়িতে হামলার প্রতিবাদে বরিশালে বিক্ষোভ-মশাল মিছিল - dhakapost.com",
+          "summary": "ব্যারিস্টার ফুয়াদের বাড়িতে হামলার প্রতিবাদে বরিশালে বিক্ষোভ-মশাল মিছিল dhakapost.com",
+          "url": "https://www.dhakapost.com/country/507859"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "9f4e5f9f07ae50e88731ef9e078cea52"
-    },
-    {
-      "title": "কক্সবাজারে ২ ঘণ্টার ব্যবধানে দুই রোহিঙ্গা ক্যাম্পে আগুন, পুড়ল ৬৩০ বসতি - Ajker Patrika",
-      "summary": "কক্সবাজারে ২ ঘণ্টার ব্যবধানে দুই রোহিঙ্গা ক্যাম্পে আগুন, পুড়ল ৬৩০ বসতি Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/coxs-bazar/ajp6dqb3qqrn7",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/coxs-bazar/ajp6dqb3qqrn7",
-      "publishedAt": "2026-12-24T13:17:03+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/coxs-bazar/ajp6dqb3qqrn7"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "কক্সবাজারে ২ ঘণ্টার ব্যবধানে দুই রোহিঙ্গা ক্যাম্পে আগুন, পুড়ল ৬৩০ বসতি - Ajker Patrika",
-          "summary": "কক্সবাজারে ২ ঘণ্টার ব্যবধানে দুই রোহিঙ্গা ক্যাম্পে আগুন, পুড়ল ৬৩০ বসতি Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/coxs-bazar/ajp6dqb3qqrn7"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "250fa7f93725e33376a7359a7e4503ec"
-    },
-    {
-      "title": "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে আগুন - Dhaka Tribune Bangla",
-      "summary": "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে আগুন Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115525/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AB%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115525/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AB%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
-      "publishedAt": "2026-12-24T12:14:41+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115525/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AB%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে আগুন - Dhaka Tribune Bangla",
-          "summary": "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে আগুন Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115525/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AB%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "42ea88401172fdd86e3d63b7fc298c86"
+      "alertEventId": "a44025b61ce5b4300ca6f629e96cc4ee"
     }
   ]
 }
