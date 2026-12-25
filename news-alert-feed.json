@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-25T04:55:53.094611+00:00",
-  "updatedAt": "2026-12-25T04:55:53.094611+00:00",
+  "generatedAt": "2026-12-25T05:10:53.431891+00:00",
+  "updatedAt": "2026-12-25T05:10:53.431891+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 44,
-  "failedSourceCount": 11,
+  "healthySourceCount": 45,
+  "failedSourceCount": 10,
   "directHealthySourceCount": 12,
-  "fallbackHealthySourceCount": 32,
+  "fallbackHealthySourceCount": 33,
   "directFailedSourceCount": 43,
-  "fallbackOnlySourceCount": 32,
+  "fallbackOnlySourceCount": 33,
   "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 7,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Kaler Kantho",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -242,32 +242,32 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Samakal",
       "domain": "samakal.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Dhaka Post",
@@ -392,17 +392,17 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bhorer Kagoj",
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dhaka Courier",
@@ -840,7 +840,7 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 28,
+  "candidateCount": 25,
   "alertItems": [
     {
       "title": "শরীয়তপুরে থেমে থাকা দুই বাসে আগুন",
@@ -910,37 +910,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "ab2439a69aa9ac2d8fae9773abeccc39"
-    },
-    {
-      "title": "চীন থেকে ২০টি জে-১০সিই বহুমুখী যুদ্ধবিমান কিনবে বাংলাদেশ",
-      "summary": "চীন থেকে ২০টি জে–১০সিই বহুমুখী যুদ্ধবিমান কিনতে চুক্তি করেছে বাংলাদেশ। গতকাল বৃহস্পতিবার সকালে ঢাকা সেনানিবাসে বিমান বাহিনী সদর দপ্তরে বাংলাদেশ বিমান বাহিনী এবং চীনের ন্যাশনাল অ্যারো টেকনোলজি ইমপোর্ট অ্যান্ড এক্সপোর্ট করপোরেশনের (সিএটিআইসি) মধ্যে এ চুক্তি সই হয়। জে–১০সিই আকাশে শত্রুর বিমান মোকাবিলা এবং ভূমিতে সামরিক লক্ষ্যবস্তুতে হামলা–দুই কাজেই সক্ষম বহুমুখী যুদ্ধবিমান। সরকারি পর্যায়ে (জিটুজি) যুদ্ধবিমান […] The post চীন থেকে ২০টি জে-১০সিই বহুমুখী যুদ্ধবিমান কিনবে বাংলাদেশ appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/%e0%a6%9a%e0%a7%80%e0%a6%a8-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a7%a8%e0%a7%a6%e0%a6%9f%e0%a6%bf-%e0%a6%9c%e0%a7%87-%e0%a7%a7%e0%a7%a6%e0%a6%b8%e0%a6%bf%e0%a6%87-%e0%a6%ac%e0%a6%b9%e0%a7%81/",
-      "publisherUrl": "https://dainikazadi.net/%e0%a6%9a%e0%a7%80%e0%a6%a8-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a7%a8%e0%a7%a6%e0%a6%9f%e0%a6%bf-%e0%a6%9c%e0%a7%87-%e0%a7%a7%e0%a7%a6%e0%a6%b8%e0%a6%bf%e0%a6%87-%e0%a6%ac%e0%a6%b9%e0%a7%81/",
-      "publishedAt": "2026-12-25T02:56:25+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/%e0%a6%9a%e0%a7%80%e0%a6%a8-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a7%a8%e0%a7%a6%e0%a6%9f%e0%a6%bf-%e0%a6%9c%e0%a7%87-%e0%a7%a7%e0%a7%a6%e0%a6%b8%e0%a6%bf%e0%a6%87-%e0%a6%ac%e0%a6%b9%e0%a7%81/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "চীন থেকে ২০টি জে-১০সিই বহুমুখী যুদ্ধবিমান কিনবে বাংলাদেশ",
-          "summary": "চীন থেকে ২০টি জে–১০সিই বহুমুখী যুদ্ধবিমান কিনতে চুক্তি করেছে বাংলাদেশ। গতকাল বৃহস্পতিবার সকালে ঢাকা সেনানিবাসে বিমান বাহিনী সদর দপ্তরে বাংলাদেশ বিমান বাহিনী এবং চীনের ন্যাশনাল অ্যারো টেকনোলজি ইমপোর্ট অ্যান্ড এক্সপোর্ট করপোরেশনের (সিএটিআইসি) মধ্যে এ চুক্তি সই হয়। জে–১০সিই আকাশে শত্রুর বিমান মোকাবিলা এবং ভূমিতে সামরিক লক্ষ্যবস্তুতে হামলা–দুই কাজেই সক্ষম বহুমুখী যুদ্ধবিমান। সরকারি পর্যায়ে (জিটুজি) যুদ্ধবিমান […] The post চীন থেকে ২০টি জে-১০সিই বহুমুখী যুদ্ধবিমান কিনবে বাংলাদেশ appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/%e0%a6%9a%e0%a7%80%e0%a6%a8-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a7%a8%e0%a7%a6%e0%a6%9f%e0%a6%bf-%e0%a6%9c%e0%a7%87-%e0%a7%a7%e0%a7%a6%e0%a6%b8%e0%a6%bf%e0%a6%87-%e0%a6%ac%e0%a6%b9%e0%a7%81/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "07e5cd4178652ba66a51d241deae997a"
     },
     {
       "title": "চট্টগ্রামের বোয়ালখালীতে চুলার আগুনে দগ্ধ নারীর মৃত্যু",
@@ -1100,12 +1069,6 @@
         },
         {
           "name": "Dhaka Tribune Bangla",
-          "title": "কাশিয়ানী নির্বাচন অফিসে পেট্রোল বোমা নিক্ষেপ - Dhaka Tribune Bangla",
-          "summary": "কাশিয়ানী নির্বাচন অফিসে পেট্রোল বোমা নিক্ষেপ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115501/%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A8%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-%E0%A6%85%E0%A6%AB%E0%A6%BF%E0%A6%B8%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
           "title": "মতিঝিলে রিজিক হোটেলের সামনে ৪ ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
           "summary": "মতিঝিলে রিজিক হোটেলের সামনে ৪ ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
           "url": "https://bangla.dhakatribune.com/bangladesh/115500/%E0%A6%AE%E0%A6%A4%E0%A6%BF%E0%A6%9D%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A6%B0%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%95-%E0%A6%B9%E0%A7%8B%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A7%AA-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
@@ -1144,7 +1107,8 @@
           "name": "Jamuna Television",
           "title": "বরগুনায় আ. লীগের সাথে সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, পুলিশসহ আহত অনেকে - Jamuna Television",
           "summary": "বরগুনায় আ. লীগের সাথে সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, পুলিশসহ আহত অনেকে Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670312"
+          "url": "https://www.jamuna.tv/all-bangladesh/670312",
+          "incidentDateText": "২৫ ডিসেম্বর ২০২৬"
         },
         {
           "name": "দেশ রূপান্তর",
@@ -1416,48 +1380,6 @@
       "alertEventId": "66bc31a1c884ded056e2b13d356e8a5e"
     },
     {
-      "title": "বাংলাদেশ ব্যাংকের সামনে ৮টি ককটেল বিস্ফোরণ - Jugantor",
-      "summary": "বাংলাদেশ ব্যাংকের সামনে ৮টি ককটেল বিস্ফোরণ Jugantor",
-      "link": "https://www.jugantor.com/capital/1203601",
-      "publisherUrl": "https://www.jugantor.com/capital/1203601",
-      "publishedAt": "2026-12-24T07:21:47+00:00",
-      "source": "Jugantor",
-      "publisherName": "Jugantor",
-      "sourceEvidence": [
-        "Jugantor",
-        "ডেইলি সান বাংলা"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jugantor",
-          "url": "https://www.jugantor.com/capital/1203601"
-        },
-        {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64933"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jugantor",
-          "title": "বাংলাদেশ ব্যাংকের সামনে ৮টি ককটেল বিস্ফোরণ - Jugantor",
-          "summary": "বাংলাদেশ ব্যাংকের সামনে ৮টি ককটেল বিস্ফোরণ Jugantor",
-          "url": "https://www.jugantor.com/capital/1203601"
-        },
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "বাংলাদেশ ব্যাংকের সামনে ককটেল বিস্ফোরণ - ডেইলি সান বাংলা",
-          "summary": "বাংলাদেশ ব্যাংকের সামনে ককটেল বিস্ফোরণ ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64933"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "eb1183d41047287c335c189aeafe2f31"
-    },
-    {
       "title": "মিরসরাইয়ে দুই মোটরসাইকেলের মুখোমুখি সংঘর্ষ, নিহত ১",
       "summary": "চট্টগ্রামের মিরসরাইয়ে দুই মোটরসাইকেলের মুখোমুখি সংঘর্ষে রাকিব হোসেন (২০) নামে এক যুবক নিহত হয়েছেন। এ ঘটনায় গুরুতর আহত হয়েছেন আরও তিনজন। তাদের অবস্থা আশঙ্কাজনক। বুধবার (২৩ ডিসেম্বর) রাত ১১টার দিকে উপজেলার বারইয়ারহাট-করেরহাট সড়কের বাদামতলা এলাকায় এ দুর্ঘটনা ঘটে। প্রত্যক্ষদর্শীরা জানান, বারইয়ারহাট বাজার থেকে করেরহাটের দিকে যাওয়া একটি মোটরসাইকেলের সাথে বাদামতলা এলাকায় করেরহাট থেকে বারইয়ারহাটের দিকে […] The post মিরসরাইয়ে দুই মোটরসাইকেলের মুখোমুখি সংঘর্ষ, নিহত ১ appeared first on চট্টগ্রাম নিউজ .",
       "link": "https://chattogramnews.com/archives/162962",
@@ -1580,6 +1502,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "9f3e2d6dc7536e4a2b48e3d4e88882c9"
+    },
+    {
+      "title": "বাংলাদেশ ব্যাংকের সামনে ককটেল বিস্ফোরণ - ডেইলি সান বাংলা",
+      "summary": "বাংলাদেশ ব্যাংকের সামনে ককটেল বিস্ফোরণ ডেইলি সান বাংলা",
+      "link": "https://bangla.daily-sun.com/bangladesh/64933",
+      "publisherUrl": "https://bangla.daily-sun.com/bangladesh/64933",
+      "publishedAt": "2026-12-24T06:37:06+00:00",
+      "source": "ডেইলি সান বাংলা",
+      "publisherName": "ডেইলি সান বাংলা",
+      "sourceEvidence": [
+        "ডেইলি সান বাংলা"
+      ],
+      "sourceLinks": [
+        {
+          "name": "ডেইলি সান বাংলা",
+          "url": "https://bangla.daily-sun.com/bangladesh/64933"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "ডেইলি সান বাংলা",
+          "title": "বাংলাদেশ ব্যাংকের সামনে ককটেল বিস্ফোরণ - ডেইলি সান বাংলা",
+          "summary": "বাংলাদেশ ব্যাংকের সামনে ককটেল বিস্ফোরণ ডেইলি সান বাংলা",
+          "url": "https://bangla.daily-sun.com/bangladesh/64933"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "eb1183d41047287c335c189aeafe2f31"
     },
     {
       "title": "পটিয়ায় ঈগল বাসের ধাক্কায় নিহত ১",
