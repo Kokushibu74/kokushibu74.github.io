@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-25T14:45:50.671819+00:00",
-  "updatedAt": "2026-12-25T14:45:50.671819+00:00",
+  "generatedAt": "2026-12-25T14:55:51.757217+00:00",
+  "updatedAt": "2026-12-25T14:55:51.757217+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
-  "directHealthySourceCount": 20,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
+  "directHealthySourceCount": 19,
   "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 35,
+  "directFailedSourceCount": 36,
   "fallbackOnlySourceCount": 33,
   "fallbackWithItemsSourceCount": 27,
   "fallbackZeroItemsSourceCount": 6,
@@ -137,17 +137,17 @@
     {
       "name": "Dhaka Tribune",
       "domain": "dhakatribune.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "The Business Standard",
@@ -572,24 +572,9 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
-    },
-    {
-      "name": "The Business Post",
-      "domain": "businesspostbd.com",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "feed redirected outside its publisher domain",
+      "directError": "HTTP 404",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -598,6 +583,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "The Business Post",
+      "domain": "businesspostbd.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "feed redirected outside its publisher domain",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "BD24Live",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 3,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,8 +840,86 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 26,
+  "candidateCount": 28,
   "alertItems": [
+    {
+      "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে প্রাণ গেল বিএনপি কর্মীর | DBC NEWS",
+      "summary": "শরীয়তপুরের নড়িয়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের মিছিল থেকে নিক্ষেপ করা ককটেলের বিস্ফোরণে বিএনপির এক কর্মী নিহত হয়েছেন।",
+      "link": "https://www.youtube.com/watch?v=mZU2_bEtk4Q",
+      "publisherUrl": "https://www.youtube.com/watch?v=mZU2_bEtk4Q",
+      "publishedAt": "2026-12-25T14:51:46+00:00",
+      "source": "DBC News",
+      "publisherName": "DBC News",
+      "sourceEvidence": [
+        "DBC News",
+        "Prothom Alo"
+      ],
+      "sourceLinks": [
+        {
+          "name": "DBC News · YouTube",
+          "url": "https://www.youtube.com/watch?v=mZU2_bEtk4Q"
+        },
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/u6obcqcsec"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "DBC News",
+          "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে প্রাণ গেল বিএনপি কর্মীর | DBC NEWS",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=mZU2_bEtk4Q"
+        },
+        {
+          "name": "Prothom Alo",
+          "title": "নড়িয়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত",
+          "summary": "শরীয়তপুরের নড়িয়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের মিছিল থেকে নিক্ষেপ করা ককটেলের বিস্ফোরণে বিএনপির এক কর্মী নিহত হয়েছেন।",
+          "url": "https://www.prothomalo.com/bangladesh/district/u6obcqcsec",
+          "incidentDateText": "২৫ ডিসেম্বর ২০২৬",
+          "locationText": "ভূমখাড়া ইউনিয়নের চাকধ বাজার, নড়িয়া উপজেলা, ভোজেশ্বর বাজারে, আওয়ামী লীগের নড়িয়া উপজেলা, ব্যক্তিগত কার্যালয় এবং উপজেলা, নড়িয়া উপজেলার ভোজেশ্বর বাজারে"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "67f02ccb28148cae738b61df2ef86996"
+    },
+    {
+      "title": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র - Ajker Patrika",
+      "summary": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp",
+      "publishedAt": "2026-12-25T14:49:55+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র - Ajker Patrika",
+          "summary": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp",
+          "incidentDateText": "২৫ ডিসেম্বর ২০২৬",
+          "incidentTimeText": "রাত ৩টার দিকে",
+          "incidentTimeSource": "Ajker Patrika"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "780a3c238a4a75a20fdc823c4d0ab30b"
+    },
     {
       "title": "কক্সবাজারে আগুনের পর ট্রাঙ্কে মিলল আড়াই বছরের শিশুর মরদেহ",
       "summary": "কক্সবাজারের উখিয়ার কুতুপালং রোহিঙ্গা আশ্রয়শিবিরে অগ্নিকাণ্ডের পর পুড়ে যাওয়া একটি টিনের ট্রাঙ্ক থেকে আড়াই বছর বয়সী এক শিশুর মরদেহ উদ্ধার করেছে পুলিশ।",
@@ -916,39 +994,6 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "907849eafdb7ba3911d86444fc113e20"
-    },
-    {
-      "title": "নড়িয়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত",
-      "summary": "শরীয়তপুরের নড়িয়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের মিছিল থেকে নিক্ষেপ করা ককটেলের বিস্ফোরণে বিএনপির এক কর্মী নিহত হয়েছেন।",
-      "link": "https://www.prothomalo.com/bangladesh/district/u6obcqcsec",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/u6obcqcsec",
-      "publishedAt": "2026-12-25T14:00:28+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
-      "sourceEvidence": [
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/u6obcqcsec"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "নড়িয়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত",
-          "summary": "শরীয়তপুরের নড়িয়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের মিছিল থেকে নিক্ষেপ করা ককটেলের বিস্ফোরণে বিএনপির এক কর্মী নিহত হয়েছেন।",
-          "url": "https://www.prothomalo.com/bangladesh/district/u6obcqcsec",
-          "incidentDateText": "২৫ ডিসেম্বর ২০২৬",
-          "locationText": "ভূমখাড়া ইউনিয়নের চাকধ বাজার, নড়িয়া উপজেলা, ভোজেশ্বর বাজারে, আওয়ামী লীগের নড়িয়া উপজেলা, ব্যক্তিগত কার্যালয় এবং উপজেলা, নড়িয়া উপজেলার ভোজেশ্বর বাজারে"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "67f02ccb28148cae738b61df2ef86996"
     },
     {
       "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ. লীগের সঙ্গে বিএনপির দফায় দফায় সংঘর্ষ | Shariatpur| AL| BNP| Jamuna TV",
@@ -1075,37 +1120,6 @@
       "alertEventId": "88dc1f2b2cfe06b3b5f09cfbdb886d50"
     },
     {
-      "title": "চট্টগ্রামে এমপি এরশাদ উল্লাহর বাসার সামনে ককটেল নিক্ষেপ - Dhaka Tribune Bangla",
-      "summary": "চট্টগ্রামে এমপি এরশাদ উল্লাহর বাসার সামনে ককটেল নিক্ষেপ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115582/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF-%E0%A6%8F%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A6-%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B9%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115582/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF-%E0%A6%8F%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A6-%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B9%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2",
-      "publishedAt": "2026-12-25T11:05:49+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115582/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF-%E0%A6%8F%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A6-%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B9%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "চট্টগ্রামে এমপি এরশাদ উল্লাহর বাসার সামনে ককটেল নিক্ষেপ - Dhaka Tribune Bangla",
-          "summary": "চট্টগ্রামে এমপি এরশাদ উল্লাহর বাসার সামনে ককটেল নিক্ষেপ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115582/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF-%E0%A6%8F%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A6-%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B9%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "1fd81bcb549fd8b8edaaba3aee83e779"
-    },
-    {
       "title": "ফটিকছড়িতে মসজিদ নিয়ে দ্বন্দ্ব, সংঘর্ষে বিএনপি নেতা নিহত, ওসিসহ আহত অনেকে",
       "summary": "চট্টগ্রামের ফটিকছড়ি উপজেলার নানুপুরে প্রায় চার বছর বন্ধ থাকা একটি মসজিদ চালু করাকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে বিএনপির এক নেতা নিহত হয়েছেন। আহত হয়েছেন ফটিকছড়ি থানার ভারপ্রাপ্ত কর্মকর্তাসহ (ওসি) বেশ কয়েকজন। আজ শুক্রবার জুমার নামাজের সময় নানুপুরের ঢালকাটা এলাকায় এ ঘটনা ঘটে। নিহত ব্যক্তির নাম নাছির উদ্দিন চৌধুরী ওরফে ঝংকার নাছির। তিনি নাজিরহাট পৌরসভা […] The post ফটিকছড়িতে মসজিদ নিয়ে দ্বন্দ্ব, সংঘর্ষে বিএনপি নেতা নিহত, ওসিসহ আহত অনেকে appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/fatikchhari-mosque-clash-bnp-leader-killed/",
@@ -1135,8 +1149,7 @@
           "name": "Dainik Azadi",
           "title": "ফটিকছড়িতে মসজিদ নিয়ে দ্বন্দ্ব, সংঘর্ষে বিএনপি নেতা নিহত, ওসিসহ আহত অনেকে",
           "summary": "চট্টগ্রামের ফটিকছড়ি উপজেলার নানুপুরে প্রায় চার বছর বন্ধ থাকা একটি মসজিদ চালু করাকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে বিএনপির এক নেতা নিহত হয়েছেন। আহত হয়েছেন ফটিকছড়ি থানার ভারপ্রাপ্ত কর্মকর্তাসহ (ওসি) বেশ কয়েকজন। আজ শুক্রবার জুমার নামাজের সময় নানুপুরের ঢালকাটা এলাকায় এ ঘটনা ঘটে। নিহত ব্যক্তির নাম নাছির উদ্দিন চৌধুরী ওরফে ঝংকার নাছির। তিনি নাজিরহাট পৌরসভা […] The post ফটিকছড়িতে মসজিদ নিয়ে দ্বন্দ্ব, সংঘর্ষে বিএনপি নেতা নিহত, ওসিসহ আহত অনেকে appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/fatikchhari-mosque-clash-bnp-leader-killed/",
-          "locationText": "আহত হয়েছেন ফটিকছড়ি থানার, ফটিকছড়ি থানার"
+          "url": "https://dainikazadi.net/fatikchhari-mosque-clash-bnp-leader-killed/"
         },
         {
           "name": "Chattogram News",
@@ -1240,37 +1253,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "26679bb764199c5f5c9b8ec5f901d5c8"
-    },
-    {
-      "title": "জমি নিয়ে বিরোধে মাদারীপুরে দুই পক্ষের সংঘর্ষ, ককটেল বিস্ফোরণ, আহত ১৬",
-      "summary": "মাদারীপুর সদর উপজেলায় জমি নিয়ে বিরোধের জেরে দুই পক্ষের সংঘর্ষে টেঁটাবিদ্ধ দুজনসহ অন্তত ১৬ জন আহত হয়েছেন। আহত ব্যক্তিদের মধ্যে তিনজনের অবস্থা আশঙ্কাজনক বলে জানিয়েছেন চিকিৎসক।",
-      "link": "https://www.prothomalo.com/bangladesh/district/yfw571un2z",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/yfw571un2z",
-      "publishedAt": "2026-12-25T10:39:36+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
-      "sourceEvidence": [
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/yfw571un2z"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "জমি নিয়ে বিরোধে মাদারীপুরে দুই পক্ষের সংঘর্ষ, ককটেল বিস্ফোরণ, আহত ১৬",
-          "summary": "মাদারীপুর সদর উপজেলায় জমি নিয়ে বিরোধের জেরে দুই পক্ষের সংঘর্ষে টেঁটাবিদ্ধ দুজনসহ অন্তত ১৬ জন আহত হয়েছেন। আহত ব্যক্তিদের মধ্যে তিনজনের অবস্থা আশঙ্কাজনক বলে জানিয়েছেন চিকিৎসক।",
-          "url": "https://www.prothomalo.com/bangladesh/district/yfw571un2z"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "8eabfe072dce83149decd07a612068d0"
     },
     {
       "title": "মাদারীপুরে দু’পক্ষের সংঘর্ষে টেঁটাবিদ্ধসহ আহত ১৬",
@@ -1459,37 +1441,6 @@
       "alertEventId": "6ee8f68681e995bad557cdd43e979a4d"
     },
     {
-      "title": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা - Dhaka Tribune Bangla",
-      "summary": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE",
-      "publishedAt": "2026-12-25T08:04:40+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা - Dhaka Tribune Bangla",
-          "summary": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ab1862d900e2d3873b9344c75e2d3f0c"
-    },
-    {
       "title": "রাঙ্গুনিয়ায় বাস-মোটরসাইকেল সংঘর্ষে যুবক নিহত",
       "summary": "রাঙ্গুনিয়ায় পাহাড়িকা পরিবহনের একটি বাসের সঙ্গে মোটরসাইকেলের মুখোমুখি সংঘর্ষে জোবায়ের (২৫) নামের এক যুবক নিহত হয়েছেন। এ ঘটনায় আরও দুজন গুরুতর আহত হয়েছেন। শুক্রবার (২৫ ডিসেম্বর) সকাল ১০টার দিকে চট্টগ্রাম-রাঙামাটি আঞ্চলিক মহাসড়কের রাণীরহাট ঠান্ডাছড়ি গ্যাস পাম্প এলাকায় এ দুর্ঘটনা ঘটে। নিহত জোবায়ের রাঙ্গুনিয়ার ৫ নম্বর পারুয়া ইউনিয়নের জঙ্গল পারুয়া এলাকার ৬ নম্বর ওয়ার্ডের বাসিন্দা বলে […] The post রাঙ্গুনিয়ায় বাস-মোটরসাইকেল সংঘর্ষে যুবক নিহত appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/rangunia-bus-motorcycle-collision-youth-killed/",
@@ -1552,6 +1503,68 @@
       "alertEventId": "a44025b61ce5b4300ca6f629e96cc4ee"
     },
     {
+      "title": "মাদারীপুরে চার টেঁটাবিদ্ধসহ আহত ১৬, গুরুতর অবস্থায় দুজন ঢাকায় - Bonik Barta",
+      "summary": "মাদারীপুরে চার টেঁটাবিদ্ধসহ আহত ১৬, গুরুতর অবস্থায় দুজন ঢাকায় Bonik Barta",
+      "link": "https://www.bonikbarta.com/bangladesh/DjOECCcYarrIb2mY",
+      "publisherUrl": "https://www.bonikbarta.com/bangladesh/DjOECCcYarrIb2mY",
+      "publishedAt": "2026-12-24T18:45:00+00:00",
+      "source": "Bonik Barta",
+      "publisherName": "Bonik Barta",
+      "sourceEvidence": [
+        "Bonik Barta"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Bonik Barta",
+          "url": "https://www.bonikbarta.com/bangladesh/DjOECCcYarrIb2mY"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Bonik Barta",
+          "title": "মাদারীপুরে চার টেঁটাবিদ্ধসহ আহত ১৬, গুরুতর অবস্থায় দুজন ঢাকায় - Bonik Barta",
+          "summary": "মাদারীপুরে চার টেঁটাবিদ্ধসহ আহত ১৬, গুরুতর অবস্থায় দুজন ঢাকায় Bonik Barta",
+          "url": "https://www.bonikbarta.com/bangladesh/DjOECCcYarrIb2mY"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "dededbd52db1a58b142033413774f3bb"
+    },
+    {
+      "title": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ - দৈনিক ইনকিলাব",
+      "summary": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ দৈনিক ইনকিলাব",
+      "link": "https://dailyinqilab.com/bangladesh/article/978757",
+      "publisherUrl": "https://dailyinqilab.com/bangladesh/article/978757",
+      "publishedAt": "2026-12-24T18:11:23+00:00",
+      "source": "দৈনিক ইনকিলাব",
+      "publisherName": "দৈনিক ইনকিলাব",
+      "sourceEvidence": [
+        "দৈনিক ইনকিলাব"
+      ],
+      "sourceLinks": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/article/978757"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ - দৈনিক ইনকিলাব",
+          "summary": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/article/978757"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "9f4e5f9f07ae50e88731ef9e078cea52"
+    },
+    {
       "title": "ঠাকুরগাঁওয়ের হরিপুরে দাঁড়িয়ে থাকা বিআরটিসি বাসে আগুন - Barta 24",
       "summary": "ঠাকুরগাঁওয়ের হরিপুরে দাঁড়িয়ে থাকা বিআরটিসি বাসে আগুন Barta 24",
       "link": "https://barta24.com/details/national/353955",
@@ -1612,6 +1625,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "f8fe3979141fa8fdeb7c6878fe751cc7"
+    },
+    {
+      "title": "ঢাকা-মাওয়া এক্সপ্রেসওয়েতে মোটরসাইকেল দুর্ঘটনা, নিহত ১ - Barta 24",
+      "summary": "ঢাকা-মাওয়া এক্সপ্রেসওয়েতে মোটরসাইকেল দুর্ঘটনা, নিহত ১ Barta 24",
+      "link": "https://barta24.com/details/national/353934",
+      "publisherUrl": "https://barta24.com/details/national/353934",
+      "publishedAt": "2026-12-24T14:57:00+00:00",
+      "source": "Barta 24",
+      "publisherName": "Barta 24",
+      "sourceEvidence": [
+        "Barta 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/national/353934"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Barta 24",
+          "title": "ঢাকা-মাওয়া এক্সপ্রেসওয়েতে মোটরসাইকেল দুর্ঘটনা, নিহত ১ - Barta 24",
+          "summary": "ঢাকা-মাওয়া এক্সপ্রেসওয়েতে মোটরসাইকেল দুর্ঘটনা, নিহত ১ Barta 24",
+          "url": "https://barta24.com/details/national/353934"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "af3dd236eb9452e6bea800e206db6518"
     }
   ]
 }
