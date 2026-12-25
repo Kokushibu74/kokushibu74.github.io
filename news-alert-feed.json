@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-25T11:05:46.501100+00:00",
-  "updatedAt": "2026-12-25T11:05:46.501100+00:00",
+  "generatedAt": "2026-12-25T11:20:52.710608+00:00",
+  "updatedAt": "2026-12-25T11:20:52.710608+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 48,
-  "failedSourceCount": 7,
+  "healthySourceCount": 45,
+  "failedSourceCount": 10,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 28,
+  "fallbackHealthySourceCount": 25,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 28,
+  "fallbackOnlySourceCount": 25,
   "fallbackWithItemsSourceCount": 21,
-  "fallbackZeroItemsSourceCount": 7,
+  "fallbackZeroItemsSourceCount": 4,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 3,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "New Age",
@@ -197,21 +197,6 @@
     {
       "name": "Daily Observer",
       "domain": "observerbd.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "BSS",
-      "domain": "bssnews.net",
       "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
@@ -225,6 +210,21 @@
       "healthClass": "failed"
     },
     {
+      "name": "BSS",
+      "domain": "bssnews.net",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
       "name": "UNB",
       "domain": "unb.com.bd",
       "status": "healthy",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 25,
+      "fallbackItems": 24,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -347,21 +347,6 @@
     {
       "name": "Jamuna TV",
       "domain": "jamuna.tv",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "Ekattor TV",
-      "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
@@ -373,6 +358,21 @@
       "fallbackWithItems": true,
       "fallbackZeroItems": false,
       "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Ekattor TV",
+      "domain": "ekattor.tv",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Inqilab",
@@ -392,17 +392,17 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bhorer Kagoj",
@@ -422,9 +422,24 @@
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Desh Rupantor",
+      "domain": "deshrupantor.com",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -435,8 +450,8 @@
       "healthClass": "failed"
     },
     {
-      "name": "Desh Rupantor",
-      "domain": "deshrupantor.com",
+      "name": "The Daily Ittefaq",
+      "domain": "ittefaq.com.bd",
       "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
@@ -448,21 +463,6 @@
       "fallbackWithItems": true,
       "fallbackZeroItems": false,
       "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "The Daily Ittefaq",
-      "domain": "ittefaq.com.bd",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
     },
     {
       "name": "Ajker Patrika",
@@ -482,21 +482,6 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "Dainik Amader Shomoy",
-      "domain": "dainikamadershomoy.com",
       "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
@@ -510,11 +495,11 @@
       "healthClass": "fallback_with_items"
     },
     {
-      "name": "Daily Naya Diganta",
-      "domain": "dailynayadiganta.com",
+      "name": "Dainik Amader Shomoy",
+      "domain": "dainikamadershomoy.com",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
+      "directError": "HTTP 404",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -525,19 +510,34 @@
       "healthClass": "failed"
     },
     {
-      "name": "Daily Janakantha",
-      "domain": "dailyjanakantha.com",
+      "name": "Daily Naya Diganta",
+      "domain": "dailynayadiganta.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
+      "fallbackItems": 30,
       "directHealthy": false,
       "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Daily Janakantha",
+      "domain": "dailyjanakantha.com",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Azadi",
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Courier",
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Chandpur Times",
@@ -840,8 +840,103 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 23,
+  "candidateCount": 24,
   "alertItems": [
+    {
+      "title": "নাটোরে ফের লাইনচ্যুত ট্রেন, উত্তরের রেল যোগাযোগ বন্ধ",
+      "summary": "নাটোরের নলডাঙ্গা উপজেলার বীরকুৎসা এলাকায় আবারও ট্রেন লাইনচ্যুত হওয়ার ঘটনায় উত্তরাঞ্চলের সঙ্গে সারাদেশের রেল যোগাযোগ বন্ধ হয়ে গেছে...",
+      "link": "https://www.jagonews24.com/country/news/1193803",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1193803",
+      "publishedAt": "2026-12-25T11:18:10+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1193803"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "নাটোরে ফের লাইনচ্যুত ট্রেন, উত্তরের রেল যোগাযোগ বন্ধ",
+          "summary": "নাটোরের নলডাঙ্গা উপজেলার বীরকুৎসা এলাকায় আবারও ট্রেন লাইনচ্যুত হওয়ার ঘটনায় উত্তরাঞ্চলের সঙ্গে সারাদেশের রেল যোগাযোগ বন্ধ হয়ে গেছে...",
+          "url": "https://www.jagonews24.com/country/news/1193803",
+          "incidentDateText": "শুক্রবার (২৫ ডিসেম্বর)",
+          "locationText": "একই এলাকায়"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "04df171635a690dc3fe7842a4f19b27e"
+    },
+    {
+      "title": "বাংলাদেশ আমদানি না করায় ভারতে পেঁয়াজের দামে ধস, আন্দোলনে চাষিরা - Channel 24",
+      "summary": "বাংলাদেশ আমদানি না করায় ভারতে পেঁয়াজের দামে ধস, আন্দোলনে চাষিরা Channel 24",
+      "link": "https://www.channel24bd.tv/international/article/367079/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%86%E0%A6%AE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%81%E0%A7%9F%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A7%E0%A6%B8-%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B7%E0%A6%BF%E0%A6%B0%E0%A6%BE",
+      "publisherUrl": "https://www.channel24bd.tv/international/article/367079/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%86%E0%A6%AE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%81%E0%A7%9F%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A7%E0%A6%B8-%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B7%E0%A6%BF%E0%A6%B0%E0%A6%BE",
+      "publishedAt": "2026-12-25T11:16:49+00:00",
+      "source": "Channel 24",
+      "publisherName": "Channel 24",
+      "sourceEvidence": [
+        "Channel 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/international/article/367079/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%86%E0%A6%AE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%81%E0%A7%9F%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A7%E0%A6%B8-%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B7%E0%A6%BF%E0%A6%B0%E0%A6%BE"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Channel 24",
+          "title": "বাংলাদেশ আমদানি না করায় ভারতে পেঁয়াজের দামে ধস, আন্দোলনে চাষিরা - Channel 24",
+          "summary": "বাংলাদেশ আমদানি না করায় ভারতে পেঁয়াজের দামে ধস, আন্দোলনে চাষিরা Channel 24",
+          "url": "https://www.channel24bd.tv/international/article/367079/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%86%E0%A6%AE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%81%E0%A7%9F%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A7%E0%A6%B8-%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B7%E0%A6%BF%E0%A6%B0%E0%A6%BE"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "88dc1f2b2cfe06b3b5f09cfbdb886d50"
+    },
+    {
+      "title": "বীরকুৎসা এলাকায় ফের ট্রেন লাইনচ্যুত, বন্ধ উত্তরাঞ্চলের রেল যোগাযোগ | Natore | Train | Ekattor TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=kooTxIw-9Xo",
+      "publisherUrl": "https://www.youtube.com/watch?v=kooTxIw-9Xo",
+      "publishedAt": "2026-12-25T11:14:21+00:00",
+      "source": "Ekattor TV",
+      "publisherName": "Ekattor TV",
+      "sourceEvidence": [
+        "Ekattor TV"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ekattor TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=kooTxIw-9Xo"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ekattor TV",
+          "title": "বীরকুৎসা এলাকায় ফের ট্রেন লাইনচ্যুত, বন্ধ উত্তরাঞ্চলের রেল যোগাযোগ | Natore | Train | Ekattor TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=kooTxIw-9Xo"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "f59a37a930ab0df8072d985ff925b292"
+    },
     {
       "title": "ফটিকছড়িতে মসজিদ নিয়ে দ্বন্দ্ব, দুই পক্ষের সংঘর্ষে বিএনপি নেতা নিহত, ওসিসহ আহত অনেকে",
       "summary": "চট্টগ্রামের ফটিকছড়ি উপজেলার নানুপুরে প্রায় চার বছর বন্ধ থাকা একটি মসজিদ চালু করাকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে বিএনপির এক নেতা নিহত হয়েছেন। আহত হয়েছেন ফটিকছড়ি থানার ভারপ্রাপ্ত কর্মকর্তাসহ (ওসি) বেশ কয়েকজন। আজ শুক্রবার জুমার নামাজের সময় নানুপুরের ঢালকাটা এলাকায় এ ঘটনা ঘটে। নিহত ব্যক্তির নাম নাছির উদ্দিন চৌধুরী ওরফে ঝংকার নাছির। তিনি নাজিরহাট পৌরসভা […] The post ফটিকছড়িতে মসজিদ নিয়ে দ্বন্দ্ব, দুই পক্ষের সংঘর্ষে বিএনপি নেতা নিহত, ওসিসহ আহত অনেকে appeared first on দৈনিক আজাদী .",
@@ -886,6 +981,72 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "33e99e3ad2187ed91438d10467dfe1e8"
+    },
+    {
+      "title": "নাটোরে আবার ট্রেন লাইনচ্যুত, উত্তরাঞ্চলের সঙ্গে রেল যোগাযোগ বন্ধ",
+      "summary": "নাটোরের নলডাঙ্গায় আবার ট্রেন লাইনচ্যুত হয়েছে। এতে উত্তরাঞ্চলের সঙ্গে সারা দেশের রেল যোগাযোগ বন্ধ হয়ে গেছে।",
+      "link": "https://www.prothomalo.com/bangladesh/district/68eqh7ka8k",
+      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/68eqh7ka8k",
+      "publishedAt": "2026-12-25T11:01:06+00:00",
+      "source": "Prothom Alo",
+      "publisherName": "Prothom Alo",
+      "sourceEvidence": [
+        "Prothom Alo"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/68eqh7ka8k"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Prothom Alo",
+          "title": "নাটোরে আবার ট্রেন লাইনচ্যুত, উত্তরাঞ্চলের সঙ্গে রেল যোগাযোগ বন্ধ",
+          "summary": "নাটোরের নলডাঙ্গায় আবার ট্রেন লাইনচ্যুত হয়েছে। এতে উত্তরাঞ্চলের সঙ্গে সারা দেশের রেল যোগাযোগ বন্ধ হয়ে গেছে।",
+          "url": "https://www.prothomalo.com/bangladesh/district/68eqh7ka8k"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b85ce30ecebc60fda070714251d64563"
+    },
+    {
+      "title": "মানিকগঞ্জে সাবেক এমপি মমতাজের গ্রামের বাড়িতে হামলা–ভাঙচুর ও অগ্নিসংযোগ",
+      "summary": "",
+      "link": "https://www.prothomalo.com/bangladesh/district/jjgstotw4f",
+      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/jjgstotw4f",
+      "publishedAt": "2026-12-25T10:55:07+00:00",
+      "source": "Prothom Alo",
+      "publisherName": "Prothom Alo",
+      "sourceEvidence": [
+        "Prothom Alo"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/jjgstotw4f"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Prothom Alo",
+          "title": "মানিকগঞ্জে সাবেক এমপি মমতাজের গ্রামের বাড়িতে হামলা–ভাঙচুর ও অগ্নিসংযোগ",
+          "summary": "",
+          "url": "https://www.prothomalo.com/bangladesh/district/jjgstotw4f",
+          "incidentDateText": "২৫ ডিসেম্বর ২০২৬",
+          "incidentTimeText": "গতকাল রাত ১২টার দিকে",
+          "incidentTimeSource": "Prothom Alo",
+          "locationText": "সদস্য মমতাজ বেগমের গ্রামে, মানিকগঞ্জ, জয়মন্টপ ইউনিয়নের ভাকুম গ্রামে"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "efa42fc692524932773cf3a70b319d24"
     },
     {
       "title": "বাংলাদেশ আমদানি না করায় পেঁয়াজের দামে ধস, আন্দোলনের হুমকি ভারতের চাষিদের - Jugantor",
@@ -1005,9 +1166,7 @@
           "name": "Prothom Alo",
           "title": "জমি নিয়ে বিরোধে মাদারীপুরে দুই পক্ষের সংঘর্ষ, ককটেল বিস্ফোরণ, আহত ১৬",
           "summary": "মাদারীপুর সদর উপজেলায় জমি নিয়ে বিরোধের জেরে দুই পক্ষের সংঘর্ষে টেঁটাবিদ্ধ দুজনসহ অন্তত ১৬ জন আহত হয়েছেন। আহত ব্যক্তিদের মধ্যে তিনজনের অবস্থা আশঙ্কাজনক বলে জানিয়েছেন চিকিৎসক।",
-          "url": "https://www.prothomalo.com/bangladesh/district/yfw571un2z",
-          "incidentDateText": "২৫ ডিসেম্বর ২০২৬",
-          "locationText": "কালিকাপুর ইউনিয়নের চরনাচনা গ্রামে, মাদারীপুর সদর মডেল থানার, মাদারীপুর"
+          "url": "https://www.prothomalo.com/bangladesh/district/yfw571un2z"
         }
       ],
       "corroborationCount": 1,
@@ -1015,7 +1174,7 @@
     },
     {
       "title": "মাদারীপুরে দু’পক্ষের সংঘর্ষে টেঁটাবিদ্ধসহ আহত ১৬",
-      "summary": "মাদারীপুরে জমি নিয়ে বিরোধের জেরে দু’পক্ষের সংঘর্ষে দুইজন টেঁটাবিদ্ধসহ ১৬ জন আহত হয়েছেন। এদের মধ্যে তিনজনকে গুরুতর অবস্থায় ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে...",
+      "summary": "মাদারীপুরে দু’পক্ষের সংঘর্ষে টেঁটাবিদ্ধসহ আহত ১৬",
       "link": "https://www.jagonews24.com/country/news/1193785",
       "publisherUrl": "https://www.jagonews24.com/country/news/1193785",
       "publishedAt": "2026-12-25T10:32:57+00:00",
@@ -1037,10 +1196,8 @@
         {
           "name": "Jago News 24",
           "title": "মাদারীপুরে দু’পক্ষের সংঘর্ষে টেঁটাবিদ্ধসহ আহত ১৬",
-          "summary": "মাদারীপুরে জমি নিয়ে বিরোধের জেরে দু’পক্ষের সংঘর্ষে দুইজন টেঁটাবিদ্ধসহ ১৬ জন আহত হয়েছেন। এদের মধ্যে তিনজনকে গুরুতর অবস্থায় ঢাকা মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে...",
-          "url": "https://www.jagonews24.com/country/news/1193785",
-          "incidentDateText": "শুক্রবার (২৫ ডিসেম্বর)",
-          "locationText": "কালিকাপুর ইউনিয়নে, মাদারীপুর, মাদারীপুর সদর উপজেলার, চরনাচনা গ্রামে"
+          "summary": "মাদারীপুরে দু’পক্ষের সংঘর্ষে টেঁটাবিদ্ধসহ আহত ১৬",
+          "url": "https://www.jagonews24.com/country/news/1193785"
         }
       ],
       "corroborationCount": 1,
@@ -1071,9 +1228,7 @@
           "name": "Jago News 24",
           "title": "পটুয়াখালীতে আ’লীগ-ছাত্রলীগের আট নেতার বাড়িতে হামলা-ভাঙচুর",
           "summary": "পটুয়াখালীতে আ’লীগ-ছাত্রলীগের আট নেতার বাড়িতে হামলা-ভাঙচুর",
-          "url": "https://www.jagonews24.com/country/news/1193783",
-          "incidentDateText": "বৃহস্পতিবার (২৪ ডিসেম্বর)",
-          "locationText": "পর থেকে সদর উপজেলার, বিভিন্ন এলাকায়, করে লোকজন বিভিন্ন এলাকায়"
+          "url": "https://www.jagonews24.com/country/news/1193783"
         }
       ],
       "corroborationCount": 1,
@@ -1109,6 +1264,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "cd52c534720ac9ec1d3bf6dbb2222c79"
+    },
+    {
+      "title": "নাটোরে একই স্থানে ফের ট্রেন লাইনচ্যুত, বন্ধ উত্তরাঞ্চলের রেল যোগাযোগ - dhakapost.com",
+      "summary": "নাটোরে একই স্থানে ফের ট্রেন লাইনচ্যুত, বন্ধ উত্তরাঞ্চলের রেল যোগাযোগ dhakapost.com",
+      "link": "https://www.dhakapost.com/country/507927",
+      "publisherUrl": "https://www.dhakapost.com/country/507927",
+      "publishedAt": "2026-12-25T10:03:38+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/country/507927"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "নাটোরে একই স্থানে ফের ট্রেন লাইনচ্যুত, বন্ধ উত্তরাঞ্চলের রেল যোগাযোগ - dhakapost.com",
+          "summary": "নাটোরে একই স্থানে ফের ট্রেন লাইনচ্যুত, বন্ধ উত্তরাঞ্চলের রেল যোগাযোগ dhakapost.com",
+          "url": "https://www.dhakapost.com/country/507927"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "8dbcbcc0354bf58f39a4dfad90ddc088"
     },
     {
       "title": "কেরানীগঞ্জে ১২টি আইইডি ও ১৪টি ক'ক'টেলসহ ৮ কেজি বিস্ফোরক উ/দ্ধার #DhakaCrime #Keraniganj #rtvnews",
@@ -1297,130 +1483,6 @@
       "alertEventId": "8b15b999539324ee5c7fe150754c93f0"
     },
     {
-      "title": "শরীয়তপুরে দাঁড়িয়ে থাকা দুই বাসে আগুন - dhakapost.com",
-      "summary": "শরীয়তপুরে দাঁড়িয়ে থাকা দুই বাসে আগুন dhakapost.com",
-      "link": "https://www.dhakapost.com/country/507880",
-      "publisherUrl": "https://www.dhakapost.com/country/507880",
-      "publishedAt": "2026-12-25T05:12:25+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/507880"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "শরীয়তপুরে দাঁড়িয়ে থাকা দুই বাসে আগুন - dhakapost.com",
-          "summary": "শরীয়তপুরে দাঁড়িয়ে থাকা দুই বাসে আগুন dhakapost.com",
-          "url": "https://www.dhakapost.com/country/507880"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "81b345762e86401f451c086f0d51c629"
-    },
-    {
-      "title": "ব্যারিস্টার ফুয়াদের বাড়িতে হামলার প্রতিবাদে বরিশালে বিক্ষোভ-মশাল মিছিল - dhakapost.com",
-      "summary": "ব্যারিস্টার ফুয়াদের বাড়িতে হামলার প্রতিবাদে বরিশালে বিক্ষোভ-মশাল মিছিল dhakapost.com",
-      "link": "https://www.dhakapost.com/country/507859",
-      "publisherUrl": "https://www.dhakapost.com/country/507859",
-      "publishedAt": "2026-12-25T01:59:55+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/507859"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "ব্যারিস্টার ফুয়াদের বাড়িতে হামলার প্রতিবাদে বরিশালে বিক্ষোভ-মশাল মিছিল - dhakapost.com",
-          "summary": "ব্যারিস্টার ফুয়াদের বাড়িতে হামলার প্রতিবাদে বরিশালে বিক্ষোভ-মশাল মিছিল dhakapost.com",
-          "url": "https://www.dhakapost.com/country/507859"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "a44025b61ce5b4300ca6f629e96cc4ee"
-    },
-    {
-      "title": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ - দৈনিক ইনকিলাব",
-      "summary": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ দৈনিক ইনকিলাব",
-      "link": "https://dailyinqilab.com/bangladesh/article/978757",
-      "publisherUrl": "https://dailyinqilab.com/bangladesh/article/978757",
-      "publishedAt": "2026-12-24T18:11:23+00:00",
-      "source": "দৈনিক ইনকিলাব",
-      "publisherName": "দৈনিক ইনকিলাব",
-      "sourceEvidence": [
-        "দৈনিক ইনকিলাব"
-      ],
-      "sourceLinks": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/article/978757"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ - দৈনিক ইনকিলাব",
-          "summary": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/article/978757"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "9f4e5f9f07ae50e88731ef9e078cea52"
-    },
-    {
-      "title": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক - Ekattor Television",
-      "summary": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক Ekattor Television",
-      "link": "https://ekattor.tv/news/353661",
-      "publisherUrl": "https://ekattor.tv/news/353661",
-      "publishedAt": "2026-12-24T15:35:35+00:00",
-      "source": "Ekattor Television",
-      "publisherName": "Ekattor Television",
-      "sourceEvidence": [
-        "Ekattor Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/news/353661"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ekattor Television",
-          "title": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক - Ekattor Television",
-          "summary": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক Ekattor Television",
-          "url": "https://ekattor.tv/news/353661"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f8fe3979141fa8fdeb7c6878fe751cc7"
-    },
-    {
       "title": "কক্সবাজারে ২ ঘণ্টার ব্যবধানে দুই রোহিঙ্গা ক্যাম্পে আগুন, পুড়ল ৬৩০ বসতি - Ajker Patrika",
       "summary": "কক্সবাজারে ২ ঘণ্টার ব্যবধানে দুই রোহিঙ্গা ক্যাম্পে আগুন, পুড়ল ৬৩০ বসতি Ajker Patrika",
       "link": "https://www.ajkerpatrika.com/bangladesh/coxs-bazar/ajp6dqb3qqrn7",
@@ -1483,20 +1545,20 @@
       "alertEventId": "42ea88401172fdd86e3d63b7fc298c86"
     },
     {
-      "title": "বরগুনায় আ.লীগের সঙ্গে দফায় দফায় সংঘর্ষ-ভাঙচুর-আগুন - দেশ রূপান্তর",
-      "summary": "বরগুনায় আ.লীগের সঙ্গে দফায় দফায় সংঘর্ষ-ভাঙচুর-আগুন দেশ রূপান্তর",
-      "link": "https://www.deshrupantor.com/745107/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%86.-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC",
-      "publisherUrl": "https://www.deshrupantor.com/745107/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%86.-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC",
-      "publishedAt": "2026-12-24T11:13:30+00:00",
-      "source": "দেশ রূপান্তর",
-      "publisherName": "দেশ রূপান্তর",
+      "title": "বরগুনায় আ. লীগের সাথে সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, পুলিশসহ আহত অনেকে - Jamuna Television",
+      "summary": "বরগুনায় আ. লীগের সাথে সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, পুলিশসহ আহত অনেকে Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670312",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670312",
+      "publishedAt": "2026-12-24T11:54:21+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
       "sourceEvidence": [
-        "দেশ রূপান্তর"
+        "Jamuna Television"
       ],
       "sourceLinks": [
         {
-          "name": "দেশ রূপান্তর",
-          "url": "https://www.deshrupantor.com/745107/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%86.-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC"
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670312"
         }
       ],
       "category": "Bangladesh",
@@ -1504,45 +1566,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "দেশ রূপান্তর",
-          "title": "বরগুনায় আ.লীগের সঙ্গে দফায় দফায় সংঘর্ষ-ভাঙচুর-আগুন - দেশ রূপান্তর",
-          "summary": "বরগুনায় আ.লীগের সঙ্গে দফায় দফায় সংঘর্ষ-ভাঙচুর-আগুন দেশ রূপান্তর",
-          "url": "https://www.deshrupantor.com/745107/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%86.-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC"
+          "name": "Jamuna Television",
+          "title": "বরগুনায় আ. লীগের সাথে সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, পুলিশসহ আহত অনেকে - Jamuna Television",
+          "summary": "বরগুনায় আ. লীগের সাথে সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, পুলিশসহ আহত অনেকে Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670312"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "3dddfecede8997129e676bd8b6731587"
-    },
-    {
-      "title": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন - United News of Bangladesh",
-      "summary": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন United News of Bangladesh",
-      "link": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005",
-      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005",
-      "publishedAt": "2026-12-24T11:12:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন - United News of Bangladesh",
-          "summary": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন United News of Bangladesh",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "6cc3f160fd35756b95e1d2a5dbf8f03e"
+      "alertEventId": "0b4604de287ad0726333ea31cb7753e4"
     }
   ]
 }
