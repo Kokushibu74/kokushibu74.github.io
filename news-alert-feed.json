@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-25T18:35:57.096751+00:00",
-  "updatedAt": "2026-12-25T18:35:57.096751+00:00",
+  "generatedAt": "2026-12-25T18:46:02.103392+00:00",
+  "updatedAt": "2026-12-25T18:46:02.103392+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
   "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 33,
+  "fallbackHealthySourceCount": 34,
   "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 33,
-  "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 27,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -137,17 +137,17 @@
     {
       "name": "Dhaka Tribune",
       "domain": "dhakatribune.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "The Business Standard",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 12,
+      "fallbackItems": 13,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -392,17 +392,17 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bhorer Kagoj",
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Chandpur Times",
@@ -692,17 +692,17 @@
     {
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "The read operation timed out",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 1,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 24,
+  "candidateCount": 26,
   "alertItems": [
+    {
+      "title": "রোগী দেখতে যাওয়া হলো না, লাশ হয়ে হাসপাতালে গেলেন আরিফ",
+      "summary": "অসুস্থ স্বজনকে দেখতে যাওয়ার পথে বেপরোয়া গতির বাসের ধাক্কায় প্রাণ হারিয়েছেন মোহাম্মদ আরিফ (২৩) নামে কর্ণফুলীর এক তরুণ। শুক্রবার (২৫ ডিসেম্বর) রাত আনুমানিক ৮টার দিকে নগরীর বাকলিয়া থানাধীন নতুন ব্রিজ এলাকায় এই মর্মান্তিক দুর্ঘটনা ঘটে। এতে আরিফের সঙ্গে থাকা আরও দুই বন্ধু গুরুতর আহত হয়েছেন। নিহত মোহাম্মদ আরিফ কর্ণফুলী উপজেলার চরপাথরঘাটা ইউনিয়নের ২ নম্বর ওয়ার্ডের […] The post রোগী দেখতে যাওয়া হলো না, লাশ হয়ে হাসপাতালে গেলেন আরিফ appeared first on চট্টগ্রাম নিউজ .",
+      "link": "https://chattogramnews.com/archives/163055",
+      "publisherUrl": "https://chattogramnews.com/archives/163055",
+      "publishedAt": "2026-12-25T18:37:02+00:00",
+      "source": "Chattogram News",
+      "publisherName": "Chattogram News",
+      "sourceEvidence": [
+        "Chattogram News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chattogram News",
+          "url": "https://chattogramnews.com/archives/163055"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chattogram News",
+          "title": "রোগী দেখতে যাওয়া হলো না, লাশ হয়ে হাসপাতালে গেলেন আরিফ",
+          "summary": "অসুস্থ স্বজনকে দেখতে যাওয়ার পথে বেপরোয়া গতির বাসের ধাক্কায় প্রাণ হারিয়েছেন মোহাম্মদ আরিফ (২৩) নামে কর্ণফুলীর এক তরুণ। শুক্রবার (২৫ ডিসেম্বর) রাত আনুমানিক ৮টার দিকে নগরীর বাকলিয়া থানাধীন নতুন ব্রিজ এলাকায় এই মর্মান্তিক দুর্ঘটনা ঘটে। এতে আরিফের সঙ্গে থাকা আরও দুই বন্ধু গুরুতর আহত হয়েছেন। নিহত মোহাম্মদ আরিফ কর্ণফুলী উপজেলার চরপাথরঘাটা ইউনিয়নের ২ নম্বর ওয়ার্ডের […] The post রোগী দেখতে যাওয়া হলো না, লাশ হয়ে হাসপাতালে গেলেন আরিফ appeared first on চট্টগ্রাম নিউজ .",
+          "url": "https://chattogramnews.com/archives/163055"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "07b659c817fdede9786469060410cf74"
+    },
     {
       "title": "মাদারীপুরে বোমা তৈরির সময় বিস্ফোরণে আহত যুবকের মৃত্যু",
       "summary": "মাদারীপুরের কালকিনিতে বোমা তৈরির সময় বিস্ফোরণে আহত সজীব হাসান (২৫) নামের এক যুবক চিকিৎসাধীন অবস্থায় মারা গেছেন...",
@@ -869,7 +900,7 @@
           "summary": "মাদারীপুরের কালকিনিতে বোমা তৈরির সময় বিস্ফোরণে আহত সজীব হাসান (২৫) নামের এক যুবক চিকিৎসাধীন অবস্থায় মারা গেছেন...",
           "url": "https://www.jagonews24.com/country/news/1193885",
           "incidentDateText": "শুক্রবার (২৫ ডিসেম্বর)",
-          "locationText": "হাসান বরিশালের মুলাদী উপজেলার, বরিশাল, সফিপুর ইউনিয়নের বাইলাতলী গ্রামে"
+          "locationText": "হাসান বরিশালের মুলাদী উপজেলার, বরিশাল, সফিপুর ইউনিয়নের বাইলাতলী গ্রামে, বাঁশগাড়ি ইউনিয়নে, মাদারীপুর, বন্দরের কাছের ছয়গা গ্রামে"
         }
       ],
       "corroborationCount": 1,
@@ -1003,7 +1034,7 @@
     },
     {
       "title": "শরীয়তপুরে আওয়ামী লীগ সমর্থকদের ছোড়া ককটেলের আঘাতে নিহত ১ | Shariatpur Clash | News | Jamuna TV",
-      "summary": "শরীয়তপুরের নড়িয়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের মিছিল থেকে নিক্ষেপ করা ককটেলের বিস্ফোরণে বিএনপির এক কর্মী নিহত হয়েছেন।",
+      "summary": "",
       "link": "https://www.youtube.com/watch?v=GrawSyVM16c",
       "publisherUrl": "https://www.youtube.com/watch?v=GrawSyVM16c",
       "publishedAt": "2026-12-25T16:43:24+00:00",
@@ -1012,8 +1043,7 @@
       "sourceEvidence": [
         "Jamuna TV",
         "DBC News",
-        "Somoy News",
-        "Prothom Alo"
+        "Somoy News"
       ],
       "sourceLinks": [
         {
@@ -1027,10 +1057,6 @@
         {
           "name": "Somoy News ·",
           "url": "https://www.youtube.com/watch?v=RaTdMAsHxnc"
-        },
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/u6obcqcsec"
         }
       ],
       "category": "Bangladesh",
@@ -1054,18 +1080,10 @@
           "title": "শরীয়তপুরে বিএনপি নেতা-কর্মীদের ওপর ককটেল হা/ম/লা | Shariatpur | Naria | BNP News | Somoy TV",
           "summary": "",
           "url": "https://www.youtube.com/watch?v=RaTdMAsHxnc"
-        },
-        {
-          "name": "Prothom Alo",
-          "title": "নড়িয়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপির কর্মী নিহত",
-          "summary": "শরীয়তপুরের নড়িয়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের মিছিল থেকে নিক্ষেপ করা ককটেলের বিস্ফোরণে বিএনপির এক কর্মী নিহত হয়েছেন।",
-          "url": "https://www.prothomalo.com/bangladesh/district/u6obcqcsec",
-          "incidentDateText": "২৫ ডিসেম্বর ২০২৬",
-          "locationText": "ভূমখাড়া ইউনিয়নের চাকধ বাজার, নড়িয়া উপজেলা, ভোজেশ্বর বাজারে, আওয়ামী লীগের নড়িয়া উপজেলা, ব্যক্তিগত কার্যালয় এবং উপজেলা, নড়িয়া উপজেলার ভোজেশ্বর বাজারে"
         }
       ],
-      "corroborationCount": 4,
-      "alertEventId": "67f02ccb28148cae738b61df2ef86996"
+      "corroborationCount": 3,
+      "alertEventId": "5bc46b57ef54e9d7683e44db3168ee28"
     },
     {
       "title": "কুষ্টিয়ায় ট্রাক-ইজিবাইক মুখোমুখি সংঘর্ষে নিহত ২",
@@ -1125,7 +1143,9 @@
           "name": "Jago News 24",
           "title": "আ’লীগের মিছিল থেকে ছোড়া হাতবোমায় বিএনপি কর্মীর মৃত্যু",
           "summary": "শরীয়তপুরের নড়িয়ার হাত বোমার আঘাতে বাবুল মজুমদার (৬০) নামের এক বিএনপি কর্মীর মৃত্যু হয়েছে। স্থানীয় বিএনপির অভিযোগ, কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে ছোড়া হাতবোমার আঘাতে তার মৃত্যু হয় .....",
-          "url": "https://www.jagonews24.com/country/news/1193872"
+          "url": "https://www.jagonews24.com/country/news/1193872",
+          "incidentDateText": "শুক্রবার (২৫ ডিসেম্বর)",
+          "locationText": "বিকালে উপজেলার চাকধ এলাকা, নিহত বাবুল মজুমদার উপজেলার"
         }
       ],
       "corroborationCount": 1,
@@ -1225,6 +1245,37 @@
       "alertEventId": "88dc1f2b2cfe06b3b5f09cfbdb886d50"
     },
     {
+      "title": "চট্টগ্রামে এমপি এরশাদ উল্লাহর বাসার সামনে ককটেল নিক্ষেপ - Dhaka Tribune Bangla",
+      "summary": "চট্টগ্রামে এমপি এরশাদ উল্লাহর বাসার সামনে ককটেল নিক্ষেপ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115582/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF-%E0%A6%8F%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A6-%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B9%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115582/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF-%E0%A6%8F%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A6-%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B9%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2",
+      "publishedAt": "2026-12-25T11:05:49+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115582/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF-%E0%A6%8F%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A6-%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B9%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "চট্টগ্রামে এমপি এরশাদ উল্লাহর বাসার সামনে ককটেল নিক্ষেপ - Dhaka Tribune Bangla",
+          "summary": "চট্টগ্রামে এমপি এরশাদ উল্লাহর বাসার সামনে ককটেল নিক্ষেপ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115582/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF-%E0%A6%8F%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A6-%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B9%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1fd81bcb549fd8b8edaaba3aee83e779"
+    },
+    {
       "title": "ফটিকছড়িতে মসজিদ নিয়ে দ্বন্দ্ব, সংঘর্ষে বিএনপি নেতা নিহত, ওসিসহ আহত অনেকে",
       "summary": "চট্টগ্রামের ফটিকছড়ি উপজেলার নানুপুরে প্রায় চার বছর বন্ধ থাকা একটি মসজিদ চালু করাকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে বিএনপির এক নেতা নিহত হয়েছেন। আহত হয়েছেন ফটিকছড়ি থানার ভারপ্রাপ্ত কর্মকর্তাসহ (ওসি) বেশ কয়েকজন। আজ শুক্রবার জুমার নামাজের সময় নানুপুরের ঢালকাটা এলাকায় এ ঘটনা ঘটে। নিহত ব্যক্তির নাম নাছির উদ্দিন চৌধুরী ওরফে ঝংকার নাছির। তিনি নাজিরহাট পৌরসভা […] The post ফটিকছড়িতে মসজিদ নিয়ে দ্বন্দ্ব, সংঘর্ষে বিএনপি নেতা নিহত, ওসিসহ আহত অনেকে appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/fatikchhari-mosque-clash-bnp-leader-killed/",
@@ -1296,6 +1347,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "26679bb764199c5f5c9b8ec5f901d5c8"
+    },
+    {
+      "title": "নাটোরে আবারও একই স্থানে ট্রেন লাইনচ্যুত, বন্ধ রেল যোগাযোগ - Dhaka Tribune Bangla",
+      "summary": "নাটোরে আবারও একই স্থানে ট্রেন লাইনচ্যুত, বন্ধ রেল যোগাযোগ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115580/%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%8F%E0%A6%95%E0%A6%87-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8-%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%A4-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7-%E0%A6%B0%E0%A7%87%E0%A6%B2",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115580/%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%8F%E0%A6%95%E0%A6%87-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8-%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%A4-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7-%E0%A6%B0%E0%A7%87%E0%A6%B2",
+      "publishedAt": "2026-12-25T10:41:13+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115580/%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%8F%E0%A6%95%E0%A6%87-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8-%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%A4-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7-%E0%A6%B0%E0%A7%87%E0%A6%B2"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "নাটোরে আবারও একই স্থানে ট্রেন লাইনচ্যুত, বন্ধ রেল যোগাযোগ - Dhaka Tribune Bangla",
+          "summary": "নাটোরে আবারও একই স্থানে ট্রেন লাইনচ্যুত, বন্ধ রেল যোগাযোগ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115580/%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%8F%E0%A6%95%E0%A6%87-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8-%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%A4-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7-%E0%A6%B0%E0%A7%87%E0%A6%B2"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b860fc9a355afca6baea81bb3d51f673"
     },
     {
       "title": "মাদারীপুরে দু’পক্ষের সংঘর্ষে টেঁটাবিদ্ধসহ আহত ১৬",
@@ -1391,20 +1473,20 @@
       "alertEventId": "6ee8f68681e995bad557cdd43e979a4d"
     },
     {
-      "title": "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ - Manab Zamin",
-      "summary": "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ Manab Zamin",
-      "link": "https://www.mzamin.com/article/73523",
-      "publisherUrl": "https://www.mzamin.com/article/73523",
-      "publishedAt": "2026-12-25T08:56:26+00:00",
-      "source": "Manab Zamin",
-      "publisherName": "Manab Zamin",
+      "title": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা - Dhaka Tribune Bangla",
+      "summary": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE",
+      "publishedAt": "2026-12-25T08:04:40+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
       "sourceEvidence": [
-        "Manab Zamin"
+        "Dhaka Tribune Bangla"
       ],
       "sourceLinks": [
         {
-          "name": "Manab Zamin",
-          "url": "https://www.mzamin.com/article/73523"
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE"
         }
       ],
       "category": "Bangladesh",
@@ -1412,14 +1494,45 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Manab Zamin",
-          "title": "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ - Manab Zamin",
-          "summary": "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ Manab Zamin",
-          "url": "https://www.mzamin.com/article/73523"
+          "name": "Dhaka Tribune Bangla",
+          "title": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা - Dhaka Tribune Bangla",
+          "summary": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "424e7e8f280668882a4463dbeb984f10"
+      "alertEventId": "ab1862d900e2d3873b9344c75e2d3f0c"
+    },
+    {
+      "title": "শরীয়তপুরে গভীর রাতে ২ বাসে অগ্নিসংযোগ - Dhaka Tribune Bangla",
+      "summary": "শরীয়তপুরে গভীর রাতে ২ বাসে অগ্নিসংযোগ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115562/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%97%E0%A6%AD%E0%A7%80%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115562/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%97%E0%A6%AD%E0%A7%80%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97",
+      "publishedAt": "2026-12-25T05:34:54+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115562/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%97%E0%A6%AD%E0%A7%80%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "শরীয়তপুরে গভীর রাতে ২ বাসে অগ্নিসংযোগ - Dhaka Tribune Bangla",
+          "summary": "শরীয়তপুরে গভীর রাতে ২ বাসে অগ্নিসংযোগ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115562/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%97%E0%A6%AD%E0%A7%80%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "5c220f4a4132250ec84b50cf2e0ead86"
     },
     {
       "title": "শরীয়তপুরে দাঁড়িয়ে থাকা দুই বাসে আগুন - dhakapost.com",
@@ -1482,37 +1595,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "a44025b61ce5b4300ca6f629e96cc4ee"
-    },
-    {
-      "title": "মাদারীপুরে চার টেঁটাবিদ্ধসহ আহত ১৬, গুরুতর অবস্থায় দুজন ঢাকায় - Bonik Barta",
-      "summary": "মাদারীপুরে চার টেঁটাবিদ্ধসহ আহত ১৬, গুরুতর অবস্থায় দুজন ঢাকায় Bonik Barta",
-      "link": "https://www.bonikbarta.com/bangladesh/DjOECCcYarrIb2mY",
-      "publisherUrl": "https://www.bonikbarta.com/bangladesh/DjOECCcYarrIb2mY",
-      "publishedAt": "2026-12-24T18:45:00+00:00",
-      "source": "Bonik Barta",
-      "publisherName": "Bonik Barta",
-      "sourceEvidence": [
-        "Bonik Barta"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bonik Barta",
-          "url": "https://www.bonikbarta.com/bangladesh/DjOECCcYarrIb2mY"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bonik Barta",
-          "title": "মাদারীপুরে চার টেঁটাবিদ্ধসহ আহত ১৬, গুরুতর অবস্থায় দুজন ঢাকায় - Bonik Barta",
-          "summary": "মাদারীপুরে চার টেঁটাবিদ্ধসহ আহত ১৬, গুরুতর অবস্থায় দুজন ঢাকায় Bonik Barta",
-          "url": "https://www.bonikbarta.com/bangladesh/DjOECCcYarrIb2mY"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "dededbd52db1a58b142033413774f3bb"
     }
   ]
 }
