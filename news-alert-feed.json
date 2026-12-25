@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-25T21:30:57.317193+00:00",
-  "updatedAt": "2026-12-25T21:30:57.317193+00:00",
+  "generatedAt": "2026-12-25T21:40:47.723299+00:00",
+  "updatedAt": "2026-12-25T21:40:47.723299+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 33,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 34,
   "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 7,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -347,24 +347,24 @@
     {
       "name": "Jamuna TV",
       "domain": "jamuna.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 24,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -407,32 +407,32 @@
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 28,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Desh Rupantor",
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 2,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -1537,37 +1537,6 @@
       "alertEventId": "6ee8f68681e995bad557cdd43e979a4d"
     },
     {
-      "title": "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ - Manab Zamin",
-      "summary": "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ Manab Zamin",
-      "link": "https://www.mzamin.com/article/73523",
-      "publisherUrl": "https://www.mzamin.com/article/73523",
-      "publishedAt": "2026-12-25T08:56:26+00:00",
-      "source": "Manab Zamin",
-      "publisherName": "Manab Zamin",
-      "sourceEvidence": [
-        "Manab Zamin"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Manab Zamin",
-          "url": "https://www.mzamin.com/article/73523"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Manab Zamin",
-          "title": "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ - Manab Zamin",
-          "summary": "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ Manab Zamin",
-          "url": "https://www.mzamin.com/article/73523"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "424e7e8f280668882a4463dbeb984f10"
-    },
-    {
       "title": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা - Dhaka Tribune Bangla",
       "summary": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE",
@@ -1659,6 +1628,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "81b345762e86401f451c086f0d51c629"
+    },
+    {
+      "title": "ব্যারিস্টার ফুয়াদের বাড়িতে হামলার প্রতিবাদে বরিশালে বিক্ষোভ-মশাল মিছিল - dhakapost.com",
+      "summary": "ব্যারিস্টার ফুয়াদের বাড়িতে হামলার প্রতিবাদে বরিশালে বিক্ষোভ-মশাল মিছিল dhakapost.com",
+      "link": "https://www.dhakapost.com/country/507859",
+      "publisherUrl": "https://www.dhakapost.com/country/507859",
+      "publishedAt": "2026-12-25T01:59:55+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/country/507859"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "ব্যারিস্টার ফুয়াদের বাড়িতে হামলার প্রতিবাদে বরিশালে বিক্ষোভ-মশাল মিছিল - dhakapost.com",
+          "summary": "ব্যারিস্টার ফুয়াদের বাড়িতে হামলার প্রতিবাদে বরিশালে বিক্ষোভ-মশাল মিছিল dhakapost.com",
+          "url": "https://www.dhakapost.com/country/507859"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "a44025b61ce5b4300ca6f629e96cc4ee"
     }
   ]
 }
