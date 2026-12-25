@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-25T06:40:47.969781+00:00",
-  "updatedAt": "2026-12-25T06:40:47.969781+00:00",
+  "generatedAt": "2026-12-25T06:55:44.364721+00:00",
+  "updatedAt": "2026-12-25T06:55:44.364721+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 47,
-  "failedSourceCount": 8,
-  "directHealthySourceCount": 11,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 44,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 28,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 44,
+  "failedSourceCount": 11,
+  "directHealthySourceCount": 12,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 43,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -62,17 +62,17 @@
     {
       "name": "bdnews24.com",
       "domain": "bdnews24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "not well-formed (invalid token): line 8, column 46",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Banglanews24",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 26,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ajker Patrika",
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Post",
@@ -737,17 +737,17 @@
     {
       "name": "Somoy TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Channel 24 YouTube",
@@ -840,8 +840,39 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 27,
+  "candidateCount": 26,
   "alertItems": [
+    {
+      "title": "রাঙ্গুনিয়ায় বাস-মোটরসাইকেল সংঘর্ষে যুবক নিহত",
+      "summary": "রাঙ্গুনিয়ায় পাহাড়িকা পরিবহনের একটি বাসের সঙ্গে মোটরসাইকেলের মুখোমুখি সংঘর্ষে জোবায়ের (২৫) নামের এক যুবক নিহত হয়েছেন। এ ঘটনায় আরও দুজন গুরুতর আহত হয়েছেন। শুক্রবার (২৫ ডিসেম্বর) সকাল ১০টার দিকে চট্টগ্রাম-রাঙামাটি আঞ্চলিক মহাসড়কের রাণীরহাট ঠান্ডাছড়ি গ্যাস পাম্প এলাকায় এ দুর্ঘটনা ঘটে। নিহত জোবায়ের রাঙ্গুনিয়ার ৫ নম্বর পারুয়া ইউনিয়নের জঙ্গল পারুয়া এলাকার ৬ নম্বর ওয়ার্ডের বাসিন্দা বলে […] The post রাঙ্গুনিয়ায় বাস-মোটরসাইকেল সংঘর্ষে যুবক নিহত appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/rangunia-bus-motorcycle-collision-youth-killed/",
+      "publisherUrl": "https://dainikazadi.net/rangunia-bus-motorcycle-collision-youth-killed/",
+      "publishedAt": "2026-12-25T06:46:48+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/rangunia-bus-motorcycle-collision-youth-killed/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "রাঙ্গুনিয়ায় বাস-মোটরসাইকেল সংঘর্ষে যুবক নিহত",
+          "summary": "রাঙ্গুনিয়ায় পাহাড়িকা পরিবহনের একটি বাসের সঙ্গে মোটরসাইকেলের মুখোমুখি সংঘর্ষে জোবায়ের (২৫) নামের এক যুবক নিহত হয়েছেন। এ ঘটনায় আরও দুজন গুরুতর আহত হয়েছেন। শুক্রবার (২৫ ডিসেম্বর) সকাল ১০টার দিকে চট্টগ্রাম-রাঙামাটি আঞ্চলিক মহাসড়কের রাণীরহাট ঠান্ডাছড়ি গ্যাস পাম্প এলাকায় এ দুর্ঘটনা ঘটে। নিহত জোবায়ের রাঙ্গুনিয়ার ৫ নম্বর পারুয়া ইউনিয়নের জঙ্গল পারুয়া এলাকার ৬ নম্বর ওয়ার্ডের বাসিন্দা বলে […] The post রাঙ্গুনিয়ায় বাস-মোটরসাইকেল সংঘর্ষে যুবক নিহত appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/rangunia-bus-motorcycle-collision-youth-killed/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "4b5b63b245f9df5e5d7f6c11acf01648"
+    },
     {
       "title": "কৃষি ব্যাংকে চুরির ৯৫ শতাংশ টাকা তুলে নিয়েছে হ্যাকাররা",
       "summary": "সাইবার হামলায় বাংলাদেশ কৃষি ব্যাংক থেকে ২৭ কোটি টাকা চুরি হয়েছে। এর মধ্যে ২৫ কোটি ৭৬ লাখ টাকা বা ৯৫ শতাংশ অর্থই তুলে নিয়েছে হ্যাকাররা। এনআরবি ব্যাংক থেকে চুরি হয় ২১ কোটি টাকা, যা দ্বিতীয় সর্বোচ্চ। এর মধ্যে ৩ কোটি টাকা তুলে নিলেও ১৮ কোটি টাকা উদ্ধার করতে পেরেছে ব্যাংকটি। ব্যাংকগুলোর চুরি হওয়া অর্থের বেশির ...",
@@ -1117,51 +1148,6 @@
       "alertEventId": "f8fe3979141fa8fdeb7c6878fe751cc7"
     },
     {
-      "title": "কক্সবাজারে ২ ঘণ্টার ব্যবধানে দুই রোহিঙ্গা ক্যাম্পে আগুন, পুড়ল ৬৩০ বসতি - Ajker Patrika",
-      "summary": "কক্সবাজারে ২ ঘণ্টার ব্যবধানে দুই রোহিঙ্গা ক্যাম্পে আগুন, পুড়ল ৬৩০ বসতি Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/coxs-bazar/ajp6dqb3qqrn7",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/coxs-bazar/ajp6dqb3qqrn7",
-      "publishedAt": "2026-12-24T13:17:03+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika",
-        "Ekattor Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/coxs-bazar/ajp6dqb3qqrn7"
-        },
-        {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/video/613"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "কক্সবাজারে ২ ঘণ্টার ব্যবধানে দুই রোহিঙ্গা ক্যাম্পে আগুন, পুড়ল ৬৩০ বসতি - Ajker Patrika",
-          "summary": "কক্সবাজারে ২ ঘণ্টার ব্যবধানে দুই রোহিঙ্গা ক্যাম্পে আগুন, পুড়ল ৬৩০ বসতি Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/coxs-bazar/ajp6dqb3qqrn7",
-          "incidentDateText": "২৪ ডিসেম্বর ২০২৬",
-          "incidentTimeText": "বিকেল ৫টার দিকে",
-          "incidentTimeSource": "Ajker Patrika"
-        },
-        {
-          "name": "Ekattor Television",
-          "title": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video - Ekattor Television",
-          "summary": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video Ekattor Television",
-          "url": "https://ekattor.tv/video/613"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "03c6af3af22c8b28779db0c6197fe486"
-    },
-    {
       "title": "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে আগুন - Dhaka Tribune Bangla",
       "summary": "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে আগুন Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115525/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AB%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
@@ -1205,17 +1191,22 @@
       "alertEventId": "abe244d08f56fd9356766b2edf6ba781"
     },
     {
-      "title": "বরগুনায় আ.লীগের সঙ্গে দফায় দফায় সংঘর্ষ-ভাঙচুর-আগুন - দেশ রূপান্তর",
-      "summary": "বরগুনায় আ.লীগের সঙ্গে দফায় দফায় সংঘর্ষ-ভাঙচুর-আগুন দেশ রূপান্তর",
-      "link": "https://www.deshrupantor.com/745107/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%86.-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC",
-      "publisherUrl": "https://www.deshrupantor.com/745107/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%86.-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC",
-      "publishedAt": "2026-12-24T11:13:30+00:00",
-      "source": "দেশ রূপান্তর",
-      "publisherName": "দেশ রূপান্তর",
+      "title": "বরগুনায় আ. লীগের সাথে সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, পুলিশসহ আহত অনেকে - Jamuna Television",
+      "summary": "বরগুনায় আ. লীগের সাথে সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, পুলিশসহ আহত অনেকে Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670312",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670312",
+      "publishedAt": "2026-12-24T11:54:21+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
       "sourceEvidence": [
+        "Jamuna Television",
         "দেশ রূপান্তর"
       ],
       "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670312"
+        },
         {
           "name": "দেশ রূপান্তর",
           "url": "https://www.deshrupantor.com/745107/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%86.-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC"
@@ -1226,13 +1217,19 @@
       "isBreaking": true,
       "sourceStories": [
         {
+          "name": "Jamuna Television",
+          "title": "বরগুনায় আ. লীগের সাথে সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, পুলিশসহ আহত অনেকে - Jamuna Television",
+          "summary": "বরগুনায় আ. লীগের সাথে সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, পুলিশসহ আহত অনেকে Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670312"
+        },
+        {
           "name": "দেশ রূপান্তর",
           "title": "বরগুনায় আ.লীগের সঙ্গে দফায় দফায় সংঘর্ষ-ভাঙচুর-আগুন - দেশ রূপান্তর",
           "summary": "বরগুনায় আ.লীগের সঙ্গে দফায় দফায় সংঘর্ষ-ভাঙচুর-আগুন দেশ রূপান্তর",
           "url": "https://www.deshrupantor.com/745107/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%86.-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC"
         }
       ],
-      "corroborationCount": 1,
+      "corroborationCount": 2,
       "alertEventId": "3dddfecede8997129e676bd8b6731587"
     },
     {
@@ -1391,6 +1388,48 @@
       "alertEventId": "44c6da1f5344f1c849d7a67ee71a5ef3"
     },
     {
+      "title": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video - Ekattor Television",
+      "summary": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video Ekattor Television",
+      "link": "https://ekattor.tv/video/613",
+      "publisherUrl": "https://ekattor.tv/video/613",
+      "publishedAt": "2026-12-24T08:11:20+00:00",
+      "source": "Ekattor Television",
+      "publisherName": "Ekattor Television",
+      "sourceEvidence": [
+        "Ekattor Television",
+        "ডেইলি সান বাংলা"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ekattor Television",
+          "url": "https://ekattor.tv/video/613"
+        },
+        {
+          "name": "ডেইলি সান বাংলা",
+          "url": "https://bangla.daily-sun.com/bangladesh/64935"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ekattor Television",
+          "title": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video - Ekattor Television",
+          "summary": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video Ekattor Television",
+          "url": "https://ekattor.tv/video/613"
+        },
+        {
+          "name": "ডেইলি সান বাংলা",
+          "title": "কক্সবাজারে রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ৭ ইউনিট - ডেইলি সান বাংলা",
+          "summary": "কক্সবাজারে রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ৭ ইউনিট ডেইলি সান বাংলা",
+          "url": "https://bangla.daily-sun.com/bangladesh/64935"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "ca50c413bad6fba69b75734251fcd313"
+    },
+    {
       "title": "নলডাঙ্গায় ট্রেন দুর্ঘটনা : পশ্চিমাঞ্চলের ১২ ট্রেনের যাত্রা বাতিল - dhakapost.com",
       "summary": "নলডাঙ্গায় ট্রেন দুর্ঘটনা : পশ্চিমাঞ্চলের ১২ ট্রেনের যাত্রা বাতিল dhakapost.com",
       "link": "https://www.dhakapost.com/national/507683",
@@ -1484,37 +1523,6 @@
       "alertEventId": "ac65d45a150b129e0228383312c112da"
     },
     {
-      "title": "কক্সবাজারে রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ৭ ইউনিট - ডেইলি সান বাংলা",
-      "summary": "কক্সবাজারে রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ৭ ইউনিট ডেইলি সান বাংলা",
-      "link": "https://bangla.daily-sun.com/bangladesh/64935",
-      "publisherUrl": "https://bangla.daily-sun.com/bangladesh/64935",
-      "publishedAt": "2026-12-24T07:12:45+00:00",
-      "source": "ডেইলি সান বাংলা",
-      "publisherName": "ডেইলি সান বাংলা",
-      "sourceEvidence": [
-        "ডেইলি সান বাংলা"
-      ],
-      "sourceLinks": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64935"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "কক্সবাজারে রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ৭ ইউনিট - ডেইলি সান বাংলা",
-          "summary": "কক্সবাজারে রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ৭ ইউনিট ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/64935"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ca50c413bad6fba69b75734251fcd313"
-    },
-    {
       "title": "সাইবার হামলায় গ্রাহকের আমানত সুরক্ষিত, দাবি বাংলাদেশ ব্যাংকের - দৈনিক ইনকিলাব",
       "summary": "সাইবার হামলায় গ্রাহকের আমানত সুরক্ষিত, দাবি বাংলাদেশ ব্যাংকের দৈনিক ইনকিলাব",
       "link": "https://dailyinqilab.com/economy/news/978464",
@@ -1544,68 +1552,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "10dea6b50e61844f473fc768794f93b7"
-    },
-    {
-      "title": "মাদারীপুরে সংঘর্ষের গুলিতে আহত কিশোরের মৃত্যু - Banglanews24",
-      "summary": "মাদারীপুরে সংঘর্ষের গুলিতে আহত কিশোরের মৃত্যু Banglanews24",
-      "link": "https://banglanews24.com/politics/news/bd/1701809.details",
-      "publisherUrl": "https://banglanews24.com/politics/news/bd/1701809.details",
-      "publishedAt": "2026-12-24T06:41:27+00:00",
-      "source": "Banglanews24",
-      "publisherName": "Banglanews24",
-      "sourceEvidence": [
-        "Banglanews24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Banglanews24",
-          "url": "https://banglanews24.com/politics/news/bd/1701809.details"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Banglanews24",
-          "title": "মাদারীপুরে সংঘর্ষের গুলিতে আহত কিশোরের মৃত্যু - Banglanews24",
-          "summary": "মাদারীপুরে সংঘর্ষের গুলিতে আহত কিশোরের মৃত্যু Banglanews24",
-          "url": "https://banglanews24.com/politics/news/bd/1701809.details"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "7ae5f3a7cd3fb88041d53aad8c29f6fa"
-    },
-    {
-      "title": "বরগুনায় পুলিশের সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ - Bonik Barta",
-      "summary": "বরগুনায় পুলিশের সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ Bonik Barta",
-      "link": "https://bonikbarta.com/bangladesh/W9ETUrUO5Wzt4YDR",
-      "publisherUrl": "https://bonikbarta.com/bangladesh/W9ETUrUO5Wzt4YDR",
-      "publishedAt": "2026-12-24T06:41:00+00:00",
-      "source": "Bonik Barta",
-      "publisherName": "Bonik Barta",
-      "sourceEvidence": [
-        "Bonik Barta"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/W9ETUrUO5Wzt4YDR"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bonik Barta",
-          "title": "বরগুনায় পুলিশের সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ - Bonik Barta",
-          "summary": "বরগুনায় পুলিশের সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/W9ETUrUO5Wzt4YDR"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "9f3e2d6dc7536e4a2b48e3d4e88882c9"
     }
   ]
 }
