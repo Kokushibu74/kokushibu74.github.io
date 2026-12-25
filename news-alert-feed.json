@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-25T12:45:50.610488+00:00",
-  "updatedAt": "2026-12-25T12:45:50.610488+00:00",
+  "generatedAt": "2026-12-25T12:55:51.190612+00:00",
+  "updatedAt": "2026-12-25T12:55:51.190612+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 28,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 26,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 25,
+      "fallbackItems": 22,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 26,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -437,17 +437,17 @@
     {
       "name": "Desh Rupantor",
       "domain": "deshrupantor.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "The Daily Ittefaq",
@@ -559,7 +559,7 @@
       "domain": "sangbad.net.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
+      "directError": "feed redirected outside its publisher domain",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 3,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,28 +840,33 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 31,
+  "candidateCount": 33,
   "alertItems": [
     {
-      "title": "ফটিকছড়িতে দুই পক্ষের সংঘর্ষে নি'হ'ত ১ | Chattogram News | Fatikchhari Clash | Somoy TV",
+      "title": "চট্টগ্রামে বন্ধ মসজিদ চালু নিয়ে দু’পক্ষের সংঘর্ষ, নিহত ১ | Chattogram Clash | News | Jamuna TV",
       "summary": "",
-      "link": "https://www.youtube.com/watch?v=VcnbyyV4btQ",
-      "publisherUrl": "https://www.youtube.com/watch?v=VcnbyyV4btQ",
-      "publishedAt": "2026-12-25T12:31:22+00:00",
-      "source": "Somoy News",
-      "publisherName": "Somoy News",
+      "link": "https://www.youtube.com/watch?v=fSiqi2fDmLg",
+      "publisherUrl": "https://www.youtube.com/watch?v=fSiqi2fDmLg",
+      "publishedAt": "2026-12-25T12:49:55+00:00",
+      "source": "Jamuna TV",
+      "publisherName": "Jamuna TV",
       "sourceEvidence": [
+        "Jamuna TV",
         "Somoy News",
-        "Jamuna TV"
+        "DBC News"
       ],
       "sourceLinks": [
         {
-          "name": "Somoy News · YouTube",
+          "name": "Jamuna TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=fSiqi2fDmLg"
+        },
+        {
+          "name": "Somoy News ·",
           "url": "https://www.youtube.com/watch?v=VcnbyyV4btQ"
         },
         {
-          "name": "Jamuna TV ·",
-          "url": "https://www.youtube.com/watch?v=VUsI2NjVp68"
+          "name": "DBC News ·",
+          "url": "https://www.youtube.com/shorts/D4kmXb547hQ"
         }
       ],
       "category": "Bangladesh",
@@ -869,20 +874,57 @@
       "isBreaking": true,
       "sourceStories": [
         {
+          "name": "Jamuna TV",
+          "title": "চট্টগ্রামে বন্ধ মসজিদ চালু নিয়ে দু’পক্ষের সংঘর্ষ, নিহত ১ | Chattogram Clash | News | Jamuna TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=fSiqi2fDmLg"
+        },
+        {
           "name": "Somoy News",
           "title": "ফটিকছড়িতে দুই পক্ষের সংঘর্ষে নি'হ'ত ১ | Chattogram News | Fatikchhari Clash | Somoy TV",
           "summary": "",
           "url": "https://www.youtube.com/watch?v=VcnbyyV4btQ"
         },
         {
-          "name": "Jamuna TV",
-          "title": "চট্টগ্রামে বন্ধ মসজিদ চালু করাকে কেন্দ্র করে সংঘর্ষ, নিহত বিএনপি নেতা | Chattogram | Jamuna TV",
+          "name": "DBC News",
+          "title": "চট্টগ্রামে মসজিদ কমিটি নিয়ে সংঘর্ষে বিএনপি কর্মী নিহত, আহত শতাধিক | DBC NEWS",
           "summary": "",
-          "url": "https://www.youtube.com/watch?v=VUsI2NjVp68"
+          "url": "https://www.youtube.com/shorts/D4kmXb547hQ"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "b7a579bb32e67a17bd7be77edab4dc4a"
+      "corroborationCount": 3,
+      "alertEventId": "1e55b29115ae5a0797ea115146b83aa6"
+    },
+    {
+      "title": "বাংলাদেশের কোনো মেরুদণ্ড নেই, বিজেপি নেতার বিস্ফোরক মন্তব্য | India Bangladesh | BJP | Channel 24",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=k2-0rxsJDDI",
+      "publisherUrl": "https://www.youtube.com/watch?v=k2-0rxsJDDI",
+      "publishedAt": "2026-12-25T12:48:21+00:00",
+      "source": "Channel 24",
+      "publisherName": "Channel 24",
+      "sourceEvidence": [
+        "Channel 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Channel 24 · YouTube",
+          "url": "https://www.youtube.com/watch?v=k2-0rxsJDDI"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Channel 24",
+          "title": "বাংলাদেশের কোনো মেরুদণ্ড নেই, বিজেপি নেতার বিস্ফোরক মন্তব্য | India Bangladesh | BJP | Channel 24",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=k2-0rxsJDDI"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "58e6d31e17e4cedf7140dbfdbd35b6dd"
     },
     {
       "title": "সাইবার হামলায় লুট হওয়া অর্থ দেশের বাইরে যায়নি: আমীর খসরু #BangladeshNews #AmirKhosru",
@@ -1040,37 +1082,6 @@
       "alertEventId": "88dc1f2b2cfe06b3b5f09cfbdb886d50"
     },
     {
-      "title": "চট্টগ্রামে মসজিদ কমিটি নিয়ে সংঘর্ষে বিএনপি কর্মী নিহত, আহত শতাধিক | DBC NEWS",
-      "summary": "",
-      "link": "https://www.youtube.com/shorts/D4kmXb547hQ",
-      "publisherUrl": "https://www.youtube.com/shorts/D4kmXb547hQ",
-      "publishedAt": "2026-12-25T11:13:46+00:00",
-      "source": "DBC News",
-      "publisherName": "DBC News",
-      "sourceEvidence": [
-        "DBC News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "DBC News · YouTube",
-          "url": "https://www.youtube.com/shorts/D4kmXb547hQ"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "DBC News",
-          "title": "চট্টগ্রামে মসজিদ কমিটি নিয়ে সংঘর্ষে বিএনপি কর্মী নিহত, আহত শতাধিক | DBC NEWS",
-          "summary": "",
-          "url": "https://www.youtube.com/shorts/D4kmXb547hQ"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "1e55b29115ae5a0797ea115146b83aa6"
-    },
-    {
       "title": "বরিশালে বাস-ট্রাক সংঘর্ষে চালক ও হেলপারসহ আহত ১০ | DBC NEWS",
       "summary": "",
       "link": "https://www.youtube.com/shorts/SPCEWLct0FY",
@@ -1131,8 +1142,7 @@
           "name": "Dainik Azadi",
           "title": "ফটিকছড়িতে মসজিদ নিয়ে দ্বন্দ্ব, সংঘর্ষে বিএনপি নেতা নিহত, ওসিসহ আহত অনেকে",
           "summary": "চট্টগ্রামের ফটিকছড়ি উপজেলার নানুপুরে প্রায় চার বছর বন্ধ থাকা একটি মসজিদ চালু করাকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে বিএনপির এক নেতা নিহত হয়েছেন। আহত হয়েছেন ফটিকছড়ি থানার ভারপ্রাপ্ত কর্মকর্তাসহ (ওসি) বেশ কয়েকজন। আজ শুক্রবার জুমার নামাজের সময় নানুপুরের ঢালকাটা এলাকায় এ ঘটনা ঘটে। নিহত ব্যক্তির নাম নাছির উদ্দিন চৌধুরী ওরফে ঝংকার নাছির। তিনি নাজিরহাট পৌরসভা […] The post ফটিকছড়িতে মসজিদ নিয়ে দ্বন্দ্ব, সংঘর্ষে বিএনপি নেতা নিহত, ওসিসহ আহত অনেকে appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/fatikchhari-mosque-clash-bnp-leader-killed/",
-          "locationText": "আহত হয়েছেন ফটিকছড়ি থানার, ফটিকছড়ি থানার"
+          "url": "https://dainikazadi.net/fatikchhari-mosque-clash-bnp-leader-killed/"
         },
         {
           "name": "Chattogram News",
@@ -1484,6 +1494,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "6ee8f68681e995bad557cdd43e979a4d"
+    },
+    {
+      "title": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা - Dhaka Tribune Bangla",
+      "summary": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE",
+      "publishedAt": "2026-12-25T08:04:40+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা - Dhaka Tribune Bangla",
+          "summary": "এমপির গাড়িতে হামলা, ফাঁকা গুলিতে রক্ষা Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115567/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "ab1862d900e2d3873b9344c75e2d3f0c"
     },
     {
       "title": "লকডাউন সংঘর্ষ প্রাণহানি: কোন পথে গোপালগঞ্জ?",
