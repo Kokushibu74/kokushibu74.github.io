@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-25T19:11:00.564715+00:00",
-  "updatedAt": "2026-12-25T19:11:00.564715+00:00",
+  "generatedAt": "2026-12-25T19:26:02.899710+00:00",
+  "updatedAt": "2026-12-25T19:26:02.899710+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
   "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 34,
+  "fallbackHealthySourceCount": 36,
   "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 27,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -377,17 +377,17 @@
     {
       "name": "Daily Inqilab",
       "domain": "dailyinqilab.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Barta24",
@@ -467,17 +467,17 @@
     {
       "name": "Ajker Patrika",
       "domain": "ajkerpatrika.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Manab Zamin",
@@ -633,21 +633,6 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 9,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "GDACS",
-      "domain": "gdacs.org",
-      "status": "healthy",
       "directStatus": "healthy",
       "directError": null,
       "fallbackStatus": "not_needed",
@@ -658,6 +643,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "direct_healthy"
+    },
+    {
+      "name": "GDACS",
+      "domain": "gdacs.org",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "<urlopen error timed out>",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 25,
+  "candidateCount": 27,
   "alertItems": [
     {
       "title": "ব্রাহ্মণবাড়িয়ায় দুই পক্ষের সংঘর্ষ থামাতে গিয়ে সাবেক ছাত্রদল নেতা নিহত | B baria | News | JamunaTV",
@@ -1150,6 +1150,37 @@
       "alertEventId": "89bc963a924ab0b459a215874052315b"
     },
     {
+      "title": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র - Ajker Patrika",
+      "summary": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp",
+      "publishedAt": "2026-12-25T14:49:55+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র - Ajker Patrika",
+          "summary": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "780a3c238a4a75a20fdc823c4d0ab30b"
+    },
+    {
       "title": "ভারতে পেঁয়াজের দামে ধস, বাংলাদেশে রফতানি চালু করতে আন্দোলনের হুমকি কৃষকদের - Bangla Tribune",
       "summary": "ভারতে পেঁয়াজের দামে ধস, বাংলাদেশে রফতানি চালু করতে আন্দোলনের হুমকি কৃষকদের Bangla Tribune",
       "link": "https://www.banglatribune.com/foreign/india/989790/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%81%E0%A7%9F%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A7%E0%A6%B8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%B0%E0%A6%AB%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A7%81-%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87",
@@ -1407,6 +1438,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "d8169f496e4e0415426750c5704304b3"
+    },
+    {
+      "title": "আমদানি করছে না বাংলাদেশ: মহারাষ্ট্রে পেঁয়াজের দামে ধস, আন্দোলনের হুমকি চাষিদের - Ajker Patrika",
+      "summary": "আমদানি করছে না বাংলাদেশ: মহারাষ্ট্রে পেঁয়াজের দামে ধস, আন্দোলনের হুমকি চাষিদের Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/international/india/ajp0n3sbd7czg",
+      "publisherUrl": "https://www.ajkerpatrika.com/international/india/ajp0n3sbd7czg",
+      "publishedAt": "2026-12-25T09:20:18+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/international/india/ajp0n3sbd7czg"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "আমদানি করছে না বাংলাদেশ: মহারাষ্ট্রে পেঁয়াজের দামে ধস, আন্দোলনের হুমকি চাষিদের - Ajker Patrika",
+          "summary": "আমদানি করছে না বাংলাদেশ: মহারাষ্ট্রে পেঁয়াজের দামে ধস, আন্দোলনের হুমকি চাষিদের Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/international/india/ajp0n3sbd7czg"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "6ee8f68681e995bad557cdd43e979a4d"
     },
     {
       "title": "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ - Manab Zamin",
