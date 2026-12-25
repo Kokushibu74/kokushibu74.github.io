@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-25T00:55:48.965367+00:00",
-  "updatedAt": "2026-12-25T00:55:48.965367+00:00",
+  "generatedAt": "2026-12-25T01:11:00.992023+00:00",
+  "updatedAt": "2026-12-25T01:11:00.992023+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
-  "directHealthySourceCount": 19,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 20,
   "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 36,
+  "directFailedSourceCount": 35,
   "fallbackOnlySourceCount": 35,
   "fallbackWithItemsSourceCount": 27,
   "fallbackZeroItemsSourceCount": 8,
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -227,17 +227,17 @@
     {
       "name": "UNB",
       "domain": "unb.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 20,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Risingbd",
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 2,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 21,
+  "candidateCount": 23,
   "alertItems": [
     {
       "title": "দুই ঘণ্টার চেষ্টায় রোহিঙ্গা ক্যাম্পের আগুন নিয়ন্ত্রণে | Rohingya Camp Fire | Coxs Bazar | Ekattor TV",
@@ -940,7 +940,9 @@
           "name": "Banglanews24",
           "title": "নাটোরে নাশকতার কারণে ট্রেন দুর্ঘটনা: ১২ ট্রেনের যাত্রা বাতিল - Banglanews24",
           "summary": "নাটোরে নাশকতার কারণে ট্রেন দুর্ঘটনা: ১২ ট্রেনের যাত্রা বাতিল Banglanews24",
-          "url": "https://banglanews24.com/saradesh/news/bd/1701867.details"
+          "url": "https://banglanews24.com/saradesh/news/bd/1701867.details",
+          "incidentDateText": "২৪ ডিসেম্বর",
+          "locationText": "ট্রেনের যাত্রা বাতিল উপজেলা, নাটোর, পঞ্চগড়, বাংলাদেশ, ঝুঁকিতে এশিয়ার বাজার, গোপালগঞ্জ, বগুড়া"
         }
       ],
       "corroborationCount": 2,
@@ -971,8 +973,7 @@
           "name": "Ekattor Television",
           "title": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক - Ekattor Television",
           "summary": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক Ekattor Television",
-          "url": "https://ekattor.tv/news/353661",
-          "incidentDateText": "২৪ ডিসেম্বর"
+          "url": "https://ekattor.tv/news/353661"
         }
       ],
       "corroborationCount": 1,
@@ -1065,6 +1066,37 @@
       "alertEventId": "3dddfecede8997129e676bd8b6731587"
     },
     {
+      "title": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন - United News of Bangladesh",
+      "summary": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন United News of Bangladesh",
+      "link": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005",
+      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005",
+      "publishedAt": "2026-12-24T11:12:00+00:00",
+      "source": "UNB",
+      "publisherName": "UNB",
+      "sourceEvidence": [
+        "UNB"
+      ],
+      "sourceLinks": [
+        {
+          "name": "UNB",
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "UNB",
+          "title": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন - United News of Bangladesh",
+          "summary": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন United News of Bangladesh",
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "6cc3f160fd35756b95e1d2a5dbf8f03e"
+    },
+    {
       "title": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
       "summary": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
       "link": "https://www.bssnews.net/bangla/national/373034",
@@ -1125,6 +1157,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "fc0e42d460610022b70ccd51d7fc18d7"
+    },
+    {
+      "title": "ট্রাম্পের দাবি যুক্তরাষ্ট্র ও ইসরায়েলের ইরানে আবার হামলার তাৎক্ষণিক পরিকল্পনা নেই | Trump | UNB - United News of Bangladesh",
+      "summary": "ট্রাম্পের দাবি যুক্তরাষ্ট্র ও ইসরায়েলের ইরানে আবার হামলার তাৎক্ষণিক পরিকল্পনা নেই | Trump | UNB United News of Bangladesh",
+      "link": "https://unb.com.bd/video/10420/%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0-%E0%A6%93-%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A7%8E%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE-%E0%A6%A8%E0%A7%87%E0%A6%87---Trump---UNB",
+      "publisherUrl": "https://unb.com.bd/video/10420/%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0-%E0%A6%93-%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A7%8E%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE-%E0%A6%A8%E0%A7%87%E0%A6%87---Trump---UNB",
+      "publishedAt": "2026-12-24T09:12:00+00:00",
+      "source": "UNB",
+      "publisherName": "UNB",
+      "sourceEvidence": [
+        "UNB"
+      ],
+      "sourceLinks": [
+        {
+          "name": "UNB",
+          "url": "https://unb.com.bd/video/10420/%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0-%E0%A6%93-%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A7%8E%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE-%E0%A6%A8%E0%A7%87%E0%A6%87---Trump---UNB"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "UNB",
+          "title": "ট্রাম্পের দাবি যুক্তরাষ্ট্র ও ইসরায়েলের ইরানে আবার হামলার তাৎক্ষণিক পরিকল্পনা নেই | Trump | UNB - United News of Bangladesh",
+          "summary": "ট্রাম্পের দাবি যুক্তরাষ্ট্র ও ইসরায়েলের ইরানে আবার হামলার তাৎক্ষণিক পরিকল্পনা নেই | Trump | UNB United News of Bangladesh",
+          "url": "https://unb.com.bd/video/10420/%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0-%E0%A6%93-%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%87%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A7%8E%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE-%E0%A6%A8%E0%A7%87%E0%A6%87---Trump---UNB"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "44c6da1f5344f1c849d7a67ee71a5ef3"
     },
     {
       "title": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video - Ekattor Television",
