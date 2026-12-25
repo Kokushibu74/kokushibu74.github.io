@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-25T02:41:08.226306+00:00",
-  "updatedAt": "2026-12-25T02:41:08.226306+00:00",
+  "generatedAt": "2026-12-25T02:55:48.873456+00:00",
+  "updatedAt": "2026-12-25T02:55:48.873456+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 18,
-  "fallbackHealthySourceCount": 37,
-  "directFailedSourceCount": 37,
-  "fallbackOnlySourceCount": 37,
-  "fallbackWithItemsSourceCount": 29,
+  "healthySourceCount": 46,
+  "failedSourceCount": 9,
+  "directHealthySourceCount": 12,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 43,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 26,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ajker Patrika",
@@ -559,7 +559,7 @@
       "domain": "sangbad.net.bd",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "feed redirected outside its publisher domain",
+      "directError": "<urlopen error timed out>",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -693,170 +693,170 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 2,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 10,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Somoy TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "DBC News YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Independent Television YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "News24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "RTV News YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     }
   ],
   "candidateCount": 26,
   "alertItems": [
     {
-      "title": "দুই ঘণ্টার চেষ্টায় রোহিঙ্গা ক্যাম্পের আগুন নিয়ন্ত্রণে | Rohingya Camp Fire | Coxs Bazar | Ekattor TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=tT1HnYWcGW4",
-      "publisherUrl": "https://www.youtube.com/watch?v=tT1HnYWcGW4",
-      "publishedAt": "2026-12-24T19:31:44+00:00",
-      "source": "Ekattor TV",
-      "publisherName": "Ekattor TV",
+      "title": "চট্টগ্রামের বোয়ালখালীতে চুলার আগুনে দগ্ধ নারীর মৃত্যু",
+      "summary": "চট্টগ্রামের বোয়ালখালীতে আগুনে দগ্ধ হয়ে আনোয়ারা বেগম (৫৮) নামে এক নারী চিকিৎসাধীন অবস্থায় মারা গেছেন...",
+      "link": "https://www.jagonews24.com/national/news/1193662",
+      "publisherUrl": "https://www.jagonews24.com/national/news/1193662",
+      "publishedAt": "2026-12-25T02:53:43+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
       "sourceEvidence": [
-        "Ekattor TV"
+        "Jago News 24"
       ],
       "sourceLinks": [
         {
-          "name": "Ekattor TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=tT1HnYWcGW4"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1193662"
         }
       ],
       "category": "Bangladesh",
@@ -864,14 +864,47 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Ekattor TV",
-          "title": "দুই ঘণ্টার চেষ্টায় রোহিঙ্গা ক্যাম্পের আগুন নিয়ন্ত্রণে | Rohingya Camp Fire | Coxs Bazar | Ekattor TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=tT1HnYWcGW4"
+          "name": "Jago News 24",
+          "title": "চট্টগ্রামের বোয়ালখালীতে চুলার আগুনে দগ্ধ নারীর মৃত্যু",
+          "summary": "চট্টগ্রামের বোয়ালখালীতে আগুনে দগ্ধ হয়ে আনোয়ারা বেগম (৫৮) নামে এক নারী চিকিৎসাধীন অবস্থায় মারা গেছেন...",
+          "url": "https://www.jagonews24.com/national/news/1193662"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "13bd81e39e2e83a58e2e69bb7e02971d"
+      "alertEventId": "dafcd858ab2579746c9adf40c4932f0b"
+    },
+    {
+      "title": "উখিয়ার দুই রোহিঙ্গা ক্যাম্পে আগুনে পুড়ল ৬১০ বসতি",
+      "summary": "কক্সবাজারের উখিয়ায় একই দিনে দুটি রোহিঙ্গা ক্যাম্পে পৃথক অগ্নিকাণ্ডে ৬১০টি বসতি পুড়ে গেছে। এছাড়া আংশিক ক্ষতিগ্রস্ত হয়েছে আরও তিন শতাধিক বসতি। আগুনে আহত হয়েছেন অন্তত ৫০ জন। তাদের মধ্যে ১০ জনকে হাসপাতালে পাঠানো হয়েছে। ঘরবাড়ি ও সহায়–সম্বল হারিয়ে বিপাকে পড়েছেন কয়েক শ রোহিঙ্গা পরিবার। গতকাল বৃহস্পতিবার সকাল ১০টার দিকে উখিয়ার কুতুপালংয়ের রেজিস্টার্ড রোহিঙ্গা ক্যাম্পের ডি […] The post উখিয়ার দুই রোহিঙ্গা ক্যাম্পে আগুনে পুড়ল ৬১০ বসতি appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/%e0%a6%89%e0%a6%96%e0%a6%bf%e0%a7%9f%e0%a6%be%e0%a6%b0-%e0%a6%a6%e0%a7%81%e0%a6%87-%e0%a6%b0%e0%a7%8b%e0%a6%b9%e0%a6%bf%e0%a6%99%e0%a7%8d%e0%a6%97%e0%a6%be-%e0%a6%95%e0%a7%8d%e0%a6%af%e0%a6%be/",
+      "publisherUrl": "https://dainikazadi.net/%e0%a6%89%e0%a6%96%e0%a6%bf%e0%a7%9f%e0%a6%be%e0%a6%b0-%e0%a6%a6%e0%a7%81%e0%a6%87-%e0%a6%b0%e0%a7%8b%e0%a6%b9%e0%a6%bf%e0%a6%99%e0%a7%8d%e0%a6%97%e0%a6%be-%e0%a6%95%e0%a7%8d%e0%a6%af%e0%a6%be/",
+      "publishedAt": "2026-12-25T02:50:33+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/%e0%a6%89%e0%a6%96%e0%a6%bf%e0%a7%9f%e0%a6%be%e0%a6%b0-%e0%a6%a6%e0%a7%81%e0%a6%87-%e0%a6%b0%e0%a7%8b%e0%a6%b9%e0%a6%bf%e0%a6%99%e0%a7%8d%e0%a6%97%e0%a6%be-%e0%a6%95%e0%a7%8d%e0%a6%af%e0%a6%be/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "উখিয়ার দুই রোহিঙ্গা ক্যাম্পে আগুনে পুড়ল ৬১০ বসতি",
+          "summary": "কক্সবাজারের উখিয়ায় একই দিনে দুটি রোহিঙ্গা ক্যাম্পে পৃথক অগ্নিকাণ্ডে ৬১০টি বসতি পুড়ে গেছে। এছাড়া আংশিক ক্ষতিগ্রস্ত হয়েছে আরও তিন শতাধিক বসতি। আগুনে আহত হয়েছেন অন্তত ৫০ জন। তাদের মধ্যে ১০ জনকে হাসপাতালে পাঠানো হয়েছে। ঘরবাড়ি ও সহায়–সম্বল হারিয়ে বিপাকে পড়েছেন কয়েক শ রোহিঙ্গা পরিবার। গতকাল বৃহস্পতিবার সকাল ১০টার দিকে উখিয়ার কুতুপালংয়ের রেজিস্টার্ড রোহিঙ্গা ক্যাম্পের ডি […] The post উখিয়ার দুই রোহিঙ্গা ক্যাম্পে আগুনে পুড়ল ৬১০ বসতি appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/%e0%a6%89%e0%a6%96%e0%a6%bf%e0%a7%9f%e0%a6%be%e0%a6%b0-%e0%a6%a6%e0%a7%81%e0%a6%87-%e0%a6%b0%e0%a7%8b%e0%a6%b9%e0%a6%bf%e0%a6%99%e0%a7%8d%e0%a6%97%e0%a6%be-%e0%a6%95%e0%a7%8d%e0%a6%af%e0%a6%be/",
+          "incidentTimeText": "সকাল ১০টা ৩২ মিনিটে",
+          "incidentTimeSource": "Dainik Azadi"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "57e027d6f94024edb147d936c08878b3"
     },
     {
       "title": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ - দৈনিক ইনকিলাব",
@@ -905,50 +938,6 @@
       "alertEventId": "9f4e5f9f07ae50e88731ef9e078cea52"
     },
     {
-      "title": "যাত্রীবাহী ট্রেনের পাঁচ বগি লাইনচ্যুত, দুর্ঘটনা নাকি নাশকতা? | Natore | Bangladesh Railway | Rtv",
-      "summary": "নাটোরে নাশকতার কারণে ট্রেন দুর্ঘটনা: ১২ ট্রেনের যাত্রা বাতিল Banglanews24",
-      "link": "https://www.youtube.com/watch?v=offul-YIptw",
-      "publisherUrl": "https://www.youtube.com/watch?v=offul-YIptw",
-      "publishedAt": "2026-12-24T17:16:01+00:00",
-      "source": "RTV News",
-      "publisherName": "RTV News",
-      "sourceEvidence": [
-        "RTV News",
-        "Banglanews24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "RTV News · YouTube",
-          "url": "https://www.youtube.com/watch?v=offul-YIptw"
-        },
-        {
-          "name": "Banglanews24",
-          "url": "https://banglanews24.com/saradesh/news/bd/1701867.details"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "RTV News",
-          "title": "যাত্রীবাহী ট্রেনের পাঁচ বগি লাইনচ্যুত, দুর্ঘটনা নাকি নাশকতা? | Natore | Bangladesh Railway | Rtv",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=offul-YIptw"
-        },
-        {
-          "name": "Banglanews24",
-          "title": "নাটোরে নাশকতার কারণে ট্রেন দুর্ঘটনা: ১২ ট্রেনের যাত্রা বাতিল - Banglanews24",
-          "summary": "নাটোরে নাশকতার কারণে ট্রেন দুর্ঘটনা: ১২ ট্রেনের যাত্রা বাতিল Banglanews24",
-          "url": "https://banglanews24.com/saradesh/news/bd/1701867.details",
-          "incidentDateText": "২৪ ডিসেম্বর",
-          "locationText": "ট্রেনের যাত্রা বাতিল উপজেলা, নাটোর, পঞ্চগড়, বাংলাদেশ, ঝুঁকিতে এশিয়ার বাজার, গোপালগঞ্জ, বগুড়া"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "3610fd63817af93a1c3ff767912034b1"
-    },
-    {
       "title": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক - Ekattor Television",
       "summary": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক Ekattor Television",
       "link": "https://ekattor.tv/news/353661",
@@ -973,7 +962,8 @@
           "name": "Ekattor Television",
           "title": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক - Ekattor Television",
           "summary": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক Ekattor Television",
-          "url": "https://ekattor.tv/news/353661"
+          "url": "https://ekattor.tv/news/353661",
+          "incidentDateText": "২৪ ডিসেম্বর"
         }
       ],
       "corroborationCount": 1,
@@ -1090,7 +1080,10 @@
           "name": "UNB",
           "title": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন - United News of Bangladesh",
           "summary": "উখিয়ায় রোহিঙ্গা শিবিরে আগুন United News of Bangladesh",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005"
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%89%E0%A6%96%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A7%8B%E0%A6%B9%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8/117005",
+          "incidentDateText": "বৃহস্পতিবার (২৪ ডিসেম্বর)",
+          "incidentTimeText": "সকাল ১১টার দিকে",
+          "incidentTimeSource": "UNB"
         }
       ],
       "corroborationCount": 1,
@@ -1157,6 +1150,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "fc0e42d460610022b70ccd51d7fc18d7"
+    },
+    {
+      "title": "নাটোরে নাশকতার কারণে ট্রেন দুর্ঘটনা: ১২ ট্রেনের যাত্রা বাতিল - Banglanews24",
+      "summary": "নাটোরে নাশকতার কারণে ট্রেন দুর্ঘটনা: ১২ ট্রেনের যাত্রা বাতিল Banglanews24",
+      "link": "https://banglanews24.com/saradesh/news/bd/1701867.details",
+      "publisherUrl": "https://banglanews24.com/saradesh/news/bd/1701867.details",
+      "publishedAt": "2026-12-24T09:39:55+00:00",
+      "source": "Banglanews24",
+      "publisherName": "Banglanews24",
+      "sourceEvidence": [
+        "Banglanews24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Banglanews24",
+          "url": "https://banglanews24.com/saradesh/news/bd/1701867.details"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Banglanews24",
+          "title": "নাটোরে নাশকতার কারণে ট্রেন দুর্ঘটনা: ১২ ট্রেনের যাত্রা বাতিল - Banglanews24",
+          "summary": "নাটোরে নাশকতার কারণে ট্রেন দুর্ঘটনা: ১২ ট্রেনের যাত্রা বাতিল Banglanews24",
+          "url": "https://banglanews24.com/saradesh/news/bd/1701867.details"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "3610fd63817af93a1c3ff767912034b1"
     },
     {
       "title": "ট্রাম্পের দাবি যুক্তরাষ্ট্র ও ইসরায়েলের ইরানে আবার হামলার তাৎক্ষণিক পরিকল্পনা নেই | Trump | UNB - United News of Bangladesh",
