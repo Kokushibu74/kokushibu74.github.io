@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-25T03:20:53.062365+00:00",
-  "updatedAt": "2026-12-25T03:20:53.062365+00:00",
+  "generatedAt": "2026-12-25T03:36:01.166639+00:00",
+  "updatedAt": "2026-12-25T03:36:01.166639+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 49,
-  "failedSourceCount": 6,
-  "directHealthySourceCount": 14,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 41,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 27,
+  "healthySourceCount": 47,
+  "failedSourceCount": 8,
+  "directHealthySourceCount": 11,
+  "fallbackHealthySourceCount": 36,
+  "directFailedSourceCount": 44,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 28,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -212,17 +212,17 @@
     {
       "name": "BSS",
       "domain": "bssnews.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "UNB",
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -693,31 +693,31 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 2,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 10,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -797,17 +797,17 @@
     {
       "name": "Independent Television YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "News24 YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 28,
+  "candidateCount": 27,
   "alertItems": [
     {
       "title": "শরীয়তপুরে থেমে থাকা দুই বাসে আগুন",
@@ -912,6 +912,37 @@
       "alertEventId": "ab2439a69aa9ac2d8fae9773abeccc39"
     },
     {
+      "title": "চীন থেকে ২০টি জে-১০সিই বহুমুখী যুদ্ধবিমান কিনবে বাংলাদেশ",
+      "summary": "চীন থেকে ২০টি জে–১০সিই বহুমুখী যুদ্ধবিমান কিনতে চুক্তি করেছে বাংলাদেশ। গতকাল বৃহস্পতিবার সকালে ঢাকা সেনানিবাসে বিমান বাহিনী সদর দপ্তরে বাংলাদেশ বিমান বাহিনী এবং চীনের ন্যাশনাল অ্যারো টেকনোলজি ইমপোর্ট অ্যান্ড এক্সপোর্ট করপোরেশনের (সিএটিআইসি) মধ্যে এ চুক্তি সই হয়। জে–১০সিই আকাশে শত্রুর বিমান মোকাবিলা এবং ভূমিতে সামরিক লক্ষ্যবস্তুতে হামলা–দুই কাজেই সক্ষম বহুমুখী যুদ্ধবিমান। সরকারি পর্যায়ে (জিটুজি) যুদ্ধবিমান […] The post চীন থেকে ২০টি জে-১০সিই বহুমুখী যুদ্ধবিমান কিনবে বাংলাদেশ appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/%e0%a6%9a%e0%a7%80%e0%a6%a8-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a7%a8%e0%a7%a6%e0%a6%9f%e0%a6%bf-%e0%a6%9c%e0%a7%87-%e0%a7%a7%e0%a7%a6%e0%a6%b8%e0%a6%bf%e0%a6%87-%e0%a6%ac%e0%a6%b9%e0%a7%81/",
+      "publisherUrl": "https://dainikazadi.net/%e0%a6%9a%e0%a7%80%e0%a6%a8-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a7%a8%e0%a7%a6%e0%a6%9f%e0%a6%bf-%e0%a6%9c%e0%a7%87-%e0%a7%a7%e0%a7%a6%e0%a6%b8%e0%a6%bf%e0%a6%87-%e0%a6%ac%e0%a6%b9%e0%a7%81/",
+      "publishedAt": "2026-12-25T02:56:25+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/%e0%a6%9a%e0%a7%80%e0%a6%a8-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a7%a8%e0%a7%a6%e0%a6%9f%e0%a6%bf-%e0%a6%9c%e0%a7%87-%e0%a7%a7%e0%a7%a6%e0%a6%b8%e0%a6%bf%e0%a6%87-%e0%a6%ac%e0%a6%b9%e0%a7%81/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "চীন থেকে ২০টি জে-১০সিই বহুমুখী যুদ্ধবিমান কিনবে বাংলাদেশ",
+          "summary": "চীন থেকে ২০টি জে–১০সিই বহুমুখী যুদ্ধবিমান কিনতে চুক্তি করেছে বাংলাদেশ। গতকাল বৃহস্পতিবার সকালে ঢাকা সেনানিবাসে বিমান বাহিনী সদর দপ্তরে বাংলাদেশ বিমান বাহিনী এবং চীনের ন্যাশনাল অ্যারো টেকনোলজি ইমপোর্ট অ্যান্ড এক্সপোর্ট করপোরেশনের (সিএটিআইসি) মধ্যে এ চুক্তি সই হয়। জে–১০সিই আকাশে শত্রুর বিমান মোকাবিলা এবং ভূমিতে সামরিক লক্ষ্যবস্তুতে হামলা–দুই কাজেই সক্ষম বহুমুখী যুদ্ধবিমান। সরকারি পর্যায়ে (জিটুজি) যুদ্ধবিমান […] The post চীন থেকে ২০টি জে-১০সিই বহুমুখী যুদ্ধবিমান কিনবে বাংলাদেশ appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/%e0%a6%9a%e0%a7%80%e0%a6%a8-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a7%a8%e0%a7%a6%e0%a6%9f%e0%a6%bf-%e0%a6%9c%e0%a7%87-%e0%a7%a7%e0%a7%a6%e0%a6%b8%e0%a6%bf%e0%a6%87-%e0%a6%ac%e0%a6%b9%e0%a7%81/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "07e5cd4178652ba66a51d241deae997a"
+    },
+    {
       "title": "চট্টগ্রামের বোয়ালখালীতে চুলার আগুনে দগ্ধ নারীর মৃত্যু",
       "summary": "চট্টগ্রামের বোয়ালখালীতে আগুনে দগ্ধ হয়ে আনোয়ারা বেগম (৫৮) নামে এক নারী চিকিৎসাধীন অবস্থায় মারা গেছেন...",
       "link": "https://www.jagonews24.com/national/news/1193662",
@@ -943,11 +974,11 @@
       "alertEventId": "dafcd858ab2579746c9adf40c4932f0b"
     },
     {
-      "title": "উখিয়ার দুই রোহিঙ্গা ক্যাম্পে আগুনে পুড়ল ৬১০ বসতি",
-      "summary": "কক্সবাজারের উখিয়ায় একই দিনে দুটি রোহিঙ্গা ক্যাম্পে পৃথক অগ্নিকাণ্ডে ৬১০টি বসতি পুড়ে গেছে। এছাড়া আংশিক ক্ষতিগ্রস্ত হয়েছে আরও তিন শতাধিক বসতি। আগুনে আহত হয়েছেন অন্তত ৫০ জন। তাদের মধ্যে ১০ জনকে হাসপাতালে পাঠানো হয়েছে। ঘরবাড়ি ও সহায়–সম্বল হারিয়ে বিপাকে পড়েছেন কয়েক শ রোহিঙ্গা পরিবার। গতকাল বৃহস্পতিবার সকাল ১০টার দিকে উখিয়ার কুতুপালংয়ের রেজিস্টার্ড রোহিঙ্গা ক্যাম্পের ডি […] The post উখিয়ার দুই রোহিঙ্গা ক্যাম্পে আগুনে পুড়ল ৬১০ বসতি appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/%e0%a6%89%e0%a6%96%e0%a6%bf%e0%a7%9f%e0%a6%be%e0%a6%b0-%e0%a6%a6%e0%a7%81%e0%a6%87-%e0%a6%b0%e0%a7%8b%e0%a6%b9%e0%a6%bf%e0%a6%99%e0%a7%8d%e0%a6%97%e0%a6%be-%e0%a6%95%e0%a7%8d%e0%a6%af%e0%a6%be/",
-      "publisherUrl": "https://dainikazadi.net/%e0%a6%89%e0%a6%96%e0%a6%bf%e0%a7%9f%e0%a6%be%e0%a6%b0-%e0%a6%a6%e0%a7%81%e0%a6%87-%e0%a6%b0%e0%a7%8b%e0%a6%b9%e0%a6%bf%e0%a6%99%e0%a7%8d%e0%a6%97%e0%a6%be-%e0%a6%95%e0%a7%8d%e0%a6%af%e0%a6%be/",
-      "publishedAt": "2026-12-25T02:50:33+00:00",
+      "title": "ওভারটেক করতে গিয়ে টেক্সিকে ঈগল বাসের ধাক্কা, নিহত যাত্রী",
+      "summary": "চট্টগ্রাম–কক্সবাজার মহাসড়কের পটিয়ায় ঈগল পরিবহনের একটি বাসের ধাক্কায় শওকত আলম (৩১) নামে সিএনজি টেক্সির এক যাত্রী নিহত হয়েছেন। এ ঘটনায় টেক্সিচালক গুরুতর আহত হয়েছেন। গতকাল বৃহস্পতিবার সকাল ৯টার দিকে মহাসড়কের পটিয়ার মনসা চৌমুহনী এলাকায় এ দুর্ঘটনা ঘটে। নিহত শওকত আলম আনোয়ারা উপজেলার হাইলধর এলাকার নুর মিয়ার ছেলে। তিনি পটিয়া পৌরসভার আল্লাই এলাকায় অবস্থিত ডেলিয়ান এগ্রোতে […] The post ওভারটেক করতে গিয়ে টেক্সিকে ঈগল বাসের ধাক্কা, নিহত যাত্রী appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/%e0%a6%93%e0%a6%ad%e0%a6%be%e0%a6%b0%e0%a6%9f%e0%a7%87%e0%a6%95-%e0%a6%95%e0%a6%b0%e0%a6%a4%e0%a7%87-%e0%a6%97%e0%a6%bf%e0%a7%9f%e0%a7%87-%e0%a6%9f%e0%a7%87%e0%a6%95%e0%a7%8d%e0%a6%b8%e0%a6%bf/",
+      "publisherUrl": "https://dainikazadi.net/%e0%a6%93%e0%a6%ad%e0%a6%be%e0%a6%b0%e0%a6%9f%e0%a7%87%e0%a6%95-%e0%a6%95%e0%a6%b0%e0%a6%a4%e0%a7%87-%e0%a6%97%e0%a6%bf%e0%a7%9f%e0%a7%87-%e0%a6%9f%e0%a7%87%e0%a6%95%e0%a7%8d%e0%a6%b8%e0%a6%bf/",
+      "publishedAt": "2026-12-25T02:53:13+00:00",
       "source": "Dainik Azadi",
       "publisherName": "Dainik Azadi",
       "sourceEvidence": [
@@ -956,7 +987,7 @@
       "sourceLinks": [
         {
           "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/%e0%a6%89%e0%a6%96%e0%a6%bf%e0%a7%9f%e0%a6%be%e0%a6%b0-%e0%a6%a6%e0%a7%81%e0%a6%87-%e0%a6%b0%e0%a7%8b%e0%a6%b9%e0%a6%bf%e0%a6%99%e0%a7%8d%e0%a6%97%e0%a6%be-%e0%a6%95%e0%a7%8d%e0%a6%af%e0%a6%be/"
+          "url": "https://dainikazadi.net/%e0%a6%93%e0%a6%ad%e0%a6%be%e0%a6%b0%e0%a6%9f%e0%a7%87%e0%a6%95-%e0%a6%95%e0%a6%b0%e0%a6%a4%e0%a7%87-%e0%a6%97%e0%a6%bf%e0%a7%9f%e0%a7%87-%e0%a6%9f%e0%a7%87%e0%a6%95%e0%a7%8d%e0%a6%b8%e0%a6%bf/"
         }
       ],
       "category": "Bangladesh",
@@ -965,15 +996,16 @@
       "sourceStories": [
         {
           "name": "Dainik Azadi",
-          "title": "উখিয়ার দুই রোহিঙ্গা ক্যাম্পে আগুনে পুড়ল ৬১০ বসতি",
-          "summary": "কক্সবাজারের উখিয়ায় একই দিনে দুটি রোহিঙ্গা ক্যাম্পে পৃথক অগ্নিকাণ্ডে ৬১০টি বসতি পুড়ে গেছে। এছাড়া আংশিক ক্ষতিগ্রস্ত হয়েছে আরও তিন শতাধিক বসতি। আগুনে আহত হয়েছেন অন্তত ৫০ জন। তাদের মধ্যে ১০ জনকে হাসপাতালে পাঠানো হয়েছে। ঘরবাড়ি ও সহায়–সম্বল হারিয়ে বিপাকে পড়েছেন কয়েক শ রোহিঙ্গা পরিবার। গতকাল বৃহস্পতিবার সকাল ১০টার দিকে উখিয়ার কুতুপালংয়ের রেজিস্টার্ড রোহিঙ্গা ক্যাম্পের ডি […] The post উখিয়ার দুই রোহিঙ্গা ক্যাম্পে আগুনে পুড়ল ৬১০ বসতি appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/%e0%a6%89%e0%a6%96%e0%a6%bf%e0%a7%9f%e0%a6%be%e0%a6%b0-%e0%a6%a6%e0%a7%81%e0%a6%87-%e0%a6%b0%e0%a7%8b%e0%a6%b9%e0%a6%bf%e0%a6%99%e0%a7%8d%e0%a6%97%e0%a6%be-%e0%a6%95%e0%a7%8d%e0%a6%af%e0%a6%be/",
-          "incidentTimeText": "সকাল ১০টা ৩২ মিনিটে",
-          "incidentTimeSource": "Dainik Azadi"
+          "title": "ওভারটেক করতে গিয়ে টেক্সিকে ঈগল বাসের ধাক্কা, নিহত যাত্রী",
+          "summary": "চট্টগ্রাম–কক্সবাজার মহাসড়কের পটিয়ায় ঈগল পরিবহনের একটি বাসের ধাক্কায় শওকত আলম (৩১) নামে সিএনজি টেক্সির এক যাত্রী নিহত হয়েছেন। এ ঘটনায় টেক্সিচালক গুরুতর আহত হয়েছেন। গতকাল বৃহস্পতিবার সকাল ৯টার দিকে মহাসড়কের পটিয়ার মনসা চৌমুহনী এলাকায় এ দুর্ঘটনা ঘটে। নিহত শওকত আলম আনোয়ারা উপজেলার হাইলধর এলাকার নুর মিয়ার ছেলে। তিনি পটিয়া পৌরসভার আল্লাই এলাকায় অবস্থিত ডেলিয়ান এগ্রোতে […] The post ওভারটেক করতে গিয়ে টেক্সিকে ঈগল বাসের ধাক্কা, নিহত যাত্রী appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/%e0%a6%93%e0%a6%ad%e0%a6%be%e0%a6%b0%e0%a6%9f%e0%a7%87%e0%a6%95-%e0%a6%95%e0%a6%b0%e0%a6%a4%e0%a7%87-%e0%a6%97%e0%a6%bf%e0%a7%9f%e0%a7%87-%e0%a6%9f%e0%a7%87%e0%a6%95%e0%a7%8d%e0%a6%b8%e0%a6%bf/",
+          "incidentTimeText": "সকাল ৯টার দিকে",
+          "incidentTimeSource": "Dainik Azadi",
+          "locationText": "পটিয়ার মনসা চৌমুহনী এলাকায়, শওকত আলম আনোয়ারা উপজেলার, ধাওয়া করে শান্তিরহাট এলাকায়, পরে পটিয়া থানা, নিহতের মরদেহ পটিয়া উপজেলা, বিষয়ে কুসুমপুরা ইউনিয়ন"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "57e027d6f94024edb147d936c08878b3"
+      "alertEventId": "ce2f553bcd434ec9232e46a70919567c"
     },
     {
       "title": "বাংলাদেশ ব্যাংকের পাশে মুহুর্মুহু ককটেল বিস্ফোরণ - দৈনিক ইনকিলাব",
@@ -1031,8 +1063,7 @@
           "name": "Ekattor Television",
           "title": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক - Ekattor Television",
           "summary": "সাইবার হামলার পর সোনালী ও ওয়ান ব্যাংকে ক্ষতির প্রমাণ নেই: বাংলাদেশ ব্যাংক Ekattor Television",
-          "url": "https://ekattor.tv/news/353661",
-          "incidentDateText": "২৪ ডিসেম্বর"
+          "url": "https://ekattor.tv/news/353661"
         }
       ],
       "corroborationCount": 1,
@@ -1064,12 +1095,6 @@
           "title": "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে আগুন - Dhaka Tribune Bangla",
           "summary": "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে আগুন Dhaka Tribune Bangla",
           "url": "https://bangla.dhakatribune.com/bangladesh/115525/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AB%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "কাশিয়ানী নির্বাচন অফিসে পেট্রোল বোমা নিক্ষেপ - Dhaka Tribune Bangla",
-          "summary": "কাশিয়ানী নির্বাচন অফিসে পেট্রোল বোমা নিক্ষেপ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115501/%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A8%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-%E0%A6%85%E0%A6%AB%E0%A6%BF%E0%A6%B8%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2-%E0%A6%AC%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA"
         },
         {
           "name": "Dhaka Tribune Bangla",
@@ -1154,37 +1179,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "6cc3f160fd35756b95e1d2a5dbf8f03e"
-    },
-    {
-      "title": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-      "summary": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
-      "link": "https://www.bssnews.net/bangla/national/373034",
-      "publisherUrl": "https://www.bssnews.net/bangla/national/373034",
-      "publishedAt": "2026-12-24T10:35:00+00:00",
-      "source": "BSS",
-      "publisherName": "BSS",
-      "sourceEvidence": [
-        "BSS"
-      ],
-      "sourceLinks": [
-        {
-          "name": "BSS",
-          "url": "https://www.bssnews.net/bangla/national/373034"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "BSS",
-          "title": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-          "summary": "ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত : রিজভী | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
-          "url": "https://www.bssnews.net/bangla/national/373034"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "d1f76b9cb9195ebced7e5db543e07abc"
     },
     {
       "title": "পাকিস্তানে জানাজার নামাজে আত্মঘাতী হামলা, নিহত অন্তত ২৭ - dhakapost.com",
