@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-26T19:55:48.674604+00:00",
-  "updatedAt": "2026-12-26T19:55:48.674604+00:00",
+  "generatedAt": "2026-12-26T20:11:05.690053+00:00",
+  "updatedAt": "2026-12-26T20:11:05.690053+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
   "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 34,
+  "fallbackHealthySourceCount": 33,
   "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 9,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bangla Tribune",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 7,
+      "fallbackItems": 6,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -212,36 +212,6 @@
     {
       "name": "BSS",
       "domain": "bssnews.net",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "UNB",
-      "domain": "unb.com.bd",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 24,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Risingbd",
-      "domain": "risingbd.com",
       "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
@@ -253,6 +223,36 @@
       "fallbackWithItems": true,
       "fallbackZeroItems": false,
       "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "UNB",
+      "domain": "unb.com.bd",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 20,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Risingbd",
+      "domain": "risingbd.com",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Samakal",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 18,
+      "fallbackItems": 19,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -317,17 +317,17 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24",
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ajker Patrika",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 8,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 32,
+  "candidateCount": 29,
   "alertItems": [
     {
       "title": "বিভিন্ন জেলা থেকে নেতা–কর্মীরা জড়ো হচ্ছেন গোপালগঞ্জে, হামলায় অংশ নিচ্ছেন আশেপাশের জেলাতেও",
@@ -960,17 +960,12 @@
       "source": "Daily Observer",
       "publisherName": "Daily Observer",
       "sourceEvidence": [
-        "Daily Observer",
-        "The Daily Ittefaq"
+        "Daily Observer"
       ],
       "sourceLinks": [
         {
           "name": "Daily Observer",
           "url": "https://bn.observerbd.com/news/155157"
-        },
-        {
-          "name": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828392/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%86%E0%A6%B9%E0%A6%A4"
         }
       ],
       "category": "Bangladesh",
@@ -982,51 +977,10 @@
           "title": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ - Daily Observer",
           "summary": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ Daily Observer",
           "url": "https://bn.observerbd.com/news/155157"
-        },
-        {
-          "name": "The Daily Ittefaq",
-          "title": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ - The Daily Ittefaq",
-          "summary": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828392/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%86%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "104d7f8afa6ee0dc8671ff37d637c907"
-    },
-    {
-      "title": "মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা",
-      "summary": "নিজস্ব সংবাদদাতা,নেহালপুর (মনিরামপুর) : যশোরের মনিরামপুরে সড়ক অবরোধ ও এক বিএনপি নেতার মুদি দোকানে হামলা, ভাঙচুর এবং লুটপাটের অভিযোগ উঠেছে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের বিরুদ্ধে। গত শুক্রবার (২৫ ডিসেম্বর) রাত সাড়ে ১২টার দিকে উপজেলার রাজগঞ্জ-পাটকেলঘাটা সড়কের হাকিমপুর সরকারি প্রাথমিক বিদ্যালয়ের সামনে এ ঘটনা ঘটে। এর আগের রাতে উপজেলার হরিদাসকাটিতে যুবলীগ নেতাকর্মীরা মশাল মিছিল বের […] <p>The post মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা first appeared on দৈনিক পূর্বাঞ্চল .</p>",
-      "link": "https://purbanchal.com/%e0%a6%ae%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%97%e0%a6%be%e0%a6%9b-%e0%a6%95%e0%a7%87%e0%a6%9f%e0%a7%87-%e0%a6%b8%e0%a6%a1%e0%a6%bc%e0%a6%95/",
-      "publisherUrl": "https://purbanchal.com/%e0%a6%ae%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%97%e0%a6%be%e0%a6%9b-%e0%a6%95%e0%a7%87%e0%a6%9f%e0%a7%87-%e0%a6%b8%e0%a6%a1%e0%a6%bc%e0%a6%95/",
-      "publishedAt": "2026-12-26T15:52:55+00:00",
-      "source": "Daily Purbanchal",
-      "publisherName": "Daily Purbanchal",
-      "sourceEvidence": [
-        "Daily Purbanchal"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Daily Purbanchal",
-          "url": "https://purbanchal.com/%e0%a6%ae%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%97%e0%a6%be%e0%a6%9b-%e0%a6%95%e0%a7%87%e0%a6%9f%e0%a7%87-%e0%a6%b8%e0%a6%a1%e0%a6%bc%e0%a6%95/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Daily Purbanchal",
-          "title": "মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা",
-          "summary": "নিজস্ব সংবাদদাতা,নেহালপুর (মনিরামপুর) : যশোরের মনিরামপুরে সড়ক অবরোধ ও এক বিএনপি নেতার মুদি দোকানে হামলা, ভাঙচুর এবং লুটপাটের অভিযোগ উঠেছে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের বিরুদ্ধে। গত শুক্রবার (২৫ ডিসেম্বর) রাত সাড়ে ১২টার দিকে উপজেলার রাজগঞ্জ-পাটকেলঘাটা সড়কের হাকিমপুর সরকারি প্রাথমিক বিদ্যালয়ের সামনে এ ঘটনা ঘটে। এর আগের রাতে উপজেলার হরিদাসকাটিতে যুবলীগ নেতাকর্মীরা মশাল মিছিল বের […] <p>The post মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা first appeared on দৈনিক পূর্বাঞ্চল .</p>",
-          "url": "https://purbanchal.com/%e0%a6%ae%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%97%e0%a6%be%e0%a6%9b-%e0%a6%95%e0%a7%87%e0%a6%9f%e0%a7%87-%e0%a6%b8%e0%a6%a1%e0%a6%bc%e0%a6%95/",
-          "incidentDateText": "শুক্রবার (২৫ ডিসেম্বর)",
-          "incidentTimeText": "রাত ১২টার দিকে",
-          "incidentTimeSource": "Daily Purbanchal",
-          "locationText": "মনিরামপুর থানার"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "de378d02f6f046d123a51a9ac217fa8d"
+      "alertEventId": "db74a0b06bf8f86563e8e6961c21a749"
     },
     {
       "title": "সৌদি আরবে হুথিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশিসহ ২৬ জন হতাহত",
@@ -1091,6 +1045,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "e7a58880a43c24fdd50301d8985371c5"
+    },
+    {
+      "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
+      "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক কালের কণ্ঠ",
+      "link": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665",
+      "publisherUrl": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665",
+      "publishedAt": "2026-12-26T14:53:21+00:00",
+      "source": "কালের কণ্ঠ",
+      "publisherName": "কালের কণ্ঠ",
+      "sourceEvidence": [
+        "কালের কণ্ঠ"
+      ],
+      "sourceLinks": [
+        {
+          "name": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "কালের কণ্ঠ",
+          "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
+          "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1276fc0a26eab90c4dcaf55c1cd6bdce"
     },
     {
       "title": "বিজিবি: ভাঙ্গায় যৌথ বাহিনীর ৪ সদস্য আহত, ৩ গাড়িতে ভাঙচুর-আগুন - Dhaka Tribune Bangla",
@@ -1446,37 +1431,6 @@
       "alertEventId": "c328e1cb9f59ff240ece149610ff4c7f"
     },
     {
-      "title": "শরীয়তপুরের নড়িয়ায় ক/ক/টেল বি/স্ফো/রণে নি/হ/ত ১ | Shariatpur | Cocktail Blast | UNB - United News of Bangladesh",
-      "summary": "শরীয়তপুরের নড়িয়ায় ক/ক/টেল বি/স্ফো/রণে নি/হ/ত ১ | Shariatpur | Cocktail Blast | UNB United News of Bangladesh",
-      "link": "https://unb.com.bd/video/10444/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%95-%E0%A6%95-%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B-%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4-%E0%A7%A7---Shariatpur---Cocktail-Blast---UNB",
-      "publisherUrl": "https://unb.com.bd/video/10444/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%95-%E0%A6%95-%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B-%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4-%E0%A7%A7---Shariatpur---Cocktail-Blast---UNB",
-      "publishedAt": "2026-12-26T08:08:51+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/video/10444/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%95-%E0%A6%95-%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B-%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4-%E0%A7%A7---Shariatpur---Cocktail-Blast---UNB"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "শরীয়তপুরের নড়িয়ায় ক/ক/টেল বি/স্ফো/রণে নি/হ/ত ১ | Shariatpur | Cocktail Blast | UNB - United News of Bangladesh",
-          "summary": "শরীয়তপুরের নড়িয়ায় ক/ক/টেল বি/স্ফো/রণে নি/হ/ত ১ | Shariatpur | Cocktail Blast | UNB United News of Bangladesh",
-          "url": "https://unb.com.bd/video/10444/%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%95-%E0%A6%95-%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B-%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4-%E0%A7%A7---Shariatpur---Cocktail-Blast---UNB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "bd298eec08d1103802e074e00204e23c"
-    },
-    {
       "title": "কুষ্টিয়ায় বাস-পাখিভ্যানের সংঘর্ষে নিহত ৫ - dhakapost.com",
       "summary": "কুষ্টিয়ায় বাস-পাখিভ্যানের সংঘর্ষে নিহত ৫ dhakapost.com",
       "link": "https://www.dhakapost.com/country/508108",
@@ -1506,37 +1460,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "c8bf024db9886a3a46e82e43b675a00a"
-    },
-    {
-      "title": "ভারতে পেঁয়াজের দামে ধস, বাংলাদেশের রপ্তানি বাজার খুলে দেওয়ার দাবি মহারাষ্ট্রের কৃষকদের - The Daily Ittefaq",
-      "summary": "ভারতে পেঁয়াজের দামে ধস, বাংলাদেশের রপ্তানি বাজার খুলে দেওয়ার দাবি মহারাষ্ট্রের কৃষকদের The Daily Ittefaq",
-      "link": "https://www.ittefaq.com.bd/828328/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%81%E0%A7%9F%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A7%E0%A6%B8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B0%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0",
-      "publisherUrl": "https://www.ittefaq.com.bd/828328/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%81%E0%A7%9F%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A7%E0%A6%B8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B0%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0",
-      "publishedAt": "2026-12-26T07:03:53+00:00",
-      "source": "The Daily Ittefaq",
-      "publisherName": "The Daily Ittefaq",
-      "sourceEvidence": [
-        "The Daily Ittefaq"
-      ],
-      "sourceLinks": [
-        {
-          "name": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828328/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%81%E0%A7%9F%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A7%E0%A6%B8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B0%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "The Daily Ittefaq",
-          "title": "ভারতে পেঁয়াজের দামে ধস, বাংলাদেশের রপ্তানি বাজার খুলে দেওয়ার দাবি মহারাষ্ট্রের কৃষকদের - The Daily Ittefaq",
-          "summary": "ভারতে পেঁয়াজের দামে ধস, বাংলাদেশের রপ্তানি বাজার খুলে দেওয়ার দাবি মহারাষ্ট্রের কৃষকদের The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828328/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%81%E0%A7%9F%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A7%E0%A6%B8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B0%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "3b86f932f7a329c7bf1d6b4ec04b42c1"
     },
     {
       "title": "বোমা বানাতে গিয়ে ২ ছাত্রলীগ কর্মী নিহত",
