@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-26T05:55:57.150564+00:00",
-  "updatedAt": "2026-12-26T05:55:57.150564+00:00",
+  "generatedAt": "2026-12-26T06:10:59.918868+00:00",
+  "updatedAt": "2026-12-26T06:10:59.918868+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 48,
-  "failedSourceCount": 7,
-  "directHealthySourceCount": 14,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 41,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
+  "directHealthySourceCount": 15,
+  "fallbackHealthySourceCount": 37,
+  "directFailedSourceCount": 40,
+  "fallbackOnlySourceCount": 37,
+  "fallbackWithItemsSourceCount": 29,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 3,
+      "fallbackItems": 4,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 12,
+      "fallbackItems": 13,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -287,17 +287,17 @@
     {
       "name": "Bangladesh Pratidin",
       "domain": "bd-pratidin.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Sun",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 25,
+      "fallbackItems": 24,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -409,7 +409,7 @@
       "domain": "bhorerkagoj.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 25,
+      "fallbackItems": 23,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -693,31 +693,31 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 1,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 2,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -752,21 +752,6 @@
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
-      "fallbackStatus": "not_needed",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "Ekattor TV YouTube",
-      "domain": "youtube.com",
       "status": "healthy",
       "directStatus": "healthy",
       "directError": null,
@@ -780,7 +765,7 @@
       "healthClass": "direct_healthy"
     },
     {
-      "name": "DBC News YouTube",
+      "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
       "status": "failed",
       "directStatus": "failed",
@@ -793,6 +778,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "DBC News YouTube",
+      "domain": "youtube.com",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Independent Television YouTube",
@@ -812,36 +812,98 @@
     {
       "name": "News24 YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "RTV News YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 29,
+  "candidateCount": 30,
   "alertItems": [
+    {
+      "title": "সৌদি আরবে সড়ক দুর্ঘটনায় প্রাণ গেল সাতকানিয়ার মামুনের",
+      "summary": "সৌদি আরবের মদিনা শহরে সড়ক দুর্ঘটনায় মোহাম্মদ মামুন (৩৩) নামে সাতকানিয়ার এক প্রবাসী বাংলাদেশি নিহত হয়েছেন। শুক্রবার (২৫ ডিসেম্বর) সৌদি আরবের স্থানীয় সময় রাত ১২টার দিকে মদিনার আঘোল নামক সড়কে এ দুর্ঘটনা ঘটে। নিহত মামুন চট্টগ্রামের সাতকানিয়া উপজেলার সোনাকানিয়া ইউনিয়নের ২ নম্বর ওয়ার্ডের কুতুবপাড়ার খালেদা বাপের বাড়ির আবদুর রশিদ প্রকাশ ভুট্টুর ছোট ছেলে। তিনি […] The post সৌদি আরবে সড়ক দুর্ঘটনায় প্রাণ গেল সাতকানিয়ার মামুনের appeared first on চট্টগ্রাম নিউজ .",
+      "link": "https://chattogramnews.com/archives/163058",
+      "publisherUrl": "https://chattogramnews.com/archives/163058",
+      "publishedAt": "2026-12-26T06:06:19+00:00",
+      "source": "Chattogram News",
+      "publisherName": "Chattogram News",
+      "sourceEvidence": [
+        "Chattogram News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chattogram News",
+          "url": "https://chattogramnews.com/archives/163058"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chattogram News",
+          "title": "সৌদি আরবে সড়ক দুর্ঘটনায় প্রাণ গেল সাতকানিয়ার মামুনের",
+          "summary": "সৌদি আরবের মদিনা শহরে সড়ক দুর্ঘটনায় মোহাম্মদ মামুন (৩৩) নামে সাতকানিয়ার এক প্রবাসী বাংলাদেশি নিহত হয়েছেন। শুক্রবার (২৫ ডিসেম্বর) সৌদি আরবের স্থানীয় সময় রাত ১২টার দিকে মদিনার আঘোল নামক সড়কে এ দুর্ঘটনা ঘটে। নিহত মামুন চট্টগ্রামের সাতকানিয়া উপজেলার সোনাকানিয়া ইউনিয়নের ২ নম্বর ওয়ার্ডের কুতুবপাড়ার খালেদা বাপের বাড়ির আবদুর রশিদ প্রকাশ ভুট্টুর ছোট ছেলে। তিনি […] The post সৌদি আরবে সড়ক দুর্ঘটনায় প্রাণ গেল সাতকানিয়ার মামুনের appeared first on চট্টগ্রাম নিউজ .",
+          "url": "https://chattogramnews.com/archives/163058"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "04bb38eb0c27e28011de38b62ce33c8a"
+    },
+    {
+      "title": "চেয়ারম্যান পদে প্রার্থিতা নিয়ে বিএনপির দু’পক্ষের সংঘর্ষ, আহত ৭ - Dhaka Tribune Bangla",
+      "summary": "চেয়ারম্যান পদে প্রার্থিতা নিয়ে বিএনপির দু’পক্ষের সংঘর্ষ, আহত ৭ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115608/%E0%A6%9A%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8-%E0%A6%AA%E0%A6%A6%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%A6%E0%A7%81%E2%80%99%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115608/%E0%A6%9A%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8-%E0%A6%AA%E0%A6%A6%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%A6%E0%A7%81%E2%80%99%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0",
+      "publishedAt": "2026-12-26T05:55:23+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115608/%E0%A6%9A%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8-%E0%A6%AA%E0%A6%A6%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%A6%E0%A7%81%E2%80%99%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "চেয়ারম্যান পদে প্রার্থিতা নিয়ে বিএনপির দু’পক্ষের সংঘর্ষ, আহত ৭ - Dhaka Tribune Bangla",
+          "summary": "চেয়ারম্যান পদে প্রার্থিতা নিয়ে বিএনপির দু’পক্ষের সংঘর্ষ, আহত ৭ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115608/%E0%A6%9A%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8-%E0%A6%AA%E0%A6%A6%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%A6%E0%A7%81%E2%80%99%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "969320187f5d63e6a1518408b7aa7f14"
+    },
     {
       "title": "সিরাজগঞ্জে বাস-প্রাইভেটকারে আগুন",
       "summary": "সিরাজগঞ্জ সদরে গভীররাতে পৃথক স্থানে একটি বাস ও পার্কিং করে রাখা প্রাইভেটকারে আগুন দিয়েছে দুর্বৃত্তরা...",
@@ -938,37 +1000,6 @@
       "alertEventId": "df99e80f788151c8dc9b96cbcba8b57b"
     },
     {
-      "title": "ফেনী শহরের জহিরিয়া টাওয়ারে অগ্নিকাণ্ড,উদ্ধার ৩০ জন | Feni | Independent TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=QQH7T5GbZ6w",
-      "publisherUrl": "https://www.youtube.com/watch?v=QQH7T5GbZ6w",
-      "publishedAt": "2026-12-26T03:59:51+00:00",
-      "source": "Independent Television",
-      "publisherName": "Independent Television",
-      "sourceEvidence": [
-        "Independent Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Independent Television · YouTube",
-          "url": "https://www.youtube.com/watch?v=QQH7T5GbZ6w"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Independent Television",
-          "title": "ফেনী শহরের জহিরিয়া টাওয়ারে অগ্নিকাণ্ড,উদ্ধার ৩০ জন | Feni | Independent TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=QQH7T5GbZ6w"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "1484cdb0415d2663ff6b25c551a78877"
-    },
-    {
       "title": "কড়াইল বস্তিতে গ্যাসের লিকেজ থেকে আগুন, দগ্ধ স্বামী-স্ত্রী - Dhaka Tribune Bangla",
       "summary": "কড়াইল বস্তিতে গ্যাসের লিকেজ থেকে আগুন, দগ্ধ স্বামী-স্ত্রী Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115597/%E0%A6%95%E0%A7%9C%E0%A6%BE%E0%A6%87%E0%A6%B2-%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%9C-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7",
@@ -998,6 +1029,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "ff327ce629a1c47bc55596623fd1d74e"
+    },
+    {
+      "title": "নাটোরে বাস-ট্রাকের মুখোমুখি সংঘর্ষে ট্রাকচালক নিহত, আহত ১৫ | DBC NEWS",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=H9f7FXMJv5c",
+      "publisherUrl": "https://www.youtube.com/watch?v=H9f7FXMJv5c",
+      "publishedAt": "2026-12-26T02:38:56+00:00",
+      "source": "DBC News",
+      "publisherName": "DBC News",
+      "sourceEvidence": [
+        "DBC News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "DBC News · YouTube",
+          "url": "https://www.youtube.com/watch?v=H9f7FXMJv5c"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "DBC News",
+          "title": "নাটোরে বাস-ট্রাকের মুখোমুখি সংঘর্ষে ট্রাকচালক নিহত, আহত ১৫ | DBC NEWS",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=H9f7FXMJv5c"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "3de10f311ab323bdb421c5296925587a"
     },
     {
       "title": "বরগুনায় আওয়ামী লীগ নেতার বাড়িতে আগুন",
@@ -1091,7 +1153,11 @@
           "name": "Banglanews24",
           "title": "কুষ্টিয়ায় ট্রাক-ইজিবাইক সংঘর্ষে দুজন নিহত - Banglanews24",
           "summary": "কুষ্টিয়ায় ট্রাক-ইজিবাইক সংঘর্ষে দুজন নিহত Banglanews24",
-          "url": "https://banglanews24.com/saradesh/news/bd/1702145.details"
+          "url": "https://banglanews24.com/saradesh/news/bd/1702145.details",
+          "incidentDateText": "২৬ ডিসেম্বর",
+          "incidentTimeText": "আজ দুপুরে",
+          "incidentTimeSource": "Banglanews24",
+          "locationText": "ভরা শীতেও চড়া বাজার, ঢাকা, চট্টগ্রাম, শরীয়তপুর"
         }
       ],
       "corroborationCount": 1,
@@ -1184,9 +1250,7 @@
           "name": "Jago News 24",
           "title": "মাদারীপুরে বোমা তৈরির সময় বিস্ফোরণে আহত যুবকের মৃত্যু",
           "summary": "মাদারীপুরে বোমা তৈরির সময় বিস্ফোরণে আহত যুবকের মৃত্যু",
-          "url": "https://www.jagonews24.com/country/news/1193885",
-          "incidentDateText": "শুক্রবার (২৫ ডিসেম্বর)",
-          "locationText": "হাসান বরিশালের মুলাদী উপজেলার, বরিশাল, সফিপুর ইউনিয়নের বাইলাতলী গ্রামে"
+          "url": "https://www.jagonews24.com/country/news/1193885"
         }
       ],
       "corroborationCount": 1,
@@ -1656,37 +1720,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "6ee8f68681e995bad557cdd43e979a4d"
-    },
-    {
-      "title": "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ - Manab Zamin",
-      "summary": "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ Manab Zamin",
-      "link": "https://www.mzamin.com/article/73523",
-      "publisherUrl": "https://www.mzamin.com/article/73523",
-      "publishedAt": "2026-12-25T08:56:26+00:00",
-      "source": "Manab Zamin",
-      "publisherName": "Manab Zamin",
-      "sourceEvidence": [
-        "Manab Zamin"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Manab Zamin",
-          "url": "https://www.mzamin.com/article/73523"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Manab Zamin",
-          "title": "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ - Manab Zamin",
-          "summary": "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ Manab Zamin",
-          "url": "https://www.mzamin.com/article/73523"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "424e7e8f280668882a4463dbeb984f10"
     },
     {
       "title": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video - Ekattor Television",
