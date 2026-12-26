@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-26T02:36:08.842179+00:00",
-  "updatedAt": "2026-12-26T02:36:08.842179+00:00",
+  "generatedAt": "2026-12-26T02:46:03.404103+00:00",
+  "updatedAt": "2026-12-26T02:46:03.404103+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 28,
+  "healthySourceCount": 51,
+  "failedSourceCount": 4,
+  "directHealthySourceCount": 16,
+  "fallbackHealthySourceCount": 35,
+  "directFailedSourceCount": 39,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 27,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 10,
+      "fallbackItems": 9,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 2,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -752,17 +752,17 @@
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV YouTube",
@@ -782,47 +782,47 @@
     {
       "name": "DBC News YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Independent Television YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "News24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "RTV News YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 32,
+  "candidateCount": 28,
   "alertItems": [
     {
       "title": "চেয়ারম্যান পদে প্রার্থিতা নিয়ে বিএনপির দুপক্ষের সংঘর্ষ, আহত ৭",
@@ -933,9 +933,7 @@
           "name": "Banglanews24",
           "title": "কুষ্টিয়ায় ট্রাক-ইজিবাইক সংঘর্ষে দুজন নিহত - Banglanews24",
           "summary": "কুষ্টিয়ায় ট্রাক-ইজিবাইক সংঘর্ষে দুজন নিহত Banglanews24",
-          "url": "https://banglanews24.com/saradesh/news/bd/1702145.details",
-          "incidentDateText": "২৬ ডিসেম্বর",
-          "locationText": "ভরা শীতেও চড়া বাজার"
+          "url": "https://banglanews24.com/saradesh/news/bd/1702145.details"
         }
       ],
       "corroborationCount": 1,
@@ -1036,7 +1034,7 @@
     },
     {
       "title": "মাদারীপুরে বোমা তৈরির সময় বিস্ফোরণে আহত যুবকের মৃত্যু",
-      "summary": "মাদারীপুরের কালকিনিতে বোমা তৈরির সময় বিস্ফোরণে আহত সজীব হাসান (২৫) নামের এক যুবক চিকিৎসাধীন অবস্থায় মারা গেছেন...",
+      "summary": "মাদারীপুরে বোমা তৈরির সময় বিস্ফোরণে আহত যুবকের মৃত্যু",
       "link": "https://www.jagonews24.com/country/news/1193885",
       "publisherUrl": "https://www.jagonews24.com/country/news/1193885",
       "publishedAt": "2026-12-25T18:09:37+00:00",
@@ -1058,7 +1056,7 @@
         {
           "name": "Jago News 24",
           "title": "মাদারীপুরে বোমা তৈরির সময় বিস্ফোরণে আহত যুবকের মৃত্যু",
-          "summary": "মাদারীপুরের কালকিনিতে বোমা তৈরির সময় বিস্ফোরণে আহত সজীব হাসান (২৫) নামের এক যুবক চিকিৎসাধীন অবস্থায় মারা গেছেন...",
+          "summary": "মাদারীপুরে বোমা তৈরির সময় বিস্ফোরণে আহত যুবকের মৃত্যু",
           "url": "https://www.jagonews24.com/country/news/1193885",
           "incidentDateText": "শুক্রবার (২৫ ডিসেম্বর)",
           "locationText": "হাসান বরিশালের মুলাদী উপজেলার, বরিশাল, সফিপুর ইউনিয়নের বাইলাতলী গ্রামে"
@@ -1099,37 +1097,6 @@
       "alertEventId": "7eca491a34d6b46b57ed8a4685268084"
     },
     {
-      "title": "নাটোরের নলডাঙ্গায় ১২ ঘণ্টার ব্যবধানে ফের ট্রেন লাইনচ্যুত | Train | Independent TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=A0RIXmIsLZE",
-      "publisherUrl": "https://www.youtube.com/watch?v=A0RIXmIsLZE",
-      "publishedAt": "2026-12-25T18:04:43+00:00",
-      "source": "Independent Television",
-      "publisherName": "Independent Television",
-      "sourceEvidence": [
-        "Independent Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Independent Television · YouTube",
-          "url": "https://www.youtube.com/watch?v=A0RIXmIsLZE"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Independent Television",
-          "title": "নাটোরের নলডাঙ্গায় ১২ ঘণ্টার ব্যবধানে ফের ট্রেন লাইনচ্যুত | Train | Independent TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=A0RIXmIsLZE"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "2db59720f32fc1a080b3c5fc415c9103"
-    },
-    {
       "title": "কেএনএফের হামলায় বিপর্যস্ত বান্দরবানের পর্যটন খাত|1343587 - bd-pratidin.com",
       "summary": "কেএনএফের হামলায় বিপর্যস্ত বান্দরবানের পর্যটন খাত|1343587 bd-pratidin.com",
       "link": "https://www.bd-pratidin.com/printnews/1343587",
@@ -1161,37 +1128,6 @@
       "alertEventId": "650e566a1b7ce8d25ef2b1b1ecd6f6d6"
     },
     {
-      "title": "নাটোরে একই স্থানে ফের ট্রেন লাইনচ্যুত, উৎকণ্ঠায় যাত্রীরা | Train Derailed | News | Jamun aTV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=womdI87Wjyk",
-      "publisherUrl": "https://www.youtube.com/watch?v=womdI87Wjyk",
-      "publishedAt": "2026-12-25T16:57:06+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
-      "sourceEvidence": [
-        "Jamuna TV"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=womdI87Wjyk"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna TV",
-          "title": "নাটোরে একই স্থানে ফের ট্রেন লাইনচ্যুত, উৎকণ্ঠায় যাত্রীরা | Train Derailed | News | Jamun aTV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=womdI87Wjyk"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "5998d51d84f8ba9052a6205b954dc6c8"
-    },
-    {
       "title": "কুষ্টিয়ায় ট্রাক-ইজিবাইক মুখোমুখি সংঘর্ষে নিহত ২",
       "summary": "কুষ্টিয়ায় ট্রাক-ইজিবাইক মুখোমুখি সংঘর্ষে নিহত ২",
       "link": "https://www.jagonews24.com/country/news/1193880",
@@ -1216,53 +1152,13 @@
           "name": "Jago News 24",
           "title": "কুষ্টিয়ায় ট্রাক-ইজিবাইক মুখোমুখি সংঘর্ষে নিহত ২",
           "summary": "কুষ্টিয়ায় ট্রাক-ইজিবাইক মুখোমুখি সংঘর্ষে নিহত ২",
-          "url": "https://www.jagonews24.com/country/news/1193880"
+          "url": "https://www.jagonews24.com/country/news/1193880",
+          "incidentDateText": "শুক্রবার (২৫ ডিসেম্বর)",
+          "locationText": "বিজ্ঞাপন চৌড়হাস হাইওয়ে থানার"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "89bc963a924ab0b459a215874052315b"
-    },
-    {
-      "title": "শরীয়তপুরে আ. লীগের মিছিল থেকে ছোড়া ককটেল বিস্ফোরণে বিএনপি কর্মী নিহত | DBC NEWS",
-      "summary": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সশস্ত্র মহড়া, ককটেল বিস্ফোরণে বিএনপি কর্মী নিহত Ajker Patrika",
-      "link": "https://www.youtube.com/watch?v=tRTmIG1R9Ho",
-      "publisherUrl": "https://www.youtube.com/watch?v=tRTmIG1R9Ho",
-      "publishedAt": "2026-12-25T15:46:36+00:00",
-      "source": "DBC News",
-      "publisherName": "DBC News",
-      "sourceEvidence": [
-        "DBC News",
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "DBC News · YouTube",
-          "url": "https://www.youtube.com/watch?v=tRTmIG1R9Ho"
-        },
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpzrooqntm94"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "DBC News",
-          "title": "শরীয়তপুরে আ. লীগের মিছিল থেকে ছোড়া ককটেল বিস্ফোরণে বিএনপি কর্মী নিহত | DBC NEWS",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=tRTmIG1R9Ho"
-        },
-        {
-          "name": "Ajker Patrika",
-          "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সশস্ত্র মহড়া, ককটেল বিস্ফোরণে বিএনপি কর্মী নিহত - Ajker Patrika",
-          "summary": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সশস্ত্র মহড়া, ককটেল বিস্ফোরণে বিএনপি কর্মী নিহত Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpzrooqntm94"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "00e0dc9472c6768b2bae70b3ad6f7e20"
     },
     {
       "title": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র - Ajker Patrika",
@@ -1289,11 +1185,45 @@
           "name": "Ajker Patrika",
           "title": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র - Ajker Patrika",
           "summary": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp"
+          "url": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp",
+          "incidentDateText": "২৫ ডিসেম্বর ২০২৬",
+          "incidentTimeText": "রাত ৩টার দিকে",
+          "incidentTimeSource": "Ajker Patrika"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "780a3c238a4a75a20fdc823c4d0ab30b"
+    },
+    {
+      "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সশস্ত্র মহড়া, ককটেল বিস্ফোরণে বিএনপি কর্মী নিহত - Ajker Patrika",
+      "summary": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সশস্ত্র মহড়া, ককটেল বিস্ফোরণে বিএনপি কর্মী নিহত Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpzrooqntm94",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpzrooqntm94",
+      "publishedAt": "2026-12-25T14:17:38+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpzrooqntm94"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সশস্ত্র মহড়া, ককটেল বিস্ফোরণে বিএনপি কর্মী নিহত - Ajker Patrika",
+          "summary": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সশস্ত্র মহড়া, ককটেল বিস্ফোরণে বিএনপি কর্মী নিহত Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpzrooqntm94"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "00e0dc9472c6768b2bae70b3ad6f7e20"
     },
     {
       "title": "ভারতে পেঁয়াজের দামে ধস, বাংলাদেশে রফতানি চালু করতে আন্দোলনের হুমকি কৃষকদের - Bangla Tribune",
@@ -1553,37 +1483,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "9fdabf91bebadf79781477b87e516e84"
-    },
-    {
-      "title": "পটুয়াখালীতে আ’লীগ-ছাত্রলীগের আট নেতার বাড়িতে হামলা-ভাঙচুর",
-      "summary": "পটুয়াখালীতে আ’লীগ-ছাত্রলীগের আট নেতার বাড়িতে হামলা-ভাঙচুর",
-      "link": "https://www.jagonews24.com/country/news/1193783",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1193783",
-      "publishedAt": "2026-12-25T10:25:26+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1193783"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "পটুয়াখালীতে আ’লীগ-ছাত্রলীগের আট নেতার বাড়িতে হামলা-ভাঙচুর",
-          "summary": "পটুয়াখালীতে আ’লীগ-ছাত্রলীগের আট নেতার বাড়িতে হামলা-ভাঙচুর",
-          "url": "https://www.jagonews24.com/country/news/1193783"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "d8169f496e4e0415426750c5704304b3"
     },
     {
       "title": "নাটোরে একই স্থানে ফের ট্রেন লাইনচ্যুত, বন্ধ উত্তরাঞ্চলের রেল যোগাযোগ - dhakapost.com",
