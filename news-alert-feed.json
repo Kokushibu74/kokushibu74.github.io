@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-26T16:30:47.869866+00:00",
-  "updatedAt": "2026-12-26T16:30:47.869866+00:00",
+  "generatedAt": "2026-12-26T16:45:48.401845+00:00",
+  "updatedAt": "2026-12-26T16:45:48.401845+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 51,
-  "failedSourceCount": 4,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 31,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 31,
+  "healthySourceCount": 48,
+  "failedSourceCount": 7,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 29,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 29,
   "fallbackWithItemsSourceCount": 24,
-  "fallbackZeroItemsSourceCount": 7,
+  "fallbackZeroItemsSourceCount": 5,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -62,17 +62,17 @@
     {
       "name": "bdnews24.com",
       "domain": "bdnews24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "not well-formed (invalid token): line 8, column 46",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Banglanews24",
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Kaler Kantho",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 13,
+      "fallbackItems": 12,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Observer",
@@ -212,36 +212,6 @@
     {
       "name": "BSS",
       "domain": "bssnews.net",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "UNB",
-      "domain": "unb.com.bd",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 25,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Risingbd",
-      "domain": "risingbd.com",
       "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
@@ -253,6 +223,36 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "UNB",
+      "domain": "unb.com.bd",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 24,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Risingbd",
+      "domain": "risingbd.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Samakal",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 26,
+      "fallbackItems": 24,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -317,17 +317,17 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24",
@@ -347,17 +347,17 @@
     {
       "name": "Jamuna TV",
       "domain": "jamuna.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV",
@@ -437,17 +437,17 @@
     {
       "name": "Desh Rupantor",
       "domain": "deshrupantor.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "The Daily Ittefaq",
@@ -692,17 +692,17 @@
     {
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
-      "fallbackError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,8 +840,39 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 28,
+  "candidateCount": 27,
   "alertItems": [
+    {
+      "title": "চাঁপাইনবাবগঞ্জে পুলিশের সঙ্গে নিষিদ্ধ আ. লীগ নেতাকর্মীদের সংঘর্ষ, অগ্নিসংযোগ | News | JamunaTV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=6o7yi_f4vyc",
+      "publisherUrl": "https://www.youtube.com/watch?v=6o7yi_f4vyc",
+      "publishedAt": "2026-12-26T16:34:27+00:00",
+      "source": "Jamuna TV",
+      "publisherName": "Jamuna TV",
+      "sourceEvidence": [
+        "Jamuna TV"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=6o7yi_f4vyc"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna TV",
+          "title": "চাঁপাইনবাবগঞ্জে পুলিশের সঙ্গে নিষিদ্ধ আ. লীগ নেতাকর্মীদের সংঘর্ষ, অগ্নিসংযোগ | News | JamunaTV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=6o7yi_f4vyc"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "a4ce90ea8696f8ff7aef9ce3f49d25f5"
+    },
     {
       "title": "মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা",
       "summary": "নিজস্ব সংবাদদাতা,নেহালপুর (মনিরামপুর) : যশোরের মনিরামপুরে সড়ক অবরোধ ও এক বিএনপি নেতার মুদি দোকানে হামলা, ভাঙচুর এবং লুটপাটের অভিযোগ উঠেছে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের বিরুদ্ধে। গত শুক্রবার (২৫ ডিসেম্বর) রাত সাড়ে ১২টার দিকে উপজেলার রাজগঞ্জ-পাটকেলঘাটা সড়কের হাকিমপুর সরকারি প্রাথমিক বিদ্যালয়ের সামনে এ ঘটনা ঘটে। এর আগের রাতে উপজেলার হরিদাসকাটিতে যুবলীগ নেতাকর্মীরা মশাল মিছিল বের […] <p>The post মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা first appeared on দৈনিক পূর্বাঞ্চল .</p>",
@@ -879,7 +910,7 @@
     },
     {
       "title": "সৌদি আরবে হুথিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশিসহ ২৬ জন হতাহত",
-      "summary": "সৌদি আরবের রিয়াদে হুথি বিদ্রোহীদের ছোড়া ক্রুজ ক্ষেপণাস্ত্র ধ্বংসের পর ধ্বংসাবশেষ পড়ে দুই নারী নিহত ও বাংলাদেশিসহ ২৪ জন আহত হয়েছেন।",
+      "summary": "সৌদি আরবে হুথিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশিসহ ২৬ জন হতাহত",
       "link": "https://www.jagonews24.com/international/news/1194198",
       "publisherUrl": "https://www.jagonews24.com/international/news/1194198",
       "publishedAt": "2026-12-26T15:32:01+00:00",
@@ -901,7 +932,7 @@
         {
           "name": "Jago News 24",
           "title": "সৌদি আরবে হুথিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশিসহ ২৬ জন হতাহত",
-          "summary": "সৌদি আরবের রিয়াদে হুথি বিদ্রোহীদের ছোড়া ক্রুজ ক্ষেপণাস্ত্র ধ্বংসের পর ধ্বংসাবশেষ পড়ে দুই নারী নিহত ও বাংলাদেশিসহ ২৪ জন আহত হয়েছেন।",
+          "summary": "সৌদি আরবে হুথিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশিসহ ২৬ জন হতাহত",
           "url": "https://www.jagonews24.com/international/news/1194198"
         }
       ],
@@ -1080,48 +1111,6 @@
       "alertEventId": "109fcb14483ab98904f4b168d2943298"
     },
     {
-      "title": "ভাঙ্গায় গাছ কেটে সড়ক অবরোধ, বিজিবির চার গাড়ি ও ১৪ দোকানে আগুন - dhakapost.com",
-      "summary": "ভাঙ্গায় গাছ কেটে সড়ক অবরোধ, বিজিবির চার গাড়ি ও ১৪ দোকানে আগুন dhakapost.com",
-      "link": "https://www.dhakapost.com/country/508197",
-      "publisherUrl": "https://www.dhakapost.com/country/508197",
-      "publishedAt": "2026-12-26T13:24:39+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/508197"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "ভাঙ্গায় গাছ কেটে সড়ক অবরোধ, বিজিবির চার গাড়ি ও ১৪ দোকানে আগুন - dhakapost.com",
-          "summary": "ভাঙ্গায় গাছ কেটে সড়ক অবরোধ, বিজিবির চার গাড়ি ও ১৪ দোকানে আগুন dhakapost.com",
-          "url": "https://www.dhakapost.com/country/508197",
-          "incidentDateText": "শনিবার (২৬ ডিসেম্বর)",
-          "incidentTimeText": "সকাল ১০টা ২২ মিনিটে",
-          "incidentTimeSource": "dhakapost.com",
-          "locationText": "এক্সপ্রেসওয়ের বগাইল টোলপ্লাজা এলাকায়, গাড়িতে আগুন ভাঙ্গা বাজারে, এছাড়া ভাঙ্গা বাসস্ট্যান্ড এলাকায়"
-        },
-        {
-          "name": "dhakapost.com",
-          "title": "হামলার আশঙ্কার মধ্যে কিউবার উপকূলে যুক্তরাষ্ট্রের যুদ্ধজাহাজ - dhakapost.com",
-          "summary": "হামলার আশঙ্কার মধ্যে কিউবার উপকূলে যুক্তরাষ্ট্রের যুদ্ধজাহাজ dhakapost.com",
-          "url": "https://www.dhakapost.com/international/508139",
-          "incidentDateText": "২৬ ডিসেম্বর ২০২৬"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "54e7bd4418453e893bcf18280b5360f5"
-    },
-    {
       "title": "চাঁপাইনবাবগঞ্জে পুলিশের সঙ্গে আ’লীগ নেতাকর্মীদের সংঘর্ষ, আহত ৬",
       "summary": "চাঁপাইনবাবগঞ্জে পুলিশের সঙ্গে আ’লীগ নেতাকর্মীদের সংঘর্ষ, আহত ৬",
       "link": "https://www.jagonews24.com/country/news/1194153",
@@ -1146,7 +1135,9 @@
           "name": "Jago News 24",
           "title": "চাঁপাইনবাবগঞ্জে পুলিশের সঙ্গে আ’লীগ নেতাকর্মীদের সংঘর্ষ, আহত ৬",
           "summary": "চাঁপাইনবাবগঞ্জে পুলিশের সঙ্গে আ’লীগ নেতাকর্মীদের সংঘর্ষ, আহত ৬",
-          "url": "https://www.jagonews24.com/country/news/1194153"
+          "url": "https://www.jagonews24.com/country/news/1194153",
+          "incidentDateText": "শনিবার (২৬ ডিসেম্বর)",
+          "locationText": "সন্তোষপুর বাজারে, একপর্যায়ে গ্রাম"
         }
       ],
       "corroborationCount": 1,
@@ -1246,20 +1237,20 @@
       "alertEventId": "757556a4743898fb05809a96f89fd5d7"
     },
     {
-      "title": "মাদারীপুরে হাতবোমা বানানোর সময় বিস্ফোরণ, নিষিদ্ধ ছাত্রলীগের দুই কর্মী নিহত - Jamuna Television",
-      "summary": "মাদারীপুরে হাতবোমা বানানোর সময় বিস্ফোরণ, নিষিদ্ধ ছাত্রলীগের দুই কর্মী নিহত Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670408",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670408",
-      "publishedAt": "2026-12-26T09:47:12+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
+      "title": "হামলার আশঙ্কার মধ্যে কিউবার উপকূলে যুক্তরাষ্ট্রের যুদ্ধজাহাজ - dhakapost.com",
+      "summary": "হামলার আশঙ্কার মধ্যে কিউবার উপকূলে যুক্তরাষ্ট্রের যুদ্ধজাহাজ dhakapost.com",
+      "link": "https://www.dhakapost.com/international/508139",
+      "publisherUrl": "https://www.dhakapost.com/international/508139",
+      "publishedAt": "2026-12-26T09:51:38+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
       "sourceEvidence": [
-        "Jamuna Television"
+        "dhakapost.com"
       ],
       "sourceLinks": [
         {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670408"
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/international/508139"
         }
       ],
       "category": "Bangladesh",
@@ -1267,45 +1258,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Jamuna Television",
-          "title": "মাদারীপুরে হাতবোমা বানানোর সময় বিস্ফোরণ, নিষিদ্ধ ছাত্রলীগের দুই কর্মী নিহত - Jamuna Television",
-          "summary": "মাদারীপুরে হাতবোমা বানানোর সময় বিস্ফোরণ, নিষিদ্ধ ছাত্রলীগের দুই কর্মী নিহত Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670408"
+          "name": "dhakapost.com",
+          "title": "হামলার আশঙ্কার মধ্যে কিউবার উপকূলে যুক্তরাষ্ট্রের যুদ্ধজাহাজ - dhakapost.com",
+          "summary": "হামলার আশঙ্কার মধ্যে কিউবার উপকূলে যুক্তরাষ্ট্রের যুদ্ধজাহাজ dhakapost.com",
+          "url": "https://www.dhakapost.com/international/508139"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "fa6c06e8f9e0b8737e2f4135cd10468b"
-    },
-    {
-      "title": "দিনাজপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ২, আহত ১ - ডেইলি সান বাংলা",
-      "summary": "দিনাজপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ২, আহত ১ ডেইলি সান বাংলা",
-      "link": "https://bangla.daily-sun.com/bangladesh/65057/%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A7",
-      "publisherUrl": "https://bangla.daily-sun.com/bangladesh/65057/%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A7",
-      "publishedAt": "2026-12-26T09:46:04+00:00",
-      "source": "ডেইলি সান বাংলা",
-      "publisherName": "ডেইলি সান বাংলা",
-      "sourceEvidence": [
-        "ডেইলি সান বাংলা"
-      ],
-      "sourceLinks": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/65057/%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A7"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "দিনাজপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ২, আহত ১ - ডেইলি সান বাংলা",
-          "summary": "দিনাজপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ২, আহত ১ ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/65057/%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%83%E0%A6%A5%E0%A6%95-%E0%A6%B8%E0%A7%9C%E0%A6%95-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A7"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "502452e5e6a1f1b3096ef0f4dbf70948"
+      "alertEventId": "54e7bd4418453e893bcf18280b5360f5"
     },
     {
       "title": "সাতকানিয়ায় ফার্নিচার কারখানায় ভয়াবহ আগুন",
@@ -1554,6 +1514,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "89230260124f13d988ab784f082c115d"
+    },
+    {
+      "title": "বরগুনায় আওয়ামী লীগ নেতার বাসায় অগ্নিসংযোগ - Dhaka Tribune Bangla",
+      "summary": "বরগুনায় আওয়ামী লীগ নেতার বাসায় অগ্নিসংযোগ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115602/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A7%9F-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115602/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A7%9F-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97",
+      "publishedAt": "2026-12-26T04:39:11+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115602/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A7%9F-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "বরগুনায় আওয়ামী লীগ নেতার বাসায় অগ্নিসংযোগ - Dhaka Tribune Bangla",
+          "summary": "বরগুনায় আওয়ামী লীগ নেতার বাসায় অগ্নিসংযোগ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115602/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A7%9F-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "21d647680f80d00113490f26db1cd7bd"
     },
     {
       "title": "নাটোরে আবারও ট্রেন লাইনচ্যুত, ৬ ঘণ্টা পর চলাচল শুরু - ডেইলি সান বাংলা",
