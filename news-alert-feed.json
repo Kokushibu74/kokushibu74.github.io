@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-26T03:15:47.628393+00:00",
-  "updatedAt": "2026-12-26T03:15:47.628393+00:00",
+  "generatedAt": "2026-12-26T03:25:52.610537+00:00",
+  "updatedAt": "2026-12-26T03:25:52.610537+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 7,
+  "healthySourceCount": 47,
+  "failedSourceCount": 8,
+  "directHealthySourceCount": 17,
+  "fallbackHealthySourceCount": 30,
+  "directFailedSourceCount": 38,
+  "fallbackOnlySourceCount": 30,
+  "fallbackWithItemsSourceCount": 22,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -62,17 +62,17 @@
     {
       "name": "bdnews24.com",
       "domain": "bdnews24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "not well-formed (invalid token): line 8, column 46",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Banglanews24",
@@ -242,17 +242,17 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Samakal",
@@ -287,17 +287,17 @@
     {
       "name": "Bangladesh Pratidin",
       "domain": "bd-pratidin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Sun",
@@ -332,17 +332,17 @@
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jamuna TV",
@@ -512,17 +512,17 @@
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Janakantha",
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dhaka Courier",
@@ -737,35 +737,20 @@
     {
       "name": "Somoy TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24 YouTube",
-      "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
-    },
-    {
-      "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
       "status": "failed",
       "directStatus": "failed",
@@ -778,6 +763,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Ekattor TV YouTube",
+      "domain": "youtube.com",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "DBC News YouTube",
@@ -812,17 +812,17 @@
     {
       "name": "News24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "RTV News YouTube",
@@ -840,23 +840,23 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 31,
+  "candidateCount": 27,
   "alertItems": [
     {
-      "title": "শরীয়তপুর-মাদারীপুর থেকে আসছে বোমার কারিগর! আড়ালে কারা, নির্দেশ দিচ্ছে কে? | AL Vandalism| Jamuna TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=cBgdwWJEZyE",
-      "publisherUrl": "https://www.youtube.com/watch?v=cBgdwWJEZyE",
-      "publishedAt": "2026-12-26T03:05:21+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
+      "title": "আওয়ামী লীগের মিছিল থেকে ছোড়া হাতবোমায় বিএনপি কর্মীর মৃত্যুর অভিযোগ",
+      "summary": "শরীয়তপুরের নড়িয়ায় হাত বোমার আঘাতে বাবুল মজুমদার নামে এক বিএনপি কর্মী নিহত হয়েছেন। বিএনপির অভিযোগ, কার্যক্রম নিষিদ্ধ আওয়ামী লীগের...",
+      "link": "https://www.jagonews24.com/country/news/1193913",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1193913",
+      "publishedAt": "2026-12-26T03:20:20+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
       "sourceEvidence": [
-        "Jamuna TV"
+        "Jago News 24"
       ],
       "sourceLinks": [
         {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=cBgdwWJEZyE"
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1193913"
         }
       ],
       "category": "Bangladesh",
@@ -864,14 +864,15 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Jamuna TV",
-          "title": "শরীয়তপুর-মাদারীপুর থেকে আসছে বোমার কারিগর! আড়ালে কারা, নির্দেশ দিচ্ছে কে? | AL Vandalism| Jamuna TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=cBgdwWJEZyE"
+          "name": "Jago News 24",
+          "title": "আওয়ামী লীগের মিছিল থেকে ছোড়া হাতবোমায় বিএনপি কর্মীর মৃত্যুর অভিযোগ",
+          "summary": "শরীয়তপুরের নড়িয়ায় হাত বোমার আঘাতে বাবুল মজুমদার নামে এক বিএনপি কর্মী নিহত হয়েছেন। বিএনপির অভিযোগ, কার্যক্রম নিষিদ্ধ আওয়ামী লীগের...",
+          "url": "https://www.jagonews24.com/country/news/1193913",
+          "incidentDateText": "শুক্রবার (২৫ ডিসেম্বর)"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "25c7f715b54cf9f73efd68e2824df6b2"
+      "alertEventId": "28438c17465b7fc112acdc8b77a8b912"
     },
     {
       "title": "কড়াইল বস্তিতে গ্যাস লিকেজ থেকে আগুন লেগে দগ্ধ স্বামী-স্ত্রী",
@@ -1160,68 +1161,6 @@
       "alertEventId": "26ba1149dc877a068512b26664b62e62"
     },
     {
-      "title": "ফেনীর জহিরিয়া মসজিদ মার্কেটের নিচতলায় আগুন | Feni | Fire Incident | Somoy TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=NzTwdGxFEiA",
-      "publisherUrl": "https://www.youtube.com/watch?v=NzTwdGxFEiA",
-      "publishedAt": "2026-12-25T18:05:02+00:00",
-      "source": "Somoy News",
-      "publisherName": "Somoy News",
-      "sourceEvidence": [
-        "Somoy News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Somoy News · YouTube",
-          "url": "https://www.youtube.com/watch?v=NzTwdGxFEiA"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Somoy News",
-          "title": "ফেনীর জহিরিয়া মসজিদ মার্কেটের নিচতলায় আগুন | Feni | Fire Incident | Somoy TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=NzTwdGxFEiA"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "7eca491a34d6b46b57ed8a4685268084"
-    },
-    {
-      "title": "কেএনএফের হামলায় বিপর্যস্ত বান্দরবানের পর্যটন খাত|1343587 - bd-pratidin.com",
-      "summary": "কেএনএফের হামলায় বিপর্যস্ত বান্দরবানের পর্যটন খাত|1343587 bd-pratidin.com",
-      "link": "https://www.bd-pratidin.com/printnews/1343587",
-      "publisherUrl": "https://www.bd-pratidin.com/printnews/1343587",
-      "publishedAt": "2026-12-25T18:00:00+00:00",
-      "source": "bd-pratidin.com",
-      "publisherName": "bd-pratidin.com",
-      "sourceEvidence": [
-        "bd-pratidin.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1343587"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "bd-pratidin.com",
-          "title": "কেএনএফের হামলায় বিপর্যস্ত বান্দরবানের পর্যটন খাত|1343587 - bd-pratidin.com",
-          "summary": "কেএনএফের হামলায় বিপর্যস্ত বান্দরবানের পর্যটন খাত|1343587 bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/printnews/1343587"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "650e566a1b7ce8d25ef2b1b1ecd6f6d6"
-    },
-    {
       "title": "কুষ্টিয়ায় ট্রাক-ইজিবাইক মুখোমুখি সংঘর্ষে নিহত ২",
       "summary": "কুষ্টিয়ায় ট্রাক-ইজিবাইক মুখোমুখি সংঘর্ষে নিহত ২",
       "link": "https://www.jagonews24.com/country/news/1193880",
@@ -1246,7 +1185,9 @@
           "name": "Jago News 24",
           "title": "কুষ্টিয়ায় ট্রাক-ইজিবাইক মুখোমুখি সংঘর্ষে নিহত ২",
           "summary": "কুষ্টিয়ায় ট্রাক-ইজিবাইক মুখোমুখি সংঘর্ষে নিহত ২",
-          "url": "https://www.jagonews24.com/country/news/1193880"
+          "url": "https://www.jagonews24.com/country/news/1193880",
+          "incidentDateText": "শুক্রবার (২৫ ডিসেম্বর)",
+          "locationText": "বিজ্ঞাপন চৌড়হাস হাইওয়ে থানার"
         }
       ],
       "corroborationCount": 1,
@@ -1375,37 +1316,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "22180c4b109f621684f19bb176546d44"
-    },
-    {
-      "title": "বাংলাদেশ আমদানি না করায় ভারতে পেঁয়াজের দামে ধস, আন্দোলনে চাষিরা - Channel 24",
-      "summary": "বাংলাদেশ আমদানি না করায় ভারতে পেঁয়াজের দামে ধস, আন্দোলনে চাষিরা Channel 24",
-      "link": "https://www.channel24bd.tv/international/article/367079/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%86%E0%A6%AE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%81%E0%A7%9F%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A7%E0%A6%B8-%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B7%E0%A6%BF%E0%A6%B0%E0%A6%BE",
-      "publisherUrl": "https://www.channel24bd.tv/international/article/367079/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%86%E0%A6%AE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%81%E0%A7%9F%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A7%E0%A6%B8-%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B7%E0%A6%BF%E0%A6%B0%E0%A6%BE",
-      "publishedAt": "2026-12-25T11:16:49+00:00",
-      "source": "Channel 24",
-      "publisherName": "Channel 24",
-      "sourceEvidence": [
-        "Channel 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/international/article/367079/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%86%E0%A6%AE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%81%E0%A7%9F%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A7%E0%A6%B8-%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B7%E0%A6%BF%E0%A6%B0%E0%A6%BE"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Channel 24",
-          "title": "বাংলাদেশ আমদানি না করায় ভারতে পেঁয়াজের দামে ধস, আন্দোলনে চাষিরা - Channel 24",
-          "summary": "বাংলাদেশ আমদানি না করায় ভারতে পেঁয়াজের দামে ধস, আন্দোলনে চাষিরা Channel 24",
-          "url": "https://www.channel24bd.tv/international/article/367079/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%86%E0%A6%AE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%81%E0%A7%9F%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%A7%E0%A6%B8-%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B7%E0%A6%BF%E0%A6%B0%E0%A6%BE"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "88dc1f2b2cfe06b3b5f09cfbdb886d50"
     },
     {
       "title": "চট্টগ্রামে এমপি এরশাদ উল্লাহর বাসার সামনে ককটেল নিক্ষেপ - Dhaka Tribune Bangla",
@@ -1696,37 +1606,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "ab1862d900e2d3873b9344c75e2d3f0c"
-    },
-    {
-      "title": "চট্টগ্রামে মসজিদ নিয়ে সংঘর্ষে একজন নিহত - Bonik Barta",
-      "summary": "চট্টগ্রামে মসজিদ নিয়ে সংঘর্ষে একজন নিহত Bonik Barta",
-      "link": "https://bonikbarta.com/bangladesh/S0ZVr5N1Lm6wNuBB",
-      "publisherUrl": "https://bonikbarta.com/bangladesh/S0ZVr5N1Lm6wNuBB",
-      "publishedAt": "2026-12-25T05:48:00+00:00",
-      "source": "Bonik Barta",
-      "publisherName": "Bonik Barta",
-      "sourceEvidence": [
-        "Bonik Barta"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/S0ZVr5N1Lm6wNuBB"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bonik Barta",
-          "title": "চট্টগ্রামে মসজিদ নিয়ে সংঘর্ষে একজন নিহত - Bonik Barta",
-          "summary": "চট্টগ্রামে মসজিদ নিয়ে সংঘর্ষে একজন নিহত Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/S0ZVr5N1Lm6wNuBB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "35e3810a243ab9f2e42949a4f5f9527b"
     },
     {
       "title": "শরীয়তপুরে গভীর রাতে ২ বাসে অগ্নিসংযোগ - Dhaka Tribune Bangla",
