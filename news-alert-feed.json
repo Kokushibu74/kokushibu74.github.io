@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-26T20:35:51.607829+00:00",
-  "updatedAt": "2026-12-26T20:35:51.607829+00:00",
+  "generatedAt": "2026-12-26T20:51:04.567874+00:00",
+  "updatedAt": "2026-12-26T20:51:04.567874+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 55,
   "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 27,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 36,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 28,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 17,
+      "fallbackItems": 16,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 8,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -877,7 +877,7 @@
     },
     {
       "title": "চাঁপাইনবাবগঞ্জে গ্রামীণ ব্যাংক ও পুলিশের মোটরসাইকেলে আগুন | Awami League | Ekattor TV",
-      "summary": "",
+      "summary": "চাঁপাইনবাবগঞ্জে সংঘর্ষের পর তাণ্ডব, ব্যাংকে আগুন; আহত ৬ পুলিশ সদস্য! Daily Observer",
       "link": "https://www.youtube.com/watch?v=hP3D_0kceuw",
       "publisherUrl": "https://www.youtube.com/watch?v=hP3D_0kceuw",
       "publishedAt": "2026-12-26T18:25:36+00:00",
@@ -885,7 +885,8 @@
       "publisherName": "Ekattor TV",
       "sourceEvidence": [
         "Ekattor TV",
-        "Jamuna TV"
+        "Jamuna TV",
+        "Daily Observer"
       ],
       "sourceLinks": [
         {
@@ -895,6 +896,10 @@
         {
           "name": "Jamuna TV ·",
           "url": "https://www.youtube.com/watch?v=6o7yi_f4vyc"
+        },
+        {
+          "name": "Daily Observer",
+          "url": "https://bn.observerbd.com/news/155148"
         }
       ],
       "category": "Bangladesh",
@@ -913,10 +918,16 @@
           "title": "চাঁপাইনবাবগঞ্জে পুলিশের সঙ্গে নিষিদ্ধ আ. লীগ নেতাকর্মীদের সংঘর্ষ, অগ্নিসংযোগ | News | JamunaTV",
           "summary": "",
           "url": "https://www.youtube.com/watch?v=6o7yi_f4vyc"
+        },
+        {
+          "name": "Daily Observer",
+          "title": "চাঁপাইনবাবগঞ্জে সংঘর্ষের পর তাণ্ডব, ব্যাংকে আগুন; আহত ৬ পুলিশ সদস্য! - Daily Observer",
+          "summary": "চাঁপাইনবাবগঞ্জে সংঘর্ষের পর তাণ্ডব, ব্যাংকে আগুন; আহত ৬ পুলিশ সদস্য! Daily Observer",
+          "url": "https://bn.observerbd.com/news/155148"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "a4ce90ea8696f8ff7aef9ce3f49d25f5"
+      "corroborationCount": 3,
+      "alertEventId": "f4664a0f00b95bcc4288cc412fb8e6ab"
     },
     {
       "title": "বিএনপি-আওয়ামী লীগ ধাওয়া-পাল্টা ধাওয়া, ভাঙচুর-ককটেল বিস্ফোরণ",
@@ -992,41 +1003,6 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "104d7f8afa6ee0dc8671ff37d637c907"
-    },
-    {
-      "title": "মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা",
-      "summary": "নিজস্ব সংবাদদাতা,নেহালপুর (মনিরামপুর) : যশোরের মনিরামপুরে সড়ক অবরোধ ও এক বিএনপি নেতার মুদি দোকানে হামলা, ভাঙচুর এবং লুটপাটের অভিযোগ উঠেছে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের বিরুদ্ধে। গত শুক্রবার (২৫ ডিসেম্বর) রাত সাড়ে ১২টার দিকে উপজেলার রাজগঞ্জ-পাটকেলঘাটা সড়কের হাকিমপুর সরকারি প্রাথমিক বিদ্যালয়ের সামনে এ ঘটনা ঘটে। এর আগের রাতে উপজেলার হরিদাসকাটিতে যুবলীগ নেতাকর্মীরা মশাল মিছিল বের […] <p>The post মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা first appeared on দৈনিক পূর্বাঞ্চল .</p>",
-      "link": "https://purbanchal.com/%e0%a6%ae%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%97%e0%a6%be%e0%a6%9b-%e0%a6%95%e0%a7%87%e0%a6%9f%e0%a7%87-%e0%a6%b8%e0%a6%a1%e0%a6%bc%e0%a6%95/",
-      "publisherUrl": "https://purbanchal.com/%e0%a6%ae%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%97%e0%a6%be%e0%a6%9b-%e0%a6%95%e0%a7%87%e0%a6%9f%e0%a7%87-%e0%a6%b8%e0%a6%a1%e0%a6%bc%e0%a6%95/",
-      "publishedAt": "2026-12-26T15:52:55+00:00",
-      "source": "Daily Purbanchal",
-      "publisherName": "Daily Purbanchal",
-      "sourceEvidence": [
-        "Daily Purbanchal"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Daily Purbanchal",
-          "url": "https://purbanchal.com/%e0%a6%ae%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%97%e0%a6%be%e0%a6%9b-%e0%a6%95%e0%a7%87%e0%a6%9f%e0%a7%87-%e0%a6%b8%e0%a6%a1%e0%a6%bc%e0%a6%95/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Daily Purbanchal",
-          "title": "মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা",
-          "summary": "নিজস্ব সংবাদদাতা,নেহালপুর (মনিরামপুর) : যশোরের মনিরামপুরে সড়ক অবরোধ ও এক বিএনপি নেতার মুদি দোকানে হামলা, ভাঙচুর এবং লুটপাটের অভিযোগ উঠেছে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের বিরুদ্ধে। গত শুক্রবার (২৫ ডিসেম্বর) রাত সাড়ে ১২টার দিকে উপজেলার রাজগঞ্জ-পাটকেলঘাটা সড়কের হাকিমপুর সরকারি প্রাথমিক বিদ্যালয়ের সামনে এ ঘটনা ঘটে। এর আগের রাতে উপজেলার হরিদাসকাটিতে যুবলীগ নেতাকর্মীরা মশাল মিছিল বের […] <p>The post মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা first appeared on দৈনিক পূর্বাঞ্চল .</p>",
-          "url": "https://purbanchal.com/%e0%a6%ae%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%97%e0%a6%be%e0%a6%9b-%e0%a6%95%e0%a7%87%e0%a6%9f%e0%a7%87-%e0%a6%b8%e0%a6%a1%e0%a6%bc%e0%a6%95/",
-          "incidentDateText": "শুক্রবার (২৫ ডিসেম্বর)",
-          "incidentTimeText": "রাত ১২টার দিকে",
-          "incidentTimeSource": "Daily Purbanchal",
-          "locationText": "মনিরামপুর থানার"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "de378d02f6f046d123a51a9ac217fa8d"
     },
     {
       "title": "সৌদি আরবে হুথিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশিসহ ২৬ জন হতাহত",
