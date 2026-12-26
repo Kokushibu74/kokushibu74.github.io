@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-26T12:55:51.696533+00:00",
-  "updatedAt": "2026-12-26T12:55:51.696533+00:00",
+  "generatedAt": "2026-12-26T13:11:03.707506+00:00",
+  "updatedAt": "2026-12-26T13:11:03.707506+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
+  "fallbackHealthySourceCount": 33,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 27,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 26,
+      "fallbackItems": 27,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -302,17 +302,17 @@
     {
       "name": "Daily Sun",
       "domain": "daily-sun.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 14,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Somoy News",
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 29,
+      "fallbackItems": 30,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -362,17 +362,17 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Inqilab",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 18,
+      "fallbackItems": 22,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 24,
+  "candidateCount": 25,
   "alertItems": [
     {
       "title": "কুষ্টিয়ার খোকসায় বাস-ভ্যান সংঘ/র্ষে ৫ জন নি/হ/ত #RoadAccident #Kushtia #AccidentUpdate",
@@ -1044,12 +1044,17 @@
       "source": "Prothom Alo",
       "publisherName": "Prothom Alo",
       "sourceEvidence": [
-        "Prothom Alo"
+        "Prothom Alo",
+        "দৈনিক ইনকিলাব"
       ],
       "sourceLinks": [
         {
           "name": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/district/mq4qbeufyi"
+        },
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/979205"
         }
       ],
       "category": "Bangladesh",
@@ -1063,10 +1068,16 @@
           "url": "https://www.prothomalo.com/bangladesh/district/mq4qbeufyi",
           "incidentDateText": "২৬ ডিসেম্বর ২০২৬",
           "locationText": "পৌর শহরের স্টেশন বাজার, মহাসড়কের কড্ডার মোড় এলাকায়, ইউনিট কড্ডার মোড় এলাকায়"
+        },
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "সিরাজগঞ্জে বাস ও প্রাইভেটকারে আগুন - দৈনিক ইনকিলাব",
+          "summary": "সিরাজগঞ্জে বাস ও প্রাইভেটকারে আগুন দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/979205"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "6d4608e46f9926815e34e28ccc392514"
+      "corroborationCount": 2,
+      "alertEventId": "38b78869463d9c48db7f98f5f16c241c"
     },
     {
       "title": "মাদারীপুরে হাতবোমা বানানোর সময় বিস্ফোরণ, নিষিদ্ধ ছাত্রলীগের দুই কর্মী নিহত - Jamuna Television",
@@ -1161,9 +1172,7 @@
           "name": "dhakapost.com",
           "title": "কুষ্টিয়ায় বাস-পাখিভ্যানের সংঘর্ষে নিহত ৫ - dhakapost.com",
           "summary": "কুষ্টিয়ায় বাস-পাখিভ্যানের সংঘর্ষে নিহত ৫ dhakapost.com",
-          "url": "https://www.dhakapost.com/country/508108",
-          "incidentDateText": "২৬ ডিসেম্বর ২০২৬",
-          "locationText": "আঞ্চলিক মহাসড়কের খোকসা উপজেলার, কুষ্টিয়া, পাইকপাড়া মির্জাপুর এলাকায়, রাজবাড়ীর পাংশা উপজেলার, উদ্ধার করে খোকসা উপজেলা, অন্য আহতদের উপজেলা"
+          "url": "https://www.dhakapost.com/country/508108"
         }
       ],
       "corroborationCount": 1,
@@ -1199,6 +1208,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "08c48cc4aa406452be59c6a9d0e8eaea"
+    },
+    {
+      "title": "নোয়াখালীর সোনাইমুড়ীতে ইউপি চেয়ারম্যানের কক্ষে দুর্বৃত্তদের আগুন - দৈনিক ইনকিলাব",
+      "summary": "নোয়াখালীর সোনাইমুড়ীতে ইউপি চেয়ারম্যানের কক্ষে দুর্বৃত্তদের আগুন দৈনিক ইনকিলাব",
+      "link": "https://dailyinqilab.com/bangladesh/news/979206",
+      "publisherUrl": "https://dailyinqilab.com/bangladesh/news/979206",
+      "publishedAt": "2026-12-26T07:05:10+00:00",
+      "source": "দৈনিক ইনকিলাব",
+      "publisherName": "দৈনিক ইনকিলাব",
+      "sourceEvidence": [
+        "দৈনিক ইনকিলাব"
+      ],
+      "sourceLinks": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/979206"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "নোয়াখালীর সোনাইমুড়ীতে ইউপি চেয়ারম্যানের কক্ষে দুর্বৃত্তদের আগুন - দৈনিক ইনকিলাব",
+          "summary": "নোয়াখালীর সোনাইমুড়ীতে ইউপি চেয়ারম্যানের কক্ষে দুর্বৃত্তদের আগুন দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/979206"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "6c04caa6740100f39d9de98e89cc8c6f"
     },
     {
       "title": "ভারতে পেঁয়াজের দামে ধস, বাংলাদেশের রপ্তানি বাজার খুলে দেওয়ার দাবি মহারাষ্ট্রের কৃষকদের - The Daily Ittefaq",
@@ -1422,37 +1462,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "21d647680f80d00113490f26db1cd7bd"
-    },
-    {
-      "title": "নাটোরে আবারও ট্রেন লাইনচ্যুত, ৬ ঘণ্টা পর চলাচল শুরু - ডেইলি সান বাংলা",
-      "summary": "নাটোরে আবারও ট্রেন লাইনচ্যুত, ৬ ঘণ্টা পর চলাচল শুরু ডেইলি সান বাংলা",
-      "link": "https://bangla.daily-sun.com/bangladesh/65027",
-      "publisherUrl": "https://bangla.daily-sun.com/bangladesh/65027",
-      "publishedAt": "2026-12-25T18:41:36+00:00",
-      "source": "ডেইলি সান বাংলা",
-      "publisherName": "ডেইলি সান বাংলা",
-      "sourceEvidence": [
-        "ডেইলি সান বাংলা"
-      ],
-      "sourceLinks": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/65027"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "নাটোরে আবারও ট্রেন লাইনচ্যুত, ৬ ঘণ্টা পর চলাচল শুরু - ডেইলি সান বাংলা",
-          "summary": "নাটোরে আবারও ট্রেন লাইনচ্যুত, ৬ ঘণ্টা পর চলাচল শুরু ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/65027"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "cca672c163d9e7f09490f92eb026fcb2"
     },
     {
       "title": "রোগী দেখতে যাওয়া হলো না, লাশ হয়ে হাসপাতালে গেলেন আরিফ",
