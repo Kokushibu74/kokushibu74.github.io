@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-26T03:41:08.148766+00:00",
-  "updatedAt": "2026-12-26T03:41:08.148766+00:00",
+  "generatedAt": "2026-12-26T03:50:52.824759+00:00",
+  "updatedAt": "2026-12-26T03:50:52.824759+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 48,
-  "failedSourceCount": 7,
+  "healthySourceCount": 47,
+  "failedSourceCount": 8,
   "directHealthySourceCount": 12,
-  "fallbackHealthySourceCount": 36,
+  "fallbackHealthySourceCount": 35,
   "directFailedSourceCount": 43,
-  "fallbackOnlySourceCount": 36,
+  "fallbackOnlySourceCount": 35,
   "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 9,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 12,
+      "fallbackItems": 11,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 415",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -782,17 +782,17 @@
     {
       "name": "DBC News YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Independent Television YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 28,
+  "candidateCount": 27,
   "alertItems": [
     {
       "title": "আওয়ামী লীগের মিছিল থেকে ছোড়া হাতবোমায় বিএনপি কর্মীর মৃত্যুর অভিযোগ",
@@ -904,37 +904,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "167b4a3055c311a5fd60d8cc5a0043f4"
-    },
-    {
-      "title": "নাটোরে বাস-ট্রাকের মুখোমুখি সংঘর্ষে ট্রাকচালক নিহত, আহত ১৫ | DBC NEWS",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=H9f7FXMJv5c",
-      "publisherUrl": "https://www.youtube.com/watch?v=H9f7FXMJv5c",
-      "publishedAt": "2026-12-26T02:38:56+00:00",
-      "source": "DBC News",
-      "publisherName": "DBC News",
-      "sourceEvidence": [
-        "DBC News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "DBC News · YouTube",
-          "url": "https://www.youtube.com/watch?v=H9f7FXMJv5c"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "DBC News",
-          "title": "নাটোরে বাস-ট্রাকের মুখোমুখি সংঘর্ষে ট্রাকচালক নিহত, আহত ১৫ | DBC NEWS",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=H9f7FXMJv5c"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "3de10f311ab323bdb421c5296925587a"
     },
     {
       "title": "বরগুনায় আওয়ামী লীগ নেতার বাড়িতে আগুন",
@@ -1028,10 +997,7 @@
           "name": "Banglanews24",
           "title": "কুষ্টিয়ায় ট্রাক-ইজিবাইক সংঘর্ষে দুজন নিহত - Banglanews24",
           "summary": "কুষ্টিয়ায় ট্রাক-ইজিবাইক সংঘর্ষে দুজন নিহত Banglanews24",
-          "url": "https://banglanews24.com/saradesh/news/bd/1702145.details",
-          "incidentDateText": "২৬ ডিসেম্বর",
-          "incidentTimeText": "আজ দুপুরে",
-          "incidentTimeSource": "Banglanews24"
+          "url": "https://banglanews24.com/saradesh/news/bd/1702145.details"
         }
       ],
       "corroborationCount": 1,
@@ -1131,6 +1097,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "26ba1149dc877a068512b26664b62e62"
+    },
+    {
+      "title": "কেএনএফের হামলায় বিপর্যস্ত বান্দরবানের পর্যটন খাত|1343587 - bd-pratidin.com",
+      "summary": "কেএনএফের হামলায় বিপর্যস্ত বান্দরবানের পর্যটন খাত|1343587 bd-pratidin.com",
+      "link": "https://www.bd-pratidin.com/printnews/1343587",
+      "publisherUrl": "https://www.bd-pratidin.com/printnews/1343587",
+      "publishedAt": "2026-12-25T18:00:00+00:00",
+      "source": "bd-pratidin.com",
+      "publisherName": "bd-pratidin.com",
+      "sourceEvidence": [
+        "bd-pratidin.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/printnews/1343587"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "bd-pratidin.com",
+          "title": "কেএনএফের হামলায় বিপর্যস্ত বান্দরবানের পর্যটন খাত|1343587 - bd-pratidin.com",
+          "summary": "কেএনএফের হামলায় বিপর্যস্ত বান্দরবানের পর্যটন খাত|1343587 bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/printnews/1343587"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "650e566a1b7ce8d25ef2b1b1ecd6f6d6"
     },
     {
       "title": "কুষ্টিয়ায় ট্রাক-ইজিবাইক মুখোমুখি সংঘর্ষে নিহত ২",
@@ -1612,37 +1609,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "ab1862d900e2d3873b9344c75e2d3f0c"
-    },
-    {
-      "title": "চট্টগ্রামে মসজিদ নিয়ে সংঘর্ষে একজন নিহত - Bonik Barta",
-      "summary": "চট্টগ্রামে মসজিদ নিয়ে সংঘর্ষে একজন নিহত Bonik Barta",
-      "link": "https://bonikbarta.com/bangladesh/S0ZVr5N1Lm6wNuBB",
-      "publisherUrl": "https://bonikbarta.com/bangladesh/S0ZVr5N1Lm6wNuBB",
-      "publishedAt": "2026-12-25T05:48:00+00:00",
-      "source": "Bonik Barta",
-      "publisherName": "Bonik Barta",
-      "sourceEvidence": [
-        "Bonik Barta"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/S0ZVr5N1Lm6wNuBB"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bonik Barta",
-          "title": "চট্টগ্রামে মসজিদ নিয়ে সংঘর্ষে একজন নিহত - Bonik Barta",
-          "summary": "চট্টগ্রামে মসজিদ নিয়ে সংঘর্ষে একজন নিহত Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/S0ZVr5N1Lm6wNuBB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "35e3810a243ab9f2e42949a4f5f9527b"
     },
     {
       "title": "শরীয়তপুরে গভীর রাতে ২ বাসে অগ্নিসংযোগ - Dhaka Tribune Bangla",
