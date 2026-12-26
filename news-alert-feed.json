@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-26T21:55:53.975680+00:00",
-  "updatedAt": "2026-12-26T21:55:53.975680+00:00",
+  "generatedAt": "2026-12-26T22:11:12.970522+00:00",
+  "updatedAt": "2026-12-26T22:11:12.970522+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 36,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 28,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 21,
+      "fallbackItems": 20,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -334,7 +334,7 @@
       "domain": "channel24bd.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
+      "directError": "The read operation timed out",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -364,7 +364,7 @@
       "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 415",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 29,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -467,17 +467,17 @@
     {
       "name": "Ajker Patrika",
       "domain": "ajkerpatrika.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Manab Zamin",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 8,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 26,
+  "candidateCount": 28,
   "alertItems": [
     {
       "title": "হাটহাজারীতে নিষিদ্ধ ছাত্রলীগের মিছিল ঘিরে ছাত্রদলের সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গোলাগুলি",
@@ -940,8 +940,7 @@
           "name": "Ekattor TV",
           "title": "চাঁপাইনবাবগঞ্জে গ্রামীণ ব্যাংক ও পুলিশের মোটরসাইকেলে আগুন | Awami League | Ekattor TV",
           "summary": "",
-          "url": "https://www.youtube.com/watch?v=hP3D_0kceuw",
-          "locationText": "চাঁপাইনবাবগঞ্জে গ্রাম, চাঁপাইনবাবগঞ্জ"
+          "url": "https://www.youtube.com/watch?v=hP3D_0kceuw"
         },
         {
           "name": "Jamuna TV",
@@ -994,41 +993,6 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "104d7f8afa6ee0dc8671ff37d637c907"
-    },
-    {
-      "title": "মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা",
-      "summary": "নিজস্ব সংবাদদাতা,নেহালপুর (মনিরামপুর) : যশোরের মনিরামপুরে সড়ক অবরোধ ও এক বিএনপি নেতার মুদি দোকানে হামলা, ভাঙচুর এবং লুটপাটের অভিযোগ উঠেছে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের বিরুদ্ধে। গত শুক্রবার (২৫ ডিসেম্বর) রাত সাড়ে ১২টার দিকে উপজেলার রাজগঞ্জ-পাটকেলঘাটা সড়কের হাকিমপুর সরকারি প্রাথমিক বিদ্যালয়ের সামনে এ ঘটনা ঘটে। এর আগের রাতে উপজেলার হরিদাসকাটিতে যুবলীগ নেতাকর্মীরা মশাল মিছিল বের […] <p>The post মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা first appeared on দৈনিক পূর্বাঞ্চল .</p>",
-      "link": "https://purbanchal.com/%e0%a6%ae%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%97%e0%a6%be%e0%a6%9b-%e0%a6%95%e0%a7%87%e0%a6%9f%e0%a7%87-%e0%a6%b8%e0%a6%a1%e0%a6%bc%e0%a6%95/",
-      "publisherUrl": "https://purbanchal.com/%e0%a6%ae%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%97%e0%a6%be%e0%a6%9b-%e0%a6%95%e0%a7%87%e0%a6%9f%e0%a7%87-%e0%a6%b8%e0%a6%a1%e0%a6%bc%e0%a6%95/",
-      "publishedAt": "2026-12-26T15:52:55+00:00",
-      "source": "Daily Purbanchal",
-      "publisherName": "Daily Purbanchal",
-      "sourceEvidence": [
-        "Daily Purbanchal"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Daily Purbanchal",
-          "url": "https://purbanchal.com/%e0%a6%ae%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%97%e0%a6%be%e0%a6%9b-%e0%a6%95%e0%a7%87%e0%a6%9f%e0%a7%87-%e0%a6%b8%e0%a6%a1%e0%a6%bc%e0%a6%95/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Daily Purbanchal",
-          "title": "মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা",
-          "summary": "নিজস্ব সংবাদদাতা,নেহালপুর (মনিরামপুর) : যশোরের মনিরামপুরে সড়ক অবরোধ ও এক বিএনপি নেতার মুদি দোকানে হামলা, ভাঙচুর এবং লুটপাটের অভিযোগ উঠেছে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের বিরুদ্ধে। গত শুক্রবার (২৫ ডিসেম্বর) রাত সাড়ে ১২টার দিকে উপজেলার রাজগঞ্জ-পাটকেলঘাটা সড়কের হাকিমপুর সরকারি প্রাথমিক বিদ্যালয়ের সামনে এ ঘটনা ঘটে। এর আগের রাতে উপজেলার হরিদাসকাটিতে যুবলীগ নেতাকর্মীরা মশাল মিছিল বের […] <p>The post মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা first appeared on দৈনিক পূর্বাঞ্চল .</p>",
-          "url": "https://purbanchal.com/%e0%a6%ae%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%97%e0%a6%be%e0%a6%9b-%e0%a6%95%e0%a7%87%e0%a6%9f%e0%a7%87-%e0%a6%b8%e0%a6%a1%e0%a6%bc%e0%a6%95/",
-          "incidentDateText": "শুক্রবার (২৫ ডিসেম্বর)",
-          "incidentTimeText": "রাত ১২টার দিকে",
-          "incidentTimeSource": "Daily Purbanchal",
-          "locationText": "মনিরামপুর থানার"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "de378d02f6f046d123a51a9ac217fa8d"
     },
     {
       "title": "সৌদি আরবে হুথিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশিসহ ২৬ জন হতাহত",
@@ -1093,6 +1057,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "e7a58880a43c24fdd50301d8985371c5"
+    },
+    {
+      "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
+      "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক কালের কণ্ঠ",
+      "link": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665",
+      "publisherUrl": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665",
+      "publishedAt": "2026-12-26T14:53:21+00:00",
+      "source": "কালের কণ্ঠ",
+      "publisherName": "কালের কণ্ঠ",
+      "sourceEvidence": [
+        "কালের কণ্ঠ"
+      ],
+      "sourceLinks": [
+        {
+          "name": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "কালের কণ্ঠ",
+          "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
+          "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1276fc0a26eab90c4dcaf55c1cd6bdce"
     },
     {
       "title": "বিজিবি: ভাঙ্গায় যৌথ বাহিনীর ৪ সদস্য আহত, ৩ গাড়িতে ভাঙচুর-আগুন - Dhaka Tribune Bangla",
@@ -1595,6 +1590,68 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "04bb38eb0c27e28011de38b62ce33c8a"
+    },
+    {
+      "title": "বোমা তৈরির সময় বিস্ফোরণ: মাদারীপুরে আহত যুবকের মৃত্যু - Ajker Patrika",
+      "summary": "বোমা তৈরির সময় বিস্ফোরণ: মাদারীপুরে আহত যুবকের মৃত্যু Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/madaripur/ajpfpyz79oh2u",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/madaripur/ajpfpyz79oh2u",
+      "publishedAt": "2026-12-26T05:21:37+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/madaripur/ajpfpyz79oh2u"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "বোমা তৈরির সময় বিস্ফোরণ: মাদারীপুরে আহত যুবকের মৃত্যু - Ajker Patrika",
+          "summary": "বোমা তৈরির সময় বিস্ফোরণ: মাদারীপুরে আহত যুবকের মৃত্যু Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/madaripur/ajpfpyz79oh2u"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "85ff440c2ecd1e5f0d14dc0f9e1d1b1e"
+    },
+    {
+      "title": "নাটোরে বাস-ট্রাক মুখোমুখি সংঘর্ষে চালক নিহত, আহত অন্তত ১০ - Ajker Patrika",
+      "summary": "নাটোরে বাস-ট্রাক মুখোমুখি সংঘর্ষে চালক নিহত, আহত অন্তত ১০ Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/natore/ajpu3amw1f4ze",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/natore/ajpu3amw1f4ze",
+      "publishedAt": "2026-12-26T04:46:34+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpu3amw1f4ze"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "নাটোরে বাস-ট্রাক মুখোমুখি সংঘর্ষে চালক নিহত, আহত অন্তত ১০ - Ajker Patrika",
+          "summary": "নাটোরে বাস-ট্রাক মুখোমুখি সংঘর্ষে চালক নিহত, আহত অন্তত ১০ Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpu3amw1f4ze"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "89230260124f13d988ab784f082c115d"
     }
   ]
 }
