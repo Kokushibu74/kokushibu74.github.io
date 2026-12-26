@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-26T17:35:54.529901+00:00",
-  "updatedAt": "2026-12-26T17:35:54.529901+00:00",
+  "generatedAt": "2026-12-26T17:50:49.163506+00:00",
+  "updatedAt": "2026-12-26T17:50:49.163506+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 33,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 7,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 36,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 27,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Kaler Kantho",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 10,
+      "fallbackItems": 9,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 25,
+      "fallbackItems": 24,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dainik Azadi",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 31,
+  "candidateCount": 32,
   "alertItems": [
     {
       "title": "বিএনপি-আওয়ামী লীগ ধাওয়া-পাল্টা ধাওয়া, ভাঙচুর-ককটেল বিস্ফোরণ",
@@ -884,12 +884,17 @@
       "source": "Daily Observer",
       "publisherName": "Daily Observer",
       "sourceEvidence": [
-        "Daily Observer"
+        "Daily Observer",
+        "The Daily Ittefaq"
       ],
       "sourceLinks": [
         {
           "name": "Daily Observer",
           "url": "https://bn.observerbd.com/news/155157"
+        },
+        {
+          "name": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/828392/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%86%E0%A6%B9%E0%A6%A4"
         }
       ],
       "category": "Bangladesh",
@@ -901,10 +906,16 @@
           "title": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ - Daily Observer",
           "summary": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ Daily Observer",
           "url": "https://bn.observerbd.com/news/155157"
+        },
+        {
+          "name": "The Daily Ittefaq",
+          "title": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ - The Daily Ittefaq",
+          "summary": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/828392/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%86%E0%A6%B9%E0%A6%A4"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "db74a0b06bf8f86563e8e6961c21a749"
+      "corroborationCount": 2,
+      "alertEventId": "104d7f8afa6ee0dc8671ff37d637c907"
     },
     {
       "title": "চাঁপাইনবাবগঞ্জে পুলিশের সঙ্গে নিষিদ্ধ আ. লীগ নেতাকর্মীদের সংঘর্ষ, অগ্নিসংযোগ | News | JamunaTV",
@@ -1072,6 +1083,37 @@
       "alertEventId": "e7a58880a43c24fdd50301d8985371c5"
     },
     {
+      "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
+      "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক কালের কণ্ঠ",
+      "link": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665",
+      "publisherUrl": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665",
+      "publishedAt": "2026-12-26T14:53:21+00:00",
+      "source": "কালের কণ্ঠ",
+      "publisherName": "কালের কণ্ঠ",
+      "sourceEvidence": [
+        "কালের কণ্ঠ"
+      ],
+      "sourceLinks": [
+        {
+          "name": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "কালের কণ্ঠ",
+          "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
+          "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1276fc0a26eab90c4dcaf55c1cd6bdce"
+    },
+    {
       "title": "বিজিবি: ভাঙ্গায় যৌথ বাহিনীর ৪ সদস্য আহত, ৩ গাড়িতে ভাঙচুর-আগুন - Dhaka Tribune Bangla",
       "summary": "বিজিবি: ভাঙ্গায় যৌথ বাহিনীর ৪ সদস্য আহত, ৩ গাড়িতে ভাঙচুর-আগুন Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115644/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A7%AA-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87",
@@ -1133,11 +1175,7 @@
           "name": "Daily Naya Diganta",
           "title": "বাংলাদেশ সীমান্ত সংলগ্ন রাখাইনে আরাকান আর্মির ২ ক্যাম্পে হামলা, গোলাগুলি - Daily Naya Diganta",
           "summary": "বাংলাদেশ সীমান্ত সংলগ্ন রাখাইনে আরাকান আর্মির ২ ক্যাম্পে হামলা, গোলাগুলি Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/country/1082124",
-          "incidentDateText": "শুক্রবার (২৫ ডিসেম্বর)",
-          "incidentTimeText": "ভোর ৩টা",
-          "incidentTimeSource": "Daily Naya Diganta",
-          "locationText": "বাংলাদেশ সীমান্ত সংলগ্ন এলাকায়, বাংলাদেশ, বান্দরবানের নাইক্ষ্যংছড়ি উপজেলার, বান্দরবান, সীমান্তঘেঁষা এলাকায়, কেন্দ্র করেও ঘুমধুম ইউনিয়নে"
+          "url": "https://dailynayadiganta.com/post/country/1082124"
         }
       ],
       "corroborationCount": 1,
@@ -1737,37 +1775,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "5bcf64320535501c9444e2aad92ba235"
-    },
-    {
-      "title": "পরপর দুই দুর্ঘটনায় বিপর্যস্ত রেল চলাচল, বাতিল ৬ ট্রেন - dhakapost.com",
-      "summary": "পরপর দুই দুর্ঘটনায় বিপর্যস্ত রেল চলাচল, বাতিল ৬ ট্রেন dhakapost.com",
-      "link": "https://www.dhakapost.com/country/508025",
-      "publisherUrl": "https://www.dhakapost.com/country/508025",
-      "publishedAt": "2026-12-25T17:45:23+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/508025"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "পরপর দুই দুর্ঘটনায় বিপর্যস্ত রেল চলাচল, বাতিল ৬ ট্রেন - dhakapost.com",
-          "summary": "পরপর দুই দুর্ঘটনায় বিপর্যস্ত রেল চলাচল, বাতিল ৬ ট্রেন dhakapost.com",
-          "url": "https://www.dhakapost.com/country/508025"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "aae0171e05c89b751379a981d73566c3"
     }
   ]
 }
