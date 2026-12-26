@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-26T13:40:51.305513+00:00",
-  "updatedAt": "2026-12-26T13:40:51.305513+00:00",
+  "generatedAt": "2026-12-26T13:55:55.528749+00:00",
+  "updatedAt": "2026-12-26T13:55:55.528749+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 9,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Kaler Kantho",
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Observer",
@@ -227,17 +227,17 @@
     {
       "name": "UNB",
       "domain": "unb.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 27,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Risingbd",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 18,
+      "fallbackItems": 20,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -377,17 +377,17 @@
     {
       "name": "Daily Inqilab",
       "domain": "dailyinqilab.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Barta24",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 21,
+      "fallbackItems": 23,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
@@ -843,6 +843,50 @@
   "candidateCount": 28,
   "alertItems": [
     {
+      "title": "রায়পুরায় ফেরিতে আগুন দিলো দুর্বৃত্তরা",
+      "summary": "নরসিংদীর রায়পুরা উপজেলার পান্থশালা ফেরিঘাটে নোঙর করে রাখা একটি ফেরিতে আগুন দিয়েছে দুর্বৃত্তরা। এতে ফেরিটির দুটি ইঞ্জিনই পুড়ে গেছে। এর মধ্যে ডান পাশের ইঞ্জিনটি বেশি ক্ষতিগ্রস্ত...",
+      "link": "https://www.jagonews24.com/country/news/1194161",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1194161",
+      "publishedAt": "2026-12-26T13:48:57+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24",
+        "Jamuna TV"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1194161"
+        },
+        {
+          "name": "Jamuna TV ·",
+          "url": "https://www.youtube.com/watch?v=hvRaxfodq1k"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "রায়পুরায় ফেরিতে আগুন দিলো দুর্বৃত্তরা",
+          "summary": "নরসিংদীর রায়পুরা উপজেলার পান্থশালা ফেরিঘাটে নোঙর করে রাখা একটি ফেরিতে আগুন দিয়েছে দুর্বৃত্তরা। এতে ফেরিটির দুটি ইঞ্জিনই পুড়ে গেছে। এর মধ্যে ডান পাশের ইঞ্জিনটি বেশি ক্ষতিগ্রস্ত...",
+          "url": "https://www.jagonews24.com/country/news/1194161",
+          "incidentDateText": "শুক্রবার (২৫ ডিসেম্বর)",
+          "locationText": "সায়দাবাদ নৌপথের পান্থশালা এলাকায়"
+        },
+        {
+          "name": "Jamuna TV",
+          "title": "নরসিংদীতে নোঙর করে রাখা একটি ফেরিতে আগুন দিলো দুর্বৃত্তরা | Narsingdi Fire | News | Jamuna TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=hvRaxfodq1k"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "04119310dd1fdf14338cfd82dbe1c5cd"
+    },
+    {
       "title": "চাঁপাইনবাবগঞ্জে পুলিশের সঙ্গে আ’লীগ নেতাকর্মীদের সংঘর্ষ, আহত ৬",
       "summary": "চাঁপাইনবাবগঞ্জের গোমস্তাপুরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের সঙ্গে পুলিশের সংঘর্ষের ঘটনা ঘটেছে। এ ঘটনায় ছয় পুলিশ সদস্য আহত হয়েছেন...",
       "link": "https://www.jagonews24.com/country/news/1194153",
@@ -851,12 +895,17 @@
       "source": "Jago News 24",
       "publisherName": "Jago News 24",
       "sourceEvidence": [
-        "Jago News 24"
+        "Jago News 24",
+        "Barta 24"
       ],
       "sourceLinks": [
         {
           "name": "Jago News 24",
           "url": "https://www.jagonews24.com/country/news/1194153"
+        },
+        {
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/national/354137"
         }
       ],
       "category": "Bangladesh",
@@ -870,9 +919,15 @@
           "url": "https://www.jagonews24.com/country/news/1194153",
           "incidentDateText": "শনিবার (২৬ ডিসেম্বর)",
           "locationText": "সন্তোষপুর বাজারে, একপর্যায়ে গ্রাম"
+        },
+        {
+          "name": "Barta 24",
+          "title": "চাঁপাইনবাবগঞ্জে পুলিশের সঙ্গে আ’লীগ নেতাকর্মীদের সংঘর্ষ, আহত ৬ - Barta 24",
+          "summary": "চাঁপাইনবাবগঞ্জে পুলিশের সঙ্গে আ’লীগ নেতাকর্মীদের সংঘর্ষ, আহত ৬ Barta 24",
+          "url": "https://barta24.com/details/national/354137"
         }
       ],
-      "corroborationCount": 1,
+      "corroborationCount": 2,
       "alertEventId": "1480ae86b877c20806b112a6323b705c"
     },
     {
@@ -936,68 +991,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "15a7a5d715864e0fa988fc405e9f97aa"
-    },
-    {
-      "title": "নরসিংদীতে নোঙর করে রাখা একটি ফেরিতে আগুন দিলো দুর্বৃত্তরা | Narsingdi Fire | News | Jamuna TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=hvRaxfodq1k",
-      "publisherUrl": "https://www.youtube.com/watch?v=hvRaxfodq1k",
-      "publishedAt": "2026-12-26T12:45:20+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
-      "sourceEvidence": [
-        "Jamuna TV"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=hvRaxfodq1k"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna TV",
-          "title": "নরসিংদীতে নোঙর করে রাখা একটি ফেরিতে আগুন দিলো দুর্বৃত্তরা | Narsingdi Fire | News | Jamuna TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=hvRaxfodq1k"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "04119310dd1fdf14338cfd82dbe1c5cd"
-    },
-    {
-      "title": "কুষ্টিয়ায় যাত্রীবাহী ভ্যান ও বাইসাইকেলে বাসের ধাক্কায় নিহত ৫ | Kustia Accident | Jamuna TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=TWLJWNkAEvY",
-      "publisherUrl": "https://www.youtube.com/watch?v=TWLJWNkAEvY",
-      "publishedAt": "2026-12-26T12:07:34+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
-      "sourceEvidence": [
-        "Jamuna TV"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=TWLJWNkAEvY"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna TV",
-          "title": "কুষ্টিয়ায় যাত্রীবাহী ভ্যান ও বাইসাইকেলে বাসের ধাক্কায় নিহত ৫ | Kustia Accident | Jamuna TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=TWLJWNkAEvY"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "fae31f0a58bbe7346b3bdcb6ba6dfa1a"
     },
     {
       "title": "ঈদগাঁওয়ে নিষিদ্ধ ছাত্রলীগের মশাল মিছিল ও ককটেল বিস্ফোরণ",
@@ -1106,17 +1099,12 @@
       "source": "Prothom Alo",
       "publisherName": "Prothom Alo",
       "sourceEvidence": [
-        "Prothom Alo",
-        "দৈনিক ইনকিলাব"
+        "Prothom Alo"
       ],
       "sourceLinks": [
         {
           "name": "Prothom Alo",
           "url": "https://www.prothomalo.com/bangladesh/district/mq4qbeufyi"
-        },
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/news/979205"
         }
       ],
       "category": "Bangladesh",
@@ -1130,16 +1118,10 @@
           "url": "https://www.prothomalo.com/bangladesh/district/mq4qbeufyi",
           "incidentDateText": "২৬ ডিসেম্বর ২০২৬",
           "locationText": "পৌর শহরের স্টেশন বাজার, মহাসড়কের কড্ডার মোড় এলাকায়, ইউনিট কড্ডার মোড় এলাকায়"
-        },
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "সিরাজগঞ্জে বাস ও প্রাইভেটকারে আগুন - দৈনিক ইনকিলাব",
-          "summary": "সিরাজগঞ্জে বাস ও প্রাইভেটকারে আগুন দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/news/979205"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "38b78869463d9c48db7f98f5f16c241c"
+      "corroborationCount": 1,
+      "alertEventId": "6d4608e46f9926815e34e28ccc392514"
     },
     {
       "title": "মাদারীপুরে হাতবোমা বানানোর সময় বিস্ফোরণ, নিষিদ্ধ ছাত্রলীগের দুই কর্মী নিহত - Jamuna Television",
