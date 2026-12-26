@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-26T16:15:53.442630+00:00",
-  "updatedAt": "2026-12-26T16:15:53.442630+00:00",
+  "generatedAt": "2026-12-26T16:30:47.869866+00:00",
+  "updatedAt": "2026-12-26T16:30:47.869866+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 28,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 51,
+  "failedSourceCount": 4,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 31,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 31,
+  "fallbackWithItemsSourceCount": 24,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -62,17 +62,17 @@
     {
       "name": "bdnews24.com",
       "domain": "bdnews24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "not well-formed (invalid token): line 8, column 46",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Banglanews24",
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Kaler Kantho",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -242,17 +242,17 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Samakal",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 26,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -543,16 +543,16 @@
       "name": "Dainik Azadi",
       "domain": "dainikazadi.net",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Sangbad",
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Chandpur Times",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 26,
+  "candidateCount": 28,
   "alertItems": [
     {
       "title": "মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা",
@@ -975,6 +975,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "e7a58880a43c24fdd50301d8985371c5"
+    },
+    {
+      "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
+      "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক কালের কণ্ঠ",
+      "link": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665",
+      "publisherUrl": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665",
+      "publishedAt": "2026-12-26T14:53:21+00:00",
+      "source": "কালের কণ্ঠ",
+      "publisherName": "কালের কণ্ঠ",
+      "sourceEvidence": [
+        "কালের কণ্ঠ"
+      ],
+      "sourceLinks": [
+        {
+          "name": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "কালের কণ্ঠ",
+          "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
+          "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1276fc0a26eab90c4dcaf55c1cd6bdce"
     },
     {
       "title": "বিজিবি: ভাঙ্গায় যৌথ বাহিনীর ৪ সদস্য আহত, ৩ গাড়িতে ভাঙচুর-আগুন - Dhaka Tribune Bangla",
@@ -1115,13 +1146,42 @@
           "name": "Jago News 24",
           "title": "চাঁপাইনবাবগঞ্জে পুলিশের সঙ্গে আ’লীগ নেতাকর্মীদের সংঘর্ষ, আহত ৬",
           "summary": "চাঁপাইনবাবগঞ্জে পুলিশের সঙ্গে আ’লীগ নেতাকর্মীদের সংঘর্ষ, আহত ৬",
-          "url": "https://www.jagonews24.com/country/news/1194153",
-          "incidentDateText": "শনিবার (২৬ ডিসেম্বর)",
-          "locationText": "সন্তোষপুর বাজারে, একপর্যায়ে গ্রাম"
+          "url": "https://www.jagonews24.com/country/news/1194153"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "1480ae86b877c20806b112a6323b705c"
+    },
+    {
+      "title": "ঈদগাঁওয়ে নিষিদ্ধ ছাত্রলীগের মশাল মিছিল ও ককটেল বিস্ফোরণ",
+      "summary": "কক্সবাজারের ঈদগাঁও উপজেলায় মধ্যরাতে মশাল মিছিল ও একাধিক ককটেল বিস্ফোরণ ঘটিয়ে বাইক শোডাউন করেছে নিষিদ্ধ ঘোষিত সংগঠন ছাত্রলীগ। ২৬ ডিসেম্বর মধ্যরাতে উপজেলার গুরুত্বপূর্ণ সড়ক প্রদক্ষিণ করে এই কর্মসূচি পালন করা হয়। গভীর রাতে হঠাৎ স্লোগান ও বিস্ফোরণের বিকট শব্দে আশপাশের এলাকায় সাময়িকভাবে আতঙ্ক ছড়িয়ে পড়ে। স্থানীয় সূত্রে জানা গেছে, ২৬ ডিসেম্বর মধ্যরাতে মশাল ও মোটরসাইকেল […] The post ঈদগাঁওয়ে নিষিদ্ধ ছাত্রলীগের মশাল মিছিল ও ককটেল বিস্ফোরণ appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/eidgaon-banned-chhatra-league-torch-procession-cocktail-explosions/",
+      "publisherUrl": "https://dainikazadi.net/eidgaon-banned-chhatra-league-torch-procession-cocktail-explosions/",
+      "publishedAt": "2026-12-26T11:32:42+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/eidgaon-banned-chhatra-league-torch-procession-cocktail-explosions/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "ঈদগাঁওয়ে নিষিদ্ধ ছাত্রলীগের মশাল মিছিল ও ককটেল বিস্ফোরণ",
+          "summary": "কক্সবাজারের ঈদগাঁও উপজেলায় মধ্যরাতে মশাল মিছিল ও একাধিক ককটেল বিস্ফোরণ ঘটিয়ে বাইক শোডাউন করেছে নিষিদ্ধ ঘোষিত সংগঠন ছাত্রলীগ। ২৬ ডিসেম্বর মধ্যরাতে উপজেলার গুরুত্বপূর্ণ সড়ক প্রদক্ষিণ করে এই কর্মসূচি পালন করা হয়। গভীর রাতে হঠাৎ স্লোগান ও বিস্ফোরণের বিকট শব্দে আশপাশের এলাকায় সাময়িকভাবে আতঙ্ক ছড়িয়ে পড়ে। স্থানীয় সূত্রে জানা গেছে, ২৬ ডিসেম্বর মধ্যরাতে মশাল ও মোটরসাইকেল […] The post ঈদগাঁওয়ে নিষিদ্ধ ছাত্রলীগের মশাল মিছিল ও ককটেল বিস্ফোরণ appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/eidgaon-banned-chhatra-league-torch-procession-cocktail-explosions/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "81a0de4c17d4589798f8fae72277e4e3"
     },
     {
       "title": "রেললাইনে বসে ফোনে মগ্ন, কক্সবাজার এক্সপ্রেস ট্রেনে কাটা পড়ে প্রাণ গেল দুই বন্ধুর",
@@ -1153,6 +1213,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "c3aff751728de3f2b24cad1665e40bd7"
+    },
+    {
+      "title": "এমপি সরোয়ার আলমগীরের অপসারণ চাইলেন হেফাজত আমির মুহিব্বুল্লাহ বাবুনগরী",
+      "summary": "চট্টগ্রামের ফটিকছড়ির নানুপুর ও নাজিরহাটে দুটি মসজিদে হামলা, ভাঙচুর ও অগ্নিসংযোগের ঘটনায় চট্টগ্রাম-২ (ফটিকছড়ি) আসনের সংসদ সদস্য সরোয়ার আলমগীরের অপসারণ দাবি করেছেন হেফাজতে ইসলাম বাংলাদেশের আমির আল্লামা শাহ মুহিব্বুল্লাহ বাবুনগরী। একই সঙ্গে আগামী ২৪ ঘণ্টার মধ্যে দুটি মসজিদ খুলে দিয়ে নামাজের পরিবেশ নিশ্চিত করা, ক্ষতিগ্রস্ত মাদ্রাসা ও মসজিদের ক্ষতিপূরণ প্রদানসহ পাঁচ দফা দাবি জানিয়েছেন হেফাজতে […] The post এমপি সরোয়ার আলমগীরের অপসারণ চাইলেন হেফাজত আমির মুহিব্বুল্লাহ বাবুনগরী appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/hefazat-amir-muhibbullah-babunagari-demands-removal-mp-sarwar-alamgir-fatikchhari-mosque-attack/",
+      "publisherUrl": "https://dainikazadi.net/hefazat-amir-muhibbullah-babunagari-demands-removal-mp-sarwar-alamgir-fatikchhari-mosque-attack/",
+      "publishedAt": "2026-12-26T10:26:43+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/hefazat-amir-muhibbullah-babunagari-demands-removal-mp-sarwar-alamgir-fatikchhari-mosque-attack/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "এমপি সরোয়ার আলমগীরের অপসারণ চাইলেন হেফাজত আমির মুহিব্বুল্লাহ বাবুনগরী",
+          "summary": "চট্টগ্রামের ফটিকছড়ির নানুপুর ও নাজিরহাটে দুটি মসজিদে হামলা, ভাঙচুর ও অগ্নিসংযোগের ঘটনায় চট্টগ্রাম-২ (ফটিকছড়ি) আসনের সংসদ সদস্য সরোয়ার আলমগীরের অপসারণ দাবি করেছেন হেফাজতে ইসলাম বাংলাদেশের আমির আল্লামা শাহ মুহিব্বুল্লাহ বাবুনগরী। একই সঙ্গে আগামী ২৪ ঘণ্টার মধ্যে দুটি মসজিদ খুলে দিয়ে নামাজের পরিবেশ নিশ্চিত করা, ক্ষতিগ্রস্ত মাদ্রাসা ও মসজিদের ক্ষতিপূরণ প্রদানসহ পাঁচ দফা দাবি জানিয়েছেন হেফাজতে […] The post এমপি সরোয়ার আলমগীরের অপসারণ চাইলেন হেফাজত আমির মুহিব্বুল্লাহ বাবুনগরী appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/hefazat-amir-muhibbullah-babunagari-demands-removal-mp-sarwar-alamgir-fatikchhari-mosque-attack/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "757556a4743898fb05809a96f89fd5d7"
     },
     {
       "title": "মাদারীপুরে হাতবোমা বানানোর সময় বিস্ফোরণ, নিষিদ্ধ ছাত্রলীগের দুই কর্মী নিহত - Jamuna Television",
@@ -1463,37 +1554,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "89230260124f13d988ab784f082c115d"
-    },
-    {
-      "title": "বরগুনায় আওয়ামী লীগ নেতার বাসায় অগ্নিসংযোগ - Dhaka Tribune Bangla",
-      "summary": "বরগুনায় আওয়ামী লীগ নেতার বাসায় অগ্নিসংযোগ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115602/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A7%9F-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115602/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A7%9F-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97",
-      "publishedAt": "2026-12-26T04:39:11+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115602/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A7%9F-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "বরগুনায় আওয়ামী লীগ নেতার বাসায় অগ্নিসংযোগ - Dhaka Tribune Bangla",
-          "summary": "বরগুনায় আওয়ামী লীগ নেতার বাসায় অগ্নিসংযোগ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115602/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A7%9F-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "21d647680f80d00113490f26db1cd7bd"
     },
     {
       "title": "নাটোরে আবারও ট্রেন লাইনচ্যুত, ৬ ঘণ্টা পর চলাচল শুরু - ডেইলি সান বাংলা",
