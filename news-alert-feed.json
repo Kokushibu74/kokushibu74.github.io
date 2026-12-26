@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-26T09:10:55.489677+00:00",
-  "updatedAt": "2026-12-26T09:10:55.489677+00:00",
+  "generatedAt": "2026-12-26T09:25:50.603288+00:00",
+  "updatedAt": "2026-12-26T09:25:50.603288+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 50,
-  "failedSourceCount": 5,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 30,
+  "fallbackHealthySourceCount": 32,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 30,
-  "fallbackWithItemsSourceCount": 23,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Kaler Kantho",
@@ -182,32 +182,32 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Daily Observer",
       "domain": "observerbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "BSS",
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 28,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -362,17 +362,17 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Inqilab",
@@ -422,17 +422,17 @@
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 14,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Desh Rupantor",
@@ -497,24 +497,9 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Daily Naya Diganta",
-      "domain": "dailynayadiganta.com",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
+      "directError": "HTTP 404",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -523,6 +508,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Daily Naya Diganta",
+      "domain": "dailynayadiganta.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Janakantha",
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Chandpur Times",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 29,
+  "candidateCount": 31,
   "alertItems": [
     {
       "title": "রাইড দুর্ঘটনায় শিশু নিহতের ঘটনায় বরিশালের প্লানেট পার্ক সাময়িক বন্ধ ঘোষণা | DBC NEWS",
@@ -1038,41 +1038,6 @@
       "alertEventId": "3b86f932f7a329c7bf1d6b4ec04b42c1"
     },
     {
-      "title": "ভাঙ্গায় অবরোধে বন্ধ ২১ জেলার যান চলাচল, বিএনপির কার্যালয় ভাঙচুর",
-      "summary": "ফরিদপুরের ভাঙ্গায় সড়ক অবরোধ করে হামেরদী ইউনিয়ন বিএনপির কার্যালয়ে ভাঙচুর ও অগ্নিসংযোগের ঘটনা ঘটেছে। কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীরা এ ঘটনা ঘটিয়েছেন বলে অভিযোগ পাওয়া গেছে। এতে ঢাকা-বরিশাল ও ঢাকা-খুলনা মহাসড়কসহ পদ্মা সেতু হয়ে ২১ জেলার যান চলাচল বন্ধ হয়ে গেছে। চরম ভোগান্তিতে পড়েছেন দক্ষিণাঞ্চলগামী যাত্রীরা। শনিবার (২৬ ডিসেম্বর) ভোর ৫টার দিকে ভাঙ্গা উপজেলার হামেরদী […] The post ভাঙ্গায় অবরোধে বন্ধ ২১ জেলার যান চলাচল, বিএনপির কার্যালয় ভাঙচুর appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/bhanga-road-blockade-21-districts-bnp-office-vandalized/",
-      "publisherUrl": "https://dainikazadi.net/bhanga-road-blockade-21-districts-bnp-office-vandalized/",
-      "publishedAt": "2026-12-26T06:57:34+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/bhanga-road-blockade-21-districts-bnp-office-vandalized/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "ভাঙ্গায় অবরোধে বন্ধ ২১ জেলার যান চলাচল, বিএনপির কার্যালয় ভাঙচুর",
-          "summary": "ফরিদপুরের ভাঙ্গায় সড়ক অবরোধ করে হামেরদী ইউনিয়ন বিএনপির কার্যালয়ে ভাঙচুর ও অগ্নিসংযোগের ঘটনা ঘটেছে। কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীরা এ ঘটনা ঘটিয়েছেন বলে অভিযোগ পাওয়া গেছে। এতে ঢাকা-বরিশাল ও ঢাকা-খুলনা মহাসড়কসহ পদ্মা সেতু হয়ে ২১ জেলার যান চলাচল বন্ধ হয়ে গেছে। চরম ভোগান্তিতে পড়েছেন দক্ষিণাঞ্চলগামী যাত্রীরা। শনিবার (২৬ ডিসেম্বর) ভোর ৫টার দিকে ভাঙ্গা উপজেলার হামেরদী […] The post ভাঙ্গায় অবরোধে বন্ধ ২১ জেলার যান চলাচল, বিএনপির কার্যালয় ভাঙচুর appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/bhanga-road-blockade-21-districts-bnp-office-vandalized/",
-          "incidentDateText": "শনিবার (২৬ ডিসেম্বর)",
-          "incidentTimeText": "ভোর ৫টার দিকে",
-          "incidentTimeSource": "Dainik Azadi",
-          "locationText": "পরে তারা হামেরদী ইউনিয়ন, ককটেল বিস্ফোরণের শব্দে এলাকায়"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ef6ba4afda62128d18553201ebd6720b"
-    },
-    {
       "title": "বঙ্গভবনের ফটকের সামনে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
       "summary": "বঙ্গভবনের ফটকের সামনে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115612/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AB%E0%A6%9F%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
@@ -1098,10 +1063,16 @@
           "title": "বঙ্গভবনের ফটকের সামনে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
           "summary": "বঙ্গভবনের ফটকের সামনে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
           "url": "https://bangla.dhakatribune.com/bangladesh/115612/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AB%E0%A6%9F%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "কড়াইল বস্তিতে গ্যাসের লিকেজ থেকে আগুন, দগ্ধ স্বামী-স্ত্রী - Dhaka Tribune Bangla",
+          "summary": "কড়াইল বস্তিতে গ্যাসের লিকেজ থেকে আগুন, দগ্ধ স্বামী-স্ত্রী Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115597/%E0%A6%95%E0%A7%9C%E0%A6%BE%E0%A6%87%E0%A6%B2-%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%9C-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A6%E0%A6%97%E0%A7%8D%E0%A6%A7"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "923c418a61a96bc80201b2b01ba7be11"
+      "alertEventId": "ff327ce629a1c47bc55596623fd1d74e"
     },
     {
       "title": "বোমা বানাতে গিয়ে ২ ছাত্রলীগ কর্মী নিহত",
@@ -1354,37 +1325,6 @@
       "alertEventId": "21d647680f80d00113490f26db1cd7bd"
     },
     {
-      "title": "কুষ্টিয়ায় ট্রাক-ইজিবাইক সংঘর্ষে দুজন নিহত - Banglanews24",
-      "summary": "কুষ্টিয়ায় ট্রাক-ইজিবাইক সংঘর্ষে দুজন নিহত Banglanews24",
-      "link": "https://banglanews24.com/saradesh/news/bd/1702145.details",
-      "publisherUrl": "https://banglanews24.com/saradesh/news/bd/1702145.details",
-      "publishedAt": "2026-12-25T20:04:15+00:00",
-      "source": "Banglanews24",
-      "publisherName": "Banglanews24",
-      "sourceEvidence": [
-        "Banglanews24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Banglanews24",
-          "url": "https://banglanews24.com/saradesh/news/bd/1702145.details"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Banglanews24",
-          "title": "কুষ্টিয়ায় ট্রাক-ইজিবাইক সংঘর্ষে দুজন নিহত - Banglanews24",
-          "summary": "কুষ্টিয়ায় ট্রাক-ইজিবাইক সংঘর্ষে দুজন নিহত Banglanews24",
-          "url": "https://banglanews24.com/saradesh/news/bd/1702145.details"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "97b6b66b9a76e2831f70c3695a924802"
-    },
-    {
       "title": "নাটোরে আবারও ট্রেন লাইনচ্যুত, ৬ ঘণ্টা পর চলাচল শুরু - ডেইলি সান বাংলা",
       "summary": "নাটোরে আবারও ট্রেন লাইনচ্যুত, ৬ ঘণ্টা পর চলাচল শুরু ডেইলি সান বাংলা",
       "link": "https://bangla.daily-sun.com/bangladesh/65027",
@@ -1447,6 +1387,37 @@
       "alertEventId": "07b659c817fdede9786469060410cf74"
     },
     {
+      "title": "ফেনীর জহিরিয়া টাওয়ারে আগুন, ছিল না কোন অগ্নিনির্বাপক ব্যবস্থা - Barta 24",
+      "summary": "ফেনীর জহিরিয়া টাওয়ারে আগুন, ছিল না কোন অগ্নিনির্বাপক ব্যবস্থা Barta 24",
+      "link": "https://barta24.com/details/national/354071",
+      "publisherUrl": "https://barta24.com/details/national/354071",
+      "publishedAt": "2026-12-25T18:16:00+00:00",
+      "source": "Barta 24",
+      "publisherName": "Barta 24",
+      "sourceEvidence": [
+        "Barta 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/national/354071"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Barta 24",
+          "title": "ফেনীর জহিরিয়া টাওয়ারে আগুন, ছিল না কোন অগ্নিনির্বাপক ব্যবস্থা - Barta 24",
+          "summary": "ফেনীর জহিরিয়া টাওয়ারে আগুন, ছিল না কোন অগ্নিনির্বাপক ব্যবস্থা Barta 24",
+          "url": "https://barta24.com/details/national/354071"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "5bcf64320535501c9444e2aad92ba235"
+    },
+    {
       "title": "বোমা বানানোর সময় বিস্ফোরণে আহত নিষিদ্ধ ছাত্রলীগের কর্মীর মৃত্যু",
       "summary": "নিহত সজীব হাসান বরিশালের মুলাদী উপজেলার সফিপুর ইউনিয়নের বাইলাতলী গ্রামের বাসিন্দা। চলাফেরা করতেন পার্শ্ববর্তী মাদারীপুরের কালকিনির বাঁশগাড়ি ইউনিয়ন এলাকায়।",
       "link": "https://www.prothomalo.com/bangladesh/district/dtjfrohnim",
@@ -1476,6 +1447,68 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "90b3adf6533c5b71dcf743ac7520ee42"
+    },
+    {
+      "title": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র - Ajker Patrika",
+      "summary": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp",
+      "publishedAt": "2026-12-25T14:49:55+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র - Ajker Patrika",
+          "summary": "নরসিংদীতে ভূমি অফিসে আগুন, পুড়ল গুরুত্বপূর্ণ নথিপত্র Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/narsingdi/ajpm9geie9dfp"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "780a3c238a4a75a20fdc823c4d0ab30b"
+    },
+    {
+      "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সশস্ত্র মহড়া, ককটেল বিস্ফোরণে বিএনপি কর্মী নিহত - Ajker Patrika",
+      "summary": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সশস্ত্র মহড়া, ককটেল বিস্ফোরণে বিএনপি কর্মী নিহত Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpzrooqntm94",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpzrooqntm94",
+      "publishedAt": "2026-12-25T14:17:38+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpzrooqntm94"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সশস্ত্র মহড়া, ককটেল বিস্ফোরণে বিএনপি কর্মী নিহত - Ajker Patrika",
+          "summary": "শরীয়তপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সশস্ত্র মহড়া, ককটেল বিস্ফোরণে বিএনপি কর্মী নিহত Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/shariatpur/ajpzrooqntm94"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "00e0dc9472c6768b2bae70b3ad6f7e20"
     },
     {
       "title": "ভারতে পেঁয়াজের দামে ধস, বাংলাদেশে রফতানি চালু করতে আন্দোলনের হুমকি কৃষকদের - Bangla Tribune",
@@ -1633,6 +1666,37 @@
       "alertEventId": "33e99e3ad2187ed91438d10467dfe1e8"
     },
     {
+      "title": "বাংলাদেশ আমদানি না করায় পেঁয়াজের দামে ধস, আন্দোলনের হুমকি ভারতের চাষিদের - Jugantor",
+      "summary": "বাংলাদেশ আমদানি না করায় পেঁয়াজের দামে ধস, আন্দোলনের হুমকি ভারতের চাষিদের Jugantor",
+      "link": "https://www.jugantor.com/international/1204113",
+      "publisherUrl": "https://www.jugantor.com/international/1204113",
+      "publishedAt": "2026-12-25T10:54:59+00:00",
+      "source": "Jugantor",
+      "publisherName": "Jugantor",
+      "sourceEvidence": [
+        "Jugantor"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jugantor",
+          "url": "https://www.jugantor.com/international/1204113"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jugantor",
+          "title": "বাংলাদেশ আমদানি না করায় পেঁয়াজের দামে ধস, আন্দোলনের হুমকি ভারতের চাষিদের - Jugantor",
+          "summary": "বাংলাদেশ আমদানি না করায় পেঁয়াজের দামে ধস, আন্দোলনের হুমকি ভারতের চাষিদের Jugantor",
+          "url": "https://www.jugantor.com/international/1204113"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "26679bb764199c5f5c9b8ec5f901d5c8"
+    },
+    {
       "title": "নাটোরে আবারও একই স্থানে ট্রেন লাইনচ্যুত, বন্ধ রেল যোগাযোগ - Dhaka Tribune Bangla",
       "summary": "নাটোরে আবারও একই স্থানে ট্রেন লাইনচ্যুত, বন্ধ রেল যোগাযোগ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115580/%E0%A6%A8%E0%A6%BE%E0%A6%9F%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%8F%E0%A6%95%E0%A6%87-%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8-%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A6%A4-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7-%E0%A6%B0%E0%A7%87%E0%A6%B2",
@@ -1724,37 +1788,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "116cdcafbdbe87a0049a5a4a373a5900"
-    },
-    {
-      "title": "আমদানি করছে না বাংলাদেশ: মহারাষ্ট্রে পেঁয়াজের দামে ধস, আন্দোলনের হুমকি চাষিদের - Ajker Patrika",
-      "summary": "আমদানি করছে না বাংলাদেশ: মহারাষ্ট্রে পেঁয়াজের দামে ধস, আন্দোলনের হুমকি চাষিদের Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/international/india/ajp0n3sbd7czg",
-      "publisherUrl": "https://www.ajkerpatrika.com/international/india/ajp0n3sbd7czg",
-      "publishedAt": "2026-12-25T09:20:18+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/international/india/ajp0n3sbd7czg"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "আমদানি করছে না বাংলাদেশ: মহারাষ্ট্রে পেঁয়াজের দামে ধস, আন্দোলনের হুমকি চাষিদের - Ajker Patrika",
-          "summary": "আমদানি করছে না বাংলাদেশ: মহারাষ্ট্রে পেঁয়াজের দামে ধস, আন্দোলনের হুমকি চাষিদের Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/international/india/ajp0n3sbd7czg"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "6ee8f68681e995bad557cdd43e979a4d"
     }
   ]
 }
