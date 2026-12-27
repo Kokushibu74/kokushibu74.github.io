@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-27T15:25:53.107939+00:00",
-  "updatedAt": "2026-12-27T15:25:53.107939+00:00",
+  "generatedAt": "2026-12-27T15:40:53.307037+00:00",
+  "updatedAt": "2026-12-27T15:40:53.307037+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 9,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 28,
+      "fallbackItems": 27,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -317,24 +317,24 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
+      "directError": "The read operation timed out",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -347,17 +347,17 @@
     {
       "name": "Jamuna TV",
       "domain": "jamuna.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 27,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV",
@@ -497,17 +497,17 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Naya Diganta",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -840,8 +840,90 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 43,
+  "candidateCount": 44,
   "alertItems": [
+    {
+      "title": "বাসে ধাক্কা লেগে প্রাণ গেল মাইক্রোবাস চালকের",
+      "summary": "চট্টগ্রামের মিরসরাইয়ে বাস ও মাইক্রোবাসের সংঘর্ষে সুজন দাস সুমন (৪৯) নামের মাইক্রোবাসের চালক নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন...",
+      "link": "https://www.jagonews24.com/country/news/1194585",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1194585",
+      "publishedAt": "2026-12-27T15:39:45+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1194585"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "বাসে ধাক্কা লেগে প্রাণ গেল মাইক্রোবাস চালকের",
+          "summary": "চট্টগ্রামের মিরসরাইয়ে বাস ও মাইক্রোবাসের সংঘর্ষে সুজন দাস সুমন (৪৯) নামের মাইক্রোবাসের চালক নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন...",
+          "url": "https://www.jagonews24.com/country/news/1194585"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "490df80bf4d93e01b35ea9efb3d68606"
+    },
+    {
+      "title": "যশোরে শতাধিক বোমা বিস্ফোরণ",
+      "summary": "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতাকর্মীদের বোমা হামলা ও গুলিবর্ষণে জেলা গোয়েন্দা পুলিশের (ডিবি) এসআই বাবলা দাস নিহত হয়েছেন।...",
+      "link": "https://www.jagonews24.com/country/news/1194583",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1194583",
+      "publishedAt": "2026-12-27T15:30:33+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24",
+        "Prothom Alo"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1194583"
+        },
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/crime/i2ah9qjx15"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "যশোরে শতাধিক বোমা বিস্ফোরণ",
+          "summary": "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতাকর্মীদের বোমা হামলা ও গুলিবর্ষণে জেলা গোয়েন্দা পুলিশের (ডিবি) এসআই বাবলা দাস নিহত হয়েছেন।...",
+          "url": "https://www.jagonews24.com/country/news/1194583"
+        },
+        {
+          "name": "Prothom Alo",
+          "title": "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীদের গুলি–বোমা বিস্ফোরণ, ডিবির এসআই নিহত",
+          "summary": "",
+          "url": "https://www.prothomalo.com/bangladesh/crime/i2ah9qjx15",
+          "incidentDateText": "২৭ ডিসেম্বর ২০২৬",
+          "incidentTimeText": "আজ সন্ধ্যা ৫টা ৫০ মিনিটে",
+          "incidentTimeSource": "Prothom Alo"
+        },
+        {
+          "name": "Jago News 24",
+          "title": "যশোর কেন্দ্রীয় কারাগারের ফটকে ককটেল বিস্ফোরণ",
+          "summary": "যশোর কেন্দ্রীয় কারাগারের ফটকে ককটেল বিস্ফোরণ",
+          "url": "https://www.jagonews24.com/country/news/1194523"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "37d4defd69cb8988d74acd1e18ccc498"
+    },
     {
       "title": "ফটিকছড়িতে দুটি মসজিদ বন্ধ ও হামলার প্রতিবাদে কচুয়ায় বিক্ষোভ মিছিল",
       "summary": "চট্টগ্রামের ফটিকছড়ি উপজেলার নানুপুরে দুটি বন্ধ মসজিদ খুলে দেয়ার দাবীবে ও ওলামায়ে কেরামদের ওপর হামলার প্রতিবাদে এবং হেফাজতে ইসলাম ঘোষিত ৫ দফা দাবি বাস্তবায়নের দাবিতে চাঁদপুরের কচুয়ায় বিক্ষোভ মিছিল ও সমাবেশ অনুষ্ঠিত হয়েছে। রবিবার (২৭ ডিসেম্বর) কচুয়া কেন্দ্রীয় জামে মসজিদের সামনে থেকে বিক্ষোভ মিছিলটি শুরু হয়। উপজেলা হেফাজতে ইসলামের উদ্যোগে আয়োজিত মিছিলে বিভিন্ন মাদ্রাসার শিক্ষক-শিক্ষার্থী, ...",
@@ -1057,25 +1139,20 @@
       "alertEventId": "75418a13829a538c59b1fb7c3d7f8e66"
     },
     {
-      "title": "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীদের গুলি–বোমা বিস্ফোরণ, ডিবির এসআই নিহত",
-      "summary": "যশোর কেন্দ্রীয় কারাগারের ফটকে ককটেল বিস্ফোরণ",
-      "link": "https://www.prothomalo.com/bangladesh/crime/i2ah9qjx15",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/crime/i2ah9qjx15",
-      "publishedAt": "2026-12-27T13:55:59+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
+      "title": "ঝালকাঠিতে গ্যারেজে রাখা পিকআপে দুর্বৃত্তের আগুন - Risingbd.com",
+      "summary": "ঝালকাঠিতে গ্যারেজে রাখা পিকআপে দুর্বৃত্তের আগুন Risingbd.com",
+      "link": "https://www.risingbd.com/bangladesh/news/677762",
+      "publisherUrl": "https://www.risingbd.com/bangladesh/news/677762",
+      "publishedAt": "2026-12-27T14:25:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
       "sourceEvidence": [
-        "Prothom Alo",
-        "Jago News 24"
+        "Risingbd.com"
       ],
       "sourceLinks": [
         {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/crime/i2ah9qjx15"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1194523"
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/677762"
         }
       ],
       "category": "Bangladesh",
@@ -1083,23 +1160,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Prothom Alo",
-          "title": "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীদের গুলি–বোমা বিস্ফোরণ, ডিবির এসআই নিহত",
-          "summary": "",
-          "url": "https://www.prothomalo.com/bangladesh/crime/i2ah9qjx15",
-          "incidentDateText": "২৭ ডিসেম্বর ২০২৬",
-          "incidentTimeText": "আজ সন্ধ্যা ৫টা ৫০ মিনিটে",
-          "incidentTimeSource": "Prothom Alo"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "যশোর কেন্দ্রীয় কারাগারের ফটকে ককটেল বিস্ফোরণ",
-          "summary": "যশোর কেন্দ্রীয় কারাগারের ফটকে ককটেল বিস্ফোরণ",
-          "url": "https://www.jagonews24.com/country/news/1194523"
+          "name": "Risingbd.com",
+          "title": "ঝালকাঠিতে গ্যারেজে রাখা পিকআপে দুর্বৃত্তের আগুন - Risingbd.com",
+          "summary": "ঝালকাঠিতে গ্যারেজে রাখা পিকআপে দুর্বৃত্তের আগুন Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/677762"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "37d4defd69cb8988d74acd1e18ccc498"
+      "corroborationCount": 1,
+      "alertEventId": "fe6e661396c2d85cbc402a190df4fc0e"
     },
     {
       "title": "ঢাকা-টাঙ্গাইল মহাসড়কে দাঁড়িয়ে থাকা বাসে আগুন",
@@ -1131,37 +1199,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "7131afbaf1e67b0f3963488dc51a5810"
-    },
-    {
-      "title": "যশোরে আ’ লীগ নেতাদের গুলি, পুলিশের এসআই নিহত",
-      "summary": "যশোর শহরের বিমান অফিস মোড়ে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের গুলিতে জেলা গোয়েন্দা (ডিবি) পুলিশের উপপরিদর্শক (এসআই) বাবলা দাস নিহত হয়েছেন। এ ঘটনায় আরও চার থেকে পাঁচজন আহত হয়েছেন। রোববার (২৭ ডিসেম্বর) সন্ধ্যা আনুমানিক ৬টার দিকে এ ঘটনা ঘটে। আহতদের উদ্ধার করে যশোর ২৫০ শয্যাবিশিষ্ট জেনারেল হাসপাতালে নেওয়া হয়েছে। প্রত্যক্ষদর্শী ও স্থানীয় সূত্রে জানা গেছে, রোববার ...",
-      "link": "https://chandpurtimes.com/%e0%a6%af%e0%a6%b6%e0%a7%8b%e0%a6%b0%e0%a7%87-%e0%a6%86-%e0%a6%b2%e0%a7%80%e0%a6%97/",
-      "publisherUrl": "https://chandpurtimes.com/%e0%a6%af%e0%a6%b6%e0%a7%8b%e0%a6%b0%e0%a7%87-%e0%a6%86-%e0%a6%b2%e0%a7%80%e0%a6%97/",
-      "publishedAt": "2026-12-27T13:49:49+00:00",
-      "source": "Chandpur Times",
-      "publisherName": "Chandpur Times",
-      "sourceEvidence": [
-        "Chandpur Times"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chandpur Times",
-          "url": "https://chandpurtimes.com/%e0%a6%af%e0%a6%b6%e0%a7%8b%e0%a6%b0%e0%a7%87-%e0%a6%86-%e0%a6%b2%e0%a7%80%e0%a6%97/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chandpur Times",
-          "title": "যশোরে আ’ লীগ নেতাদের গুলি, পুলিশের এসআই নিহত",
-          "summary": "যশোর শহরের বিমান অফিস মোড়ে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের গুলিতে জেলা গোয়েন্দা (ডিবি) পুলিশের উপপরিদর্শক (এসআই) বাবলা দাস নিহত হয়েছেন। এ ঘটনায় আরও চার থেকে পাঁচজন আহত হয়েছেন। রোববার (২৭ ডিসেম্বর) সন্ধ্যা আনুমানিক ৬টার দিকে এ ঘটনা ঘটে। আহতদের উদ্ধার করে যশোর ২৫০ শয্যাবিশিষ্ট জেনারেল হাসপাতালে নেওয়া হয়েছে। প্রত্যক্ষদর্শী ও স্থানীয় সূত্রে জানা গেছে, রোববার ...",
-          "url": "https://chandpurtimes.com/%e0%a6%af%e0%a6%b6%e0%a7%8b%e0%a6%b0%e0%a7%87-%e0%a6%86-%e0%a6%b2%e0%a7%80%e0%a6%97/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "81694c1d1d8baaad010e21be2c90c17f"
     },
     {
       "title": "কুমিল্লায় চেয়ারম্যান প্রার্থীর সমর্থকদের ওপর প্রতিপক্ষের হামলা | Cumilla | Jamuna TV",
@@ -1465,48 +1502,6 @@
       "alertEventId": "682d132f0fe8ea08eaa5fa5bec8f1c3d"
     },
     {
-      "title": "সুনামগঞ্জে ফসলি জমির দখল নিয়ে দুই পক্ষের সংঘর্ষে দুজন নিহত",
-      "summary": "সুনামগঞ্জের জামালগঞ্জে বাড়ির পাশের ফসলি জমির দখল নিয়ে দুই পক্ষের সংঘর্ষে দুজন নিহত হয়েছেন। এতে আহত হয়েছেন আরও প্রায় ২০ জন।",
-      "link": "https://www.prothomalo.com/bangladesh/district/qelrsy2mle",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/qelrsy2mle",
-      "publishedAt": "2026-12-27T11:16:05+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
-      "sourceEvidence": [
-        "Prothom Alo",
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/qelrsy2mle"
-        },
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/sunamganj/ajpz0zfchj9js"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "সুনামগঞ্জে ফসলি জমির দখল নিয়ে দুই পক্ষের সংঘর্ষে দুজন নিহত",
-          "summary": "সুনামগঞ্জের জামালগঞ্জে বাড়ির পাশের ফসলি জমির দখল নিয়ে দুই পক্ষের সংঘর্ষে দুজন নিহত হয়েছেন। এতে আহত হয়েছেন আরও প্রায় ২০ জন।",
-          "url": "https://www.prothomalo.com/bangladesh/district/qelrsy2mle"
-        },
-        {
-          "name": "Ajker Patrika",
-          "title": "সুনামগঞ্জে দুই পক্ষের সংঘর্ষে নিহত ২, আহত অন্তত ৪০ - Ajker Patrika",
-          "summary": "সুনামগঞ্জে দুই পক্ষের সংঘর্ষে নিহত ২, আহত অন্তত ৪০ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/sunamganj/ajpz0zfchj9js"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "062ce0103ab78fc90756a08a57ad99ce"
-    },
-    {
       "title": "খুলনায় হাতবোমা বিস্ফোরণে আহত ২, বিভিন্ন স্থানে ককটেল উদ্ধার - Ajker Patrika",
       "summary": "খুলনায় হাতবোমা বিস্ফোরণে আহত ২, বিভিন্ন স্থানে ককটেল উদ্ধার Ajker Patrika",
       "link": "https://www.ajkerpatrika.com/bangladesh/khulna/ajp9d69d3epiv",
@@ -1569,20 +1564,20 @@
       "alertEventId": "e63e2f330dd27fee3f1096a224d67303"
     },
     {
-      "title": "ময়মনসিংহে মহাসড়ক অবরোধ, বিএনপির অফিসে আগুন - Jamuna Television",
-      "summary": "ময়মনসিংহে মহাসড়ক অবরোধ, বিএনপির অফিসে আগুন Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670460",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670460",
-      "publishedAt": "2026-12-27T09:54:00+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
+      "title": "ফেনীতে দুর্ঘটনায় নিহত আনোয়ারের পরিবারের পাশে জামায়াত - Daily Naya Diganta",
+      "summary": "ফেনীতে দুর্ঘটনায় নিহত আনোয়ারের পরিবারের পাশে জামায়াত Daily Naya Diganta",
+      "link": "https://dailynayadiganta.com/post/country/1082375",
+      "publisherUrl": "https://dailynayadiganta.com/post/country/1082375",
+      "publishedAt": "2026-12-27T09:26:00+00:00",
+      "source": "Daily Naya Diganta",
+      "publisherName": "Daily Naya Diganta",
       "sourceEvidence": [
-        "Jamuna Television"
+        "Daily Naya Diganta"
       ],
       "sourceLinks": [
         {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670460"
+          "name": "Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/country/1082375"
         }
       ],
       "category": "Bangladesh",
@@ -1590,14 +1585,45 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Jamuna Television",
-          "title": "ময়মনসিংহে মহাসড়ক অবরোধ, বিএনপির অফিসে আগুন - Jamuna Television",
-          "summary": "ময়মনসিংহে মহাসড়ক অবরোধ, বিএনপির অফিসে আগুন Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670460"
+          "name": "Daily Naya Diganta",
+          "title": "ফেনীতে দুর্ঘটনায় নিহত আনোয়ারের পরিবারের পাশে জামায়াত - Daily Naya Diganta",
+          "summary": "ফেনীতে দুর্ঘটনায় নিহত আনোয়ারের পরিবারের পাশে জামায়াত Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/country/1082375"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "5aead2f65f8cb11423e9dbf1bb5853ce"
+      "alertEventId": "aa6aea62d0de353cc00b1b8177bd3839"
+    },
+    {
+      "title": "সুনামগঞ্জে দুই পক্ষের সংঘর্ষে নিহত ২, আহত অন্তত ৪০ - Ajker Patrika",
+      "summary": "সুনামগঞ্জে দুই পক্ষের সংঘর্ষে নিহত ২, আহত অন্তত ৪০ Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/sunamganj/ajpz0zfchj9js",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/sunamganj/ajpz0zfchj9js",
+      "publishedAt": "2026-12-27T09:18:23+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/sunamganj/ajpz0zfchj9js"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "সুনামগঞ্জে দুই পক্ষের সংঘর্ষে নিহত ২, আহত অন্তত ৪০ - Ajker Patrika",
+          "summary": "সুনামগঞ্জে দুই পক্ষের সংঘর্ষে নিহত ২, আহত অন্তত ৪০ Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/sunamganj/ajpz0zfchj9js"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "062ce0103ab78fc90756a08a57ad99ce"
     },
     {
       "title": "সড়ক দুর্ঘটনায় নিভল নাছিরের জীবন",
@@ -1697,37 +1723,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "37f8d6166f116dd301c5b15026f6b5e7"
-    },
-    {
-      "title": "নোয়াখালীতে ওবায়দুল কাদেরের গ্রামের বাড়িতে আগুন - Jamuna Television",
-      "summary": "নোয়াখালীতে ওবায়দুল কাদেরের গ্রামের বাড়িতে আগুন Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670439",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670439",
-      "publishedAt": "2026-12-27T02:57:50+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670439"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "নোয়াখালীতে ওবায়দুল কাদেরের গ্রামের বাড়িতে আগুন - Jamuna Television",
-          "summary": "নোয়াখালীতে ওবায়দুল কাদেরের গ্রামের বাড়িতে আগুন Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670439"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "77155f595a2a84cc96cea6dd41abafa7"
     },
     {
       "title": "রিয়াদে হুতিদের হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ - SAMAKAL",
@@ -1956,6 +1951,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "db74a0b06bf8f86563e8e6961c21a749"
+    },
+    {
+      "title": "ত্রিশালে ঢাকা-ময়মনসিংহ মহাসড়ক অবরোধ ও ককটেল বিস্ফোরণ - Barta 24",
+      "summary": "ত্রিশালে ঢাকা-ময়মনসিংহ মহাসড়ক অবরোধ ও ককটেল বিস্ফোরণ Barta 24",
+      "link": "https://barta24.com/details/national/354190",
+      "publisherUrl": "https://barta24.com/details/national/354190",
+      "publishedAt": "2026-12-26T16:07:00+00:00",
+      "source": "Barta 24",
+      "publisherName": "Barta 24",
+      "sourceEvidence": [
+        "Barta 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/national/354190"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Barta 24",
+          "title": "ত্রিশালে ঢাকা-ময়মনসিংহ মহাসড়ক অবরোধ ও ককটেল বিস্ফোরণ - Barta 24",
+          "summary": "ত্রিশালে ঢাকা-ময়মনসিংহ মহাসড়ক অবরোধ ও ককটেল বিস্ফোরণ Barta 24",
+          "url": "https://barta24.com/details/national/354190"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "5ce069e121b369e2c4b8d7519ff50680"
     },
     {
       "title": "মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা",
