@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-27T11:26:11.646412+00:00",
-  "updatedAt": "2026-12-27T11:26:11.646412+00:00",
+  "generatedAt": "2026-12-27T11:40:59.600815+00:00",
+  "updatedAt": "2026-12-27T11:40:59.600815+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 18,
-  "fallbackHealthySourceCount": 37,
-  "directFailedSourceCount": 37,
-  "fallbackOnlySourceCount": 37,
-  "fallbackWithItemsSourceCount": 29,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 51,
+  "failedSourceCount": 4,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -332,12 +332,27 @@
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
+    },
+    {
+      "name": "Jamuna TV",
+      "domain": "jamuna.tv",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -345,8 +360,8 @@
       "healthClass": "fallback_with_items"
     },
     {
-      "name": "Jamuna TV",
-      "domain": "jamuna.tv",
+      "name": "Ekattor TV",
+      "domain": "ekattor.tv",
       "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
@@ -360,34 +375,19 @@
       "healthClass": "fallback_with_items"
     },
     {
-      "name": "Ekattor TV",
-      "domain": "ekattor.tv",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 415",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
       "name": "Daily Inqilab",
       "domain": "dailyinqilab.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Barta24",
@@ -407,32 +407,32 @@
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 16,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Desh Rupantor",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 7,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -843,6 +843,89 @@
   "candidateCount": 33,
   "alertItems": [
     {
+      "title": "ব্যাংকের সাইবার হামলার তথ্য গোপন খতিয়ে দেখছে কেন্দ্রীয় ব্যাংক |Arief Hossain Khan | Bangladesh Bank",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=ju7iSZ0HJZ8",
+      "publisherUrl": "https://www.youtube.com/watch?v=ju7iSZ0HJZ8",
+      "publishedAt": "2026-12-27T11:37:06+00:00",
+      "source": "Somoy News",
+      "publisherName": "Somoy News",
+      "sourceEvidence": [
+        "Somoy News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Somoy News · YouTube",
+          "url": "https://www.youtube.com/watch?v=ju7iSZ0HJZ8"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Somoy News",
+          "title": "ব্যাংকের সাইবার হামলার তথ্য গোপন খতিয়ে দেখছে কেন্দ্রীয় ব্যাংক |Arief Hossain Khan | Bangladesh Bank",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=ju7iSZ0HJZ8"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "3790702a463e980b41d6fe8e46a555d7"
+    },
+    {
+      "title": "চট্টগ্রামে আওয়ামী লীগের হামলায় পুলিশ কর্মকর্তা গুলিবিদ্ধ",
+      "summary": "চট্টগ্রাম নগরের নতুনপাড়া এলাকায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতাকর্মীদের হামলায় পুলিশের একজন উপপরিদর্শক (এসআই) গুলিবিদ্ধ হয়েছেন...",
+      "link": "https://www.jagonews24.com/national/news/1194480",
+      "publisherUrl": "https://www.jagonews24.com/national/news/1194480",
+      "publishedAt": "2026-12-27T11:31:58+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24",
+        "Prothom Alo"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1194480"
+        },
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/2wlszeq9y3"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "চট্টগ্রামে আওয়ামী লীগের হামলায় পুলিশ কর্মকর্তা গুলিবিদ্ধ",
+          "summary": "চট্টগ্রাম নগরের নতুনপাড়া এলাকায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতাকর্মীদের হামলায় পুলিশের একজন উপপরিদর্শক (এসআই) গুলিবিদ্ধ হয়েছেন...",
+          "url": "https://www.jagonews24.com/national/news/1194480"
+        },
+        {
+          "name": "Prothom Alo",
+          "title": "চট্টগ্রামে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের হামলা, এক পুলিশ কর্মকর্তা গুলিবিদ্ধ",
+          "summary": "বিষয়টি প্রথম আলোকে নিশ্চিত করেছেন চট্টগ্রাম মেডিকেল কলেজ হাসপাতাল পুলিশ ফাঁড়ির ইনচার্জ নুরুল আলম। তিনি বলেন, আরিফুল ইসলামের ডান পায়ে গুলি লেগেছে।",
+          "url": "https://www.prothomalo.com/bangladesh/district/2wlszeq9y3",
+          "incidentDateText": "২৭ ডিসেম্বর ২০২৬",
+          "incidentTimeText": "আজ বিকেলে",
+          "incidentTimeSource": "Prothom Alo",
+          "locationText": "একপর্যায়ে নতুনপাড়া এলাকায়, নম্বর রেলগেট এলাকায়, চট্টগ্রাম"
+        },
+        {
+          "name": "Jago News 24",
+          "title": "চট্টগ্রামে অবরোধে বাসে আগুন ও পুলিশের গাড়ি ভাঙচুর",
+          "summary": "চট্টগ্রামে অবরোধে বাসে আগুন ও পুলিশের গাড়ি ভাঙচুর",
+          "url": "https://www.jagonews24.com/national/news/1194407"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "184c4f399b6200d29287525cd5b21aad"
+    },
+    {
       "title": "হাটহাজারীতে এমপি গিয়াস কাদেরের গাড়িবহরে আ.লীগের হামলা, পুলিশের গাড়ি ভাঙচুর, আহত ২",
       "summary": "চট্টগ্রামের রাউজানের সংসদ সদস্য গিয়াস উদ্দিন কাদের চৌধুরীর গাড়িবহরে হামলা চালিয়েছে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীরা। এ সময় বহরের সামনে থাকা পুলিশের গাড়ি ভাঙচুর করা হয়। গাড়িতে থাকা দুই পুলিশ সদস্য আহত হন। তবে সংসদ সদস্য নিরাপদে রয়েছেন। আজ রোববার (২৭ ডিসেম্বর) বিকেল ৩টার দিকে চট্টগ্রামের হাটহাজারীর আমানবাজারে এ ঘটনা ঘটে। সে সময় সংসদ সদস্য […] The post হাটহাজারীতে এমপি গিয়াস কাদেরের গাড়িবহরে আ.লীগের হামলা, পুলিশের গাড়ি ভাঙচুর, আহত ২ appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/hathazari-mp-giasuddin-quader-convoy-attack/",
@@ -889,92 +972,50 @@
       "alertEventId": "69cd77aaddc486e908b3600e3b029b4e"
     },
     {
-      "title": "সুনামগঞ্জে জমি নিয়ে বিরোধের জেরে দু'পক্ষের সংঘর্ষে নিহত দুই l Sunamgang Clash Death l Jamuna TV",
-      "summary": "সুনামগঞ্জে দু’পক্ষের সংঘর্ষে নিহত ২",
-      "link": "https://www.youtube.com/watch?v=ZHv1t2U2n-Y",
-      "publisherUrl": "https://www.youtube.com/watch?v=ZHv1t2U2n-Y",
-      "publishedAt": "2026-12-27T11:03:06+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
+      "title": "সুনামগঞ্জে ফসলি জমির দখল নিয়ে দুই পক্ষের সংঘর্ষে দুজন নিহত",
+      "summary": "সুনামগঞ্জের জামালগঞ্জে বাড়ির পাশের ফসলি জমির দখল নিয়ে দুই পক্ষের সংঘর্ষে দুজন নিহত হয়েছেন। এতে আহত হয়েছেন আরও প্রায় ২০ জন।",
+      "link": "https://www.prothomalo.com/bangladesh/district/qelrsy2mle",
+      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/qelrsy2mle",
+      "publishedAt": "2026-12-27T11:16:05+00:00",
+      "source": "Prothom Alo",
+      "publisherName": "Prothom Alo",
       "sourceEvidence": [
-        "Jamuna TV",
-        "Jago News 24"
+        "Prothom Alo",
+        "Jamuna TV"
       ],
       "sourceLinks": [
         {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=ZHv1t2U2n-Y"
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/qelrsy2mle"
         },
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1194367"
+          "name": "Jamuna TV ·",
+          "url": "https://www.youtube.com/watch?v=ZHv1t2U2n-Y"
         }
       ],
       "category": "Bangladesh",
       "alertScope": "bangladesh",
       "isBreaking": true,
       "sourceStories": [
+        {
+          "name": "Prothom Alo",
+          "title": "সুনামগঞ্জে ফসলি জমির দখল নিয়ে দুই পক্ষের সংঘর্ষে দুজন নিহত",
+          "summary": "সুনামগঞ্জের জামালগঞ্জে বাড়ির পাশের ফসলি জমির দখল নিয়ে দুই পক্ষের সংঘর্ষে দুজন নিহত হয়েছেন। এতে আহত হয়েছেন আরও প্রায় ২০ জন।",
+          "url": "https://www.prothomalo.com/bangladesh/district/qelrsy2mle",
+          "incidentDateText": "২৭ ডিসেম্বর ২০২৬",
+          "incidentTimeText": "আজ সকালে",
+          "incidentTimeSource": "Prothom Alo",
+          "locationText": "কাশীপুর গ্রামে, দুজন হলেন কাশীপুর গ্রামে, আহত ব্যক্তিদের জামালগঞ্জ উপজেলা, সুনামগঞ্জ, সিলেট, ব্যাপারে জামালগঞ্জ থানার"
+        },
         {
           "name": "Jamuna TV",
           "title": "সুনামগঞ্জে জমি নিয়ে বিরোধের জেরে দু'পক্ষের সংঘর্ষে নিহত দুই l Sunamgang Clash Death l Jamuna TV",
           "summary": "",
           "url": "https://www.youtube.com/watch?v=ZHv1t2U2n-Y"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "সুনামগঞ্জে দু’পক্ষের সংঘর্ষে নিহত ২",
-          "summary": "সুনামগঞ্জে দু’পক্ষের সংঘর্ষে নিহত ২",
-          "url": "https://www.jagonews24.com/country/news/1194367"
         }
       ],
       "corroborationCount": 2,
-      "alertEventId": "8b1c39625f73693eddecd6a7c35dcb2e"
-    },
-    {
-      "title": "চট্টগ্রামে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের হামলা, এক পুলিশ কর্মকর্তা গুলিবিদ্ধ",
-      "summary": "বিষয়টি প্রথম আলোকে নিশ্চিত করেছেন চট্টগ্রাম মেডিকেল কলেজ হাসপাতাল পুলিশ ফাঁড়ির ইনচার্জ নুরুল আলম। তিনি বলেন, আরিফুল ইসলামের ডান পায়ে গুলি লেগেছে।",
-      "link": "https://www.prothomalo.com/bangladesh/district/2wlszeq9y3",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/2wlszeq9y3",
-      "publishedAt": "2026-12-27T10:54:09+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
-      "sourceEvidence": [
-        "Prothom Alo",
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/2wlszeq9y3"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1194407"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "চট্টগ্রামে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের হামলা, এক পুলিশ কর্মকর্তা গুলিবিদ্ধ",
-          "summary": "বিষয়টি প্রথম আলোকে নিশ্চিত করেছেন চট্টগ্রাম মেডিকেল কলেজ হাসপাতাল পুলিশ ফাঁড়ির ইনচার্জ নুরুল আলম। তিনি বলেন, আরিফুল ইসলামের ডান পায়ে গুলি লেগেছে।",
-          "url": "https://www.prothomalo.com/bangladesh/district/2wlszeq9y3",
-          "incidentDateText": "২৭ ডিসেম্বর ২০২৬",
-          "incidentTimeText": "আজ বিকেলে",
-          "incidentTimeSource": "Prothom Alo",
-          "locationText": "একপর্যায়ে নতুনপাড়া এলাকায়, নম্বর রেলগেট এলাকায়, চট্টগ্রাম"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "চট্টগ্রামে অবরোধে বাসে আগুন ও পুলিশের গাড়ি ভাঙচুর",
-          "summary": "চট্টগ্রামে অবরোধে বাসে আগুন ও পুলিশের গাড়ি ভাঙচুর",
-          "url": "https://www.jagonews24.com/national/news/1194407"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "184c4f399b6200d29287525cd5b21aad"
+      "alertEventId": "967ab2db5b942ce3b6a807e7f93d5967"
     },
     {
       "title": "খুলনায় হাতবোমা বিস্ফোরণ, নড়াইলে বালু ও গাছ ফেলে সড়ক অবরোধ",
@@ -1068,46 +1109,11 @@
           "name": "Prothom Alo",
           "title": "রামদা, লাঠিসোঁটা নিয়ে মুক্তাগাছা থানায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের হামলা–ভাঙচুর, মোটরসাইকেলে আগুন",
           "summary": "ময়মনসিংহের বিভিন্ন স্থানে আওয়ামী লীগের অবরোধ কর্মসূচিকে কেন্দ্র করে রেলপথে নাশকতা, থানায় হামলা, গাড়ি ভাঙচুর ও অগ্নিসংযোগের ঘটনা ঘটেছে।",
-          "url": "https://www.prothomalo.com/bangladesh/district/0uvzlwfdek",
-          "incidentDateText": "২৭ ডিসেম্বর ২০২৬",
-          "incidentTimeText": "আজ সকালে",
-          "incidentTimeSource": "Prothom Alo",
-          "locationText": "ময়মনসিংহ শহরের রহমতপুর এলাকায়, ময়মনসিংহ, মুক্তাগাছা উপজেলা, কর্মীরা থানায়, একই সময়ে উপজেলা, সালটিয়া ইউনিয়নের বাগুয়া এলাকায়"
+          "url": "https://www.prothomalo.com/bangladesh/district/0uvzlwfdek"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "b5c85e008910d4b7cca4f25800a744b9"
-    },
-    {
-      "title": "বরিশালে নানকের বাড়িতে হামলা-ভাঙচুর",
-      "summary": "বরিশালে নানকের বাড়িতে হামলা-ভাঙচুর",
-      "link": "https://www.jagonews24.com/country/news/1194368",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1194368",
-      "publishedAt": "2026-12-27T08:31:43+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1194368"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "বরিশালে নানকের বাড়িতে হামলা-ভাঙচুর",
-          "summary": "বরিশালে নানকের বাড়িতে হামলা-ভাঙচুর",
-          "url": "https://www.jagonews24.com/country/news/1194368"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "665f8e0ccd4ed9c4dfb59e66fdc4d268"
     },
     {
       "title": "নোয়াখালীতে ওবায়দুল কাদেরের ভাইয়ের বাড়ির ফটকে আগুন, ভাঙচুর",
@@ -1152,22 +1158,48 @@
       "alertEventId": "77155f595a2a84cc96cea6dd41abafa7"
     },
     {
-      "title": "চট্টগ্রামে রামদা-লাঠিসোঁটা নিয়ে সড়ক অবরোধ করল আওয়ামী লীগ, পুলিশের গাড়ি ভাঙচুর, বাসে আগুন",
-      "summary": "আজ সকাল আটটার দিকে এ কর্মসূচি শুরু হয়। এ সময় উপজেলার নাজিরহাট এলাকায় পুলিশের একটি গাড়ি ভাঙচুর ও কাটিরহাট এলাকায় একটি বাসে আগুন দেওয়া হয়।",
-      "link": "https://www.prothomalo.com/bangladesh/district/yqxyy2beer",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/yqxyy2beer",
-      "publishedAt": "2026-12-27T07:35:38+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
+      "title": "সড়ক দুর্ঘটনায় নিভল নাছিরের জীবন",
+      "summary": "ছেলের বিয়ে। ঘরে আনন্দের আয়োজন। দীর্ঘ প্রবাসজীবনের ব্যস্ততা পেছনে ফেলে পরিবারের সঙ্গে কিছুদিন কাটানোর সুযোগ পেয়েছিলেন মোহাম্মদ নাছির। ছেলের বিয়েকে ঘিরে স্বজনদের সঙ্গে আনন্দ-উৎসবে মেতেছিলেন। হয়তো মনে মনে নতুন করে স্বপ্নও বুনেছিলেন—তিন ছেলেকে নিয়ে সাজাবেন সুন্দর একটি ভবিষ্যৎ। কিন্তু পরিবারের সেই আনন্দময় মুহূর্তগুলোই যে একদিন স্মৃতি হয়ে থাকবে, তা কি ঘুণাক্ষরেও ভেবেছিলেন তিনি? ছেলের বিয়ের […] The post সড়ক দুর্ঘটনায় নিভল নাছিরের জীবন appeared first on চট্টগ্রাম নিউজ .",
+      "link": "https://chattogramnews.com/archives/163122",
+      "publisherUrl": "https://chattogramnews.com/archives/163122",
+      "publishedAt": "2026-12-27T07:27:02+00:00",
+      "source": "Chattogram News",
+      "publisherName": "Chattogram News",
       "sourceEvidence": [
-        "Prothom Alo",
-        "Dainik Azadi"
+        "Chattogram News"
       ],
       "sourceLinks": [
         {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/yqxyy2beer"
-        },
+          "name": "Chattogram News",
+          "url": "https://chattogramnews.com/archives/163122"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chattogram News",
+          "title": "সড়ক দুর্ঘটনায় নিভল নাছিরের জীবন",
+          "summary": "ছেলের বিয়ে। ঘরে আনন্দের আয়োজন। দীর্ঘ প্রবাসজীবনের ব্যস্ততা পেছনে ফেলে পরিবারের সঙ্গে কিছুদিন কাটানোর সুযোগ পেয়েছিলেন মোহাম্মদ নাছির। ছেলের বিয়েকে ঘিরে স্বজনদের সঙ্গে আনন্দ-উৎসবে মেতেছিলেন। হয়তো মনে মনে নতুন করে স্বপ্নও বুনেছিলেন—তিন ছেলেকে নিয়ে সাজাবেন সুন্দর একটি ভবিষ্যৎ। কিন্তু পরিবারের সেই আনন্দময় মুহূর্তগুলোই যে একদিন স্মৃতি হয়ে থাকবে, তা কি ঘুণাক্ষরেও ভেবেছিলেন তিনি? ছেলের বিয়ের […] The post সড়ক দুর্ঘটনায় নিভল নাছিরের জীবন appeared first on চট্টগ্রাম নিউজ .",
+          "url": "https://chattogramnews.com/archives/163122"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "a762ee2e49915f8777eb27e738d1ed12"
+    },
+    {
+      "title": "হাটহাজারীতে সড়কে আগুন জ্বালিয়ে নিষিদ্ধ সংগঠনের অবরোধ",
+      "summary": "হাটহাজারীতে লকডাউন সফল করার লক্ষ্যে সড়কে আগুন জ্বালিয়ে চট্টগ্রাম-নাজিরহাট আঞ্চলিক মহাসড়ক অবরোধ করেছেন নিষিদ্ধ সংগঠনের নেতাকর্মীরা। এতে প্রায় আড়াই ঘণ্টা সড়কটিতে যান চলাচল বন্ধ থাকে। পরে অবরোধকারীরা সরে গেলে যান চলাচল স্বাভাবিক হয়। রোববার (২৭ ডিসেম্বর) হাটহাজারী উপজেলার ধলই ও ফরহাদাবাদ ইউনিয়ন আওয়ামী লীগ, ছাত্রলীগ ও যুবলীগের উদ্যোগে এ অবরোধ করা হয়। স্থানীয় সূত্রে জানা […] The post হাটহাজারীতে সড়কে আগুন জ্বালিয়ে নিষিদ্ধ সংগঠনের অবরোধ appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/hathazari-road-blockade-by-banned-organization/",
+      "publisherUrl": "https://dainikazadi.net/hathazari-road-blockade-by-banned-organization/",
+      "publishedAt": "2026-12-27T06:11:15+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
         {
           "name": "Dainik Azadi",
           "url": "https://dainikazadi.net/hathazari-road-blockade-by-banned-organization/"
@@ -1178,19 +1210,13 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Prothom Alo",
-          "title": "চট্টগ্রামে রামদা-লাঠিসোঁটা নিয়ে সড়ক অবরোধ করল আওয়ামী লীগ, পুলিশের গাড়ি ভাঙচুর, বাসে আগুন",
-          "summary": "আজ সকাল আটটার দিকে এ কর্মসূচি শুরু হয়। এ সময় উপজেলার নাজিরহাট এলাকায় পুলিশের একটি গাড়ি ভাঙচুর ও কাটিরহাট এলাকায় একটি বাসে আগুন দেওয়া হয়।",
-          "url": "https://www.prothomalo.com/bangladesh/district/yqxyy2beer"
-        },
-        {
           "name": "Dainik Azadi",
           "title": "হাটহাজারীতে সড়কে আগুন জ্বালিয়ে নিষিদ্ধ সংগঠনের অবরোধ",
           "summary": "হাটহাজারীতে লকডাউন সফল করার লক্ষ্যে সড়কে আগুন জ্বালিয়ে চট্টগ্রাম-নাজিরহাট আঞ্চলিক মহাসড়ক অবরোধ করেছেন নিষিদ্ধ সংগঠনের নেতাকর্মীরা। এতে প্রায় আড়াই ঘণ্টা সড়কটিতে যান চলাচল বন্ধ থাকে। পরে অবরোধকারীরা সরে গেলে যান চলাচল স্বাভাবিক হয়। রোববার (২৭ ডিসেম্বর) হাটহাজারী উপজেলার ধলই ও ফরহাদাবাদ ইউনিয়ন আওয়ামী লীগ, ছাত্রলীগ ও যুবলীগের উদ্যোগে এ অবরোধ করা হয়। স্থানীয় সূত্রে জানা […] The post হাটহাজারীতে সড়কে আগুন জ্বালিয়ে নিষিদ্ধ সংগঠনের অবরোধ appeared first on দৈনিক আজাদী .",
           "url": "https://dainikazadi.net/hathazari-road-blockade-by-banned-organization/"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "alertEventId": "0dea82c1ecebac43ed9694ac98667c83"
     },
     {
@@ -1459,6 +1485,37 @@
       "alertEventId": "104d7f8afa6ee0dc8671ff37d637c907"
     },
     {
+      "title": "মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা",
+      "summary": "নিজস্ব সংবাদদাতা,নেহালপুর (মনিরামপুর) : যশোরের মনিরামপুরে সড়ক অবরোধ ও এক বিএনপি নেতার মুদি দোকানে হামলা, ভাঙচুর এবং লুটপাটের অভিযোগ উঠেছে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের বিরুদ্ধে। গত শুক্রবার (২৫ ডিসেম্বর) রাত সাড়ে ১২টার দিকে উপজেলার রাজগঞ্জ-পাটকেলঘাটা সড়কের হাকিমপুর সরকারি প্রাথমিক বিদ্যালয়ের সামনে এ ঘটনা ঘটে। এর আগের রাতে উপজেলার হরিদাসকাটিতে যুবলীগ নেতাকর্মীরা মশাল মিছিল বের […] <p>The post মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা first appeared on দৈনিক পূর্বাঞ্চল .</p>",
+      "link": "https://purbanchal.com/%e0%a6%ae%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%97%e0%a6%be%e0%a6%9b-%e0%a6%95%e0%a7%87%e0%a6%9f%e0%a7%87-%e0%a6%b8%e0%a6%a1%e0%a6%bc%e0%a6%95/",
+      "publisherUrl": "https://purbanchal.com/%e0%a6%ae%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%97%e0%a6%be%e0%a6%9b-%e0%a6%95%e0%a7%87%e0%a6%9f%e0%a7%87-%e0%a6%b8%e0%a6%a1%e0%a6%bc%e0%a6%95/",
+      "publishedAt": "2026-12-26T15:52:55+00:00",
+      "source": "Daily Purbanchal",
+      "publisherName": "Daily Purbanchal",
+      "sourceEvidence": [
+        "Daily Purbanchal"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Daily Purbanchal",
+          "url": "https://purbanchal.com/%e0%a6%ae%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%97%e0%a6%be%e0%a6%9b-%e0%a6%95%e0%a7%87%e0%a6%9f%e0%a7%87-%e0%a6%b8%e0%a6%a1%e0%a6%bc%e0%a6%95/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Daily Purbanchal",
+          "title": "মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা",
+          "summary": "নিজস্ব সংবাদদাতা,নেহালপুর (মনিরামপুর) : যশোরের মনিরামপুরে সড়ক অবরোধ ও এক বিএনপি নেতার মুদি দোকানে হামলা, ভাঙচুর এবং লুটপাটের অভিযোগ উঠেছে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের বিরুদ্ধে। গত শুক্রবার (২৫ ডিসেম্বর) রাত সাড়ে ১২টার দিকে উপজেলার রাজগঞ্জ-পাটকেলঘাটা সড়কের হাকিমপুর সরকারি প্রাথমিক বিদ্যালয়ের সামনে এ ঘটনা ঘটে। এর আগের রাতে উপজেলার হরিদাসকাটিতে যুবলীগ নেতাকর্মীরা মশাল মিছিল বের […] <p>The post মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা first appeared on দৈনিক পূর্বাঞ্চল .</p>",
+          "url": "https://purbanchal.com/%e0%a6%ae%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%be%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%97%e0%a6%be%e0%a6%9b-%e0%a6%95%e0%a7%87%e0%a6%9f%e0%a7%87-%e0%a6%b8%e0%a6%a1%e0%a6%bc%e0%a6%95/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "de378d02f6f046d123a51a9ac217fa8d"
+    },
+    {
       "title": "মিরসরাইয়ে সড়ক দুর্ঘটনায় বৃদ্ধ নিহত",
       "summary": "চট্টগ্রামের মিরসরাইয়ে অজ্ঞাত গাড়ির ধাক্কায় মহিউদ্দিন (৬০) নামে এক বৃদ্ধ নিহত হয়েছে। শনিবার (২৬ ডিসেম্বর) সকালে ঢাকা-চট্টগ্রাম মহাসড়কের মিরসরাই পৌর সদর এলাকার ঢাকামুখী অংশে এ দুর্ঘটনা ঘটে। নিহত মহিউদ্দিন সীতাকুণ্ড উপজেলার সৈয়দপুর ইউনিয়নের ১ নং ওয়ার্ড উত্তর বগাচতর এলাকার মুজিবুল হকের ছেলে। জোরারগঞ্জ হাইওয়ে পুলিশ জানায়, শনিবার সকালে ঢাকা-চট্টগ্রাম মহাসড়কের ঢাকামুখী অংশের মিরসরাই এলাকায় অজ্ঞাত […] The post মিরসরাইয়ে সড়ক দুর্ঘটনায় বৃদ্ধ নিহত appeared first on চট্টগ্রাম নিউজ .",
       "link": "https://chattogramnews.com/archives/163105",
@@ -1529,17 +1586,12 @@
       "source": "Dhaka Tribune Bangla",
       "publisherName": "Dhaka Tribune Bangla",
       "sourceEvidence": [
-        "Dhaka Tribune Bangla",
-        "dhakapost.com"
+        "Dhaka Tribune Bangla"
       ],
       "sourceLinks": [
         {
           "name": "Dhaka Tribune Bangla",
           "url": "https://bangla.dhakatribune.com/bangladesh/115644/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A7%AA-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87"
-        },
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/national/508164"
         }
       ],
       "category": "Bangladesh",
@@ -1551,16 +1603,10 @@
           "title": "বিজিবি: ভাঙ্গায় যৌথ বাহিনীর ৪ সদস্য আহত, ৩ গাড়িতে ভাঙচুর-আগুন - Dhaka Tribune Bangla",
           "summary": "বিজিবি: ভাঙ্গায় যৌথ বাহিনীর ৪ সদস্য আহত, ৩ গাড়িতে ভাঙচুর-আগুন Dhaka Tribune Bangla",
           "url": "https://bangla.dhakatribune.com/bangladesh/115644/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A7%AA-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87"
-        },
-        {
-          "name": "dhakapost.com",
-          "title": "ভাঙ্গায় যৌথ বাহিনীর ওপর অবরোধকারীদের হামলা, বিজিবির ৪ সদস্য আহত - dhakapost.com",
-          "summary": "ভাঙ্গায় যৌথ বাহিনীর ওপর অবরোধকারীদের হামলা, বিজিবির ৪ সদস্য আহত dhakapost.com",
-          "url": "https://www.dhakapost.com/national/508164"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "f8e7fc36b13de697da90f81b179d9903"
+      "corroborationCount": 1,
+      "alertEventId": "49ec9053e50559e9b609d3dc2115ea56"
     },
     {
       "title": "চাঁপাইনবাবগঞ্জে আ. লীগের সঙ্গে সংঘর্ষে ৭ পুলিশ আহত, ব্যাংকে অগ্নিসংযোগ - dhakapost.com",
@@ -1685,37 +1731,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "53f3f0508ea3082de1ba08d8cc90d2d3"
-    },
-    {
-      "title": "রেললাইনে বসে ফোনে মগ্ন, কক্সবাজার এক্সপ্রেস ট্রেনে কাটা পড়ে প্রাণ গেল দুই বন্ধুর",
-      "summary": "ঢাকা-চট্টগ্রাম রেললাইনে বসে মুঠোফোনে ব্যস্ত ছিলেন দুই বন্ধু। এ সময় কক্সবাজার থেকে ঢাকাগামী ‘কক্সবাজার এক্সপ্রেস’ ট্রেনের নিচে কাটা পড়ে প্রাণ হারিয়েছেন তারা। শুক্রবার (২৫ ডিসেম্বর) সন্ধ্যা সাড়ে ৭টায় কুমিল্লার লাকসাম উপজেলার আজগরা এলাকায় ঢাকা-চট্টগ্রাম রেলপথে এ দুর্ঘটনা ঘটে। নিহতরা হলেন মো. সাইফুল ইসলাম সাইফ (১৮) ও মো. মাইন উদ্দিন (১৯)। তারা দুজনই উপজেলার লোলাই গ্রামের […] The post রেললাইনে বসে ফোনে মগ্ন, কক্সবাজার এক্সপ্রেস ট্রেনে কাটা পড়ে প্রাণ গেল দুই বন্ধুর appeared first on চট্টগ্রাম নিউজ .",
-      "link": "https://chattogramnews.com/archives/163083",
-      "publisherUrl": "https://chattogramnews.com/archives/163083",
-      "publishedAt": "2026-12-26T11:30:12+00:00",
-      "source": "Chattogram News",
-      "publisherName": "Chattogram News",
-      "sourceEvidence": [
-        "Chattogram News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chattogram News",
-          "url": "https://chattogramnews.com/archives/163083"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chattogram News",
-          "title": "রেললাইনে বসে ফোনে মগ্ন, কক্সবাজার এক্সপ্রেস ট্রেনে কাটা পড়ে প্রাণ গেল দুই বন্ধুর",
-          "summary": "ঢাকা-চট্টগ্রাম রেললাইনে বসে মুঠোফোনে ব্যস্ত ছিলেন দুই বন্ধু। এ সময় কক্সবাজার থেকে ঢাকাগামী ‘কক্সবাজার এক্সপ্রেস’ ট্রেনের নিচে কাটা পড়ে প্রাণ হারিয়েছেন তারা। শুক্রবার (২৫ ডিসেম্বর) সন্ধ্যা সাড়ে ৭টায় কুমিল্লার লাকসাম উপজেলার আজগরা এলাকায় ঢাকা-চট্টগ্রাম রেলপথে এ দুর্ঘটনা ঘটে। নিহতরা হলেন মো. সাইফুল ইসলাম সাইফ (১৮) ও মো. মাইন উদ্দিন (১৯)। তারা দুজনই উপজেলার লোলাই গ্রামের […] The post রেললাইনে বসে ফোনে মগ্ন, কক্সবাজার এক্সপ্রেস ট্রেনে কাটা পড়ে প্রাণ গেল দুই বন্ধুর appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/163083"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "c3aff751728de3f2b24cad1665e40bd7"
     }
   ]
 }
