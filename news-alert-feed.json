@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-27T00:05:50.912244+00:00",
-  "updatedAt": "2026-12-27T00:05:50.912244+00:00",
+  "generatedAt": "2026-12-27T00:20:50.735442+00:00",
+  "updatedAt": "2026-12-27T00:20:50.735442+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 32,
+  "fallbackHealthySourceCount": 33,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 32,
-  "fallbackWithItemsSourceCount": 24,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Kaler Kantho",
@@ -302,17 +302,17 @@
     {
       "name": "Daily Sun",
       "domain": "daily-sun.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Somoy News",
@@ -392,17 +392,17 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bhorer Kagoj",
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Ajker Patrika",
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Courier",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 27,
+  "candidateCount": 25,
   "alertItems": [
     {
       "title": "ভাঙ্গায় আওয়ামী লীগের কর্মসূচি থেকে সহিংসতা, গুলিবিদ্ধ যুবকের মৃত্যু",
@@ -998,12 +998,17 @@
       "source": "Daily Observer",
       "publisherName": "Daily Observer",
       "sourceEvidence": [
-        "Daily Observer"
+        "Daily Observer",
+        "The Daily Ittefaq"
       ],
       "sourceLinks": [
         {
           "name": "Daily Observer",
           "url": "https://bn.observerbd.com/news/155157"
+        },
+        {
+          "name": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/828392/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%86%E0%A6%B9%E0%A6%A4"
         }
       ],
       "category": "Bangladesh",
@@ -1015,10 +1020,16 @@
           "title": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ - Daily Observer",
           "summary": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ Daily Observer",
           "url": "https://bn.observerbd.com/news/155157"
+        },
+        {
+          "name": "The Daily Ittefaq",
+          "title": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ - The Daily Ittefaq",
+          "summary": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/828392/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%86%E0%A6%B9%E0%A6%A4"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "db74a0b06bf8f86563e8e6961c21a749"
+      "corroborationCount": 2,
+      "alertEventId": "104d7f8afa6ee0dc8671ff37d637c907"
     },
     {
       "title": "মনিরামপুরে গাছ কেটে সড়ক অবরোধ, বিএনপি নেতার দোকানে হামলা",
@@ -1187,72 +1198,16 @@
           "title": "ভাঙ্গায় যৌথ বাহিনীর ওপর অবরোধকারীদের হামলা, বিজিবির ৪ সদস্য আহত - dhakapost.com",
           "summary": "ভাঙ্গায় যৌথ বাহিনীর ওপর অবরোধকারীদের হামলা, বিজিবির ৪ সদস্য আহত dhakapost.com",
           "url": "https://www.dhakapost.com/national/508164"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "বঙ্গভবনের ফটকের সামনে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
+          "summary": "বঙ্গভবনের ফটকের সামনে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115612/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AB%E0%A6%9F%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
         }
       ],
       "corroborationCount": 2,
-      "alertEventId": "f8e7fc36b13de697da90f81b179d9903"
-    },
-    {
-      "title": "চাঁপাইনবাবগঞ্জে আ. লীগের সঙ্গে সংঘর্ষে ৭ পুলিশ আহত, ব্যাংকে অগ্নিসংযোগ - dhakapost.com",
-      "summary": "চাঁপাইনবাবগঞ্জে আ. লীগের সঙ্গে সংঘর্ষে ৭ পুলিশ আহত, ব্যাংকে অগ্নিসংযোগ dhakapost.com",
-      "link": "https://www.dhakapost.com/country/508210",
-      "publisherUrl": "https://www.dhakapost.com/country/508210",
-      "publishedAt": "2026-12-26T14:07:18+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/508210"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "চাঁপাইনবাবগঞ্জে আ. লীগের সঙ্গে সংঘর্ষে ৭ পুলিশ আহত, ব্যাংকে অগ্নিসংযোগ - dhakapost.com",
-          "summary": "চাঁপাইনবাবগঞ্জে আ. লীগের সঙ্গে সংঘর্ষে ৭ পুলিশ আহত, ব্যাংকে অগ্নিসংযোগ dhakapost.com",
-          "url": "https://www.dhakapost.com/country/508210"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "4548e5efd5ea1018c277eb40e410e9c7"
-    },
-    {
-      "title": "বাংলাদেশ সীমান্ত সংলগ্ন রাখাইনে আরাকান আর্মির ২ ক্যাম্পে হামলা, গোলাগুলি - Daily Naya Diganta",
-      "summary": "বাংলাদেশ সীমান্ত সংলগ্ন রাখাইনে আরাকান আর্মির ২ ক্যাম্পে হামলা, গোলাগুলি Daily Naya Diganta",
-      "link": "https://dailynayadiganta.com/post/country/1082124",
-      "publisherUrl": "https://dailynayadiganta.com/post/country/1082124",
-      "publishedAt": "2026-12-26T14:03:00+00:00",
-      "source": "Daily Naya Diganta",
-      "publisherName": "Daily Naya Diganta",
-      "sourceEvidence": [
-        "Daily Naya Diganta"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/country/1082124"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Daily Naya Diganta",
-          "title": "বাংলাদেশ সীমান্ত সংলগ্ন রাখাইনে আরাকান আর্মির ২ ক্যাম্পে হামলা, গোলাগুলি - Daily Naya Diganta",
-          "summary": "বাংলাদেশ সীমান্ত সংলগ্ন রাখাইনে আরাকান আর্মির ২ ক্যাম্পে হামলা, গোলাগুলি Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/country/1082124"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "109fcb14483ab98904f4b168d2943298"
+      "alertEventId": "923c418a61a96bc80201b2b01ba7be11"
     },
     {
       "title": "ভাঙ্গায় গাছ কেটে সড়ক অবরোধ, বিজিবির চার গাড়ি ও ১৪ দোকানে আগুন - dhakapost.com",
@@ -1354,79 +1309,6 @@
       "alertEventId": "c3aff751728de3f2b24cad1665e40bd7"
     },
     {
-      "title": "মাদারীপুরে হাতবোমা বানানোর সময় বিস্ফোরণ, নিষিদ্ধ ছাত্রলীগের দুই কর্মী নিহত - Jamuna Television",
-      "summary": "মাদারীপুরে হাতবোমা বানানোর সময় বিস্ফোরণ, নিষিদ্ধ ছাত্রলীগের দুই কর্মী নিহত Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670408",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670408",
-      "publishedAt": "2026-12-26T09:47:12+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television",
-        "Bonik Barta"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670408"
-        },
-        {
-          "name": "Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/XSlWDpyekZTnycMC"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "মাদারীপুরে হাতবোমা বানানোর সময় বিস্ফোরণ, নিষিদ্ধ ছাত্রলীগের দুই কর্মী নিহত - Jamuna Television",
-          "summary": "মাদারীপুরে হাতবোমা বানানোর সময় বিস্ফোরণ, নিষিদ্ধ ছাত্রলীগের দুই কর্মী নিহত Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670408"
-        },
-        {
-          "name": "Bonik Barta",
-          "title": "মাদারীপুরে বোমা বানাতে গিয়ে নিষিদ্ধ ছাত্রলীগের দুই কর্মীর মৃত্যু - Bonik Barta",
-          "summary": "মাদারীপুরে বোমা বানাতে গিয়ে নিষিদ্ধ ছাত্রলীগের দুই কর্মীর মৃত্যু Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/XSlWDpyekZTnycMC"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "f6efd615cad62b625d1953695d54eb79"
-    },
-    {
-      "title": "দিনাজপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ২, আহত ১ - ডেইলি সান বাংলা",
-      "summary": "দিনাজপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ২, আহত ১ ডেইলি সান বাংলা",
-      "link": "https://bangla.daily-sun.com/bangladesh/65057",
-      "publisherUrl": "https://bangla.daily-sun.com/bangladesh/65057",
-      "publishedAt": "2026-12-26T09:46:04+00:00",
-      "source": "ডেইলি সান বাংলা",
-      "publisherName": "ডেইলি সান বাংলা",
-      "sourceEvidence": [
-        "ডেইলি সান বাংলা"
-      ],
-      "sourceLinks": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/65057"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "দিনাজপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ২, আহত ১ - ডেইলি সান বাংলা",
-          "summary": "দিনাজপুরে পৃথক সড়ক দুর্ঘটনায় নিহত ২, আহত ১ ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/65057"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "502452e5e6a1f1b3096ef0f4dbf70948"
-    },
-    {
       "title": "সাতকানিয়ায় ফার্নিচার কারখানায় ভয়াবহ আগুন",
       "summary": "চট্টগ্রামের সাতকানিয়ায় ভয়াবহ অগ্নিকাণ্ডে একটি ফার্নিচার কারখানার আসবাবপত্র, মূল্যবান কাঠ ও আধুনিক যন্ত্রপাতি পুড়ে ছাই হয়ে গেছে। এতে ৫০ লাখ টাকারও বেশি ক্ষতি হয়েছে বলে দাবি করেছেন কারখানার মালিক। শুক্রবার (২৫ ডিসেম্বর) রাত সোয়া ১০টার দিকে উপজেলার উত্তর কালিয়াইশ ইউনিয়নের ৫ নম্বর ওয়ার্ডের লিয়াকত আলী চৌধুরী পাড়ায় অবস্থিত একুশে ফার্নিচার কারখানায় এ অগ্নিকাণ্ডের ঘটনা ঘটে। […] The post সাতকানিয়ায় ফার্নিচার কারখানায় ভয়াবহ আগুন appeared first on চট্টগ্রাম নিউজ .",
       "link": "https://chattogramnews.com/archives/163061",
@@ -1520,6 +1402,37 @@
       "alertEventId": "c457d5f8e295716f3803b8bda506340e"
     },
     {
+      "title": "মাদারীপুরে বোমা বানাতে গিয়ে নিষিদ্ধ ছাত্রলীগের দুই কর্মীর মৃত্যু - Bonik Barta",
+      "summary": "মাদারীপুরে বোমা বানাতে গিয়ে নিষিদ্ধ ছাত্রলীগের দুই কর্মীর মৃত্যু Bonik Barta",
+      "link": "https://bonikbarta.com/bangladesh/XSlWDpyekZTnycMC",
+      "publisherUrl": "https://bonikbarta.com/bangladesh/XSlWDpyekZTnycMC",
+      "publishedAt": "2026-12-26T06:17:00+00:00",
+      "source": "Bonik Barta",
+      "publisherName": "Bonik Barta",
+      "sourceEvidence": [
+        "Bonik Barta"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/XSlWDpyekZTnycMC"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Bonik Barta",
+          "title": "মাদারীপুরে বোমা বানাতে গিয়ে নিষিদ্ধ ছাত্রলীগের দুই কর্মীর মৃত্যু - Bonik Barta",
+          "summary": "মাদারীপুরে বোমা বানাতে গিয়ে নিষিদ্ধ ছাত্রলীগের দুই কর্মীর মৃত্যু Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/XSlWDpyekZTnycMC"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "f6efd615cad62b625d1953695d54eb79"
+    },
+    {
       "title": "বঙ্গভবনের ২ নম্বর গেটের কাছে ২টি ক/ক/টেল বি/স্ফো/রণ | Cocktail Explosion | UNB - United News of Bangladesh",
       "summary": "বঙ্গভবনের ২ নম্বর গেটের কাছে ২টি ক/ক/টেল বি/স্ফো/রণ | Cocktail Explosion | UNB United News of Bangladesh",
       "link": "https://unb.com.bd/video/10441/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A7%A8-%E0%A6%A8%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0-%E0%A6%97%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%9B%E0%A7%87-%E0%A7%A8%E0%A6%9F%E0%A6%BF-%E0%A6%95-%E0%A6%95-%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF-%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B-%E0%A6%B0%E0%A6%A3---Cocktail-Explosion---UNB",
@@ -1582,11 +1495,11 @@
       "alertEventId": "04bb38eb0c27e28011de38b62ce33c8a"
     },
     {
-      "title": "নাটোরে বাস-ট্রাক মুখোমুখি সংঘর্ষে চালক নিহত, আহত অন্তত ১০ - Ajker Patrika",
-      "summary": "নাটোরে বাস-ট্রাক মুখোমুখি সংঘর্ষে চালক নিহত, আহত অন্তত ১০ Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/natore/ajpu3amw1f4ze",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/natore/ajpu3amw1f4ze",
-      "publishedAt": "2026-12-26T04:46:34+00:00",
+      "title": "বোমা তৈরির সময় বিস্ফোরণ: মাদারীপুরে আহত যুবকের মৃত্যু - Ajker Patrika",
+      "summary": "বোমা তৈরির সময় বিস্ফোরণ: মাদারীপুরে আহত যুবকের মৃত্যু Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/madaripur/ajpfpyz79oh2u",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/madaripur/ajpfpyz79oh2u",
+      "publishedAt": "2026-12-26T05:21:37+00:00",
       "source": "Ajker Patrika",
       "publisherName": "Ajker Patrika",
       "sourceEvidence": [
@@ -1595,7 +1508,7 @@
       "sourceLinks": [
         {
           "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpu3amw1f4ze"
+          "url": "https://www.ajkerpatrika.com/bangladesh/madaripur/ajpfpyz79oh2u"
         }
       ],
       "category": "Bangladesh",
@@ -1604,13 +1517,13 @@
       "sourceStories": [
         {
           "name": "Ajker Patrika",
-          "title": "নাটোরে বাস-ট্রাক মুখোমুখি সংঘর্ষে চালক নিহত, আহত অন্তত ১০ - Ajker Patrika",
-          "summary": "নাটোরে বাস-ট্রাক মুখোমুখি সংঘর্ষে চালক নিহত, আহত অন্তত ১০ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/natore/ajpu3amw1f4ze"
+          "title": "বোমা তৈরির সময় বিস্ফোরণ: মাদারীপুরে আহত যুবকের মৃত্যু - Ajker Patrika",
+          "summary": "বোমা তৈরির সময় বিস্ফোরণ: মাদারীপুরে আহত যুবকের মৃত্যু Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/madaripur/ajpfpyz79oh2u"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "89230260124f13d988ab784f082c115d"
+      "alertEventId": "85ff440c2ecd1e5f0d14dc0f9e1d1b1e"
     }
   ]
 }
