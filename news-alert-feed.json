@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-27T15:10:54.671028+00:00",
-  "updatedAt": "2026-12-27T15:10:54.671028+00:00",
+  "generatedAt": "2026-12-27T15:25:53.107939+00:00",
+  "updatedAt": "2026-12-27T15:25:53.107939+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
-  "directHealthySourceCount": 18,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 19,
   "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 37,
+  "directFailedSourceCount": 36,
   "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 28,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackWithItemsSourceCount": 27,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bangla Tribune",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 21,
+      "fallbackItems": 19,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 26,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 7,
+      "fallbackItems": 6,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 26,
+      "fallbackItems": 27,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -633,21 +633,6 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 8,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "GDACS",
-      "domain": "gdacs.org",
-      "status": "healthy",
       "directStatus": "healthy",
       "directError": null,
       "fallbackStatus": "not_needed",
@@ -658,6 +643,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "direct_healthy"
+    },
+    {
+      "name": "GDACS",
+      "domain": "gdacs.org",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "<urlopen error timed out>",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 4,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,8 +840,112 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 40,
+  "candidateCount": 43,
   "alertItems": [
+    {
+      "title": "ফটিকছড়িতে দুটি মসজিদ বন্ধ ও হামলার প্রতিবাদে কচুয়ায় বিক্ষোভ মিছিল",
+      "summary": "চট্টগ্রামের ফটিকছড়ি উপজেলার নানুপুরে দুটি বন্ধ মসজিদ খুলে দেয়ার দাবীবে ও ওলামায়ে কেরামদের ওপর হামলার প্রতিবাদে এবং হেফাজতে ইসলাম ঘোষিত ৫ দফা দাবি বাস্তবায়নের দাবিতে চাঁদপুরের কচুয়ায় বিক্ষোভ মিছিল ও সমাবেশ অনুষ্ঠিত হয়েছে। রবিবার (২৭ ডিসেম্বর) কচুয়া কেন্দ্রীয় জামে মসজিদের সামনে থেকে বিক্ষোভ মিছিলটি শুরু হয়। উপজেলা হেফাজতে ইসলামের উদ্যোগে আয়োজিত মিছিলে বিভিন্ন মাদ্রাসার শিক্ষক-শিক্ষার্থী, ...",
+      "link": "https://chandpurtimes.com/%e0%a6%ab%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%9b%e0%a7%9c%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%a6%e0%a7%81%e0%a6%9f%e0%a6%bf-%e0%a6%ae%e0%a6%b8%e0%a6%9c%e0%a6%bf%e0%a6%a6-%e0%a6%ac%e0%a6%a8%e0%a7%8d/",
+      "publisherUrl": "https://chandpurtimes.com/%e0%a6%ab%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%9b%e0%a7%9c%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%a6%e0%a7%81%e0%a6%9f%e0%a6%bf-%e0%a6%ae%e0%a6%b8%e0%a6%9c%e0%a6%bf%e0%a6%a6-%e0%a6%ac%e0%a6%a8%e0%a7%8d/",
+      "publishedAt": "2026-12-27T15:16:51+00:00",
+      "source": "Chandpur Times",
+      "publisherName": "Chandpur Times",
+      "sourceEvidence": [
+        "Chandpur Times"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chandpur Times",
+          "url": "https://chandpurtimes.com/%e0%a6%ab%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%9b%e0%a7%9c%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%a6%e0%a7%81%e0%a6%9f%e0%a6%bf-%e0%a6%ae%e0%a6%b8%e0%a6%9c%e0%a6%bf%e0%a6%a6-%e0%a6%ac%e0%a6%a8%e0%a7%8d/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chandpur Times",
+          "title": "ফটিকছড়িতে দুটি মসজিদ বন্ধ ও হামলার প্রতিবাদে কচুয়ায় বিক্ষোভ মিছিল",
+          "summary": "চট্টগ্রামের ফটিকছড়ি উপজেলার নানুপুরে দুটি বন্ধ মসজিদ খুলে দেয়ার দাবীবে ও ওলামায়ে কেরামদের ওপর হামলার প্রতিবাদে এবং হেফাজতে ইসলাম ঘোষিত ৫ দফা দাবি বাস্তবায়নের দাবিতে চাঁদপুরের কচুয়ায় বিক্ষোভ মিছিল ও সমাবেশ অনুষ্ঠিত হয়েছে। রবিবার (২৭ ডিসেম্বর) কচুয়া কেন্দ্রীয় জামে মসজিদের সামনে থেকে বিক্ষোভ মিছিলটি শুরু হয়। উপজেলা হেফাজতে ইসলামের উদ্যোগে আয়োজিত মিছিলে বিভিন্ন মাদ্রাসার শিক্ষক-শিক্ষার্থী, ...",
+          "url": "https://chandpurtimes.com/%e0%a6%ab%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%9b%e0%a7%9c%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%a6%e0%a7%81%e0%a6%9f%e0%a6%bf-%e0%a6%ae%e0%a6%b8%e0%a6%9c%e0%a6%bf%e0%a6%a6-%e0%a6%ac%e0%a6%a8%e0%a7%8d/",
+          "locationText": "কচুয়া চট্টগ্রামের ফটিকছড়ি উপজেলার, চট্টগ্রাম, চাঁদপুর"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "96628ff690d4d308e71f174ce033a727"
+    },
+    {
+      "title": "সড়কে টায়ার বিস্ফোরণের শব্দে নারায়ণগঞ্জ জেলা কারাগারে উত্তেজনা",
+      "summary": "ঢাকা-নারায়ণগঞ্জ লিংক রোডে টায়ার বিস্ফোরণের শব্দকে বোমা হামলা ভেবে নারায়ণগঞ্জ জেলা কারাগারের মধ্যে আতঙ্ক ছড়িয়ে পড়েছে। পরে...",
+      "link": "https://www.jagonews24.com/country/news/1194577",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1194577",
+      "publishedAt": "2026-12-27T15:12:24+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1194577"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "সড়কে টায়ার বিস্ফোরণের শব্দে নারায়ণগঞ্জ জেলা কারাগারে উত্তেজনা",
+          "summary": "ঢাকা-নারায়ণগঞ্জ লিংক রোডে টায়ার বিস্ফোরণের শব্দকে বোমা হামলা ভেবে নারায়ণগঞ্জ জেলা কারাগারের মধ্যে আতঙ্ক ছড়িয়ে পড়েছে। পরে...",
+          "url": "https://www.jagonews24.com/country/news/1194577"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "be1baa39361d4b8a63578cc819a2afd9"
+    },
+    {
+      "title": "কর্ণফুলী টানেলে টাইলসবাহী পিকআপ উল্টে নিহত ২",
+      "summary": "চট্টগ্রামের কর্ণফুলী টানেলের ভেতরে নিয়ন্ত্রণ হারিয়ে টাইলসবাহী একটি পিকআপ উল্টে দুই শ্রমিক নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও একজন। রবিবার (২৭ ডিসেম্বর) সন্ধ্যা সাড়ে সাতটার দিকে টানেলের আনোয়ারা প্রান্তে এ দুর্ঘটনা ঘটে। নিহতরা হলেন মো. আজিজুল ইসলাম (২৭) ও মো. জাকির (৩০)। তাঁরা দুজনই চট্টগ্রামের হালিশহরের সুন্দরীপাড়া জি-ব্লক এলাকার বাসিন্দা। আহত ব্যক্তির নাম ও […] The post কর্ণফুলী টানেলে টাইলসবাহী পিকআপ উল্টে নিহত ২ appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/karnaphuli-tunnel-pickup-accident-two-killed/",
+      "publisherUrl": "https://dainikazadi.net/karnaphuli-tunnel-pickup-accident-two-killed/",
+      "publishedAt": "2026-12-27T15:11:32+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/karnaphuli-tunnel-pickup-accident-two-killed/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "কর্ণফুলী টানেলে টাইলসবাহী পিকআপ উল্টে নিহত ২",
+          "summary": "চট্টগ্রামের কর্ণফুলী টানেলের ভেতরে নিয়ন্ত্রণ হারিয়ে টাইলসবাহী একটি পিকআপ উল্টে দুই শ্রমিক নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও একজন। রবিবার (২৭ ডিসেম্বর) সন্ধ্যা সাড়ে সাতটার দিকে টানেলের আনোয়ারা প্রান্তে এ দুর্ঘটনা ঘটে। নিহতরা হলেন মো. আজিজুল ইসলাম (২৭) ও মো. জাকির (৩০)। তাঁরা দুজনই চট্টগ্রামের হালিশহরের সুন্দরীপাড়া জি-ব্লক এলাকার বাসিন্দা। আহত ব্যক্তির নাম ও […] The post কর্ণফুলী টানেলে টাইলসবাহী পিকআপ উল্টে নিহত ২ appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/karnaphuli-tunnel-pickup-accident-two-killed/",
+          "incidentDateText": "রবিবার (২৭ ডিসেম্বর)",
+          "locationText": "করেছেন সিএমপি পতেঙ্গা থানার"
+        },
+        {
+          "name": "Dainik Azadi",
+          "title": "মিরসরাইয়ে বাস-হাইস সংঘর্ষে বাঁশখালীর চালক নিহত",
+          "summary": "চট্টগ্রামের মিরসরাইয়ে বাস ও হাইস মাইক্রোবাসের মুখোমুখি সংঘর্ষে সুজন দাশ (সুমন) নামে বাঁশখালীর এক চালক নিহত হয়েছেন। এ ঘটনায় জব্বার মাঝিসহ মাইক্রোবাসে থাকা আরও তিনজন গুরুতর আহত হয়েছেন। রবিবার (২৭ ডিসেম্বর) দুপুর সাড়ে ১২টার দিকে মিরসরাইয়ের ঠাকুরদীঘি মহামায়া ইকো পার্কসংলগ্ন সড়কে এ দুর্ঘটনা ঘটে। এতে হাইস মাইক্রোবাসের চালক সুজন দাশ ঘটনাস্থলেই নিহত হন। নিহত সুজন […] The post মিরসরাইয়ে বাস-হাইস সংঘর্ষে বাঁশখালীর চালক নিহত appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/mirsarai-bus-hiace-collision-driver-killed/",
+          "incidentDateText": "রবিবার (২৭ ডিসেম্বর)",
+          "locationText": "দাশ চট্টগ্রামের বাঁশখালী উপজেলার, চট্টগ্রাম, নম্বর কালীপুর ইউনিয়নে"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "cefc2f821d2dc88ef854b050c2f11b01"
+    },
     {
       "title": "‘জয় বাংলা’ স্লোগান দিয়ে পুলিশের ওপর হামলা, আহত ২",
       "summary": "চট্টগ্রামের বাঁশখালীতে ‘জয় বাংলা’ স্লোগান দিয়ে পুলিশের ওপর হামলার ঘটনা ঘটেছে। এতে দুই পুলিশ সদস্য আহত হয়েছেন। তাদের মধ্যে একজনের অবস্থা গুরুতর হওয়ায় তাকে চট্টগ্রাম মেডিকেল কলেজ (চমেক) হাসপাতালে পাঠানো হয়েছে...",
@@ -920,37 +1024,6 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "b8c6d74c28fc4426c966bb17be8eb181"
-    },
-    {
-      "title": "আ’লীগের মিছিলের পর বিএনপির একাধিক কার্যালয়ে হামলা, আগুন",
-      "summary": "ময়মনসিংহের নান্দাইলে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের মিছিল ও অবস্থান কর্মসূচি কেন্দ্র করে বিএনপির একাধিক কার্যালয়ে...",
-      "link": "https://www.jagonews24.com/country/news/1194565",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1194565",
-      "publishedAt": "2026-12-27T14:43:36+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1194565"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "আ’লীগের মিছিলের পর বিএনপির একাধিক কার্যালয়ে হামলা, আগুন",
-          "summary": "ময়মনসিংহের নান্দাইলে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের মিছিল ও অবস্থান কর্মসূচি কেন্দ্র করে বিএনপির একাধিক কার্যালয়ে...",
-          "url": "https://www.jagonews24.com/country/news/1194565"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "49e4c71d065bb7167b9c34ffe424250e"
     },
     {
       "title": "যশোরে কার্যক্রম নিষিদ্ধ আ. লীগের গুলিতে পুলিশ কর্মকর্তা নিহত, আহত অন্তত ৭ | DBC NEWS",
@@ -1060,20 +1133,20 @@
       "alertEventId": "7131afbaf1e67b0f3963488dc51a5810"
     },
     {
-      "title": "বাংলাদেশ পেঁয়াজ কেনা বন্ধ করতেই ভারতে ধস! আন্দোলনের হুমকি চাষিদের | Bangladesh Onion | NEWS24",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=VC4KcJ5WXtA",
-      "publisherUrl": "https://www.youtube.com/watch?v=VC4KcJ5WXtA",
-      "publishedAt": "2026-12-27T13:38:32+00:00",
-      "source": "News24",
-      "publisherName": "News24",
+      "title": "যশোরে আ’ লীগ নেতাদের গুলি, পুলিশের এসআই নিহত",
+      "summary": "যশোর শহরের বিমান অফিস মোড়ে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের গুলিতে জেলা গোয়েন্দা (ডিবি) পুলিশের উপপরিদর্শক (এসআই) বাবলা দাস নিহত হয়েছেন। এ ঘটনায় আরও চার থেকে পাঁচজন আহত হয়েছেন। রোববার (২৭ ডিসেম্বর) সন্ধ্যা আনুমানিক ৬টার দিকে এ ঘটনা ঘটে। আহতদের উদ্ধার করে যশোর ২৫০ শয্যাবিশিষ্ট জেনারেল হাসপাতালে নেওয়া হয়েছে। প্রত্যক্ষদর্শী ও স্থানীয় সূত্রে জানা গেছে, রোববার ...",
+      "link": "https://chandpurtimes.com/%e0%a6%af%e0%a6%b6%e0%a7%8b%e0%a6%b0%e0%a7%87-%e0%a6%86-%e0%a6%b2%e0%a7%80%e0%a6%97/",
+      "publisherUrl": "https://chandpurtimes.com/%e0%a6%af%e0%a6%b6%e0%a7%8b%e0%a6%b0%e0%a7%87-%e0%a6%86-%e0%a6%b2%e0%a7%80%e0%a6%97/",
+      "publishedAt": "2026-12-27T13:49:49+00:00",
+      "source": "Chandpur Times",
+      "publisherName": "Chandpur Times",
       "sourceEvidence": [
-        "News24"
+        "Chandpur Times"
       ],
       "sourceLinks": [
         {
-          "name": "News24 · YouTube",
-          "url": "https://www.youtube.com/watch?v=VC4KcJ5WXtA"
+          "name": "Chandpur Times",
+          "url": "https://chandpurtimes.com/%e0%a6%af%e0%a6%b6%e0%a7%8b%e0%a6%b0%e0%a7%87-%e0%a6%86-%e0%a6%b2%e0%a7%80%e0%a6%97/"
         }
       ],
       "category": "Bangladesh",
@@ -1081,14 +1154,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "News24",
-          "title": "বাংলাদেশ পেঁয়াজ কেনা বন্ধ করতেই ভারতে ধস! আন্দোলনের হুমকি চাষিদের | Bangladesh Onion | NEWS24",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=VC4KcJ5WXtA"
+          "name": "Chandpur Times",
+          "title": "যশোরে আ’ লীগ নেতাদের গুলি, পুলিশের এসআই নিহত",
+          "summary": "যশোর শহরের বিমান অফিস মোড়ে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের গুলিতে জেলা গোয়েন্দা (ডিবি) পুলিশের উপপরিদর্শক (এসআই) বাবলা দাস নিহত হয়েছেন। এ ঘটনায় আরও চার থেকে পাঁচজন আহত হয়েছেন। রোববার (২৭ ডিসেম্বর) সন্ধ্যা আনুমানিক ৬টার দিকে এ ঘটনা ঘটে। আহতদের উদ্ধার করে যশোর ২৫০ শয্যাবিশিষ্ট জেনারেল হাসপাতালে নেওয়া হয়েছে। প্রত্যক্ষদর্শী ও স্থানীয় সূত্রে জানা গেছে, রোববার ...",
+          "url": "https://chandpurtimes.com/%e0%a6%af%e0%a6%b6%e0%a7%8b%e0%a6%b0%e0%a7%87-%e0%a6%86-%e0%a6%b2%e0%a7%80%e0%a6%97/"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "49659e177dba2d0d97730d8ece1a2cef"
+      "alertEventId": "81694c1d1d8baaad010e21be2c90c17f"
     },
     {
       "title": "কুমিল্লায় চেয়ারম্যান প্রার্থীর সমর্থকদের ওপর প্রতিপক্ষের হামলা | Cumilla | Jamuna TV",
@@ -1244,48 +1317,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "878008de73401494514b1f33bc356514"
-    },
-    {
-      "title": "মিরসরাইয়ে বাস-হাইস সংঘর্ষে বাঁশখালীর চালক নিহত",
-      "summary": "চট্টগ্রামের মিরসরাইয়ে বাস ও হাইস মাইক্রোবাসের মুখোমুখি সংঘর্ষে সুজন দাশ (সুমন) নামে বাঁশখালীর এক চালক নিহত হয়েছেন। এ ঘটনায় জব্বার মাঝিসহ মাইক্রোবাসে থাকা আরও তিনজন গুরুতর আহত হয়েছেন। রবিবার (২৭ ডিসেম্বর) দুপুর সাড়ে ১২টার দিকে মিরসরাইয়ের ঠাকুরদীঘি মহামায়া ইকো পার্কসংলগ্ন সড়কে এ দুর্ঘটনা ঘটে। এতে হাইস মাইক্রোবাসের চালক সুজন দাশ ঘটনাস্থলেই নিহত হন। নিহত সুজন […] The post মিরসরাইয়ে বাস-হাইস সংঘর্ষে বাঁশখালীর চালক নিহত appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/mirsarai-bus-hiace-collision-driver-killed/",
-      "publisherUrl": "https://dainikazadi.net/mirsarai-bus-hiace-collision-driver-killed/",
-      "publishedAt": "2026-12-27T12:47:39+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi",
-        "Chattogram News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/mirsarai-bus-hiace-collision-driver-killed/"
-        },
-        {
-          "name": "Chattogram News",
-          "url": "https://chattogramnews.com/archives/163122"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "মিরসরাইয়ে বাস-হাইস সংঘর্ষে বাঁশখালীর চালক নিহত",
-          "summary": "চট্টগ্রামের মিরসরাইয়ে বাস ও হাইস মাইক্রোবাসের মুখোমুখি সংঘর্ষে সুজন দাশ (সুমন) নামে বাঁশখালীর এক চালক নিহত হয়েছেন। এ ঘটনায় জব্বার মাঝিসহ মাইক্রোবাসে থাকা আরও তিনজন গুরুতর আহত হয়েছেন। রবিবার (২৭ ডিসেম্বর) দুপুর সাড়ে ১২টার দিকে মিরসরাইয়ের ঠাকুরদীঘি মহামায়া ইকো পার্কসংলগ্ন সড়কে এ দুর্ঘটনা ঘটে। এতে হাইস মাইক্রোবাসের চালক সুজন দাশ ঘটনাস্থলেই নিহত হন। নিহত সুজন […] The post মিরসরাইয়ে বাস-হাইস সংঘর্ষে বাঁশখালীর চালক নিহত appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/mirsarai-bus-hiace-collision-driver-killed/"
-        },
-        {
-          "name": "Chattogram News",
-          "title": "সড়ক দুর্ঘটনায় নিভল নাছিরের জীবন",
-          "summary": "ছেলের বিয়ে। ঘরে আনন্দের আয়োজন। দীর্ঘ প্রবাসজীবনের ব্যস্ততা পেছনে ফেলে পরিবারের সঙ্গে কিছুদিন কাটানোর সুযোগ পেয়েছিলেন মোহাম্মদ নাছির। ছেলের বিয়েকে ঘিরে স্বজনদের সঙ্গে আনন্দ-উৎসবে মেতেছিলেন। হয়তো মনে মনে নতুন করে স্বপ্নও বুনেছিলেন—তিন ছেলেকে নিয়ে সাজাবেন সুন্দর একটি ভবিষ্যৎ। কিন্তু পরিবারের সেই আনন্দময় মুহূর্তগুলোই যে একদিন স্মৃতি হয়ে থাকবে, তা কি ঘুণাক্ষরেও ভেবেছিলেন তিনি? ছেলের বিয়ের […] The post সড়ক দুর্ঘটনায় নিভল নাছিরের জীবন appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/163122"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "a762ee2e49915f8777eb27e738d1ed12"
     },
     {
       "title": "চট্টগ্রামে সংসদ সদস্যের গাড়িবহরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের হামলা, পুলিশের গাড়ি ভাঙচুর",
@@ -1569,6 +1600,37 @@
       "alertEventId": "5aead2f65f8cb11423e9dbf1bb5853ce"
     },
     {
+      "title": "সড়ক দুর্ঘটনায় নিভল নাছিরের জীবন",
+      "summary": "ছেলের বিয়ে। ঘরে আনন্দের আয়োজন। দীর্ঘ প্রবাসজীবনের ব্যস্ততা পেছনে ফেলে পরিবারের সঙ্গে কিছুদিন কাটানোর সুযোগ পেয়েছিলেন মোহাম্মদ নাছির। ছেলের বিয়েকে ঘিরে স্বজনদের সঙ্গে আনন্দ-উৎসবে মেতেছিলেন। হয়তো মনে মনে নতুন করে স্বপ্নও বুনেছিলেন—তিন ছেলেকে নিয়ে সাজাবেন সুন্দর একটি ভবিষ্যৎ। কিন্তু পরিবারের সেই আনন্দময় মুহূর্তগুলোই যে একদিন স্মৃতি হয়ে থাকবে, তা কি ঘুণাক্ষরেও ভেবেছিলেন তিনি? ছেলের বিয়ের […] The post সড়ক দুর্ঘটনায় নিভল নাছিরের জীবন appeared first on চট্টগ্রাম নিউজ .",
+      "link": "https://chattogramnews.com/archives/163122",
+      "publisherUrl": "https://chattogramnews.com/archives/163122",
+      "publishedAt": "2026-12-27T07:27:02+00:00",
+      "source": "Chattogram News",
+      "publisherName": "Chattogram News",
+      "sourceEvidence": [
+        "Chattogram News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chattogram News",
+          "url": "https://chattogramnews.com/archives/163122"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chattogram News",
+          "title": "সড়ক দুর্ঘটনায় নিভল নাছিরের জীবন",
+          "summary": "ছেলের বিয়ে। ঘরে আনন্দের আয়োজন। দীর্ঘ প্রবাসজীবনের ব্যস্ততা পেছনে ফেলে পরিবারের সঙ্গে কিছুদিন কাটানোর সুযোগ পেয়েছিলেন মোহাম্মদ নাছির। ছেলের বিয়েকে ঘিরে স্বজনদের সঙ্গে আনন্দ-উৎসবে মেতেছিলেন। হয়তো মনে মনে নতুন করে স্বপ্নও বুনেছিলেন—তিন ছেলেকে নিয়ে সাজাবেন সুন্দর একটি ভবিষ্যৎ। কিন্তু পরিবারের সেই আনন্দময় মুহূর্তগুলোই যে একদিন স্মৃতি হয়ে থাকবে, তা কি ঘুণাক্ষরেও ভেবেছিলেন তিনি? ছেলের বিয়ের […] The post সড়ক দুর্ঘটনায় নিভল নাছিরের জীবন appeared first on চট্টগ্রাম নিউজ .",
+          "url": "https://chattogramnews.com/archives/163122"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "a762ee2e49915f8777eb27e738d1ed12"
+    },
+    {
       "title": "ময়মনসিংহে ‘ব্রহ্মপুত্র এক্সপ্রেসে’ ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
       "summary": "ময়মনসিংহে ‘ব্রহ্মপুত্র এক্সপ্রেসে’ ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115664/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%AA%E0%A7%81%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
@@ -1832,6 +1894,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "95a0a9e31c6570c6a0148007546d2057"
+    },
+    {
+      "title": "পরপর দুই দিন ট্রেন লাইনচ্যুত, রেলপথ পাহারায় যুবদলের নেতাকর্মীরা - dhakapost.com",
+      "summary": "পরপর দুই দিন ট্রেন লাইনচ্যুত, রেলপথ পাহারায় যুবদলের নেতাকর্মীরা dhakapost.com",
+      "link": "https://www.dhakapost.com/country/508267",
+      "publisherUrl": "https://www.dhakapost.com/country/508267",
+      "publishedAt": "2026-12-26T20:29:29+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/country/508267"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "পরপর দুই দিন ট্রেন লাইনচ্যুত, রেলপথ পাহারায় যুবদলের নেতাকর্মীরা - dhakapost.com",
+          "summary": "পরপর দুই দিন ট্রেন লাইনচ্যুত, রেলপথ পাহারায় যুবদলের নেতাকর্মীরা dhakapost.com",
+          "url": "https://www.dhakapost.com/country/508267"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "61a335d551a0fe6f7a71ea7416040a26"
     },
     {
       "title": "রিয়াদে ক্ষেপণাস্ত্র হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ - Daily Observer",
