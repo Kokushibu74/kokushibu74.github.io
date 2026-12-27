@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-27T21:50:50.925927+00:00",
-  "updatedAt": "2026-12-27T21:50:50.925927+00:00",
+  "generatedAt": "2026-12-27T22:00:52.953494+00:00",
+  "updatedAt": "2026-12-27T22:00:52.953494+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 28,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 26,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -257,17 +257,17 @@
     {
       "name": "Samakal",
       "domain": "samakal.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Post",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 4,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 52,
+  "candidateCount": 51,
   "alertItems": [
     {
       "title": "চবি রেলক্রসিংয়ে রাতভর সংঘর্ষ-গোলাগুলি, দুজন নিহতের খবর",
@@ -1342,6 +1342,43 @@
       "alertEventId": "e67d3e681d6bc2e26edec0968fac05d9"
     },
     {
+      "title": "কাফরুলে দাঁড়িয়ে থাকা বাসে আগুন, ২ ইউনিটের চেষ্টায় নিয়ন্ত্রণে - dhakapost.com",
+      "summary": "কাফরুলে দাঁড়িয়ে থাকা বাসে আগুন, ২ ইউনিটের চেষ্টায় নিয়ন্ত্রণে dhakapost.com",
+      "link": "https://www.dhakapost.com/national/508531",
+      "publisherUrl": "https://www.dhakapost.com/national/508531",
+      "publishedAt": "2026-12-27T17:59:16+00:00",
+      "source": "dhakapost.com",
+      "publisherName": "dhakapost.com",
+      "sourceEvidence": [
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/national/508531"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dhakapost.com",
+          "title": "কাফরুলে দাঁড়িয়ে থাকা বাসে আগুন, ২ ইউনিটের চেষ্টায় নিয়ন্ত্রণে - dhakapost.com",
+          "summary": "কাফরুলে দাঁড়িয়ে থাকা বাসে আগুন, ২ ইউনিটের চেষ্টায় নিয়ন্ত্রণে dhakapost.com",
+          "url": "https://www.dhakapost.com/national/508531"
+        },
+        {
+          "name": "dhakapost.com",
+          "title": "‘আওয়ামী লীগের কেউ আছে কি না’ জিজ্ঞেস করতেই পুলিশের গাড়িতে আগুন - dhakapost.com",
+          "summary": "‘আওয়ামী লীগের কেউ আছে কি না’ জিজ্ঞেস করতেই পুলিশের গাড়িতে আগুন dhakapost.com",
+          "url": "https://www.dhakapost.com/national/508481"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b97f8bc30bdd5a03f25444e30810121e"
+    },
+    {
       "title": "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের হামলায় পুলিশের এসআই নিহত - Jamuna Television",
       "summary": "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের হামলায় পুলিশের এসআই নিহত Jamuna Television",
       "link": "https://www.jamuna.tv/all-bangladesh/670481",
@@ -1538,37 +1575,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "cefc2f821d2dc88ef854b050c2f11b01"
-    },
-    {
-      "title": "‘আওয়ামী লীগের কেউ আছে কি না’ জিজ্ঞেস করতেই পুলিশের গাড়িতে আগুন - dhakapost.com",
-      "summary": "‘আওয়ামী লীগের কেউ আছে কি না’ জিজ্ঞেস করতেই পুলিশের গাড়িতে আগুন dhakapost.com",
-      "link": "https://www.dhakapost.com/national/508481",
-      "publisherUrl": "https://www.dhakapost.com/national/508481",
-      "publishedAt": "2026-12-27T14:11:10+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/national/508481"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "‘আওয়ামী লীগের কেউ আছে কি না’ জিজ্ঞেস করতেই পুলিশের গাড়িতে আগুন - dhakapost.com",
-          "summary": "‘আওয়ামী লীগের কেউ আছে কি না’ জিজ্ঞেস করতেই পুলিশের গাড়িতে আগুন dhakapost.com",
-          "url": "https://www.dhakapost.com/national/508481"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b97f8bc30bdd5a03f25444e30810121e"
     },
     {
       "title": "যশোরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে সংঘর্ষে গুলিবিদ্ধ হয়ে পুলিশ কর্মকর্তা নিহত - Ajker Patrika",
@@ -1912,37 +1918,6 @@
       "alertEventId": "e63e2f330dd27fee3f1096a224d67303"
     },
     {
-      "title": "ময়মনসিংহে মহাসড়ক অবরোধ, বিএনপির অফিসে আগুন - Jamuna Television",
-      "summary": "ময়মনসিংহে মহাসড়ক অবরোধ, বিএনপির অফিসে আগুন Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670460",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670460",
-      "publishedAt": "2026-12-27T09:54:00+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670460"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "ময়মনসিংহে মহাসড়ক অবরোধ, বিএনপির অফিসে আগুন - Jamuna Television",
-          "summary": "ময়মনসিংহে মহাসড়ক অবরোধ, বিএনপির অফিসে আগুন Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670460"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "5aead2f65f8cb11423e9dbf1bb5853ce"
-    },
-    {
       "title": "ফেনীতে দুর্ঘটনায় নিহত আনোয়ারের পরিবারের পাশে জামায়াত - Daily Naya Diganta",
       "summary": "ফেনীতে দুর্ঘটনায় নিহত আনোয়ারের পরিবারের পাশে জামায়াত Daily Naya Diganta",
       "link": "https://dailynayadiganta.com/post/country/1082375",
@@ -2133,37 +2108,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "77155f595a2a84cc96cea6dd41abafa7"
-    },
-    {
-      "title": "রিয়াদে হুতিদের হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ - SAMAKAL",
-      "summary": "রিয়াদে হুতিদের হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ SAMAKAL",
-      "link": "https://samakal.com/bangladesh/article/390484/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%AA",
-      "publisherUrl": "https://samakal.com/bangladesh/article/390484/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%AA",
-      "publishedAt": "2026-12-27T02:42:00+00:00",
-      "source": "SAMAKAL",
-      "publisherName": "SAMAKAL",
-      "sourceEvidence": [
-        "SAMAKAL"
-      ],
-      "sourceLinks": [
-        {
-          "name": "SAMAKAL",
-          "url": "https://samakal.com/bangladesh/article/390484/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%AA"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "SAMAKAL",
-          "title": "রিয়াদে হুতিদের হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ - SAMAKAL",
-          "summary": "রিয়াদে হুতিদের হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ SAMAKAL",
-          "url": "https://samakal.com/bangladesh/article/390484/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%AA"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ebe03425fbef83b86cbbe02ec4ea6472"
     },
     {
       "title": "যশোরে গুলিতে ডিবি পুলিশের এসআই নিহত, আহত আরও কয়েকজন - Barta 24",
