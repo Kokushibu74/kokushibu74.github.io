@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-27T01:15:52.761654+00:00",
-  "updatedAt": "2026-12-27T01:15:52.761654+00:00",
+  "generatedAt": "2026-12-27T01:26:03.121381+00:00",
+  "updatedAt": "2026-12-27T01:26:03.121381+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 33,
-  "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 36,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 27,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -62,24 +62,24 @@
     {
       "name": "bdnews24.com",
       "domain": "bdnews24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "not well-formed (invalid token): line 8, column 46",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -362,17 +362,17 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "directError": "HTTP 415",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Inqilab",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error timed out>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 26,
+  "candidateCount": 30,
   "alertItems": [
     {
       "title": "বিজিবির গাড়িতে আগুন, পদ্মা সেতু হয়ে ২১ জেলায় যান চলাচল বন্ধ",
@@ -1128,6 +1128,54 @@
       "alertEventId": "1276fc0a26eab90c4dcaf55c1cd6bdce"
     },
     {
+      "title": "বিজিবি: ভাঙ্গায় যৌথ বাহিনীর ৪ সদস্য আহত, ৩ গাড়িতে ভাঙচুর-আগুন - Dhaka Tribune Bangla",
+      "summary": "বিজিবি: ভাঙ্গায় যৌথ বাহিনীর ৪ সদস্য আহত, ৩ গাড়িতে ভাঙচুর-আগুন Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115644/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A7%AA-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115644/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A7%AA-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87",
+      "publishedAt": "2026-12-26T14:31:06+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla",
+        "dhakapost.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115644/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A7%AA-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87"
+        },
+        {
+          "name": "dhakapost.com",
+          "url": "https://www.dhakapost.com/national/508164"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "বিজিবি: ভাঙ্গায় যৌথ বাহিনীর ৪ সদস্য আহত, ৩ গাড়িতে ভাঙচুর-আগুন - Dhaka Tribune Bangla",
+          "summary": "বিজিবি: ভাঙ্গায় যৌথ বাহিনীর ৪ সদস্য আহত, ৩ গাড়িতে ভাঙচুর-আগুন Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115644/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A7%AA-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A9-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87"
+        },
+        {
+          "name": "dhakapost.com",
+          "title": "ভাঙ্গায় যৌথ বাহিনীর ওপর অবরোধকারীদের হামলা, বিজিবির ৪ সদস্য আহত - dhakapost.com",
+          "summary": "ভাঙ্গায় যৌথ বাহিনীর ওপর অবরোধকারীদের হামলা, বিজিবির ৪ সদস্য আহত dhakapost.com",
+          "url": "https://www.dhakapost.com/national/508164"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "বঙ্গভবনের ফটকের সামনে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
+          "summary": "বঙ্গভবনের ফটকের সামনে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115612/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AB%E0%A6%9F%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "923c418a61a96bc80201b2b01ba7be11"
+    },
+    {
       "title": "চাঁপাইনবাবগঞ্জে আ. লীগের সঙ্গে সংঘর্ষে ৭ পুলিশ আহত, ব্যাংকে অগ্নিসংযোগ - dhakapost.com",
       "summary": "চাঁপাইনবাবগঞ্জে আ. লীগের সঙ্গে সংঘর্ষে ৭ পুলিশ আহত, ব্যাংকে অগ্নিসংযোগ dhakapost.com",
       "link": "https://www.dhakapost.com/country/508210",
@@ -1157,6 +1205,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "4548e5efd5ea1018c277eb40e410e9c7"
+    },
+    {
+      "title": "বাংলাদেশ সীমান্ত সংলগ্ন রাখাইনে আরাকান আর্মির ২ ক্যাম্পে হামলা, গোলাগুলি - Daily Naya Diganta",
+      "summary": "বাংলাদেশ সীমান্ত সংলগ্ন রাখাইনে আরাকান আর্মির ২ ক্যাম্পে হামলা, গোলাগুলি Daily Naya Diganta",
+      "link": "https://dailynayadiganta.com/post/country/1082124",
+      "publisherUrl": "https://dailynayadiganta.com/post/country/1082124",
+      "publishedAt": "2026-12-26T14:03:00+00:00",
+      "source": "Daily Naya Diganta",
+      "publisherName": "Daily Naya Diganta",
+      "sourceEvidence": [
+        "Daily Naya Diganta"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/country/1082124"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Daily Naya Diganta",
+          "title": "বাংলাদেশ সীমান্ত সংলগ্ন রাখাইনে আরাকান আর্মির ২ ক্যাম্পে হামলা, গোলাগুলি - Daily Naya Diganta",
+          "summary": "বাংলাদেশ সীমান্ত সংলগ্ন রাখাইনে আরাকান আর্মির ২ ক্যাম্পে হামলা, গোলাগুলি Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/country/1082124"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "109fcb14483ab98904f4b168d2943298"
     },
     {
       "title": "ভাঙ্গায় গাছ কেটে সড়ক অবরোধ, বিজিবির চার গাড়ি ও ১৪ দোকানে আগুন - dhakapost.com",
@@ -1393,37 +1472,6 @@
       "alertEventId": "3b86f932f7a329c7bf1d6b4ec04b42c1"
     },
     {
-      "title": "বঙ্গভবনের ফটকের সামনে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
-      "summary": "বঙ্গভবনের ফটকের সামনে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115612/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AB%E0%A6%9F%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115612/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AB%E0%A6%9F%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
-      "publishedAt": "2026-12-26T06:39:26+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115612/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AB%E0%A6%9F%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "বঙ্গভবনের ফটকের সামনে ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
-          "summary": "বঙ্গভবনের ফটকের সামনে ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115612/%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AB%E0%A6%9F%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "923c418a61a96bc80201b2b01ba7be11"
-    },
-    {
       "title": "বোমা বানাতে গিয়ে ২ ছাত্রলীগ কর্মী নিহত",
       "summary": "মাদারীপুরের কালকিনি উপজেলায় পৃথক দুটি স্থানে হাতবোমা তৈরির সময় বিস্ফোরণে নিষিদ্ধ সংগঠন ছাত্রলীগের দুই কর্মী নিহত হয়েছেন। তাদের একজন মো. আসাদ সরদার (২৫), অন্যজন সজীব হাসান (২৫)। শুক্রবার বোমা তৈরির সময় বিস্ফোরণে গুরুতর আহত আসাদ শনিবার ভোররাতে ঢাকার একটি হাসপাতালে চিকিৎসাধীন অবস্থায় মারা যান। এর আগে শুক্রবার বিকালে একই উপজেলার অন্য একটি বিস্ফোরণের ঘটনায় আহত ...",
       "link": "https://chandpurtimes.com/%e0%a6%ac%e0%a7%8b%e0%a6%ae%e0%a6%be-%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a6%be%e0%a6%a4%e0%a7%87-%e0%a6%97%e0%a6%bf%e0%a7%9f%e0%a7%87-%e0%a7%a8-%e0%a6%9b%e0%a6%be%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a6%b2/",
@@ -1546,6 +1594,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "04bb38eb0c27e28011de38b62ce33c8a"
+    },
+    {
+      "title": "বোমা তৈরির সময় বিস্ফোরণ: মাদারীপুরে আহত যুবকের মৃত্যু - Ajker Patrika",
+      "summary": "বোমা তৈরির সময় বিস্ফোরণ: মাদারীপুরে আহত যুবকের মৃত্যু Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/madaripur/ajpfpyz79oh2u",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/madaripur/ajpfpyz79oh2u",
+      "publishedAt": "2026-12-26T05:21:37+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/madaripur/ajpfpyz79oh2u"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "বোমা তৈরির সময় বিস্ফোরণ: মাদারীপুরে আহত যুবকের মৃত্যু - Ajker Patrika",
+          "summary": "বোমা তৈরির সময় বিস্ফোরণ: মাদারীপুরে আহত যুবকের মৃত্যু Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/madaripur/ajpfpyz79oh2u"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "85ff440c2ecd1e5f0d14dc0f9e1d1b1e"
     },
     {
       "title": "নাটোরে বাস-ট্রাক মুখোমুখি সংঘর্ষে চালক নিহত, আহত অন্তত ১০ - Ajker Patrika",
