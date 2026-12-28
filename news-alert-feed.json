@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-28T00:05:55.642016+00:00",
-  "updatedAt": "2026-12-28T00:05:55.642016+00:00",
+  "generatedAt": "2026-12-28T00:21:03.414690+00:00",
+  "updatedAt": "2026-12-28T00:21:03.414690+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 32,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 32,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 6,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 18,
+  "fallbackHealthySourceCount": 35,
+  "directFailedSourceCount": 37,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 28,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -122,17 +122,17 @@
     {
       "name": "Bangla Tribune",
       "domain": "banglatribune.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Dhaka Tribune",
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Daily Observer",
@@ -302,17 +302,17 @@
     {
       "name": "Daily Sun",
       "domain": "daily-sun.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Somoy News",
@@ -407,17 +407,17 @@
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Bonik Barta",
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "BD24Live",
@@ -693,31 +693,31 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 4,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 4,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,23 +840,23 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 48,
+  "candidateCount": 41,
   "alertItems": [
     {
-      "title": "আমানবাজারে রাউজান এমপির গাড়ি বহরে হামলা, পুলিশের গাড়ি ভাঙচুর",
-      "summary": "হাটহাজারীর আমানবাজার এলাকায় রাউজানের সংসদ সদস্য গিয়াস উদ্দিন কাদের চৌধুরীর গাড়িবহরে হামলার ঘটনা ঘটেছে। গতকাল রোববার বিকাল সাড়ে তিনটার দিকে এ ঘটনা ঘটে। এসময় বহরে থাকা পুলিশের গাড়িও ভাঙচুর করা হয়। আহত হন দুই পুলিশ সদস্য। এর আগে সকালে চট্টগ্রাম নাজিরহাট আঞ্চলিক মহাসড়ক অবরোধ করে গাছের গুঁড়ি ফেলে টায়ার জ্বালিয়ে দেয়া হয়। কার্যক্রম নিষিদ্ধ আওয়ামী […] The post আমানবাজারে রাউজান এমপির গাড়ি বহরে হামলা, পুলিশের গাড়ি ভাঙচুর appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/%e0%a6%86%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a6%ac%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0%e0%a7%87-%e0%a6%b0%e0%a6%be%e0%a6%89%e0%a6%9c%e0%a6%be%e0%a6%a8-%e0%a6%8f%e0%a6%ae%e0%a6%aa%e0%a6%bf%e0%a6%b0/",
-      "publisherUrl": "https://dainikazadi.net/%e0%a6%86%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a6%ac%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0%e0%a7%87-%e0%a6%b0%e0%a6%be%e0%a6%89%e0%a6%9c%e0%a6%be%e0%a6%a8-%e0%a6%8f%e0%a6%ae%e0%a6%aa%e0%a6%bf%e0%a6%b0/",
-      "publishedAt": "2026-12-27T23:46:23+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
+      "title": "গুলিতে নিহত এসআই বাবলা দাস, বাগেরহাটের বাড়িতে শোকের মাতম - Risingbd.com",
+      "summary": "গুলিতে নিহত এসআই বাবলা দাস, বাগেরহাটের বাড়িতে শোকের মাতম Risingbd.com",
+      "link": "https://www.risingbd.com/bangladesh/news/677814",
+      "publisherUrl": "https://www.risingbd.com/bangladesh/news/677814",
+      "publishedAt": "2026-12-27T23:46:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
       "sourceEvidence": [
-        "Dainik Azadi"
+        "Risingbd.com"
       ],
       "sourceLinks": [
         {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/%e0%a6%86%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a6%ac%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0%e0%a7%87-%e0%a6%b0%e0%a6%be%e0%a6%89%e0%a6%9c%e0%a6%be%e0%a6%a8-%e0%a6%8f%e0%a6%ae%e0%a6%aa%e0%a6%bf%e0%a6%b0/"
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/677814"
         }
       ],
       "category": "Bangladesh",
@@ -864,58 +864,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Dainik Azadi",
-          "title": "আমানবাজারে রাউজান এমপির গাড়ি বহরে হামলা, পুলিশের গাড়ি ভাঙচুর",
-          "summary": "হাটহাজারীর আমানবাজার এলাকায় রাউজানের সংসদ সদস্য গিয়াস উদ্দিন কাদের চৌধুরীর গাড়িবহরে হামলার ঘটনা ঘটেছে। গতকাল রোববার বিকাল সাড়ে তিনটার দিকে এ ঘটনা ঘটে। এসময় বহরে থাকা পুলিশের গাড়িও ভাঙচুর করা হয়। আহত হন দুই পুলিশ সদস্য। এর আগে সকালে চট্টগ্রাম নাজিরহাট আঞ্চলিক মহাসড়ক অবরোধ করে গাছের গুঁড়ি ফেলে টায়ার জ্বালিয়ে দেয়া হয়। কার্যক্রম নিষিদ্ধ আওয়ামী […] The post আমানবাজারে রাউজান এমপির গাড়ি বহরে হামলা, পুলিশের গাড়ি ভাঙচুর appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/%e0%a6%86%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a6%ac%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0%e0%a7%87-%e0%a6%b0%e0%a6%be%e0%a6%89%e0%a6%9c%e0%a6%be%e0%a6%a8-%e0%a6%8f%e0%a6%ae%e0%a6%aa%e0%a6%bf%e0%a6%b0/",
-          "incidentTimeText": "সকাল ৭টা",
-          "incidentTimeSource": "Dainik Azadi",
-          "locationText": "হাটহাজারীর আমানবাজার এলাকায়, এসময় রাউজান থানার, আগে নগরীর বালুছড়া এলাকায়"
+          "name": "Risingbd.com",
+          "title": "গুলিতে নিহত এসআই বাবলা দাস, বাগেরহাটের বাড়িতে শোকের মাতম - Risingbd.com",
+          "summary": "গুলিতে নিহত এসআই বাবলা দাস, বাগেরহাটের বাড়িতে শোকের মাতম Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/677814"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "07ee1d58de850d474e3424c16681be7b"
-    },
-    {
-      "title": "চবি রেলক্রসিংয়ে রাতভর সংঘর্ষ-গোলাগুলি, দুজন নিহতের খবর",
-      "summary": "চট্টগ্রাম বিশ্ববিদ্যালয়ের (চবি) ১ নম্বর রেলক্রসিং এলাকায় রাতভর সংঘর্ষ, ককটেল বিস্ফোরণ ও গুলিবর্ষণের ঘটনা ঘটেছে। এতে দৌলত (২৬) ও কাশেম (৩৫) নামের দুজন নিহত হয়েছেন বলে খবর পাওয়া গেছে। তবে পুলিশ একজনের নিহত হওয়ার খবর পাওয়ার কথা জানিয়েছে। ঘটনায় আরও কয়েকজন আহত হয়েছেন। নিহতরা রেল ক্রসিং এলাকার স্থানীয় বাসিন্দা বলে একটি সূত্র জানিয়েছে। হাটহাজারী থানার […] The post চবি রেলক্রসিংয়ে রাতভর সংঘর্ষ-গোলাগুলি, দুজন নিহতের খবর appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/cu-rail-crossing-clash-gunfire/",
-      "publisherUrl": "https://dainikazadi.net/cu-rail-crossing-clash-gunfire/",
-      "publishedAt": "2026-12-27T21:13:16+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/cu-rail-crossing-clash-gunfire/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "চবি রেলক্রসিংয়ে রাতভর সংঘর্ষ-গোলাগুলি, দুজন নিহতের খবর",
-          "summary": "চট্টগ্রাম বিশ্ববিদ্যালয়ের (চবি) ১ নম্বর রেলক্রসিং এলাকায় রাতভর সংঘর্ষ, ককটেল বিস্ফোরণ ও গুলিবর্ষণের ঘটনা ঘটেছে। এতে দৌলত (২৬) ও কাশেম (৩৫) নামের দুজন নিহত হয়েছেন বলে খবর পাওয়া গেছে। তবে পুলিশ একজনের নিহত হওয়ার খবর পাওয়ার কথা জানিয়েছে। ঘটনায় আরও কয়েকজন আহত হয়েছেন। নিহতরা রেল ক্রসিং এলাকার স্থানীয় বাসিন্দা বলে একটি সূত্র জানিয়েছে। হাটহাজারী থানার […] The post চবি রেলক্রসিংয়ে রাতভর সংঘর্ষ-গোলাগুলি, দুজন নিহতের খবর appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/cu-rail-crossing-clash-gunfire/",
-          "incidentTimeText": "রাত ১০ টার দিকে",
-          "incidentTimeSource": "Dainik Azadi"
-        },
-        {
-          "name": "Dainik Azadi",
-          "title": "বাঁশখালীতে আ. লীগের মিছিল থেকে হামলা, ৩ পুলিশ আহত",
-          "summary": "চট্টগ্রামের বাঁশখালীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল ঠেকাতে গিয়ে হামলার শিকার হয়েছেন পুলিশ সদস্যরা। এ ঘটনায় বাঁশখালী থানার তিন পুলিশ সদস্য আহত হয়েছেন। তাঁদের মধ্যে একজনের অবস্থা গুরুতর বলে জানা গেছে। রোববার (২৭ ডিসেম্বর) সন্ধ্যা সাড়ে ৫টার দিকে উপজেলার সরল ইউনিয়নের জালিয়াঘাটা এলাকায় এ ঘটনা ঘটে। আহত পুলিশ সদস্যদের উদ্ধার করে বাঁশখালী উপজেলা স্বাস্থ্য কমপ্লেক্সে […] The post বাঁশখালীতে আ. লীগের মিছিল থেকে হামলা, ৩ পুলিশ আহত appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/banshkhali-police-attacked-awami-league-procession-3-injured/",
-          "incidentDateText": "২৭ ডিসেম্বর",
-          "locationText": "সরল ইউনিয়নের জালিয়াঘাটা এলাকায়, উদ্ধার করে বাঁশখালী উপজেলা"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "07e47c8740c10a666eb8a495d84aae68"
+      "alertEventId": "f98d8e88eb954f6f5d27f29c6f208706"
     },
     {
       "title": "ময়মনসিংহে এনসিপির কেন্দ্রীয় নেতার বাসা ও মার্কেটে হামলা-ভাঙচুর",
@@ -1113,37 +1069,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "459b9dc49655385faa078419b5bc1b81"
-    },
-    {
-      "title": "সরাইলে নাশকতার পরিকল্পনা নস্যাৎ, পেট্রোল বোমা-মশাল-অকটেন উদ্ধার",
-      "summary": "ব্রাহ্মণবাড়িয়ার সরাইলে খালি কাচের বোতল, ৩৫টি মশাল, ৯টি পেট্রোল বোমা, অকটেন ভর্তি প্লাস্টিকের বোতল, দিয়াশলাইয়ের খালি প্যাকেট ও বারুদসহ প্যাকেট...",
-      "link": "https://www.jagonews24.com/country/news/1194611",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1194611",
-      "publishedAt": "2026-12-27T19:06:51+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1194611"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "সরাইলে নাশকতার পরিকল্পনা নস্যাৎ, পেট্রোল বোমা-মশাল-অকটেন উদ্ধার",
-          "summary": "ব্রাহ্মণবাড়িয়ার সরাইলে খালি কাচের বোতল, ৩৫টি মশাল, ৯টি পেট্রোল বোমা, অকটেন ভর্তি প্লাস্টিকের বোতল, দিয়াশলাইয়ের খালি প্যাকেট ও বারুদসহ প্যাকেট...",
-          "url": "https://www.jagonews24.com/country/news/1194611"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "9ebd27d9d4cbc1d645752f3fadadf749"
     },
     {
       "title": "যশোরে জুলাইস্তম্ভে আগুন, শহরজুড়ে উদ্বেগ-আতঙ্ক",
@@ -1374,16 +1299,10 @@
           "title": "যশোরে শতাধিক বোমা বিস্ফোরণ",
           "summary": "যশোরে শতাধিক বোমা বিস্ফোরণ",
           "url": "https://www.jagonews24.com/country/news/1194583"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "যশোর কেন্দ্রীয় কারাগারের ফটকে ককটেল বিস্ফোরণ",
-          "summary": "যশোর কেন্দ্রীয় কারাগারের ফটকে ককটেল বিস্ফোরণ",
-          "url": "https://www.jagonews24.com/country/news/1194523"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "37d4defd69cb8988d74acd1e18ccc498"
+      "alertEventId": "209eee896393994836493a4023c7de7d"
     },
     {
       "title": "ফটিকছড়িতে দুটি মসজিদ বন্ধ ও হামলার প্রতিবাদে কচুয়ায় বিক্ষোভ মিছিল",
@@ -1446,37 +1365,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "be1baa39361d4b8a63578cc819a2afd9"
-    },
-    {
-      "title": "কর্ণফুলী টানেলে টাইলসবাহী পিকআপ উল্টে নিহত ২",
-      "summary": "চট্টগ্রামের কর্ণফুলী টানেলের ভেতরে নিয়ন্ত্রণ হারিয়ে টাইলসবাহী একটি পিকআপ উল্টে দুই শ্রমিক নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও একজন। রবিবার (২৭ ডিসেম্বর) সন্ধ্যা সাড়ে সাতটার দিকে টানেলের আনোয়ারা প্রান্তে এ দুর্ঘটনা ঘটে। নিহতরা হলেন মো. আজিজুল ইসলাম (২৭) ও মো. জাকির (৩০)। তাঁরা দুজনই চট্টগ্রামের হালিশহরের সুন্দরীপাড়া জি-ব্লক এলাকার বাসিন্দা। আহত ব্যক্তির নাম ও […] The post কর্ণফুলী টানেলে টাইলসবাহী পিকআপ উল্টে নিহত ২ appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/karnaphuli-tunnel-pickup-accident-two-killed/",
-      "publisherUrl": "https://dainikazadi.net/karnaphuli-tunnel-pickup-accident-two-killed/",
-      "publishedAt": "2026-12-27T15:11:32+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/karnaphuli-tunnel-pickup-accident-two-killed/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "কর্ণফুলী টানেলে টাইলসবাহী পিকআপ উল্টে নিহত ২",
-          "summary": "চট্টগ্রামের কর্ণফুলী টানেলের ভেতরে নিয়ন্ত্রণ হারিয়ে টাইলসবাহী একটি পিকআপ উল্টে দুই শ্রমিক নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও একজন। রবিবার (২৭ ডিসেম্বর) সন্ধ্যা সাড়ে সাতটার দিকে টানেলের আনোয়ারা প্রান্তে এ দুর্ঘটনা ঘটে। নিহতরা হলেন মো. আজিজুল ইসলাম (২৭) ও মো. জাকির (৩০)। তাঁরা দুজনই চট্টগ্রামের হালিশহরের সুন্দরীপাড়া জি-ব্লক এলাকার বাসিন্দা। আহত ব্যক্তির নাম ও […] The post কর্ণফুলী টানেলে টাইলসবাহী পিকআপ উল্টে নিহত ২ appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/karnaphuli-tunnel-pickup-accident-two-killed/"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "146b0ad5fa971fdfc23d314ec724a78f"
     },
     {
       "title": "বাংলাদেশে ককটেল বিস্ফোরণের ঘটনায় মার্কিন নাগরিকদের সতর্ক করল যুক্তরাষ্ট্র দূতাবাস - Channel 24",
@@ -1769,6 +1657,37 @@
       "alertEventId": "4ed3df4b5d218074a9759400f3223bc8"
     },
     {
+      "title": "চট্টগ্রামে কার্যক্রম নিষিদ্ধ আ.লীগের মিছিল ঘিরে সংঘর্ষ, পুলিশ কর্মকর্তা গুলিবিদ্ধ - Ajker Patrika",
+      "summary": "চট্টগ্রামে কার্যক্রম নিষিদ্ধ আ.লীগের মিছিল ঘিরে সংঘর্ষ, পুলিশ কর্মকর্তা গুলিবিদ্ধ Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/chattogram/ajppkw2zz3137",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/chattogram/ajppkw2zz3137",
+      "publishedAt": "2026-12-27T12:11:05+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/chattogram/ajppkw2zz3137"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "চট্টগ্রামে কার্যক্রম নিষিদ্ধ আ.লীগের মিছিল ঘিরে সংঘর্ষ, পুলিশ কর্মকর্তা গুলিবিদ্ধ - Ajker Patrika",
+          "summary": "চট্টগ্রামে কার্যক্রম নিষিদ্ধ আ.লীগের মিছিল ঘিরে সংঘর্ষ, পুলিশ কর্মকর্তা গুলিবিদ্ধ Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/chattogram/ajppkw2zz3137"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "30b3ec430cae1840f151d1586197ae65"
+    },
+    {
       "title": "মাদারীপুরে ককটেল বিস্ফোরণ, বার্ন ইনস্টিটিউটে ভর্তি ২ - Dhaka Tribune Bangla",
       "summary": "মাদারীপুরে ককটেল বিস্ফোরণ, বার্ন ইনস্টিটিউটে ভর্তি ২ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115693/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3-%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A8-%E0%A6%87%E0%A6%A8%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A7%87-%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF",
@@ -1935,48 +1854,6 @@
       "alertEventId": "a762ee2e49915f8777eb27e738d1ed12"
     },
     {
-      "title": "যশোরে গুলি ও বোমা বিস্ফোরণ পুলিশ কর্মকর্তা নিহত - Bonik Barta",
-      "summary": "যশোরে গুলি ও বোমা বিস্ফোরণ পুলিশ কর্মকর্তা নিহত Bonik Barta",
-      "link": "https://bonikbarta.com/bangladesh/lEQ6PkV7Ba51UteC",
-      "publisherUrl": "https://bonikbarta.com/bangladesh/lEQ6PkV7Ba51UteC",
-      "publishedAt": "2026-12-27T06:45:00+00:00",
-      "source": "Bonik Barta",
-      "publisherName": "Bonik Barta",
-      "sourceEvidence": [
-        "Bonik Barta",
-        "Barta 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/lEQ6PkV7Ba51UteC"
-        },
-        {
-          "name": "Barta 24",
-          "url": "https://barta24.com/details/archive/354313"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bonik Barta",
-          "title": "যশোরে গুলি ও বোমা বিস্ফোরণ পুলিশ কর্মকর্তা নিহত - Bonik Barta",
-          "summary": "যশোরে গুলি ও বোমা বিস্ফোরণ পুলিশ কর্মকর্তা নিহত Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/lEQ6PkV7Ba51UteC"
-        },
-        {
-          "name": "Barta 24",
-          "title": "যশোরে জুলাই স্মৃতিস্তম্ভে আগুন, দড়াটানা মোড়ে ধাওয়া-পাল্টা ধাওয়া - Barta 24",
-          "summary": "যশোরে জুলাই স্মৃতিস্তম্ভে আগুন, দড়াটানা মোড়ে ধাওয়া-পাল্টা ধাওয়া Barta 24",
-          "url": "https://barta24.com/details/archive/354313"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "4e59926c78d82c28a91b4b06cc312da5"
-    },
-    {
       "title": "ময়মনসিংহে ‘ব্রহ্মপুত্র এক্সপ্রেসে’ ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
       "summary": "ময়মনসিংহে ‘ব্রহ্মপুত্র এক্সপ্রেসে’ ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115664/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%AA%E0%A7%81%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3",
@@ -2105,37 +1982,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "ebe03425fbef83b86cbbe02ec4ea6472"
-    },
-    {
-      "title": "যশোরে গুলিতে ডিবি পুলিশের এসআই নিহত, আহত আরও কয়েকজন - Barta 24",
-      "summary": "যশোরে গুলিতে ডিবি পুলিশের এসআই নিহত, আহত আরও কয়েকজন Barta 24",
-      "link": "https://barta24.com/details/national/354283",
-      "publisherUrl": "https://barta24.com/details/national/354283",
-      "publishedAt": "2026-12-27T00:17:00+00:00",
-      "source": "Barta 24",
-      "publisherName": "Barta 24",
-      "sourceEvidence": [
-        "Barta 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Barta 24",
-          "url": "https://barta24.com/details/national/354283"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Barta 24",
-          "title": "যশোরে গুলিতে ডিবি পুলিশের এসআই নিহত, আহত আরও কয়েকজন - Barta 24",
-          "summary": "যশোরে গুলিতে ডিবি পুলিশের এসআই নিহত, আহত আরও কয়েকজন Barta 24",
-          "url": "https://barta24.com/details/national/354283"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "cbf9ac1ade754628010a9f89de48c001"
     }
   ]
 }
