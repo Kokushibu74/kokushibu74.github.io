@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-28T03:55:55.998230+00:00",
-  "updatedAt": "2026-12-28T03:55:55.998230+00:00",
+  "generatedAt": "2026-12-28T04:11:02.266959+00:00",
+  "updatedAt": "2026-12-28T04:11:02.266959+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 47,
-  "failedSourceCount": 8,
-  "directHealthySourceCount": 14,
-  "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 41,
-  "fallbackOnlySourceCount": 33,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 7,
+  "healthySourceCount": 49,
+  "failedSourceCount": 6,
+  "directHealthySourceCount": 13,
+  "fallbackHealthySourceCount": 36,
+  "directFailedSourceCount": 42,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 28,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -62,17 +62,17 @@
     {
       "name": "bdnews24.com",
       "domain": "bdnews24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "not well-formed (invalid token): line 8, column 46",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Banglanews24",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 18,
+      "fallbackItems": 20,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -317,17 +317,17 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Channel 24",
@@ -497,17 +497,17 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Naya Diganta",
@@ -722,17 +722,17 @@
     {
       "name": "Jamuna TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Somoy TV YouTube",
@@ -797,17 +797,17 @@
     {
       "name": "Independent Television YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "News24 YouTube",
@@ -827,21 +827,52 @@
     {
       "name": "RTV News YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     }
   ],
-  "candidateCount": 36,
+  "candidateCount": 35,
   "alertItems": [
+    {
+      "title": "সকালেই পড়ুন আলোচিত ৫ খবর",
+      "summary": "যশোর শহরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও এর সহযোগী সংগঠনের নেতা-কর্মীরা গুলিবর্ষণ ও বোমার বিস্ফোরণ ঘটিয়েছেন। এ ঘটনায় গোয়েন্দা পুলিশের (ডিবি) একজন কর্মকর্তা নিহত হয়েছেন।",
+      "link": "https://www.prothomalo.com/bangladesh/46pl0ykk73",
+      "publisherUrl": "https://www.prothomalo.com/bangladesh/46pl0ykk73",
+      "publishedAt": "2026-12-28T03:52:26+00:00",
+      "source": "Prothom Alo",
+      "publisherName": "Prothom Alo",
+      "sourceEvidence": [
+        "Prothom Alo"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/46pl0ykk73"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Prothom Alo",
+          "title": "সকালেই পড়ুন আলোচিত ৫ খবর",
+          "summary": "যশোর শহরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও এর সহযোগী সংগঠনের নেতা-কর্মীরা গুলিবর্ষণ ও বোমার বিস্ফোরণ ঘটিয়েছেন। এ ঘটনায় গোয়েন্দা পুলিশের (ডিবি) একজন কর্মকর্তা নিহত হয়েছেন।",
+          "url": "https://www.prothomalo.com/bangladesh/46pl0ykk73"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "4a27f81984373c7eac5762c747b6798d"
+    },
     {
       "title": "ঢাকা-ময়মনসিংহ মহাসড়ক অবরোধ আ’লীগের, টিয়ারশেল নিক্ষেপ",
       "summary": "গাজীপুরের শ্রীপুরে ঢাকা-ময়মনসিংহ মহাসড়কের কয়েকটি স্থানে অবরোধ করেছেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও ছাত্রলীগের নেতাকর্মীরা। এ সময় যানবাহন ভাঙচুর ও মহাসড়কে অগ্নিসংযোগের ঘটনা ঘটে....",
@@ -874,68 +905,6 @@
       "alertEventId": "02380f0de2ed94475cbda77f130ea520"
     },
     {
-      "title": "মাইকিং করে দোকানপাট বন্ধ, বেনাপোলে রাতভর আতঙ্ক",
-      "summary": "যশোরের বেনাপোল চেকপোস্ট ও আশপাশের এলাকায় রাতভর দফায় দফায় ককটেল বিস্ফোরণের শব্দ শোনা গেছে। এতে স্থানীয় বাসিন্দা ও ব্যবসায়ীদের মধ্যে আতঙ্ক ছড়িয়ে পড়ে...",
-      "link": "https://www.jagonews24.com/country/news/1194652",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1194652",
-      "publishedAt": "2026-12-28T03:07:38+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1194652"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "মাইকিং করে দোকানপাট বন্ধ, বেনাপোলে রাতভর আতঙ্ক",
-          "summary": "যশোরের বেনাপোল চেকপোস্ট ও আশপাশের এলাকায় রাতভর দফায় দফায় ককটেল বিস্ফোরণের শব্দ শোনা গেছে। এতে স্থানীয় বাসিন্দা ও ব্যবসায়ীদের মধ্যে আতঙ্ক ছড়িয়ে পড়ে...",
-          "url": "https://www.jagonews24.com/country/news/1194652"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0cb9a506352e6ae341af8086c6220563"
-    },
-    {
-      "title": "নড়াইলে কার্যক্রম নিষিদ্ধ আ.লীগের সাথে বিএনপি-জামায়াতের সংঘর্ষ | Narail | Jamuna TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=LCSwvsj22iI",
-      "publisherUrl": "https://www.youtube.com/watch?v=LCSwvsj22iI",
-      "publishedAt": "2026-12-28T02:40:44+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
-      "sourceEvidence": [
-        "Jamuna TV"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=LCSwvsj22iI"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna TV",
-          "title": "নড়াইলে কার্যক্রম নিষিদ্ধ আ.লীগের সাথে বিএনপি-জামায়াতের সংঘর্ষ | Narail | Jamuna TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=LCSwvsj22iI"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "bd39aa8dab981447ca0536ec9290229e"
-    },
-    {
       "title": "মানিকগঞ্জে সাবেক উপজেলা চেয়ারম্যানের বাড়ির গ্যারেজে আগুন",
       "summary": "মানিকগঞ্জে সাবেক উপজেলা চেয়ারম্যানের বাড়ির গ্যারেজে আগুন",
       "link": "https://www.jagonews24.com/national/news/1194630",
@@ -965,6 +934,41 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "54abd8aaeede853012722e6168331153"
+    },
+    {
+      "title": "চট্টগ্রাম বিশ্ববিদ্যালয়ের রেলক্রসিংয়ে ছাত্রদল-নিষিদ্ধ ছাত্রলীগ সংঘর্ষ, নিহত ২ - Ajker Patrika",
+      "summary": "চট্টগ্রাম বিশ্ববিদ্যালয়ের রেলক্রসিংয়ে ছাত্রদল-নিষিদ্ধ ছাত্রলীগ সংঘর্ষ, নিহত ২ Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/chattogram/ajpih1507u5qz",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/chattogram/ajpih1507u5qz",
+      "publishedAt": "2026-12-28T01:42:34+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/chattogram/ajpih1507u5qz"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "চট্টগ্রাম বিশ্ববিদ্যালয়ের রেলক্রসিংয়ে ছাত্রদল-নিষিদ্ধ ছাত্রলীগ সংঘর্ষ, নিহত ২ - Ajker Patrika",
+          "summary": "চট্টগ্রাম বিশ্ববিদ্যালয়ের রেলক্রসিংয়ে ছাত্রদল-নিষিদ্ধ ছাত্রলীগ সংঘর্ষ, নিহত ২ Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/chattogram/ajpih1507u5qz",
+          "incidentDateText": "২৭ ডিসেম্বর",
+          "incidentTimeText": "রাত ১২টার দিকে",
+          "incidentTimeSource": "Ajker Patrika",
+          "locationText": "সংঘর্ষের পর রেলক্রসিং এলাকায়, বিস্ফোরণের শব্দে আশপাশের এলাকায়, ঘটনাকে কেন্দ্র করে এলাকায়"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "81981e391a688dbea20605687711ad49"
     },
     {
       "title": "গুলিতে নিহত এসআই বাবলা দাস, বাগেরহাটের বাড়িতে শোকের মাতম - Risingbd.com",
@@ -1228,17 +1232,12 @@
       "source": "Jago News 24",
       "publisherName": "Jago News 24",
       "sourceEvidence": [
-        "Jago News 24",
-        "দেশ রূপান্তর"
+        "Jago News 24"
       ],
       "sourceLinks": [
         {
           "name": "Jago News 24",
           "url": "https://www.jagonews24.com/national/news/1194594"
-        },
-        {
-          "name": "দেশ রূপান্তর",
-          "url": "https://www.deshrupantor.com/745867/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%93%E0%A6%B8%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
         }
       ],
       "category": "Bangladesh",
@@ -1250,16 +1249,10 @@
           "title": "চট্টগ্রামে মশাল মিছিল থেকে ওসির গাড়িতে আগুন",
           "summary": "চট্টগ্রামে মশাল মিছিল থেকে ওসির গাড়িতে আগুন",
           "url": "https://www.jagonews24.com/national/news/1194594"
-        },
-        {
-          "name": "দেশ রূপান্তর",
-          "title": "চট্টগ্রামে ফের পুলিশের ওপর হামলা, ওসির গাড়িতে আগুন - দেশ রূপান্তর",
-          "summary": "চট্টগ্রামে ফের পুলিশের ওপর হামলা, ওসির গাড়িতে আগুন দেশ রূপান্তর",
-          "url": "https://www.deshrupantor.com/745867/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%93%E0%A6%B8%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "166150fbfae7c9062be9ed7687e92871"
+      "corroborationCount": 1,
+      "alertEventId": "a3f4ec540225069c5e1f51333d41abb3"
     },
     {
       "title": "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের হামলায় পুলিশের এসআই নিহত - Jamuna Television",
@@ -1446,6 +1439,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "cd770f7bbac3d5a14c0db8de139cc7d7"
+    },
+    {
+      "title": "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের গুলিতে পুলিশের এসআই নিহত - Channel 24",
+      "summary": "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের গুলিতে পুলিশের এসআই নিহত Channel 24",
+      "link": "https://www.channel24bd.tv/countries/article/367477/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
+      "publisherUrl": "https://www.channel24bd.tv/countries/article/367477/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
+      "publishedAt": "2026-12-27T13:20:00+00:00",
+      "source": "Channel 24",
+      "publisherName": "Channel 24",
+      "sourceEvidence": [
+        "Channel 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/countries/article/367477/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Channel 24",
+          "title": "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের গুলিতে পুলিশের এসআই নিহত - Channel 24",
+          "summary": "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের গুলিতে পুলিশের এসআই নিহত Channel 24",
+          "url": "https://www.channel24bd.tv/countries/article/367477/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "5582575a6e160c1b3a2983bce42431ff"
     },
     {
       "title": "বায়েজিদে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে হামলা, পুলিশ কর্মকর্তা গুলিবিদ্ধ",
@@ -1777,17 +1801,12 @@
       "source": "Bonik Barta",
       "publisherName": "Bonik Barta",
       "sourceEvidence": [
-        "Bonik Barta",
-        "Barta 24"
+        "Bonik Barta"
       ],
       "sourceLinks": [
         {
           "name": "Bonik Barta",
           "url": "https://bonikbarta.com/bangladesh/lEQ6PkV7Ba51UteC"
-        },
-        {
-          "name": "Barta 24",
-          "url": "https://barta24.com/details/archive/354313"
         }
       ],
       "category": "Bangladesh",
@@ -1799,16 +1818,10 @@
           "title": "যশোরে গুলি ও বোমা বিস্ফোরণ পুলিশ কর্মকর্তা নিহত - Bonik Barta",
           "summary": "যশোরে গুলি ও বোমা বিস্ফোরণ পুলিশ কর্মকর্তা নিহত Bonik Barta",
           "url": "https://bonikbarta.com/bangladesh/lEQ6PkV7Ba51UteC"
-        },
-        {
-          "name": "Barta 24",
-          "title": "যশোরে জুলাই স্মৃতিস্তম্ভে আগুন, দড়াটানা মোড়ে ধাওয়া-পাল্টা ধাওয়া - Barta 24",
-          "summary": "যশোরে জুলাই স্মৃতিস্তম্ভে আগুন, দড়াটানা মোড়ে ধাওয়া-পাল্টা ধাওয়া Barta 24",
-          "url": "https://barta24.com/details/archive/354313"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "4e59926c78d82c28a91b4b06cc312da5"
+      "corroborationCount": 1,
+      "alertEventId": "5a0b4fabf6d259cd044a5f42a34d587c"
     },
     {
       "title": "ময়মনসিংহে ‘ব্রহ্মপুত্র এক্সপ্রেসে’ ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
