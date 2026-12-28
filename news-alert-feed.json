@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-28T12:55:54.406440+00:00",
-  "updatedAt": "2026-12-28T12:55:54.406440+00:00",
+  "generatedAt": "2026-12-28T13:11:16.972017+00:00",
+  "updatedAt": "2026-12-28T13:11:16.972017+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 28,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 26,
+      "fallbackItems": 27,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -242,17 +242,17 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Samakal",
@@ -272,17 +272,17 @@
     {
       "name": "Dhaka Post",
       "domain": "dhakapost.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangladesh Pratidin",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -317,17 +317,17 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24",
@@ -633,16 +633,16 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 18,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "GDACS",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 47,
+  "candidateCount": 41,
   "alertItems": [
     {
       "title": "বোয়ালখালীতে তথ্যপ্রযুক্তি লীগ নেত্রীর বিউটি পার্লার ভাঙচুর",
@@ -903,6 +903,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "5aa6800f951b34962031577b8c8ad015"
+    },
+    {
+      "title": "কালনা সেতুতে দফায় দফায় সংঘর্ষ, নিহত বেড়ে ৬ - Dhaka Tribune Bangla",
+      "summary": "কালনা সেতুতে দফায় দফায় সংঘর্ষ, নিহত বেড়ে ৬ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115773/%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%81%E0%A6%A4%E0%A7%87-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AC",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115773/%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%81%E0%A6%A4%E0%A7%87-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AC",
+      "publishedAt": "2026-12-28T12:51:00+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115773/%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%81%E0%A6%A4%E0%A7%87-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AC"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "কালনা সেতুতে দফায় দফায় সংঘর্ষ, নিহত বেড়ে ৬ - Dhaka Tribune Bangla",
+          "summary": "কালনা সেতুতে দফায় দফায় সংঘর্ষ, নিহত বেড়ে ৬ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115773/%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%81%E0%A6%A4%E0%A7%87-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AC"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "2c7d4e2676340cc9ac8930af11f49090"
     },
     {
       "title": "কক্সবাজারে কার্যক্রম নিষিদ্ধ আ.লীগের গুলিতে তাঁতী দল নেতা নিহত l CTG & Cox Sabotage l Jamuna TV",
@@ -1030,39 +1061,8 @@
       "alertEventId": "bad2f01ea510aefa8cfbde1484a4ec2a"
     },
     {
-      "title": "হামলা-ভাঙচুরে লণ্ডভণ্ড মুক্তাগাছা থানা, নিরাপত্তায় এপিবিএন",
-      "summary": "ময়মনসিংহের মুক্তাগাছা থানার প্রধান ফটক পেরিয়ে ভেতরে ঢুকলেই চোখে পড়ে সহিংসতার ভয়াবহ চিত্র। কোথাও ভাঙা কাচ ছড়িয়ে-ছিটিয়ে আছে, কোথাও পড়ে...",
-      "link": "https://www.jagonews24.com/country/news/1194906",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1194906",
-      "publishedAt": "2026-12-28T12:21:07+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1194906"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "হামলা-ভাঙচুরে লণ্ডভণ্ড মুক্তাগাছা থানা, নিরাপত্তায় এপিবিএন",
-          "summary": "ময়মনসিংহের মুক্তাগাছা থানার প্রধান ফটক পেরিয়ে ভেতরে ঢুকলেই চোখে পড়ে সহিংসতার ভয়াবহ চিত্র। কোথাও ভাঙা কাচ ছড়িয়ে-ছিটিয়ে আছে, কোথাও পড়ে...",
-          "url": "https://www.jagonews24.com/country/news/1194906"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "39a8b49cbebc71d15d365be13af97bf7"
-    },
-    {
       "title": "কুষ্টিয়া জেলা কারাগারে বন্দিদের বিক্ষোভ, গুলিতে নিহত ২",
-      "summary": "কুষ্টিয়া জেলা কারাগারে বন্দিদের বিক্ষোভ, অগ্নিসংযোগ ও জেল ভেঙে পালানোর চেষ্টার ঘটনা ঘটেছে। এসময় গোলাগুলিতে দুই কারাবন্দি নিহত হয়েছেন। গুলিবিদ্ধ হয়ে আহত হয়েছেন আরও দুজন...",
+      "summary": "কুষ্টিয়া জেলা কারাগারে বন্দিদের বিক্ষোভ, গুলিতে নিহত ২",
       "link": "https://www.jagonews24.com/country/news/1194904",
       "publisherUrl": "https://www.jagonews24.com/country/news/1194904",
       "publishedAt": "2026-12-28T12:17:26+00:00",
@@ -1084,7 +1084,7 @@
         {
           "name": "Jago News 24",
           "title": "কুষ্টিয়া জেলা কারাগারে বন্দিদের বিক্ষোভ, গুলিতে নিহত ২",
-          "summary": "কুষ্টিয়া জেলা কারাগারে বন্দিদের বিক্ষোভ, অগ্নিসংযোগ ও জেল ভেঙে পালানোর চেষ্টার ঘটনা ঘটেছে। এসময় গোলাগুলিতে দুই কারাবন্দি নিহত হয়েছেন। গুলিবিদ্ধ হয়ে আহত হয়েছেন আরও দুজন...",
+          "summary": "কুষ্টিয়া জেলা কারাগারে বন্দিদের বিক্ষোভ, গুলিতে নিহত ২",
           "url": "https://www.jagonews24.com/country/news/1194904"
         }
       ],
@@ -1171,20 +1171,20 @@
       "alertEventId": "4a0818bd872954b64bfa08c754680c3e"
     },
     {
-      "title": "বিএনপি ও পুলিশের প্রতিরোধে জামালপুরে পিছু হটলো নাশকতাকারীরা | Jamalpur Clash | Awamileague |JamunaTV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=MbGmPNMJdOg",
-      "publisherUrl": "https://www.youtube.com/watch?v=MbGmPNMJdOg",
-      "publishedAt": "2026-12-28T12:04:46+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
+      "title": "জামালপুরে বিএনপি-আওয়ামী লীগ নেতাকর্মীদের সংঘর্ষ - Dhaka Tribune Bangla",
+      "summary": "জামালপুরে বিএনপি-আওয়ামী লীগ নেতাকর্মীদের সংঘর্ষ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115771/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115771/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7",
+      "publishedAt": "2026-12-28T11:55:47+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
       "sourceEvidence": [
-        "Jamuna TV"
+        "Dhaka Tribune Bangla"
       ],
       "sourceLinks": [
         {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=MbGmPNMJdOg"
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115771/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7"
         }
       ],
       "category": "Bangladesh",
@@ -1192,14 +1192,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Jamuna TV",
-          "title": "বিএনপি ও পুলিশের প্রতিরোধে জামালপুরে পিছু হটলো নাশকতাকারীরা | Jamalpur Clash | Awamileague |JamunaTV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=MbGmPNMJdOg"
+          "name": "Dhaka Tribune Bangla",
+          "title": "জামালপুরে বিএনপি-আওয়ামী লীগ নেতাকর্মীদের সংঘর্ষ - Dhaka Tribune Bangla",
+          "summary": "জামালপুরে বিএনপি-আওয়ামী লীগ নেতাকর্মীদের সংঘর্ষ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115771/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "8464d0e748a1a41e93fc166be3efad40"
+      "alertEventId": "27125b4e5a4c534d1cbd66b61e6ee353"
     },
     {
       "title": "মিরসরাইয়ে বাসচাপায় যুবদল নেতা নিহত",
@@ -1627,6 +1627,37 @@
       "alertEventId": "dd7f4c2e00ae783e5116a25dac01ab73"
     },
     {
+      "title": "কাজ শেষে বাড়ি ফেরা হলো না বৃদ্ধের, সড়কে প্রাণ গেল",
+      "summary": "চাঁদপুরের মতলব উত্তরে অটোরিকশার ধাক্কায় গিয়াস উদ্দিন দেওয়ান (৬০) নামে এক বৃদ্ধ নিহত হয়েছেন। রোববার (২৭ ডিসেম্বর) দুপুর সোয়া ১টার দিকে উপজেলার ইছাখালী মদিনা জামে মসজিদের সামনে এ দুর্ঘটনা ঘটে। নিহত গিয়াস উদ্দিন দেওয়ান উপজেলার ইছাখালী গ্রামের লালু বেপারীর ছেলে। প্রত্যক্ষদর্শী আব্দুর রব জানান, দুপুরে জমিতে কাজ শেষে বাড়ি ফেরার পথে বিপরীত দিক থেকে আসা ...",
+      "link": "https://chandpurtimes.com/%e0%a6%95%e0%a6%be%e0%a6%9c-%e0%a6%b6%e0%a7%87%e0%a6%b7%e0%a7%87-%e0%a6%ac%e0%a6%be%e0%a7%9c%e0%a6%bf-%e0%a6%ab%e0%a7%87%e0%a6%b0%e0%a6%be-%e0%a6%b9%e0%a6%b2%e0%a7%8b-%e0%a6%a8%e0%a6%be-%e0%a6%ac/",
+      "publisherUrl": "https://chandpurtimes.com/%e0%a6%95%e0%a6%be%e0%a6%9c-%e0%a6%b6%e0%a7%87%e0%a6%b7%e0%a7%87-%e0%a6%ac%e0%a6%be%e0%a7%9c%e0%a6%bf-%e0%a6%ab%e0%a7%87%e0%a6%b0%e0%a6%be-%e0%a6%b9%e0%a6%b2%e0%a7%8b-%e0%a6%a8%e0%a6%be-%e0%a6%ac/",
+      "publishedAt": "2026-12-28T06:35:35+00:00",
+      "source": "Chandpur Times",
+      "publisherName": "Chandpur Times",
+      "sourceEvidence": [
+        "Chandpur Times"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Chandpur Times",
+          "url": "https://chandpurtimes.com/%e0%a6%95%e0%a6%be%e0%a6%9c-%e0%a6%b6%e0%a7%87%e0%a6%b7%e0%a7%87-%e0%a6%ac%e0%a6%be%e0%a7%9c%e0%a6%bf-%e0%a6%ab%e0%a7%87%e0%a6%b0%e0%a6%be-%e0%a6%b9%e0%a6%b2%e0%a7%8b-%e0%a6%a8%e0%a6%be-%e0%a6%ac/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Chandpur Times",
+          "title": "কাজ শেষে বাড়ি ফেরা হলো না বৃদ্ধের, সড়কে প্রাণ গেল",
+          "summary": "চাঁদপুরের মতলব উত্তরে অটোরিকশার ধাক্কায় গিয়াস উদ্দিন দেওয়ান (৬০) নামে এক বৃদ্ধ নিহত হয়েছেন। রোববার (২৭ ডিসেম্বর) দুপুর সোয়া ১টার দিকে উপজেলার ইছাখালী মদিনা জামে মসজিদের সামনে এ দুর্ঘটনা ঘটে। নিহত গিয়াস উদ্দিন দেওয়ান উপজেলার ইছাখালী গ্রামের লালু বেপারীর ছেলে। প্রত্যক্ষদর্শী আব্দুর রব জানান, দুপুরে জমিতে কাজ শেষে বাড়ি ফেরার পথে বিপরীত দিক থেকে আসা ...",
+          "url": "https://chandpurtimes.com/%e0%a6%95%e0%a6%be%e0%a6%9c-%e0%a6%b6%e0%a7%87%e0%a6%b7%e0%a7%87-%e0%a6%ac%e0%a6%be%e0%a7%9c%e0%a6%bf-%e0%a6%ab%e0%a7%87%e0%a6%b0%e0%a6%be-%e0%a6%b9%e0%a6%b2%e0%a7%8b-%e0%a6%a8%e0%a6%be-%e0%a6%ac/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "23cf5d3e3df3251b702b2b47b4dfbb75"
+    },
+    {
       "title": "যশোরে জুলাই স্মৃতিস্তম্ভে দু/র্বৃ/ত্তদের অ/গ্নি/সংযোগ ও ভা/ঙ/চুর | Fire At July Monument - United News of Bangladesh",
       "summary": "যশোরে জুলাই স্মৃতিস্তম্ভে দু/র্বৃ/ত্তদের অ/গ্নি/সংযোগ ও ভা/ঙ/চুর | Fire At July Monument United News of Bangladesh",
       "link": "https://unb.com.bd/video/10460/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%9C%E0%A7%81%E0%A6%B2%E0%A6%BE%E0%A6%87-%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AE%E0%A7%8D%E0%A6%AD%E0%A7%87-%E0%A6%A6%E0%A7%81-%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83-%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%85-%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%93-%E0%A6%AD%E0%A6%BE-%E0%A6%99-%E0%A6%9A%E0%A7%81%E0%A6%B0---Fire-At-July-Monument---UNB",
@@ -1656,6 +1687,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "d65aa6adbdc5c1a41bb37ccea99eebc8"
+    },
+    {
+      "title": "যশোরে পুলিশের ওপর বো/মা হা/ম/লা ও গু/লি, ডিবির এসআই নি/হ/ত; আহত ৭ | SI Babla Das | Attack | UNB - United News of Bangladesh",
+      "summary": "যশোরে পুলিশের ওপর বো/মা হা/ম/লা ও গু/লি, ডিবির এসআই নি/হ/ত; আহত ৭ | SI Babla Das | Attack | UNB United News of Bangladesh",
+      "link": "https://unb.com.bd/video/10461/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%AC%E0%A7%8B-%E0%A6%AE%E0%A6%BE-%E0%A6%B9%E0%A6%BE-%E0%A6%AE-%E0%A6%B2%E0%A6%BE-%E0%A6%93-%E0%A6%97%E0%A7%81-%E0%A6%B2%E0%A6%BF,-%E0%A6%A1%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%8F%E0%A6%B8%E0%A6%86%E0%A6%87-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4;-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AD---SI-Babla-Das---Attack---UNB",
+      "publisherUrl": "https://unb.com.bd/video/10461/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%AC%E0%A7%8B-%E0%A6%AE%E0%A6%BE-%E0%A6%B9%E0%A6%BE-%E0%A6%AE-%E0%A6%B2%E0%A6%BE-%E0%A6%93-%E0%A6%97%E0%A7%81-%E0%A6%B2%E0%A6%BF,-%E0%A6%A1%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%8F%E0%A6%B8%E0%A6%86%E0%A6%87-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4;-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AD---SI-Babla-Das---Attack---UNB",
+      "publishedAt": "2026-12-28T06:12:00+00:00",
+      "source": "UNB",
+      "publisherName": "UNB",
+      "sourceEvidence": [
+        "UNB"
+      ],
+      "sourceLinks": [
+        {
+          "name": "UNB",
+          "url": "https://unb.com.bd/video/10461/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%AC%E0%A7%8B-%E0%A6%AE%E0%A6%BE-%E0%A6%B9%E0%A6%BE-%E0%A6%AE-%E0%A6%B2%E0%A6%BE-%E0%A6%93-%E0%A6%97%E0%A7%81-%E0%A6%B2%E0%A6%BF,-%E0%A6%A1%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%8F%E0%A6%B8%E0%A6%86%E0%A6%87-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4;-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AD---SI-Babla-Das---Attack---UNB"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "UNB",
+          "title": "যশোরে পুলিশের ওপর বো/মা হা/ম/লা ও গু/লি, ডিবির এসআই নি/হ/ত; আহত ৭ | SI Babla Das | Attack | UNB - United News of Bangladesh",
+          "summary": "যশোরে পুলিশের ওপর বো/মা হা/ম/লা ও গু/লি, ডিবির এসআই নি/হ/ত; আহত ৭ | SI Babla Das | Attack | UNB United News of Bangladesh",
+          "url": "https://unb.com.bd/video/10461/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%AC%E0%A7%8B-%E0%A6%AE%E0%A6%BE-%E0%A6%B9%E0%A6%BE-%E0%A6%AE-%E0%A6%B2%E0%A6%BE-%E0%A6%93-%E0%A6%97%E0%A7%81-%E0%A6%B2%E0%A6%BF,-%E0%A6%A1%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%8F%E0%A6%B8%E0%A6%86%E0%A6%87-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4;-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AD---SI-Babla-Das---Attack---UNB"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "ed79b6fbca2531f215eb13a23632727f"
     },
     {
       "title": "সহিংসতার পর যশোর শহরে কঠোর নিরাপত্তা, গুরুত্বপূর্ণ মোড়ে সেনা টহল",
@@ -1720,37 +1782,6 @@
       "alertEventId": "2489f48a29710d297b82ebf2fb7e6569"
     },
     {
-      "title": "গাজীপুরে মহাসড়ক অবরোধ করে আ.লীগের বিক্ষোভ, অগ্নিসংযোগ - dhakapost.com",
-      "summary": "গাজীপুরে মহাসড়ক অবরোধ করে আ.লীগের বিক্ষোভ, অগ্নিসংযোগ dhakapost.com",
-      "link": "https://www.dhakapost.com/country/508581",
-      "publisherUrl": "https://www.dhakapost.com/country/508581",
-      "publishedAt": "2026-12-28T04:41:27+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/508581"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "গাজীপুরে মহাসড়ক অবরোধ করে আ.লীগের বিক্ষোভ, অগ্নিসংযোগ - dhakapost.com",
-          "summary": "গাজীপুরে মহাসড়ক অবরোধ করে আ.লীগের বিক্ষোভ, অগ্নিসংযোগ dhakapost.com",
-          "url": "https://www.dhakapost.com/country/508581"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "66efd57cb3c231fc4d3016110c511b3d"
-    },
-    {
       "title": "রিয়াদে হুতিদের হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ - SAMAKAL",
       "summary": "রিয়াদে হুতিদের হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ SAMAKAL",
       "link": "https://samakal.com/bangladesh/article/390484/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%AA",
@@ -1780,48 +1811,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "ebe03425fbef83b86cbbe02ec4ea6472"
-    },
-    {
-      "title": "দফায় দফায় ককটেল বিস্ফোরণে উত্তপ্ত বেনাপোল, সীমান্তে কড়া নজরদারি - dhakapost.com",
-      "summary": "দফায় দফায় ককটেল বিস্ফোরণে উত্তপ্ত বেনাপোল, সীমান্তে কড়া নজরদারি dhakapost.com",
-      "link": "https://www.dhakapost.com/national/508561",
-      "publisherUrl": "https://www.dhakapost.com/national/508561",
-      "publishedAt": "2026-12-28T02:46:12+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com",
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/national/508561"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115734/%E0%A6%AC%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%AA%E0%A7%8B%E0%A6%B2%E0%A7%87-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3-%E0%A6%86%E0%A6%A4%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A7%87"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "দফায় দফায় ককটেল বিস্ফোরণে উত্তপ্ত বেনাপোল, সীমান্তে কড়া নজরদারি - dhakapost.com",
-          "summary": "দফায় দফায় ককটেল বিস্ফোরণে উত্তপ্ত বেনাপোল, সীমান্তে কড়া নজরদারি dhakapost.com",
-          "url": "https://www.dhakapost.com/national/508561"
-        },
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "বেনাপোলে দফায় দফায় ককটেল বিস্ফোরণ - Dhaka Tribune Bangla",
-          "summary": "বেনাপোলে দফায় দফায় ককটেল বিস্ফোরণ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115734/%E0%A6%AC%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%AA%E0%A7%8B%E0%A6%B2%E0%A7%87-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3-%E0%A6%86%E0%A6%A4%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A7%87"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "04010479caecc12e41dedbcca7c17cea"
     },
     {
       "title": "চট্টগ্রাম বিশ্ববিদ্যালয়ের রেলক্রসিংয়ে ছাত্রদল-নিষিদ্ধ ছাত্রলীগ সংঘর্ষ, নিহত ২ - Ajker Patrika",
@@ -1892,68 +1881,6 @@
       "alertEventId": "b1cb042588a417de5f5df3efe4901a54"
     },
     {
-      "title": "বিস্ফোরণে রণক্ষেত্র যশোর, গুলিবিদ্ধ ১৭ - dhakapost.com",
-      "summary": "বিস্ফোরণে রণক্ষেত্র যশোর, গুলিবিদ্ধ ১৭ dhakapost.com",
-      "link": "https://www.dhakapost.com/country/508539",
-      "publisherUrl": "https://www.dhakapost.com/country/508539",
-      "publishedAt": "2026-12-27T19:49:08+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/508539"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "বিস্ফোরণে রণক্ষেত্র যশোর, গুলিবিদ্ধ ১৭ - dhakapost.com",
-          "summary": "বিস্ফোরণে রণক্ষেত্র যশোর, গুলিবিদ্ধ ১৭ dhakapost.com",
-          "url": "https://www.dhakapost.com/country/508539"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b3cd42fb5a3ef868b61269bd629ef43e"
-    },
-    {
-      "title": "কাফরুলে দাঁড়িয়ে থাকা বাসে আগুন, ২ ইউনিটের চেষ্টায় নিয়ন্ত্রণে - dhakapost.com",
-      "summary": "কাফরুলে দাঁড়িয়ে থাকা বাসে আগুন, ২ ইউনিটের চেষ্টায় নিয়ন্ত্রণে dhakapost.com",
-      "link": "https://www.dhakapost.com/national/508531",
-      "publisherUrl": "https://www.dhakapost.com/national/508531",
-      "publishedAt": "2026-12-27T17:59:16+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/national/508531"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "কাফরুলে দাঁড়িয়ে থাকা বাসে আগুন, ২ ইউনিটের চেষ্টায় নিয়ন্ত্রণে - dhakapost.com",
-          "summary": "কাফরুলে দাঁড়িয়ে থাকা বাসে আগুন, ২ ইউনিটের চেষ্টায় নিয়ন্ত্রণে dhakapost.com",
-          "url": "https://www.dhakapost.com/national/508531"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "2dc15cd3be362475861df09def9bbc2d"
-    },
-    {
       "title": "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের হামলায় পুলিশের এসআই নিহত - Jamuna Television",
       "summary": "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের হামলায় পুলিশের এসআই নিহত Jamuna Television",
       "link": "https://www.jamuna.tv/all-bangladesh/670481",
@@ -2016,37 +1943,6 @@
       "alertEventId": "cd770f7bbac3d5a14c0db8de139cc7d7"
     },
     {
-      "title": "পুলিশের গাড়িতে আগুন ও এসআইকে গুলি, দিনভর উত্তপ্ত চট্টগ্রাম - dhakapost.com",
-      "summary": "পুলিশের গাড়িতে আগুন ও এসআইকে গুলি, দিনভর উত্তপ্ত চট্টগ্রাম dhakapost.com",
-      "link": "https://www.dhakapost.com/national/508476",
-      "publisherUrl": "https://www.dhakapost.com/national/508476",
-      "publishedAt": "2026-12-27T14:02:25+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/national/508476"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "পুলিশের গাড়িতে আগুন ও এসআইকে গুলি, দিনভর উত্তপ্ত চট্টগ্রাম - dhakapost.com",
-          "summary": "পুলিশের গাড়িতে আগুন ও এসআইকে গুলি, দিনভর উত্তপ্ত চট্টগ্রাম dhakapost.com",
-          "url": "https://www.dhakapost.com/national/508476"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "954ab3b99f265feb1a47fe3c6b457cb1"
-    },
-    {
       "title": "যশোরে কার্যক্রম নিষিদ্ধ আ.লীগের গুলিতে পুলিশের এসআই নিহত - ডেইলি সান বাংলা",
       "summary": "যশোরে কার্যক্রম নিষিদ্ধ আ.লীগের গুলিতে পুলিশের এসআই নিহত ডেইলি সান বাংলা",
       "link": "https://bangla.daily-sun.com/bangladesh/65139",
@@ -2107,68 +2003,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "5582575a6e160c1b3a2983bce42431ff"
-    },
-    {
-      "title": "চট্টগ্রামে এমপির গাড়িবহরে কার্যক্রম নিষিদ্ধ আ.লীগের হামলা, ওসির গাড়ি ভাঙচুর - ডেইলি সান বাংলা",
-      "summary": "চট্টগ্রামে এমপির গাড়িবহরে কার্যক্রম নিষিদ্ধ আ.লীগের হামলা, ওসির গাড়ি ভাঙচুর ডেইলি সান বাংলা",
-      "link": "https://bangla.daily-sun.com/bangladesh/65130",
-      "publisherUrl": "https://bangla.daily-sun.com/bangladesh/65130",
-      "publishedAt": "2026-12-27T13:06:35+00:00",
-      "source": "ডেইলি সান বাংলা",
-      "publisherName": "ডেইলি সান বাংলা",
-      "sourceEvidence": [
-        "ডেইলি সান বাংলা"
-      ],
-      "sourceLinks": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/65130"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "ডেইলি সান বাংলা",
-          "title": "চট্টগ্রামে এমপির গাড়িবহরে কার্যক্রম নিষিদ্ধ আ.লীগের হামলা, ওসির গাড়ি ভাঙচুর - ডেইলি সান বাংলা",
-          "summary": "চট্টগ্রামে এমপির গাড়িবহরে কার্যক্রম নিষিদ্ধ আ.লীগের হামলা, ওসির গাড়ি ভাঙচুর ডেইলি সান বাংলা",
-          "url": "https://bangla.daily-sun.com/bangladesh/65130"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "2de1d8b3d675aea8db690c4345c9b86d"
-    },
-    {
-      "title": "বায়েজিদে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে হামলা, পুলিশ কর্মকর্তা গুলিবিদ্ধ",
-      "summary": "চট্টগ্রাম নগরের নতুনপাড়া এলাকায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের ছোড়া গুলিতে পুলিশের এক উপপরিদর্শক (এসআই) আহত হয়েছে। গুলিবিদ্ধ অবস্থায় তাঁকে চট্টগ্রাম মেডিকেল কলেজ হাসপাতালে ভর্তি করা হয়েছে। আজ রোববার বেলা তিনটার দিকে এ ঘটনা ঘটে। আহত এসআইয়ের নাম আরিফুল ইসলাম। তিনি বায়েজিদ বোস্তামী থানায় সেকেন্ড অফিসার হিসেবে কর্মরত রয়েছেন। পুলিশ ও জাতীয় নাগরিক পার্টির (এনসিপি) […] The post বায়েজিদে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে হামলা, পুলিশ কর্মকর্তা গুলিবিদ্ধ appeared first on চট্টগ্রাম নিউজ .",
-      "link": "https://chattogramnews.com/archives/163148",
-      "publisherUrl": "https://chattogramnews.com/archives/163148",
-      "publishedAt": "2026-12-27T13:02:37+00:00",
-      "source": "Chattogram News",
-      "publisherName": "Chattogram News",
-      "sourceEvidence": [
-        "Chattogram News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chattogram News",
-          "url": "https://chattogramnews.com/archives/163148"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chattogram News",
-          "title": "বায়েজিদে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে হামলা, পুলিশ কর্মকর্তা গুলিবিদ্ধ",
-          "summary": "চট্টগ্রাম নগরের নতুনপাড়া এলাকায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের ছোড়া গুলিতে পুলিশের এক উপপরিদর্শক (এসআই) আহত হয়েছে। গুলিবিদ্ধ অবস্থায় তাঁকে চট্টগ্রাম মেডিকেল কলেজ হাসপাতালে ভর্তি করা হয়েছে। আজ রোববার বেলা তিনটার দিকে এ ঘটনা ঘটে। আহত এসআইয়ের নাম আরিফুল ইসলাম। তিনি বায়েজিদ বোস্তামী থানায় সেকেন্ড অফিসার হিসেবে কর্মরত রয়েছেন। পুলিশ ও জাতীয় নাগরিক পার্টির (এনসিপি) […] The post বায়েজিদে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে হামলা, পুলিশ কর্মকর্তা গুলিবিদ্ধ appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/163148"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "9ae7347d78b08ffb8d0f9bcd92a7605d"
     }
   ]
 }
