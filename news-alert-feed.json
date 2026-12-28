@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-28T19:55:59.174461+00:00",
-  "updatedAt": "2026-12-28T19:55:59.174461+00:00",
+  "generatedAt": "2026-12-28T20:10:59.462217+00:00",
+  "updatedAt": "2026-12-28T20:10:59.462217+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 7,
+  "healthySourceCount": 51,
+  "failedSourceCount": 4,
+  "directHealthySourceCount": 18,
+  "fallbackHealthySourceCount": 33,
+  "directFailedSourceCount": 37,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 12,
+      "fallbackItems": 11,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -317,9 +317,24 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
+    },
+    {
+      "name": "Channel 24",
+      "domain": "channel24bd.tv",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -328,21 +343,6 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
-    },
-    {
-      "name": "Channel 24",
-      "domain": "channel24bd.tv",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV",
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ajker Patrika",
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Post",
@@ -648,16 +648,16 @@
       "name": "GDACS",
       "domain": "gdacs.org",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error timed out>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "USGS Earthquake Feed",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 45,
+  "candidateCount": 44,
   "alertItems": [
     {
       "title": "কুষ্টিয়া জেলা কারাগারে বন্দিদের আকস্মিক বিশৃঙ্খলা ও অগ্নিসংযোগ | Kushtia | Independent TV",
@@ -1384,6 +1384,37 @@
       "alertEventId": "071260e3d5eba94c2055731b1903c920"
     },
     {
+      "title": "সিলেটে ব্যবসাপ্রতিষ্ঠানে আগুন, ক্ষয়ক্ষতি কোটি টাকা|1344690 - bd-pratidin.com",
+      "summary": "সিলেটে ব্যবসাপ্রতিষ্ঠানে আগুন, ক্ষয়ক্ষতি কোটি টাকা|1344690 bd-pratidin.com",
+      "link": "https://www.bd-pratidin.com/printnews/1344690",
+      "publisherUrl": "https://www.bd-pratidin.com/printnews/1344690",
+      "publishedAt": "2026-12-28T12:57:00+00:00",
+      "source": "bd-pratidin.com",
+      "publisherName": "bd-pratidin.com",
+      "sourceEvidence": [
+        "bd-pratidin.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/printnews/1344690"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "bd-pratidin.com",
+          "title": "সিলেটে ব্যবসাপ্রতিষ্ঠানে আগুন, ক্ষয়ক্ষতি কোটি টাকা|1344690 - bd-pratidin.com",
+          "summary": "সিলেটে ব্যবসাপ্রতিষ্ঠানে আগুন, ক্ষয়ক্ষতি কোটি টাকা|1344690 bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/printnews/1344690"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b0880b60d994835c18edc1c4dcf2acf5"
+    },
+    {
       "title": "কালনা সেতুতে দফায় দফায় সংঘর্ষ, নিহত বেড়ে ৬ - Dhaka Tribune Bangla",
       "summary": "কালনা সেতুতে দফায় দফায় সংঘর্ষ, নিহত বেড়ে ৬ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115773/%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%81%E0%A6%A4%E0%A7%87-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A7%AC",
@@ -1413,37 +1444,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "2c7d4e2676340cc9ac8930af11f49090"
-    },
-    {
-      "title": "গোপালগঞ্জ ও নড়াইলের কালনা সেতুতে ভয়াবহ সংঘর্ষ, নিহত বেড়ে ৫ - Channel 24",
-      "summary": "গোপালগঞ্জ ও নড়াইলের কালনা সেতুতে ভয়াবহ সংঘর্ষ, নিহত বেড়ে ৫ Channel 24",
-      "link": "https://www.channel24bd.tv/countries/article/367664/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%93-%E0%A6%A8%E0%A7%9C%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%81%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%AB",
-      "publisherUrl": "https://www.channel24bd.tv/countries/article/367664/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%93-%E0%A6%A8%E0%A7%9C%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%81%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%AB",
-      "publishedAt": "2026-12-28T12:44:00+00:00",
-      "source": "Channel 24",
-      "publisherName": "Channel 24",
-      "sourceEvidence": [
-        "Channel 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/367664/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%93-%E0%A6%A8%E0%A7%9C%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%81%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%AB"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Channel 24",
-          "title": "গোপালগঞ্জ ও নড়াইলের কালনা সেতুতে ভয়াবহ সংঘর্ষ, নিহত বেড়ে ৫ - Channel 24",
-          "summary": "গোপালগঞ্জ ও নড়াইলের কালনা সেতুতে ভয়াবহ সংঘর্ষ, নিহত বেড়ে ৫ Channel 24",
-          "url": "https://www.channel24bd.tv/countries/article/367664/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%93-%E0%A6%A8%E0%A7%9C%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%81%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%AB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "cc647fbe8d01449ad5e9cd43e61298e0"
     },
     {
       "title": "কক্সবাজারে গুলিতে তাঁতী দলের নেতা নিহত|1344681 - bd-pratidin.com",
@@ -1756,48 +1756,6 @@
       "alertEventId": "1276fc0a26eab90c4dcaf55c1cd6bdce"
     },
     {
-      "title": "বাংলাদেশে ‘ককটেল’ নিয়ে মার্কিন নাগরিকদের সতর্ক করলো দূতাবাস - The Daily Ittefaq",
-      "summary": "বাংলাদেশে ‘ককটেল’ নিয়ে মার্কিন নাগরিকদের সতর্ক করলো দূতাবাস The Daily Ittefaq",
-      "link": "https://www.ittefaq.com.bd/828634/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E2%80%98%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2%E2%80%99-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%A8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95",
-      "publisherUrl": "https://www.ittefaq.com.bd/828634/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E2%80%98%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2%E2%80%99-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%A8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95",
-      "publishedAt": "2026-12-28T08:32:45+00:00",
-      "source": "The Daily Ittefaq",
-      "publisherName": "The Daily Ittefaq",
-      "sourceEvidence": [
-        "The Daily Ittefaq",
-        "bdnews24.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828634/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E2%80%98%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2%E2%80%99-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%A8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95"
-        },
-        {
-          "name": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/m0b7alva3q"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "The Daily Ittefaq",
-          "title": "বাংলাদেশে ‘ককটেল’ নিয়ে মার্কিন নাগরিকদের সতর্ক করলো দূতাবাস - The Daily Ittefaq",
-          "summary": "বাংলাদেশে ‘ককটেল’ নিয়ে মার্কিন নাগরিকদের সতর্ক করলো দূতাবাস The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828634/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E2%80%98%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2%E2%80%99-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%A8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95"
-        },
-        {
-          "name": "bdnews24.com",
-          "title": "‘ককটেল’ নিয়ে বাংলাদেশে থাকা নাগরিকদের সতর্ক করল মার্কিন দূতাবাস - bdnews24.com",
-          "summary": "‘ককটেল’ নিয়ে বাংলাদেশে থাকা নাগরিকদের সতর্ক করল মার্কিন দূতাবাস bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/m0b7alva3q"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "dd7f4c2e00ae783e5116a25dac01ab73"
-    },
-    {
       "title": "কিশোরগঞ্জে আ.লীগ-বিএনপি সং/ঘ/র্ষ, ১০ বিএনপি নেতাকর্মী গু/লি/বিদ্ধ | BNP | Awami League | Clash | UNB - United News of Bangladesh",
       "summary": "কিশোরগঞ্জে আ.লীগ-বিএনপি সং/ঘ/র্ষ, ১০ বিএনপি নেতাকর্মী গু/লি/বিদ্ধ | BNP | Awami League | Clash | UNB United News of Bangladesh",
       "link": "https://unb.com.bd/video/10463/%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86.%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%B8%E0%A6%82-%E0%A6%98-%E0%A6%B0%E0%A7%8D%E0%A6%B7,-%E0%A7%A7%E0%A7%A6-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80-%E0%A6%97%E0%A7%81-%E0%A6%B2%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7---BNP---Awami-League---Clash---UNB",
@@ -1827,6 +1785,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "44d86660c22551f1a3c8ba9bae5f80af"
+    },
+    {
+      "title": "‘ককটেল’ নিয়ে বাংলাদেশে থাকা নাগরিকদের সতর্ক করল মার্কিন দূতাবাস - bdnews24.com",
+      "summary": "‘ককটেল’ নিয়ে বাংলাদেশে থাকা নাগরিকদের সতর্ক করল মার্কিন দূতাবাস bdnews24.com",
+      "link": "https://bangla.bdnews24.com/bangladesh/m0b7alva3q",
+      "publisherUrl": "https://bangla.bdnews24.com/bangladesh/m0b7alva3q",
+      "publishedAt": "2026-12-28T06:57:00+00:00",
+      "source": "bdnews24.com",
+      "publisherName": "bdnews24.com",
+      "sourceEvidence": [
+        "bdnews24.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/bangladesh/m0b7alva3q"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "bdnews24.com",
+          "title": "‘ককটেল’ নিয়ে বাংলাদেশে থাকা নাগরিকদের সতর্ক করল মার্কিন দূতাবাস - bdnews24.com",
+          "summary": "‘ককটেল’ নিয়ে বাংলাদেশে থাকা নাগরিকদের সতর্ক করল মার্কিন দূতাবাস bdnews24.com",
+          "url": "https://bangla.bdnews24.com/bangladesh/m0b7alva3q"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "dd7f4c2e00ae783e5116a25dac01ab73"
     },
     {
       "title": "পুলিশের ওপর হামলা কোনোভাবেই বরদাশত করা হবে না : আইজিপি | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
