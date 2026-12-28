@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-28T10:30:52.655853+00:00",
-  "updatedAt": "2026-12-28T10:30:52.655853+00:00",
+  "generatedAt": "2026-12-28T10:45:59.767813+00:00",
+  "updatedAt": "2026-12-28T10:45:59.767813+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 51,
-  "failedSourceCount": 4,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
   "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 32,
+  "fallbackHealthySourceCount": 34,
   "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 32,
-  "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 7,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Daily Observer",
@@ -212,32 +212,32 @@
     {
       "name": "BSS",
       "domain": "bssnews.net",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "UNB",
       "domain": "unb.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 26,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Risingbd",
@@ -392,17 +392,17 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bhorer Kagoj",
@@ -467,17 +467,17 @@
     {
       "name": "Ajker Patrika",
       "domain": "ajkerpatrika.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Manab Zamin",
@@ -512,17 +512,17 @@
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Janakantha",
@@ -843,6 +843,100 @@
   "candidateCount": 32,
   "alertItems": [
     {
+      "title": "নাটোরে কার্যক্রম নিষিদ্ধ আ’লীগ-বিএনপি সংঘর্ষ, গুলিবিদ্ধ ৫",
+      "summary": "নাটোরের লালপুরে আওয়ামী লীগ, বিএনপি ও পুলিশের মধ্যে উত্তেজনা ও সংঘর্ষের ঘটনা ঘটেছে। এসময় ককটেল বিস্ফোরণ, কয়েক রাউন্ড গুলিবর্ষণ...",
+      "link": "https://www.jagonews24.com/country/news/1194852",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1194852",
+      "publishedAt": "2026-12-28T10:38:21+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1194852"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "নাটোরে কার্যক্রম নিষিদ্ধ আ’লীগ-বিএনপি সংঘর্ষ, গুলিবিদ্ধ ৫",
+          "summary": "নাটোরের লালপুরে আওয়ামী লীগ, বিএনপি ও পুলিশের মধ্যে উত্তেজনা ও সংঘর্ষের ঘটনা ঘটেছে। এসময় ককটেল বিস্ফোরণ, কয়েক রাউন্ড গুলিবর্ষণ...",
+          "url": "https://www.jagonews24.com/country/news/1194852"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "885fd059b120cc07e1f453caebb611aa"
+    },
+    {
+      "title": "গাজীপুরে আওয়ামী লীগের সঙ্গে সংঘর্ষে বিএনপি কর্মী নিহত, গুলিবিদ্ধ ১ পুলিশ - Dhaka Tribune Bangla",
+      "summary": "গাজীপুরে আওয়ামী লীগের সঙ্গে সংঘর্ষে বিএনপি কর্মী নিহত, গুলিবিদ্ধ ১ পুলিশ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115763/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115763/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80",
+      "publishedAt": "2026-12-28T10:38:19+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115763/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "গাজীপুরে আওয়ামী লীগের সঙ্গে সংঘর্ষে বিএনপি কর্মী নিহত, গুলিবিদ্ধ ১ পুলিশ - Dhaka Tribune Bangla",
+          "summary": "গাজীপুরে আওয়ামী লীগের সঙ্গে সংঘর্ষে বিএনপি কর্মী নিহত, গুলিবিদ্ধ ১ পুলিশ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115763/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "a32050f515d316d5739957abcc0b672b"
+    },
+    {
+      "title": "উখিয়া-টেকনাফে ব্যাপক সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, এনসিপি নেতার বাড়িতে আগুন",
+      "summary": "কক্সবাজারের টেকনাফ ও উখিয়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে বিএনপি-জামায়াতের নেতা-কর্মী ও প্রশাসনের দফায় দফায় সংঘর্ষ হয়েছে। শেখ হাসিনার আগমন ঘিরে আওয়ামী লীগের মিছিলকে কেন্দ্র করে এ সংঘর্ষ বাধে। ত্রিমুখী এই সংঘাতে ব্যাপক সহিংসতার ঘটনা ঘটে। এ সময় দুই উপজেলা বিএনপির কার্যালয় ও টেকনাফের শাপলা চত্বরের ট্রাফিক বক্সে ভাঙচুর করা হয়। টেকনাফের হ্নীলা ইউনিয়নে […] The post উখিয়া-টেকনাফে ব্যাপক সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, এনসিপি নেতার বাড়িতে আগুন appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/ukhiya-teknaf-awami-league-bnp-clash/",
+      "publisherUrl": "https://dainikazadi.net/ukhiya-teknaf-awami-league-bnp-clash/",
+      "publishedAt": "2026-12-28T10:34:26+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/ukhiya-teknaf-awami-league-bnp-clash/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "উখিয়া-টেকনাফে ব্যাপক সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, এনসিপি নেতার বাড়িতে আগুন",
+          "summary": "কক্সবাজারের টেকনাফ ও উখিয়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে বিএনপি-জামায়াতের নেতা-কর্মী ও প্রশাসনের দফায় দফায় সংঘর্ষ হয়েছে। শেখ হাসিনার আগমন ঘিরে আওয়ামী লীগের মিছিলকে কেন্দ্র করে এ সংঘর্ষ বাধে। ত্রিমুখী এই সংঘাতে ব্যাপক সহিংসতার ঘটনা ঘটে। এ সময় দুই উপজেলা বিএনপির কার্যালয় ও টেকনাফের শাপলা চত্বরের ট্রাফিক বক্সে ভাঙচুর করা হয়। টেকনাফের হ্নীলা ইউনিয়নে […] The post উখিয়া-টেকনাফে ব্যাপক সংঘর্ষ, বিএনপি কার্যালয় ভাঙচুর, এনসিপি নেতার বাড়িতে আগুন appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/ukhiya-teknaf-awami-league-bnp-clash/",
+          "locationText": "উখিয়া উপজেলা, টেকনাফ মডেল থানার"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "b43365eef7cbdd520697adfa90194191"
+    },
+    {
       "title": "আ’লীগ নেতাকর্মীদের ধাওয়া করার সময় বাসচাপায় যুবদল নেতা নিহত",
       "summary": "চট্টগ্রামের মিরসরাইয়ে সড়ক দুর্ঘটনায় নাছির উদ্দিন (৩২) নামে এক যুবদল নেতা নিহত হয়েছেন। এ ঘটনায় যুবদল ও স্বেচ্ছাসেবক দলের আরও ...",
       "link": "https://www.jagonews24.com/country/news/1194846",
@@ -874,20 +968,20 @@
       "alertEventId": "53867c95a8b7deb5d3a4baa3ff7dff12"
     },
     {
-      "title": "কারাগারে ‘জয় বাংলা’ স্লোগান দিয়ে বন্দিদের বিক্ষোভ, দু’শতাধিক গুলিবর্ষণ",
-      "summary": "কুষ্টিয়া জেলা কারাগারে বন্দিদের বিক্ষোভ, অগ্নিসংযোগ ও জেল ভেঙে পালানোর চেষ্টার ঘটনা ঘটেছে। এসময় কারাগার থেকে বেশ কয়েকজন...",
-      "link": "https://www.jagonews24.com/country/news/1194841",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1194841",
-      "publishedAt": "2026-12-28T10:22:28+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
+      "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
+      "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক কালের কণ্ঠ",
+      "link": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665",
+      "publisherUrl": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665",
+      "publishedAt": "2026-12-28T10:26:48+00:00",
+      "source": "কালের কণ্ঠ",
+      "publisherName": "কালের কণ্ঠ",
       "sourceEvidence": [
-        "Jago News 24"
+        "কালের কণ্ঠ"
       ],
       "sourceLinks": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1194841"
+          "name": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665"
         }
       ],
       "category": "Bangladesh",
@@ -895,21 +989,21 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Jago News 24",
-          "title": "কারাগারে ‘জয় বাংলা’ স্লোগান দিয়ে বন্দিদের বিক্ষোভ, দু’শতাধিক গুলিবর্ষণ",
-          "summary": "কুষ্টিয়া জেলা কারাগারে বন্দিদের বিক্ষোভ, অগ্নিসংযোগ ও জেল ভেঙে পালানোর চেষ্টার ঘটনা ঘটেছে। এসময় কারাগার থেকে বেশ কয়েকজন...",
-          "url": "https://www.jagonews24.com/country/news/1194841"
+          "name": "কালের কণ্ঠ",
+          "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
+          "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "5c95d4aa58701fd60f2c2c73da216827"
+      "alertEventId": "1276fc0a26eab90c4dcaf55c1cd6bdce"
     },
     {
-      "title": "আ’লীগ-বিএনপির সংঘর্ষ, পুলিশ সুপার আহত",
-      "summary": "কিশোরগঞ্জের হোসেনপুরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও বিএনপির নেতাকর্মীদের মধ্যে সংঘর্ষ নিয়ন্ত্রণে গিয়ে ইটের আঘাতে আহত হয়েছেন...",
-      "link": "https://www.jagonews24.com/country/news/1194839",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1194839",
-      "publishedAt": "2026-12-28T10:18:29+00:00",
+      "title": "কিশোরগঞ্জে আ’লীগ-বিএনপি নেতাকর্মীদের মধ্যে দফায় দফায় সংঘর্ষ, নিহত ১",
+      "summary": "কিশোরগঞ্জে আ’লীগ-বিএনপি নেতাকর্মীদের মধ্যে দফায় দফায় সংঘর্ষ, নিহত ১",
+      "link": "https://www.jagonews24.com/country/news/1194836",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1194836",
+      "publishedAt": "2026-12-28T10:14:09+00:00",
       "source": "Jago News 24",
       "publisherName": "Jago News 24",
       "sourceEvidence": [
@@ -918,7 +1012,7 @@
       "sourceLinks": [
         {
           "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1194839"
+          "url": "https://www.jagonews24.com/country/news/1194836"
         }
       ],
       "category": "Bangladesh",
@@ -927,14 +1021,8 @@
       "sourceStories": [
         {
           "name": "Jago News 24",
-          "title": "আ’লীগ-বিএনপির সংঘর্ষ, পুলিশ সুপার আহত",
-          "summary": "কিশোরগঞ্জের হোসেনপুরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও বিএনপির নেতাকর্মীদের মধ্যে সংঘর্ষ নিয়ন্ত্রণে গিয়ে ইটের আঘাতে আহত হয়েছেন...",
-          "url": "https://www.jagonews24.com/country/news/1194839"
-        },
-        {
-          "name": "Jago News 24",
           "title": "কিশোরগঞ্জে আ’লীগ-বিএনপি নেতাকর্মীদের মধ্যে দফায় দফায় সংঘর্ষ, নিহত ১",
-          "summary": "কিশোরগঞ্জের হোসেনপুরে কার্যক্রম নিষিদ্ধ আ’লীগ ও বিএনপি নেতাকর্মীদের মধ্যে দফায় দফায় সংঘর্ষের ঘটনা ঘটেছে। এতে সবুজ মিয়া (৬০) নামে...",
+          "summary": "কিশোরগঞ্জে আ’লীগ-বিএনপি নেতাকর্মীদের মধ্যে দফায় দফায় সংঘর্ষ, নিহত ১",
           "url": "https://www.jagonews24.com/country/news/1194836"
         }
       ],
@@ -1077,37 +1165,6 @@
       "alertEventId": "433e8a3eb79f45d698f5dffeb151a6be"
     },
     {
-      "title": "খাগড়াছড়িতে উপজেলা বিএনপির সভাপতির ওপর হামলা",
-      "summary": "খাগড়াছড়িতে উপজেলা বিএনপির সভাপতির ওপর হামলা",
-      "link": "https://www.jagonews24.com/country/news/1194740",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1194740",
-      "publishedAt": "2026-12-28T06:45:15+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1194740"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "খাগড়াছড়িতে উপজেলা বিএনপির সভাপতির ওপর হামলা",
-          "summary": "খাগড়াছড়িতে উপজেলা বিএনপির সভাপতির ওপর হামলা",
-          "url": "https://www.jagonews24.com/country/news/1194740"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "455a1f832e870e98f29bb69140db04c2"
-    },
-    {
       "title": "কাজ শেষে বাড়ি ফেরা হলো না বৃদ্ধের, সড়কে প্রাণ গেল",
       "summary": "চাঁদপুরের মতলব উত্তরে অটোরিকশার ধাক্কায় গিয়াস উদ্দিন দেওয়ান (৬০) নামে এক বৃদ্ধ নিহত হয়েছেন। রোববার (২৭ ডিসেম্বর) দুপুর সোয়া ১টার দিকে উপজেলার ইছাখালী মদিনা জামে মসজিদের সামনে এ দুর্ঘটনা ঘটে। নিহত গিয়াস উদ্দিন দেওয়ান উপজেলার ইছাখালী গ্রামের লালু বেপারীর ছেলে। প্রত্যক্ষদর্শী আব্দুর রব জানান, দুপুরে জমিতে কাজ শেষে বাড়ি ফেরার পথে বিপরীত দিক থেকে আসা ...",
       "link": "https://chandpurtimes.com/%e0%a6%95%e0%a6%be%e0%a6%9c-%e0%a6%b6%e0%a7%87%e0%a6%b7%e0%a7%87-%e0%a6%ac%e0%a6%be%e0%a7%9c%e0%a6%bf-%e0%a6%ab%e0%a7%87%e0%a6%b0%e0%a6%be-%e0%a6%b9%e0%a6%b2%e0%a7%8b-%e0%a6%a8%e0%a6%be-%e0%a6%ac/",
@@ -1132,13 +1189,73 @@
           "name": "Chandpur Times",
           "title": "কাজ শেষে বাড়ি ফেরা হলো না বৃদ্ধের, সড়কে প্রাণ গেল",
           "summary": "চাঁদপুরের মতলব উত্তরে অটোরিকশার ধাক্কায় গিয়াস উদ্দিন দেওয়ান (৬০) নামে এক বৃদ্ধ নিহত হয়েছেন। রোববার (২৭ ডিসেম্বর) দুপুর সোয়া ১টার দিকে উপজেলার ইছাখালী মদিনা জামে মসজিদের সামনে এ দুর্ঘটনা ঘটে। নিহত গিয়াস উদ্দিন দেওয়ান উপজেলার ইছাখালী গ্রামের লালু বেপারীর ছেলে। প্রত্যক্ষদর্শী আব্দুর রব জানান, দুপুরে জমিতে কাজ শেষে বাড়ি ফেরার পথে বিপরীত দিক থেকে আসা ...",
-          "url": "https://chandpurtimes.com/%e0%a6%95%e0%a6%be%e0%a6%9c-%e0%a6%b6%e0%a7%87%e0%a6%b7%e0%a7%87-%e0%a6%ac%e0%a6%be%e0%a7%9c%e0%a6%bf-%e0%a6%ab%e0%a7%87%e0%a6%b0%e0%a6%be-%e0%a6%b9%e0%a6%b2%e0%a7%8b-%e0%a6%a8%e0%a6%be-%e0%a6%ac/",
-          "incidentDateText": "২৭ ডিসেম্বর",
-          "locationText": "গিয়াস উদ্দিন দেওয়ান উপজেলার, ইছাখালী গ্রামে, বিষয়ে মতলব উত্তর থানার"
+          "url": "https://chandpurtimes.com/%e0%a6%95%e0%a6%be%e0%a6%9c-%e0%a6%b6%e0%a7%87%e0%a6%b7%e0%a7%87-%e0%a6%ac%e0%a6%be%e0%a7%9c%e0%a6%bf-%e0%a6%ab%e0%a7%87%e0%a6%b0%e0%a6%be-%e0%a6%b9%e0%a6%b2%e0%a7%8b-%e0%a6%a8%e0%a6%be-%e0%a6%ac/"
         }
       ],
       "corroborationCount": 1,
       "alertEventId": "23cf5d3e3df3251b702b2b47b4dfbb75"
+    },
+    {
+      "title": "যশোরে জুলাই স্মৃতিস্তম্ভে দু/র্বৃ/ত্তদের অ/গ্নি/সংযোগ ও ভা/ঙ/চুর | Fire At July Monument - United News of Bangladesh",
+      "summary": "যশোরে জুলাই স্মৃতিস্তম্ভে দু/র্বৃ/ত্তদের অ/গ্নি/সংযোগ ও ভা/ঙ/চুর | Fire At July Monument United News of Bangladesh",
+      "link": "https://unb.com.bd/video/10460/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%9C%E0%A7%81%E0%A6%B2%E0%A6%BE%E0%A6%87-%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AE%E0%A7%8D%E0%A6%AD%E0%A7%87-%E0%A6%A6%E0%A7%81-%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83-%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%85-%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%93-%E0%A6%AD%E0%A6%BE-%E0%A6%99-%E0%A6%9A%E0%A7%81%E0%A6%B0---Fire-At-July-Monument---UNB",
+      "publisherUrl": "https://unb.com.bd/video/10460/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%9C%E0%A7%81%E0%A6%B2%E0%A6%BE%E0%A6%87-%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AE%E0%A7%8D%E0%A6%AD%E0%A7%87-%E0%A6%A6%E0%A7%81-%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83-%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%85-%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%93-%E0%A6%AD%E0%A6%BE-%E0%A6%99-%E0%A6%9A%E0%A7%81%E0%A6%B0---Fire-At-July-Monument---UNB",
+      "publishedAt": "2026-12-28T06:12:00+00:00",
+      "source": "UNB",
+      "publisherName": "UNB",
+      "sourceEvidence": [
+        "UNB"
+      ],
+      "sourceLinks": [
+        {
+          "name": "UNB",
+          "url": "https://unb.com.bd/video/10460/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%9C%E0%A7%81%E0%A6%B2%E0%A6%BE%E0%A6%87-%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AE%E0%A7%8D%E0%A6%AD%E0%A7%87-%E0%A6%A6%E0%A7%81-%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83-%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%85-%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%93-%E0%A6%AD%E0%A6%BE-%E0%A6%99-%E0%A6%9A%E0%A7%81%E0%A6%B0---Fire-At-July-Monument---UNB"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "UNB",
+          "title": "যশোরে জুলাই স্মৃতিস্তম্ভে দু/র্বৃ/ত্তদের অ/গ্নি/সংযোগ ও ভা/ঙ/চুর | Fire At July Monument - United News of Bangladesh",
+          "summary": "যশোরে জুলাই স্মৃতিস্তম্ভে দু/র্বৃ/ত্তদের অ/গ্নি/সংযোগ ও ভা/ঙ/চুর | Fire At July Monument United News of Bangladesh",
+          "url": "https://unb.com.bd/video/10460/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%9C%E0%A7%81%E0%A6%B2%E0%A6%BE%E0%A6%87-%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AE%E0%A7%8D%E0%A6%AD%E0%A7%87-%E0%A6%A6%E0%A7%81-%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%83-%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%85-%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%93-%E0%A6%AD%E0%A6%BE-%E0%A6%99-%E0%A6%9A%E0%A7%81%E0%A6%B0---Fire-At-July-Monument---UNB"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "d65aa6adbdc5c1a41bb37ccea99eebc8"
+    },
+    {
+      "title": "নড়াইলে বিজিবির গুলিতে নিহতের ভুয়া খবর প্রচার ভারতীয় গণমাধ্যমে : বাংলাফ্যাক্ট | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+      "summary": "নড়াইলে বিজিবির গুলিতে নিহতের ভুয়া খবর প্রচার ভারতীয় গণমাধ্যমে : বাংলাফ্যাক্ট | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
+      "link": "https://www.bssnews.net/bangla/news/373943",
+      "publisherUrl": "https://www.bssnews.net/bangla/news/373943",
+      "publishedAt": "2026-12-28T05:37:00+00:00",
+      "source": "BSS",
+      "publisherName": "BSS",
+      "sourceEvidence": [
+        "BSS"
+      ],
+      "sourceLinks": [
+        {
+          "name": "BSS",
+          "url": "https://www.bssnews.net/bangla/news/373943"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "BSS",
+          "title": "নড়াইলে বিজিবির গুলিতে নিহতের ভুয়া খবর প্রচার ভারতীয় গণমাধ্যমে : বাংলাফ্যাক্ট | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+          "summary": "নড়াইলে বিজিবির গুলিতে নিহতের ভুয়া খবর প্রচার ভারতীয় গণমাধ্যমে : বাংলাফ্যাক্ট | খবর | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
+          "url": "https://www.bssnews.net/bangla/news/373943"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "635af99a7e55e846e8fbbf2d09cd5789"
     },
     {
       "title": "পুলিশ: হাটহাজারীতে সংঘর্ষে গুলিবিদ্ধ হয়ে নিহত ২ - Dhaka Tribune Bangla",
@@ -1170,37 +1287,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "2489f48a29710d297b82ebf2fb7e6569"
-    },
-    {
-      "title": "কুমিল্লায় সাবেক অর্থমন্ত্রীর বাড়িতে আগুন, পটুয়াখালীতে ব্যবসাপ্রতিষ্ঠানে হামলা-লুটপাটের অভিযোগ",
-      "summary": "কুমিল্লায় সাবেক অর্থমন্ত্রী লোটাস কামালের গ্রামের বাড়িতে আগুন দেওয়া হয়েছে। পটুয়াখালীতে আওয়ামী লীগ নেতাদের বাড়ি ও সাবেক সংসদ সদস্যের ব্যবসাপ্রতিষ্ঠানে হামলা।",
-      "link": "https://www.prothomalo.com/bangladesh/cmer2u1jyl",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/cmer2u1jyl",
-      "publishedAt": "2026-12-28T04:55:55+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
-      "sourceEvidence": [
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/cmer2u1jyl"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "কুমিল্লায় সাবেক অর্থমন্ত্রীর বাড়িতে আগুন, পটুয়াখালীতে ব্যবসাপ্রতিষ্ঠানে হামলা-লুটপাটের অভিযোগ",
-          "summary": "কুমিল্লায় সাবেক অর্থমন্ত্রী লোটাস কামালের গ্রামের বাড়িতে আগুন দেওয়া হয়েছে। পটুয়াখালীতে আওয়ামী লীগ নেতাদের বাড়ি ও সাবেক সংসদ সদস্যের ব্যবসাপ্রতিষ্ঠানে হামলা।",
-          "url": "https://www.prothomalo.com/bangladesh/cmer2u1jyl"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "6c2404a7b295f042ac0ca7072282743d"
     },
     {
       "title": "গাজীপুরে মহাসড়ক অবরোধ করে আ.লীগের বিক্ষোভ, অগ্নিসংযোগ - dhakapost.com",
@@ -1307,42 +1393,11 @@
       "alertEventId": "04010479caecc12e41dedbcca7c17cea"
     },
     {
-      "title": "চট্টগ্রাম বিশ্ববিদ্যালয়ের রেলক্রসিংয়ে ছাত্রদল-নিষিদ্ধ ছাত্রলীগ সংঘর্ষ, নিহত ২ - Ajker Patrika",
-      "summary": "চট্টগ্রাম বিশ্ববিদ্যালয়ের রেলক্রসিংয়ে ছাত্রদল-নিষিদ্ধ ছাত্রলীগ সংঘর্ষ, নিহত ২ Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/chattogram/ajpih1507u5qz",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/chattogram/ajpih1507u5qz",
-      "publishedAt": "2026-12-28T01:42:34+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/chattogram/ajpih1507u5qz"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "চট্টগ্রাম বিশ্ববিদ্যালয়ের রেলক্রসিংয়ে ছাত্রদল-নিষিদ্ধ ছাত্রলীগ সংঘর্ষ, নিহত ২ - Ajker Patrika",
-          "summary": "চট্টগ্রাম বিশ্ববিদ্যালয়ের রেলক্রসিংয়ে ছাত্রদল-নিষিদ্ধ ছাত্রলীগ সংঘর্ষ, নিহত ২ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/chattogram/ajpih1507u5qz"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "81981e391a688dbea20605687711ad49"
-    },
-    {
-      "title": "মিরপুরে যাত্রীবাহী বাসে আগুন - Dhaka Tribune Bangla",
-      "summary": "মিরপুরে যাত্রীবাহী বাসে আগুন Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115730/%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A7%80-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115730/%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A7%80-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
-      "publishedAt": "2026-12-27T19:53:23+00:00",
+      "title": "'জয় বাংলা' স্লোগান দিয়ে হামলা, বিএনপির ইউনিয়ন সভাপতি নিহত - Dhaka Tribune Bangla",
+      "summary": "'জয় বাংলা' স্লোগান দিয়ে হামলা, বিএনপির ইউনিয়ন সভাপতি নিহত Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115733/%E0%A6%9C%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%B8%E0%A7%8D%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115733/%E0%A6%9C%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%B8%E0%A7%8D%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8",
+      "publishedAt": "2026-12-28T01:17:02+00:00",
       "source": "Dhaka Tribune Bangla",
       "publisherName": "Dhaka Tribune Bangla",
       "sourceEvidence": [
@@ -1351,13 +1406,19 @@
       "sourceLinks": [
         {
           "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115730/%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A7%80-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
+          "url": "https://bangla.dhakatribune.com/bangladesh/115733/%E0%A6%9C%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%B8%E0%A7%8D%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8"
         }
       ],
       "category": "Bangladesh",
       "alertScope": "bangladesh",
       "isBreaking": true,
       "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "'জয় বাংলা' স্লোগান দিয়ে হামলা, বিএনপির ইউনিয়ন সভাপতি নিহত - Dhaka Tribune Bangla",
+          "summary": "'জয় বাংলা' স্লোগান দিয়ে হামলা, বিএনপির ইউনিয়ন সভাপতি নিহত Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115733/%E0%A6%9C%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%B8%E0%A7%8D%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%A8"
+        },
         {
           "name": "Dhaka Tribune Bangla",
           "title": "মিরপুরে যাত্রীবাহী বাসে আগুন - Dhaka Tribune Bangla",
@@ -1460,37 +1521,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "863c7b5d377a4a24f5495101f45ac592"
-    },
-    {
-      "title": "যশোরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে সংঘর্ষে গুলিবিদ্ধ হয়ে পুলিশ কর্মকর্তা নিহত - Ajker Patrika",
-      "summary": "যশোরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে সংঘর্ষে গুলিবিদ্ধ হয়ে পুলিশ কর্মকর্তা নিহত Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/jashore/ajpq3erguhdlr",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/jashore/ajpq3erguhdlr",
-      "publishedAt": "2026-12-27T14:09:12+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/jashore/ajpq3erguhdlr"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "যশোরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে সংঘর্ষে গুলিবিদ্ধ হয়ে পুলিশ কর্মকর্তা নিহত - Ajker Patrika",
-          "summary": "যশোরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে সংঘর্ষে গুলিবিদ্ধ হয়ে পুলিশ কর্মকর্তা নিহত Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/jashore/ajpq3erguhdlr"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "cd770f7bbac3d5a14c0db8de139cc7d7"
     },
     {
       "title": "পুলিশের গাড়িতে আগুন ও এসআইকে গুলি, দিনভর উত্তপ্ত চট্টগ্রাম - dhakapost.com",
@@ -1719,37 +1749,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "4ed3df4b5d218074a9759400f3223bc8"
-    },
-    {
-      "title": "চট্টগ্রামে কার্যক্রম নিষিদ্ধ আ.লীগের মিছিল ঘিরে সংঘর্ষ, পুলিশ কর্মকর্তা গুলিবিদ্ধ - Ajker Patrika",
-      "summary": "চট্টগ্রামে কার্যক্রম নিষিদ্ধ আ.লীগের মিছিল ঘিরে সংঘর্ষ, পুলিশ কর্মকর্তা গুলিবিদ্ধ Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/chattogram/ajppkw2zz3137",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/chattogram/ajppkw2zz3137",
-      "publishedAt": "2026-12-27T12:11:05+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/chattogram/ajppkw2zz3137"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "চট্টগ্রামে কার্যক্রম নিষিদ্ধ আ.লীগের মিছিল ঘিরে সংঘর্ষ, পুলিশ কর্মকর্তা গুলিবিদ্ধ - Ajker Patrika",
-          "summary": "চট্টগ্রামে কার্যক্রম নিষিদ্ধ আ.লীগের মিছিল ঘিরে সংঘর্ষ, পুলিশ কর্মকর্তা গুলিবিদ্ধ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/chattogram/ajppkw2zz3137"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "30b3ec430cae1840f151d1586197ae65"
     }
   ]
 }
