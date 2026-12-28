@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-28T17:45:55.238826+00:00",
-  "updatedAt": "2026-12-28T17:45:55.238826+00:00",
+  "generatedAt": "2026-12-28T18:10:56.116468+00:00",
+  "updatedAt": "2026-12-28T18:10:56.116468+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 51,
-  "failedSourceCount": 4,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 31,
+  "fallbackHealthySourceCount": 35,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 31,
-  "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 6,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 27,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 15,
+      "fallbackItems": 13,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -287,17 +287,17 @@
     {
       "name": "Bangladesh Pratidin",
       "domain": "bd-pratidin.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Sun",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 11,
+      "fallbackItems": 10,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -317,24 +317,24 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
+      "directError": "The read operation timed out",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -409,7 +409,7 @@
       "domain": "bhorerkagoj.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -422,17 +422,17 @@
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Desh Rupantor",
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "The Business Post",
@@ -840,8 +840,82 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 45,
+  "candidateCount": 46,
   "alertItems": [
+    {
+      "title": "রংপুরে জাতীয় পার্টির কার্যালয়ে পেট্রোল ঢেলে অগ্নিসংযোগ | DBC NEWS",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=0RlNq8ES8qk",
+      "publisherUrl": "https://www.youtube.com/watch?v=0RlNq8ES8qk",
+      "publishedAt": "2026-12-28T18:04:22+00:00",
+      "source": "DBC News",
+      "publisherName": "DBC News",
+      "sourceEvidence": [
+        "DBC News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "DBC News · YouTube",
+          "url": "https://www.youtube.com/watch?v=0RlNq8ES8qk"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "DBC News",
+          "title": "রংপুরে জাতীয় পার্টির কার্যালয়ে পেট্রোল ঢেলে অগ্নিসংযোগ | DBC NEWS",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=0RlNq8ES8qk"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "f037d745dc4f67e12a7af7440572eef4"
+    },
+    {
+      "title": "রংপুরে জাতীয় পার্টির অফিসে অগ্নিসংযোগ - Jamuna Television",
+      "summary": "রংপুরে জাতীয় পার্টির অফিসে অগ্নিসংযোগ Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670530",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670530",
+      "publishedAt": "2026-12-28T17:56:16+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television",
+        "Jamuna TV"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670530"
+        },
+        {
+          "name": "Jamuna TV ·",
+          "url": "https://www.youtube.com/watch?v=W77Ydmpb1_Q"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "রংপুরে জাতীয় পার্টির অফিসে অগ্নিসংযোগ - Jamuna Television",
+          "summary": "রংপুরে জাতীয় পার্টির অফিসে অগ্নিসংযোগ Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670530",
+          "incidentDateText": "২৯ ডিসেম্বর ২০২৬"
+        },
+        {
+          "name": "Jamuna TV",
+          "title": "রংপুরে জাতীয় পার্টির কার্যালয়ে ভাঙচুর-অগ্নিসংযোগ | Rangpur | Jatiya Party Office | Fire | Jamuna TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=W77Ydmpb1_Q"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "7109abc0ea8567271ee63e4d64b4d70f"
+    },
     {
       "title": "যশোরে শ্রমিক ইউনিয়ন কার্যালয়ে আগুন, ২৫ মোটরসাইকেল লুট",
       "summary": "যশোরে রোববারের সহিংসতায় বিভিন্ন ব্যবসাপ্রতিষ্ঠান ও শ্রমিক ইউনিয়নের কার্যালয়ে হামলা, ভাঙচুর, অগ্নিসংযোগ এবং লুটপাটের অভিযোগ উঠেছে। রোববার রাতভর দুর্বৃত্তরা এসব তাণ্ডব চালিয়েছে। এছাড়া, একটি ব্যবসা প্রতিষ্ঠানে হামলা...",
@@ -905,37 +979,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "ca04b934ae15aad0a62e4a06fd322d63"
-    },
-    {
-      "title": "রংপুরে জাতীয় পার্টির কার্যালয়ে ভাঙচুর-অগ্নিসংযোগ | Rangpur | Jatiya Party Office | Fire | Jamuna TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=W77Ydmpb1_Q",
-      "publisherUrl": "https://www.youtube.com/watch?v=W77Ydmpb1_Q",
-      "publishedAt": "2026-12-28T16:52:20+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
-      "sourceEvidence": [
-        "Jamuna TV"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=W77Ydmpb1_Q"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna TV",
-          "title": "রংপুরে জাতীয় পার্টির কার্যালয়ে ভাঙচুর-অগ্নিসংযোগ | Rangpur | Jatiya Party Office | Fire | Jamuna TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=W77Ydmpb1_Q"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "7109abc0ea8567271ee63e4d64b4d70f"
     },
     {
       "title": "রাজশাহীতে জাপার কার্যালয়ে এনসিপির ভাঙচুর-অগ্নিসংযোগ - Risingbd.com",
@@ -1228,37 +1271,6 @@
       "alertEventId": "5a222618b7b3fa68f4afc92665050ded"
     },
     {
-      "title": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষ, নিহতের সংখ্যা বেড়ে ৭",
-      "summary": "আজ সোমবার সকাল সাড়ে ছয়টার দিকে কালনা সেতু এলাকায় এই সংঘর্ষের সূত্রপাত হয়।",
-      "link": "https://www.prothomalo.com/bangladesh/district/zz50u1rrfs",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/zz50u1rrfs",
-      "publishedAt": "2026-12-28T13:20:51+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
-      "sourceEvidence": [
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/zz50u1rrfs"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষ, নিহতের সংখ্যা বেড়ে ৭",
-          "summary": "আজ সোমবার সকাল সাড়ে ছয়টার দিকে কালনা সেতু এলাকায় এই সংঘর্ষের সূত্রপাত হয়।",
-          "url": "https://www.prothomalo.com/bangladesh/district/zz50u1rrfs"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ae0265c21fa512716f105d8c437570f7"
-    },
-    {
       "title": "ফ্যাসিস্টের ঠাঁই বাংলাদেশে নাই: আসলাম চৌধুরী",
       "summary": "দেশকে সর্বক্ষেত্রে পঙ্গু করে পলাতক হাসিনা ও তার অনুসারীরা দেশে বসে যে হামলা-খুনের রাজনীতি শুরু করেছে, তা দেশের শান্তিকামী মানুষ মেনে নেবে না। বিদেশের মাঠিতে বসে দেশে নৈরাজ্য ও বিশৃঙ্খল পরিবেশ সৃষ্টির পাঁয়তারা কঠোর হস্তে দমন করতে সরকার প্রস্তুত রয়েছে। এদেশের মুক্তিকামী, স্বাধীনচেতা জনগন পুনরায় ফ্যাসিস্টের আস্ফালন দেখতে চায় না। তাই ফ্যাসিস্টের ঠাঁই বাংলাদেশে নাই […] The post ফ্যাসিস্টের ঠাঁই বাংলাদেশে নাই: আসলাম চৌধুরী appeared first on চট্টগ্রাম নিউজ .",
       "link": "https://chattogramnews.com/archives/163204",
@@ -1439,16 +1451,10 @@
           "title": "কিশোরগঞ্জে বিভিন্ন স্থানে সংঘর্ষে নিহত ২, এসপিসহ আহত অর্ধশতাধিক",
           "summary": "কিশোরগঞ্জে বিভিন্ন স্থানে সংঘর্ষে নিহত ২, এসপিসহ আহত অর্ধশতাধিক",
           "url": "https://www.jagonews24.com/country/news/1194902"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "কিশোরগঞ্জে আ’লীগ-বিএনপি সংঘর্ষে যুবক নিহত, ওসিসহ আহত অর্ধশতাধিক",
-          "summary": "কিশোরগঞ্জে আ’লীগ-বিএনপি সংঘর্ষে যুবক নিহত, ওসিসহ আহত অর্ধশতাধিক",
-          "url": "https://www.jagonews24.com/country/news/1194894"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "50c3a3eb45a6b76b077b3b98b58cd579"
+      "alertEventId": "e94a8fb03914cd902f0c7809afb87ba7"
     },
     {
       "title": "জামালপুরে বিএনপি-আওয়ামী লীগ নেতাকর্মীদের সংঘর্ষ - Dhaka Tribune Bangla",
@@ -2057,6 +2063,43 @@
       "alertEventId": "b1cb042588a417de5f5df3efe4901a54"
     },
     {
+      "title": "কুষ্টিয়া কারাগারে আগুন দিয়ে বন্দিদের পালানোর চেষ্টা, নিহত ২ - Bonik Barta",
+      "summary": "কুষ্টিয়া কারাগারে আগুন দিয়ে বন্দিদের পালানোর চেষ্টা, নিহত ২ Bonik Barta",
+      "link": "https://bonikbarta.com/bangladesh/pMLZshv8jk3P4rRW/",
+      "publisherUrl": "https://bonikbarta.com/bangladesh/pMLZshv8jk3P4rRW/",
+      "publishedAt": "2026-12-27T22:33:00+00:00",
+      "source": "Bonik Barta",
+      "publisherName": "Bonik Barta",
+      "sourceEvidence": [
+        "Bonik Barta"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/pMLZshv8jk3P4rRW/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Bonik Barta",
+          "title": "কুষ্টিয়া কারাগারে আগুন দিয়ে বন্দিদের পালানোর চেষ্টা, নিহত ২ - Bonik Barta",
+          "summary": "কুষ্টিয়া কারাগারে আগুন দিয়ে বন্দিদের পালানোর চেষ্টা, নিহত ২ Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/pMLZshv8jk3P4rRW/"
+        },
+        {
+          "name": "Bonik Barta",
+          "title": "কুষ্টিয়া কারাগারে আগুন দিয়ে বন্দিদের পালানোর চেষ্টা, ফাঁকা গুলি - Bonik Barta",
+          "summary": "কুষ্টিয়া কারাগারে আগুন দিয়ে বন্দিদের পালানোর চেষ্টা, ফাঁকা গুলি Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/XZRt2blHpDJSl8Wx/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "84ca76f6be9e27e9193d046873ef2aa9"
+    },
+    {
       "title": "রিয়াদে হুতিদের হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ - SAMAKAL",
       "summary": "রিয়াদে হুতিদের হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ SAMAKAL",
       "link": "https://samakal.com/bangladesh/article/390484",
@@ -2117,37 +2160,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "b3cd42fb5a3ef868b61269bd629ef43e"
-    },
-    {
-      "title": "কাফরুলে দাঁড়িয়ে থাকা বাসে আগুন, ২ ইউনিটের চেষ্টায় নিয়ন্ত্রণে - dhakapost.com",
-      "summary": "কাফরুলে দাঁড়িয়ে থাকা বাসে আগুন, ২ ইউনিটের চেষ্টায় নিয়ন্ত্রণে dhakapost.com",
-      "link": "https://www.dhakapost.com/national/508531",
-      "publisherUrl": "https://www.dhakapost.com/national/508531",
-      "publishedAt": "2026-12-27T17:59:16+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/national/508531"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "কাফরুলে দাঁড়িয়ে থাকা বাসে আগুন, ২ ইউনিটের চেষ্টায় নিয়ন্ত্রণে - dhakapost.com",
-          "summary": "কাফরুলে দাঁড়িয়ে থাকা বাসে আগুন, ২ ইউনিটের চেষ্টায় নিয়ন্ত্রণে dhakapost.com",
-          "url": "https://www.dhakapost.com/national/508531"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "2dc15cd3be362475861df09def9bbc2d"
     }
   ]
 }
