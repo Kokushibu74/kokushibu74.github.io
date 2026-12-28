@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-28T14:55:53.606566+00:00",
-  "updatedAt": "2026-12-28T14:55:53.606566+00:00",
+  "generatedAt": "2026-12-28T15:06:21.737090+00:00",
+  "updatedAt": "2026-12-28T15:06:21.737090+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
   "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 34,
+  "fallbackHealthySourceCount": 35,
   "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 34,
+  "fallbackOnlySourceCount": 35,
   "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -107,17 +107,17 @@
     {
       "name": "Kaler Kantho",
       "domain": "kalerkantho.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangla Tribune",
@@ -497,32 +497,32 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Janakantha",
@@ -633,16 +633,16 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 15,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "GDACS",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 52,
+  "candidateCount": 51,
   "alertItems": [
     {
       "title": "কালনা সেতুতে গোলাগুলির ঘটনায় নিহতের সংখ্যা বেড়ে ৮, আহত দেড় শতাধিক",
@@ -874,7 +874,7 @@
       "alertEventId": "c80f1e7377c4614450919dca21632ebe"
     },
     {
-      "title": "শেখ হাসিনা ইস্যুতে সারাদেশে আ’লীগ-বিএনপি সংঘর্ষে নিহত ১৩",
+      "title": "শেখ হাসিনা ইস্যুতে সারাদেশে সংঘর্ষ-গুলিতে নিহত ১৩",
       "summary": "জাগো নিউজের প্রতিনিধিদের পাঠানো তথ্য অনুযায়ী নড়াইল, কিশোরগঞ্জ, কক্সবাজার এবং ​কুষ্টিয়ায় এসব সংঘর্ষের ঘটনা ঘটে...",
       "link": "https://www.jagonews24.com/country/news/1194952",
       "publisherUrl": "https://www.jagonews24.com/country/news/1194952",
@@ -896,13 +896,13 @@
       "sourceStories": [
         {
           "name": "Jago News 24",
-          "title": "শেখ হাসিনা ইস্যুতে সারাদেশে আ’লীগ-বিএনপি সংঘর্ষে নিহত ১৩",
+          "title": "শেখ হাসিনা ইস্যুতে সারাদেশে সংঘর্ষ-গুলিতে নিহত ১৩",
           "summary": "জাগো নিউজের প্রতিনিধিদের পাঠানো তথ্য অনুযায়ী নড়াইল, কিশোরগঞ্জ, কক্সবাজার এবং ​কুষ্টিয়ায় এসব সংঘর্ষের ঘটনা ঘটে...",
           "url": "https://www.jagonews24.com/country/news/1194952"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "2fde3a049ffce24b919c078a8e2d978e"
+      "alertEventId": "00dc678a147b16944db0f7388b5fd4d7"
     },
     {
       "title": "মাগুরায় আ’লীগ নেতা সাবেক মেয়র টুটুলের বাড়িতে অগ্নিকাণ্ড",
@@ -1750,37 +1750,6 @@
       "alertEventId": "b43365eef7cbdd520697adfa90194191"
     },
     {
-      "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
-      "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক কালের কণ্ঠ",
-      "link": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665",
-      "publisherUrl": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665",
-      "publishedAt": "2026-12-28T10:26:48+00:00",
-      "source": "কালের কণ্ঠ",
-      "publisherName": "কালের কণ্ঠ",
-      "sourceEvidence": [
-        "কালের কণ্ঠ"
-      ],
-      "sourceLinks": [
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
-          "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "1276fc0a26eab90c4dcaf55c1cd6bdce"
-    },
-    {
       "title": "বাংলাদেশে ‘ককটেল’ নিয়ে মার্কিন নাগরিকদের সতর্ক করলো দূতাবাস - The Daily Ittefaq",
       "summary": "বাংলাদেশে ‘ককটেল’ নিয়ে মার্কিন নাগরিকদের সতর্ক করলো দূতাবাস The Daily Ittefaq",
       "link": "https://www.ittefaq.com.bd/828634/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E2%80%98%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2%E2%80%99-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%A8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95",
@@ -1978,37 +1947,6 @@
       "alertEventId": "47460753563a5c83cbb5604095bb298a"
     },
     {
-      "title": "সহিংসতার পর যশোর শহরে কঠোর নিরাপত্তা, গুরুত্বপূর্ণ মোড়ে সেনা টহল",
-      "summary": "সংঘর্ষ, বোমাবাজি ও অগ্নিসংযোগের ঘটনার পর যশোর শহরের গুরুত্বপূর্ণ মোড় ও প্রবেশপথে সেনাবাহিনীর সদস্যরা অবস্থান নিয়েছেন। শহরে লোকজনের চলাচল কমেছে, বিরাজ করছে থমথমে পরিস্থিতি।",
-      "link": "https://www.prothomalo.com/bangladesh/district/339lykuywo",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/339lykuywo",
-      "publishedAt": "2026-12-28T05:20:24+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
-      "sourceEvidence": [
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/339lykuywo"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "সহিংসতার পর যশোর শহরে কঠোর নিরাপত্তা, গুরুত্বপূর্ণ মোড়ে সেনা টহল",
-          "summary": "সংঘর্ষ, বোমাবাজি ও অগ্নিসংযোগের ঘটনার পর যশোর শহরের গুরুত্বপূর্ণ মোড় ও প্রবেশপথে সেনাবাহিনীর সদস্যরা অবস্থান নিয়েছেন। শহরে লোকজনের চলাচল কমেছে, বিরাজ করছে থমথমে পরিস্থিতি।",
-          "url": "https://www.prothomalo.com/bangladesh/district/339lykuywo"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ff8601d1e240afed3a19ebf1fa4da97d"
-    },
-    {
       "title": "পুলিশ: হাটহাজারীতে সংঘর্ষে গুলিবিদ্ধ হয়ে নিহত ২ - Dhaka Tribune Bangla",
       "summary": "পুলিশ: হাটহাজারীতে সংঘর্ষে গুলিবিদ্ধ হয়ে নিহত ২ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115736/%E0%A6%B9%E0%A6%BE%E0%A6%9F%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A6%AF%E0%A6%BC%E0%A7%87",
@@ -2100,6 +2038,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "ebe03425fbef83b86cbbe02ec4ea6472"
+    },
+    {
+      "title": "গাজীপুরে আ.লীগ-বিএনপি সংঘর্ষ - Banglanews24",
+      "summary": "গাজীপুরে আ.লীগ-বিএনপি সংঘর্ষ Banglanews24",
+      "link": "https://www.banglanews24.com/politics/news/bd/1702559.details",
+      "publisherUrl": "https://www.banglanews24.com/politics/news/bd/1702559.details",
+      "publishedAt": "2026-12-28T04:24:39+00:00",
+      "source": "Banglanews24",
+      "publisherName": "Banglanews24",
+      "sourceEvidence": [
+        "Banglanews24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Banglanews24",
+          "url": "https://www.banglanews24.com/politics/news/bd/1702559.details"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Banglanews24",
+          "title": "গাজীপুরে আ.লীগ-বিএনপি সংঘর্ষ - Banglanews24",
+          "summary": "গাজীপুরে আ.লীগ-বিএনপি সংঘর্ষ Banglanews24",
+          "url": "https://www.banglanews24.com/politics/news/bd/1702559.details"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "33d6c3c9f909f0de31c2b990e6bce4d4"
     },
     {
       "title": "দফায় দফায় ককটেল বিস্ফোরণে উত্তপ্ত বেনাপোল, সীমান্তে কড়া নজরদারি - dhakapost.com",
