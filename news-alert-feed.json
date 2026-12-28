@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-28T18:25:56.250805+00:00",
-  "updatedAt": "2026-12-28T18:25:56.250805+00:00",
+  "generatedAt": "2026-12-28T18:40:59.528674+00:00",
+  "updatedAt": "2026-12-28T18:40:59.528674+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 28,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -62,17 +62,17 @@
     {
       "name": "bdnews24.com",
       "domain": "bdnews24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "not well-formed (invalid token): line 8, column 46",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Banglanews24",
@@ -307,7 +307,7 @@
       "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 10,
+      "fallbackItems": 9,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -349,7 +349,7 @@
       "domain": "jamuna.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "The read operation timed out",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -407,17 +407,17 @@
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Bonik Barta",
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Post",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 1,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 49,
+  "candidateCount": 48,
   "alertItems": [
     {
       "title": "এনসিপি নেতার ওপর সাবেক মন্ত্রী হাছান মাহমুদের অনুসারীদের হামলার অভিযোগ",
@@ -934,8 +934,7 @@
           "name": "Jamuna Television",
           "title": "রংপুরে জাতীয় পার্টির অফিসে অগ্নিসংযোগ - Jamuna Television",
           "summary": "রংপুরে জাতীয় পার্টির অফিসে অগ্নিসংযোগ Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670530",
-          "incidentDateText": "২৯ ডিসেম্বর ২০২৬"
+          "url": "https://www.jamuna.tv/all-bangladesh/670530"
         },
         {
           "name": "Jamuna TV",
@@ -1807,17 +1806,12 @@
       "source": "The Daily Ittefaq",
       "publisherName": "The Daily Ittefaq",
       "sourceEvidence": [
-        "The Daily Ittefaq",
-        "bdnews24.com"
+        "The Daily Ittefaq"
       ],
       "sourceLinks": [
         {
           "name": "The Daily Ittefaq",
           "url": "https://www.ittefaq.com.bd/828634/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E2%80%98%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2%E2%80%99-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%A8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95"
-        },
-        {
-          "name": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/m0b7alva3q"
         }
       ],
       "category": "Bangladesh",
@@ -1829,16 +1823,10 @@
           "title": "বাংলাদেশে ‘ককটেল’ নিয়ে মার্কিন নাগরিকদের সতর্ক করলো দূতাবাস - The Daily Ittefaq",
           "summary": "বাংলাদেশে ‘ককটেল’ নিয়ে মার্কিন নাগরিকদের সতর্ক করলো দূতাবাস The Daily Ittefaq",
           "url": "https://www.ittefaq.com.bd/828634/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E2%80%98%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2%E2%80%99-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%A8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95"
-        },
-        {
-          "name": "bdnews24.com",
-          "title": "‘ককটেল’ নিয়ে বাংলাদেশে থাকা নাগরিকদের সতর্ক করল মার্কিন দূতাবাস - bdnews24.com",
-          "summary": "‘ককটেল’ নিয়ে বাংলাদেশে থাকা নাগরিকদের সতর্ক করল মার্কিন দূতাবাস bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/m0b7alva3q"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "dd7f4c2e00ae783e5116a25dac01ab73"
+      "corroborationCount": 1,
+      "alertEventId": "450697c31fd0c7e4957352fd7ff11007"
     },
     {
       "title": "কিশোরগঞ্জে আ.লীগ-বিএনপি সং/ঘ/র্ষ, ১০ বিএনপি নেতাকর্মী গু/লি/বিদ্ধ | BNP | Awami League | Clash | UNB - United News of Bangladesh",
