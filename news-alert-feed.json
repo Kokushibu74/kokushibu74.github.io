@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-28T14:41:07.027677+00:00",
-  "updatedAt": "2026-12-28T14:41:07.027677+00:00",
+  "generatedAt": "2026-12-28T14:55:53.606566+00:00",
+  "updatedAt": "2026-12-28T14:55:53.606566+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
-  "directHealthySourceCount": 18,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 19,
   "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 37,
+  "directFailedSourceCount": 36,
   "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 9,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jugantor",
@@ -122,17 +122,17 @@
     {
       "name": "Bangla Tribune",
       "domain": "banglatribune.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Dhaka Tribune",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 28,
+      "fallbackItems": 27,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -497,32 +497,32 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Janakantha",
@@ -632,17 +632,17 @@
     {
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "The read operation timed out",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 15,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "GDACS",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
+      "directHealthy": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,8 +840,101 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 48,
+  "candidateCount": 52,
   "alertItems": [
+    {
+      "title": "কালনা সেতুতে গোলাগুলির ঘটনায় নিহতের সংখ্যা বেড়ে ৮, আহত দেড় শতাধিক",
+      "summary": "নড়াইলের কালনা মধুমতী সেতুতে কার্যক্রম নিষিদ্ধ আ’লীগ ও সহযোগী সংগঠনের নেতাকর্মীদের সঙ্গে বিএনপির নেতাকর্মী এবং আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সংঘর্ষের ঘটনায় গোলাগুলিতে নিহতের সংখ্যা বেড়ে ৮ জন...",
+      "link": "https://www.jagonews24.com/country/news/1194958",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1194958",
+      "publishedAt": "2026-12-28T14:54:33+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1194958"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "কালনা সেতুতে গোলাগুলির ঘটনায় নিহতের সংখ্যা বেড়ে ৮, আহত দেড় শতাধিক",
+          "summary": "নড়াইলের কালনা মধুমতী সেতুতে কার্যক্রম নিষিদ্ধ আ’লীগ ও সহযোগী সংগঠনের নেতাকর্মীদের সঙ্গে বিএনপির নেতাকর্মী এবং আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সংঘর্ষের ঘটনায় গোলাগুলিতে নিহতের সংখ্যা বেড়ে ৮ জন...",
+          "url": "https://www.jagonews24.com/country/news/1194958"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "c80f1e7377c4614450919dca21632ebe"
+    },
+    {
+      "title": "শেখ হাসিনা ইস্যুতে সারাদেশে আ’লীগ-বিএনপি সংঘর্ষে নিহত ১৩",
+      "summary": "জাগো নিউজের প্রতিনিধিদের পাঠানো তথ্য অনুযায়ী নড়াইল, কিশোরগঞ্জ, কক্সবাজার এবং ​কুষ্টিয়ায় এসব সংঘর্ষের ঘটনা ঘটে...",
+      "link": "https://www.jagonews24.com/country/news/1194952",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1194952",
+      "publishedAt": "2026-12-28T14:47:15+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1194952"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "শেখ হাসিনা ইস্যুতে সারাদেশে আ’লীগ-বিএনপি সংঘর্ষে নিহত ১৩",
+          "summary": "জাগো নিউজের প্রতিনিধিদের পাঠানো তথ্য অনুযায়ী নড়াইল, কিশোরগঞ্জ, কক্সবাজার এবং ​কুষ্টিয়ায় এসব সংঘর্ষের ঘটনা ঘটে...",
+          "url": "https://www.jagonews24.com/country/news/1194952"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "2fde3a049ffce24b919c078a8e2d978e"
+    },
+    {
+      "title": "মাগুরায় আ’লীগ নেতা সাবেক মেয়র টুটুলের বাড়িতে অগ্নিকাণ্ড",
+      "summary": "খবর পেয়ে ফায়ার সার্ভিসের কর্মীরা দ্রুত ঘটনাস্থলে গিয়ে আগুন নিয়ন্ত্রণে আনেন। এ ঘটনায় বড় ধরনের কোনো ক্ষয়ক্ষতি হয়নি। তবে কীভাবে আগুনের সূত্রপাত এবং কারা এ ঘটনার সঙ্গে জড়িত, তা তাৎক্ষণিকভাবে নিশ্চিত হওয়া যায়নি। অগ্নিকাণ্ডের প্রকৃত কারণ ...",
+      "link": "https://www.jagonews24.com/country/news/1194950",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1194950",
+      "publishedAt": "2026-12-28T14:41:34+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1194950"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "মাগুরায় আ’লীগ নেতা সাবেক মেয়র টুটুলের বাড়িতে অগ্নিকাণ্ড",
+          "summary": "খবর পেয়ে ফায়ার সার্ভিসের কর্মীরা দ্রুত ঘটনাস্থলে গিয়ে আগুন নিয়ন্ত্রণে আনেন। এ ঘটনায় বড় ধরনের কোনো ক্ষয়ক্ষতি হয়নি। তবে কীভাবে আগুনের সূত্রপাত এবং কারা এ ঘটনার সঙ্গে জড়িত, তা তাৎক্ষণিকভাবে নিশ্চিত হওয়া যায়নি। অগ্নিকাণ্ডের প্রকৃত কারণ ...",
+          "url": "https://www.jagonews24.com/country/news/1194950"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "cf4b95752d0a9e547017e3e7a441f2e0"
+    },
     {
       "title": "রাজধানীতে আওয়ামী লীগ কার্যালয়ে ভাঙচুর ও অগ্নিসংযোগ | Dhaka | Ekattor TV",
       "summary": "আওয়ামী লীগের কেন্দ্রীয় কার্যালয়ে ভাঙচুরের পর আগুন Dhaka Tribune Bangla",
@@ -924,17 +1017,12 @@
       "source": "Risingbd.com",
       "publisherName": "Risingbd.com",
       "sourceEvidence": [
-        "Risingbd.com",
-        "Jago News 24"
+        "Risingbd.com"
       ],
       "sourceLinks": [
         {
           "name": "Risingbd.com",
           "url": "https://www.risingbd.com/bangladesh/news/677941"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1194852"
         }
       ],
       "category": "Bangladesh",
@@ -946,20 +1034,14 @@
           "title": "নাটোরে আওয়ামী লীগ-বিএনপি সংঘর্ষ, গুলিবিদ্ধ যুবদল-ছাত্রদলের ৫ নেতাকর্মী - Risingbd.com",
           "summary": "নাটোরে আওয়ামী লীগ-বিএনপি সংঘর্ষ, গুলিবিদ্ধ যুবদল-ছাত্রদলের ৫ নেতাকর্মী Risingbd.com",
           "url": "https://www.risingbd.com/bangladesh/news/677941"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "নাটোরে কার্যক্রম নিষিদ্ধ আ’লীগ-বিএনপি সংঘর্ষ, গুলিবিদ্ধ ৫",
-          "summary": "নাটোরে কার্যক্রম নিষিদ্ধ আ’লীগ-বিএনপি সংঘর্ষ, গুলিবিদ্ধ ৫",
-          "url": "https://www.jagonews24.com/country/news/1194852"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "885fd059b120cc07e1f453caebb611aa"
+      "corroborationCount": 1,
+      "alertEventId": "cb4fd24883c1abcb1d47465c083c49ad"
     },
     {
       "title": "রাজশাহীতে জাতীয় পার্টির কার্যালয়ে আগুন-ভাঙচুর",
-      "summary": "রাজশাহীতে জাতীয় পার্টির (জাপা) কার্যালয়ে অগ্নিসংযোগ ও ভাঙচুরের ঘটনা ঘটেছে। সোমবার (২৮ ডিসেম্বর) সন্ধ্যায় কার্যালয়টি গুঁড়িয়ে দেওয়ার ঘোষণা...",
+      "summary": "রাজশাহীতে জাতীয় পার্টির কার্যালয়ে আগুন-ভাঙচুর",
       "link": "https://www.jagonews24.com/country/news/1194936",
       "publisherUrl": "https://www.jagonews24.com/country/news/1194936",
       "publishedAt": "2026-12-28T13:49:15+00:00",
@@ -981,7 +1063,7 @@
         {
           "name": "Jago News 24",
           "title": "রাজশাহীতে জাতীয় পার্টির কার্যালয়ে আগুন-ভাঙচুর",
-          "summary": "রাজশাহীতে জাতীয় পার্টির (জাপা) কার্যালয়ে অগ্নিসংযোগ ও ভাঙচুরের ঘটনা ঘটেছে। সোমবার (২৮ ডিসেম্বর) সন্ধ্যায় কার্যালয়টি গুঁড়িয়ে দেওয়ার ঘোষণা...",
+          "summary": "রাজশাহীতে জাতীয় পার্টির কার্যালয়ে আগুন-ভাঙচুর",
           "url": "https://www.jagonews24.com/country/news/1194936"
         }
       ],
@@ -1075,11 +1157,7 @@
           "name": "Chattogram News",
           "title": "টেকনাফে গুলিতে তাঁতীদলের সভাপতি রফিক উদ্দিন হেলালী নিহত",
           "summary": "কক্সবাজার জেলার টেকনাফে গুলিতে উপজেলা তাঁতীদলের সভাপতি রফিক উদ্দিন হেলালী নিহত হয়েছেন। বিএনপি নেতাদের অভিযোগ, আওয়ামী লীগের লোকজন তাঁকে গুলি করেছেন। আজ ২৮ ডিসেম্বর সোমবার দুপুরের দিকে উপজেলার হ্নীলা স্টেশনে এ ঘটনা ঘটে। উপজেলা বিএনপির সভাপতি অ্যাডভোকেট হাসান ছিদ্দিকী রফিকুল ইসলামের মৃত্যুর তথ্য নিশ্চিত করেছেন। নিহত রফিকুল হ্নীলা ইউনিয়নের মৌলভী বাজার এলাকার বাসিন্দা। স্থানীয় নেতা-কর্মীদের […] The post টেকনাফে গুলিতে তাঁতীদলের সভাপতি রফিক উদ্দিন হেলালী নিহত appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/163208",
-          "incidentDateText": "২৮ ডিসেম্বর",
-          "incidentTimeText": "দুপুর ২টার দিকে",
-          "incidentTimeSource": "Chattogram News",
-          "locationText": "জেলার টেকনাফে গুলিতে উপজেলা, কক্সবাজার, হ্নীলা ইউনিয়নের মৌলভী বাজার, টেকনাফ থানার, ফটিকছড়ি থানা, চট্টগ্রাম"
+          "url": "https://chattogramnews.com/archives/163208"
         }
       ],
       "corroborationCount": 1,
@@ -1110,11 +1188,7 @@
           "name": "Prothom Alo",
           "title": "গোপালগঞ্জ থেকে বেনাপোল যাওয়ার পথে কালনা সেতু এলাকায় সংঘর্ষ, নিহতের সংখ্যা বেড়ে ৭",
           "summary": "আজ সোমবার সকাল সাড়ে ছয়টার দিকে কালনা সেতু এলাকায় এই সংঘর্ষের সূত্রপাত হয়।",
-          "url": "https://www.prothomalo.com/bangladesh/district/zz50u1rrfs",
-          "incidentDateText": "২৮ ডিসেম্বর ২০২৬",
-          "incidentTimeText": "সকাল ১০টায়",
-          "incidentTimeSource": "Prothom Alo",
-          "locationText": "হলেন পটুয়াখালীর বাউফল উপজেলার, পটুয়াখালী, গোপালগঞ্জ, কেশবপুর গ্রামে, গোপালগঞ্জ সদর উপজেলার, গোপীনাথপুর চরপাড়া গ্রামে"
+          "url": "https://www.prothomalo.com/bangladesh/district/zz50u1rrfs"
         }
       ],
       "corroborationCount": 1,
@@ -1935,6 +2009,37 @@
       "alertEventId": "ff8601d1e240afed3a19ebf1fa4da97d"
     },
     {
+      "title": "পুলিশ: হাটহাজারীতে সংঘর্ষে গুলিবিদ্ধ হয়ে নিহত ২ - Dhaka Tribune Bangla",
+      "summary": "পুলিশ: হাটহাজারীতে সংঘর্ষে গুলিবিদ্ধ হয়ে নিহত ২ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115736/%E0%A6%B9%E0%A6%BE%E0%A6%9F%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A6%AF%E0%A6%BC%E0%A7%87",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115736/%E0%A6%B9%E0%A6%BE%E0%A6%9F%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A6%AF%E0%A6%BC%E0%A7%87",
+      "publishedAt": "2026-12-28T05:10:02+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115736/%E0%A6%B9%E0%A6%BE%E0%A6%9F%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A6%AF%E0%A6%BC%E0%A7%87"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "পুলিশ: হাটহাজারীতে সংঘর্ষে গুলিবিদ্ধ হয়ে নিহত ২ - Dhaka Tribune Bangla",
+          "summary": "পুলিশ: হাটহাজারীতে সংঘর্ষে গুলিবিদ্ধ হয়ে নিহত ২ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115736/%E0%A6%B9%E0%A6%BE%E0%A6%9F%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A6%AF%E0%A6%BC%E0%A7%87"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "2489f48a29710d297b82ebf2fb7e6569"
+    },
+    {
       "title": "গাজীপুরে মহাসড়ক অবরোধ করে আ.লীগের বিক্ষোভ, অগ্নিসংযোগ - dhakapost.com",
       "summary": "গাজীপুরে মহাসড়ক অবরোধ করে আ.লীগের বিক্ষোভ, অগ্নিসংযোগ dhakapost.com",
       "link": "https://www.dhakapost.com/country/508581",
@@ -1964,6 +2069,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "66efd57cb3c231fc4d3016110c511b3d"
+    },
+    {
+      "title": "রিয়াদে হুতিদের হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ - SAMAKAL",
+      "summary": "রিয়াদে হুতিদের হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ SAMAKAL",
+      "link": "https://samakal.com/bangladesh/article/390484/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%AA",
+      "publisherUrl": "https://samakal.com/bangladesh/article/390484/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%AA",
+      "publishedAt": "2026-12-28T04:30:40+00:00",
+      "source": "SAMAKAL",
+      "publisherName": "SAMAKAL",
+      "sourceEvidence": [
+        "SAMAKAL"
+      ],
+      "sourceLinks": [
+        {
+          "name": "SAMAKAL",
+          "url": "https://samakal.com/bangladesh/article/390484/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%AA"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "SAMAKAL",
+          "title": "রিয়াদে হুতিদের হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ - SAMAKAL",
+          "summary": "রিয়াদে হুতিদের হামলায় নিহত ২, বাংলাদেশিসহ আহত ২৪ SAMAKAL",
+          "url": "https://samakal.com/bangladesh/article/390484/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A8-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B8%E0%A6%B9-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%AA"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "ebe03425fbef83b86cbbe02ec4ea6472"
     },
     {
       "title": "দফায় দফায় ককটেল বিস্ফোরণে উত্তপ্ত বেনাপোল, সীমান্তে কড়া নজরদারি - dhakapost.com",
@@ -2065,6 +2201,37 @@
       "alertEventId": "b1cb042588a417de5f5df3efe4901a54"
     },
     {
+      "title": "কুষ্টিয়া কারাগারে আগুন দিয়ে বন্দিদের পালানোর চেষ্টা, নিহত ২ - Bonik Barta",
+      "summary": "কুষ্টিয়া কারাগারে আগুন দিয়ে বন্দিদের পালানোর চেষ্টা, নিহত ২ Bonik Barta",
+      "link": "https://bonikbarta.com/bangladesh/pMLZshv8jk3P4rRW/",
+      "publisherUrl": "https://bonikbarta.com/bangladesh/pMLZshv8jk3P4rRW/",
+      "publishedAt": "2026-12-27T22:33:00+00:00",
+      "source": "Bonik Barta",
+      "publisherName": "Bonik Barta",
+      "sourceEvidence": [
+        "Bonik Barta"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/pMLZshv8jk3P4rRW/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Bonik Barta",
+          "title": "কুষ্টিয়া কারাগারে আগুন দিয়ে বন্দিদের পালানোর চেষ্টা, নিহত ২ - Bonik Barta",
+          "summary": "কুষ্টিয়া কারাগারে আগুন দিয়ে বন্দিদের পালানোর চেষ্টা, নিহত ২ Bonik Barta",
+          "url": "https://bonikbarta.com/bangladesh/pMLZshv8jk3P4rRW/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "46580496d1819b10550921d0a3dd9d5d"
+    },
+    {
       "title": "বিস্ফোরণে রণক্ষেত্র যশোর, গুলিবিদ্ধ ১৭ - dhakapost.com",
       "summary": "বিস্ফোরণে রণক্ষেত্র যশোর, গুলিবিদ্ধ ১৭ dhakapost.com",
       "link": "https://www.dhakapost.com/country/508539",
@@ -2156,37 +2323,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "863c7b5d377a4a24f5495101f45ac592"
-    },
-    {
-      "title": "বাংলাদেশে ককটেল বিস্ফোরণের ঘটনায় মার্কিন নাগরিকদের সতর্ক করল যুক্তরাষ্ট্র দূতাবাস - Channel 24",
-      "summary": "বাংলাদেশে ককটেল বিস্ফোরণের ঘটনায় মার্কিন নাগরিকদের সতর্ক করল যুক্তরাষ্ট্র দূতাবাস Channel 24",
-      "link": "https://www.channel24bd.tv/national/article/367494/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%A8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95-%E0%A6%95%E0%A6%B0%E0%A6%B2-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0-%E0%A6%A6%E0%A7%82%E0%A6%A4%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B8",
-      "publisherUrl": "https://www.channel24bd.tv/national/article/367494/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%A8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95-%E0%A6%95%E0%A6%B0%E0%A6%B2-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0-%E0%A6%A6%E0%A7%82%E0%A6%A4%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B8",
-      "publishedAt": "2026-12-27T14:48:00+00:00",
-      "source": "Channel 24",
-      "publisherName": "Channel 24",
-      "sourceEvidence": [
-        "Channel 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/national/article/367494/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%A8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95-%E0%A6%95%E0%A6%B0%E0%A6%B2-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0-%E0%A6%A6%E0%A7%82%E0%A6%A4%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B8"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Channel 24",
-          "title": "বাংলাদেশে ককটেল বিস্ফোরণের ঘটনায় মার্কিন নাগরিকদের সতর্ক করল যুক্তরাষ্ট্র দূতাবাস - Channel 24",
-          "summary": "বাংলাদেশে ককটেল বিস্ফোরণের ঘটনায় মার্কিন নাগরিকদের সতর্ক করল যুক্তরাষ্ট্র দূতাবাস Channel 24",
-          "url": "https://www.channel24bd.tv/national/article/367494/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%95%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%A8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95-%E0%A6%95%E0%A6%B0%E0%A6%B2-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0-%E0%A6%A6%E0%A7%82%E0%A6%A4%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B8"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f15f1f7c65cc0ffc732e88a21f92945b"
     }
   ]
 }
