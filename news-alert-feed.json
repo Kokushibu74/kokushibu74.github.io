@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-29T03:51:58.074092+00:00",
-  "updatedAt": "2026-12-29T03:51:58.074092+00:00",
+  "generatedAt": "2026-12-29T03:55:53.407884+00:00",
+  "updatedAt": "2026-12-29T03:55:53.407884+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 47,
-  "failedSourceCount": 8,
-  "directHealthySourceCount": 12,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 43,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 9,
+  "healthySourceCount": 42,
+  "failedSourceCount": 13,
+  "directHealthySourceCount": 11,
+  "fallbackHealthySourceCount": 31,
+  "directFailedSourceCount": 44,
+  "fallbackOnlySourceCount": 31,
+  "fallbackWithItemsSourceCount": 24,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -122,17 +122,17 @@
     {
       "name": "Bangla Tribune",
       "domain": "banglatribune.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Tribune",
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "New Age",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 25,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -362,17 +362,17 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Inqilab",
@@ -407,17 +407,17 @@
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Bonik Barta",
@@ -467,17 +467,17 @@
     {
       "name": "Ajker Patrika",
       "domain": "ajkerpatrika.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Manab Zamin",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 3,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,7 +840,7 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 38,
+  "candidateCount": 32,
   "alertItems": [
     {
       "title": "রাজশাহীতে বিচারকের গ্রামের বাড়িতে হামলা",
@@ -945,68 +945,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "0958c510824697733b8fc3d169ad8bce"
-    },
-    {
-      "title": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video - Ekattor Television",
-      "summary": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video Ekattor Television",
-      "link": "https://ekattor.tv/video/613",
-      "publisherUrl": "https://ekattor.tv/video/613",
-      "publishedAt": "2026-12-28T21:37:43+00:00",
-      "source": "Ekattor Television",
-      "publisherName": "Ekattor Television",
-      "sourceEvidence": [
-        "Ekattor Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/video/613"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ekattor Television",
-          "title": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video - Ekattor Television",
-          "summary": "কক্সবাজারের রোহিঙ্গা ক্যাম্পে আগুন, নিয়ন্ত্রণে ফায়ার সার্ভিস Video Ekattor Television",
-          "url": "https://ekattor.tv/video/613"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "03c6af3af22c8b28779db0c6197fe486"
-    },
-    {
-      "title": "রংপুরে জাতীয় পার্টির অফিসে অগ্নিসংযোগ - Jamuna Television",
-      "summary": "রংপুরে জাতীয় পার্টির অফিসে অগ্নিসংযোগ Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670530",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670530",
-      "publishedAt": "2026-12-28T17:56:16+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670530"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "রংপুরে জাতীয় পার্টির অফিসে অগ্নিসংযোগ - Jamuna Television",
-          "summary": "রংপুরে জাতীয় পার্টির অফিসে অগ্নিসংযোগ Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670530"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "9da1597cb177738f9d8b4f52a1b21c89"
     },
     {
       "title": "যশোরে শ্রমিক ইউনিয়ন কার্যালয়ে আগুন, ২৫ মোটরসাইকেল লুট",
@@ -1536,37 +1474,6 @@
       "alertEventId": "cd76c39b65875d915b2cd9745096cba3"
     },
     {
-      "title": "গাজীপুরে আওয়ামী লীগের সঙ্গে সংঘর্ষে বিএনপি কর্মী নিহত, গুলিবিদ্ধ ১ পুলিশ - Dhaka Tribune Bangla",
-      "summary": "গাজীপুরে আওয়ামী লীগের সঙ্গে সংঘর্ষে বিএনপি কর্মী নিহত, গুলিবিদ্ধ ১ পুলিশ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115763/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115763/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80",
-      "publishedAt": "2026-12-28T10:38:19+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115763/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "গাজীপুরে আওয়ামী লীগের সঙ্গে সংঘর্ষে বিএনপি কর্মী নিহত, গুলিবিদ্ধ ১ পুলিশ - Dhaka Tribune Bangla",
-          "summary": "গাজীপুরে আওয়ামী লীগের সঙ্গে সংঘর্ষে বিএনপি কর্মী নিহত, গুলিবিদ্ধ ১ পুলিশ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115763/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "a32050f515d316d5739957abcc0b672b"
-    },
-    {
       "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক - কালের কণ্ঠ",
       "summary": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্ত করবে বাংলাদেশ ব্যাংক কালের কণ্ঠ",
       "link": "https://www.kalerkantho.com/multimedia/uncut/2026/12/22/1783665",
@@ -1640,37 +1547,6 @@
       "alertEventId": "dd7f4c2e00ae783e5116a25dac01ab73"
     },
     {
-      "title": "কিশোরগঞ্জে কার্যক্রম নিষিদ্ধ আ.লীগ-বিএনপির সংঘর্ষে নিহত ১, গুলিবিদ্ধসহ আহত দুই শতাধিক - Ajker Patrika",
-      "summary": "কিশোরগঞ্জে কার্যক্রম নিষিদ্ধ আ.লীগ-বিএনপির সংঘর্ষে নিহত ১, গুলিবিদ্ধসহ আহত দুই শতাধিক Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/kishoreganj/ajpf60oamr6ti",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/kishoreganj/ajpf60oamr6ti",
-      "publishedAt": "2026-12-28T07:42:46+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/kishoreganj/ajpf60oamr6ti"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "কিশোরগঞ্জে কার্যক্রম নিষিদ্ধ আ.লীগ-বিএনপির সংঘর্ষে নিহত ১, গুলিবিদ্ধসহ আহত দুই শতাধিক - Ajker Patrika",
-          "summary": "কিশোরগঞ্জে কার্যক্রম নিষিদ্ধ আ.লীগ-বিএনপির সংঘর্ষে নিহত ১, গুলিবিদ্ধসহ আহত দুই শতাধিক Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/kishoreganj/ajpf60oamr6ti"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b4ddd7c97acbf3934cf35e3b286d1def"
-    },
-    {
       "title": "কিউবায় যুক্তরাষ্ট্রের হামলা - dhakapost.com",
       "summary": "কিউবায় যুক্তরাষ্ট্রের হামলা dhakapost.com",
       "link": "https://www.dhakapost.com/international/508620",
@@ -1731,37 +1607,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "d1f3a44c8b8678bf104da1470c347a9c"
-    },
-    {
-      "title": "কুষ্টিয়ায় কারাগারে আগুন দিয়ে বন্দিদের পালানোর চেষ্টা, নিহত ২ - Bonik Barta",
-      "summary": "কুষ্টিয়ায় কারাগারে আগুন দিয়ে বন্দিদের পালানোর চেষ্টা, নিহত ২ Bonik Barta",
-      "link": "https://bonikbarta.com/bangladesh/hDtkATyFZ23ILqPg",
-      "publisherUrl": "https://bonikbarta.com/bangladesh/hDtkATyFZ23ILqPg",
-      "publishedAt": "2026-12-28T06:31:00+00:00",
-      "source": "Bonik Barta",
-      "publisherName": "Bonik Barta",
-      "sourceEvidence": [
-        "Bonik Barta"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/hDtkATyFZ23ILqPg"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bonik Barta",
-          "title": "কুষ্টিয়ায় কারাগারে আগুন দিয়ে বন্দিদের পালানোর চেষ্টা, নিহত ২ - Bonik Barta",
-          "summary": "কুষ্টিয়ায় কারাগারে আগুন দিয়ে বন্দিদের পালানোর চেষ্টা, নিহত ২ Bonik Barta",
-          "url": "https://bonikbarta.com/bangladesh/hDtkATyFZ23ILqPg"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "72ff409bb66b9746c732357a53a6ae87"
     },
     {
       "title": "যশোরে জুলাই স্মৃতিস্তম্ভে দু/র্বৃ/ত্তদের অ/গ্নি/সংযোগ ও ভা/ঙ/চুর | Fire At July Monument - United News of Bangladesh",
@@ -1861,37 +1706,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "a052703e3fe64d982e327b6667512107"
-    },
-    {
-      "title": "গাজীপুরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ-বিএনপি সংঘর্ষ, যানবাহনে অগ্নিসংযোগ - Ajker Patrika",
-      "summary": "গাজীপুরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ-বিএনপি সংঘর্ষ, যানবাহনে অগ্নিসংযোগ Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/gazipur/ajprf4ionhkd3",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/gazipur/ajprf4ionhkd3",
-      "publishedAt": "2026-12-28T04:49:08+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/gazipur/ajprf4ionhkd3"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "গাজীপুরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ-বিএনপি সংঘর্ষ, যানবাহনে অগ্নিসংযোগ - Ajker Patrika",
-          "summary": "গাজীপুরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ-বিএনপি সংঘর্ষ, যানবাহনে অগ্নিসংযোগ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/gazipur/ajprf4ionhkd3"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "1b44ffd5ecbc4b8a39a48f2c521523e6"
     },
     {
       "title": "গাজীপুরে মহাসড়ক অবরোধ করে আ.লীগের বিক্ষোভ, অগ্নিসংযোগ - dhakapost.com",
