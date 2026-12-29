@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-29T17:10:53.688923+00:00",
-  "updatedAt": "2026-12-29T17:10:53.688923+00:00",
+  "generatedAt": "2026-12-29T17:25:56.881194+00:00",
+  "updatedAt": "2026-12-29T17:25:56.881194+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
-  "directHealthySourceCount": 19,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 20,
   "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 36,
+  "directFailedSourceCount": 35,
   "fallbackOnlySourceCount": 35,
   "fallbackWithItemsSourceCount": 28,
   "fallbackZeroItemsSourceCount": 7,
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Kaler Kantho",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 18,
+      "fallbackItems": 17,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -678,16 +678,16 @@
       "name": "Chattogram News",
       "domain": "chattogramnews.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 22,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Sylhet News",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 32,
+  "candidateCount": 33,
   "alertItems": [
     {
       "title": "কিউবায় মার্কিন হামলায় বাংলাদেশের উদ্বেগ প্রকাশ - Dhaka Tribune Bangla",
@@ -855,7 +855,9 @@
         "bdnews24.com",
         "Daily Naya Diganta",
         "Jago News 24",
+        "দৈনিক ইনকিলাব",
         "Manab Zamin",
+        "Banglanews24",
         "The Daily Ittefaq",
         "Daily Observer",
         "dhakapost.com"
@@ -878,8 +880,16 @@
           "url": "https://www.jagonews24.com/national/news/1195352"
         },
         {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/news/980518"
+        },
+        {
           "name": "Manab Zamin",
           "url": "https://www.mzamin.com/article/75073"
+        },
+        {
+          "name": "Banglanews24",
+          "url": "https://www.banglanews24.com/national/news/bd/1702903.details"
         },
         {
           "name": "The Daily Ittefaq",
@@ -923,11 +933,23 @@
           "url": "https://www.jagonews24.com/national/news/1195352"
         },
         {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "কিউবায় মার্কিন হামলায় বাংলাদেশের উদ্বেগ, সংলাপের আহ্বান - দৈনিক ইনকিলাব",
+          "summary": "কিউবায় মার্কিন হামলায় বাংলাদেশের উদ্বেগ, সংলাপের আহ্বান দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/news/980518"
+        },
+        {
           "name": "Manab Zamin",
           "title": "কিউবায় মার্কিন হামলায় বাংলাদেশের উদ্বেগ, সংলাপের আহ্বান - Manab Zamin",
           "summary": "কিউবায় মার্কিন হামলায় বাংলাদেশের উদ্বেগ, সংলাপের আহ্বান Manab Zamin",
           "url": "https://www.mzamin.com/article/75073",
           "incidentDateText": "২৯ ডিসেম্বর"
+        },
+        {
+          "name": "Banglanews24",
+          "title": "কিউবায় যুক্তরাষ্ট্রের হামলার ঘটনায় বাংলাদেশের উদ্বেগ - Banglanews24",
+          "summary": "কিউবায় যুক্তরাষ্ট্রের হামলার ঘটনায় বাংলাদেশের উদ্বেগ Banglanews24",
+          "url": "https://www.banglanews24.com/national/news/bd/1702903.details"
         },
         {
           "name": "The Daily Ittefaq",
@@ -949,7 +971,7 @@
           "incidentDateText": "২৯ ডিসেম্বর ২০২৬"
         }
       ],
-      "corroborationCount": 8,
+      "corroborationCount": 10,
       "alertEventId": "d76bf45ef3eb68af64601f785f83522b"
     },
     {
@@ -1046,59 +1068,6 @@
       "alertEventId": "2d6ae5057006003914098b634c97aeb9"
     },
     {
-      "title": "রাজশাহীতে বিচারকের গ্রামের বাড়িতে হামলা | DBC NEWS",
-      "summary": "হামলাকারীরা বিচারকের গ্রামের বাড়ির ফটক, জানালা, বৈদ্যুতিক মিটারে ভাঙচুর করে। বাড়ির পাশে থাকা বিচারকের বাবার কবরেও ভাঙচুরের চেষ্টা করা হয়।",
-      "link": "https://www.youtube.com/watch?v=O0wOhD21_JQ",
-      "publisherUrl": "https://www.youtube.com/watch?v=O0wOhD21_JQ",
-      "publishedAt": "2026-12-29T15:14:17+00:00",
-      "source": "DBC News",
-      "publisherName": "DBC News",
-      "sourceEvidence": [
-        "DBC News",
-        "Prothom Alo",
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "DBC News · YouTube",
-          "url": "https://www.youtube.com/watch?v=O0wOhD21_JQ"
-        },
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/1g25xwjntd"
-        },
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670578"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "DBC News",
-          "title": "রাজশাহীতে বিচারকের গ্রামের বাড়িতে হামলা | DBC NEWS",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=O0wOhD21_JQ"
-        },
-        {
-          "name": "Prothom Alo",
-          "title": "রাজশাহীতে বিচারকের গ্রামের বাড়িতে হামলা, ভাঙচুর",
-          "summary": "হামলাকারীরা বিচারকের গ্রামের বাড়ির ফটক, জানালা, বৈদ্যুতিক মিটারে ভাঙচুর করে। বাড়ির পাশে থাকা বিচারকের বাবার কবরেও ভাঙচুরের চেষ্টা করা হয়।",
-          "url": "https://www.prothomalo.com/bangladesh/district/1g25xwjntd"
-        },
-        {
-          "name": "Jamuna Television",
-          "title": "রাজশাহীতে বিচারকের গ্রামের বাড়িতে হামলা, কবর ভাঙচুর ও ফাঁকা গুলি - Jamuna Television",
-          "summary": "রাজশাহীতে বিচারকের গ্রামের বাড়িতে হামলা, কবর ভাঙচুর ও ফাঁকা গুলি Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670578"
-        }
-      ],
-      "corroborationCount": 3,
-      "alertEventId": "7434fa1324052ded98e85f05ce51437e"
-    },
-    {
       "title": "বরিশাল ও নেত্রকোনায় কার্যক্রম নিষিদ্ধ আ.লীগের ১১ নেতার বাসা–ব্যবসাপ্রতিষ্ঠানে ভাঙচুর–আগুন",
       "summary": "বরিশাল ও নেত্রকোনায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের ১১ নেতার বাসাবাড়ি ও ব্যবসাপ্রতিষ্ঠানে হামলা, ভাঙচুর ও অগ্নিসংযোগের ঘটনা ঘটেছে।",
       "link": "https://www.prothomalo.com/bangladesh/district/ssd4i0brsz",
@@ -1159,6 +1128,48 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "c22314ecb30fa6d1f9a2ca941f4d063b"
+    },
+    {
+      "title": "রাজশাহীতে বিচারকের গ্রামের বাড়িতে হামলা, ভাঙচুর",
+      "summary": "হামলাকারীরা বিচারকের গ্রামের বাড়ির ফটক, জানালা, বৈদ্যুতিক মিটারে ভাঙচুর করে। বাড়ির পাশে থাকা বিচারকের বাবার কবরেও ভাঙচুরের চেষ্টা করা হয়।",
+      "link": "https://www.prothomalo.com/bangladesh/district/1g25xwjntd",
+      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/1g25xwjntd",
+      "publishedAt": "2026-12-29T13:28:23+00:00",
+      "source": "Prothom Alo",
+      "publisherName": "Prothom Alo",
+      "sourceEvidence": [
+        "Prothom Alo",
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/1g25xwjntd"
+        },
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670578"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Prothom Alo",
+          "title": "রাজশাহীতে বিচারকের গ্রামের বাড়িতে হামলা, ভাঙচুর",
+          "summary": "হামলাকারীরা বিচারকের গ্রামের বাড়ির ফটক, জানালা, বৈদ্যুতিক মিটারে ভাঙচুর করে। বাড়ির পাশে থাকা বিচারকের বাবার কবরেও ভাঙচুরের চেষ্টা করা হয়।",
+          "url": "https://www.prothomalo.com/bangladesh/district/1g25xwjntd"
+        },
+        {
+          "name": "Jamuna Television",
+          "title": "রাজশাহীতে বিচারকের গ্রামের বাড়িতে হামলা, কবর ভাঙচুর ও ফাঁকা গুলি - Jamuna Television",
+          "summary": "রাজশাহীতে বিচারকের গ্রামের বাড়িতে হামলা, কবর ভাঙচুর ও ফাঁকা গুলি Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670578"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "7434fa1324052ded98e85f05ce51437e"
     },
     {
       "title": "গাজীপুরে মাহির স্বামীর শোরুম ও রেস্টুরেন্টে ভাঙচুর-অগ্নিসংযোগ - dhakapost.com",
@@ -1223,8 +1234,8 @@
       "alertEventId": "14d5d23bd99147d9822bd681f1893292"
     },
     {
-      "title": "বোয়ালখালীতে পেট্রোল ঢেলে যুবদল নেতার গাড়িতে আগুন - Chattogram News",
-      "summary": "বোয়ালখালীতে পেট্রোল ঢেলে যুবদল নেতার গাড়িতে আগুন Chattogram News",
+      "title": "বোয়ালখালীতে পেট্রোল ঢেলে যুবদল নেতার গাড়িতে আগুন",
+      "summary": "চট্টগ্রামের বোয়ালখালীতে দুর্বৃত্তের দেওয়া আগুনে পুড়ে গেছে উপজেলা যুবদলের আহ্বায়ক এস এম রবিউল হাসান ইকবালের পাজারো গাড়ি। পরে ফায়ার সার্ভিসের দুটি ইউনিট ঘটনাস্থলে গিয়ে আগুন নিয়ন্ত্রণে আনে। সোমবার (২৮ ডিসেম্বর) দিবাগত রাত আড়াইটার দিকে উপজেলার শাকপুরা নুরুল হক ডিগ্রি কলেজের সামনে তার বাসার পাশে সড়কে রাখা গাড়িতে আগুন দেয়ার ঘটনা ঘটে। এতে গাড়িটি পুড়ে ব্যাপক […] The post বোয়ালখালীতে পেট্রোল ঢেলে যুবদল নেতার গাড়িতে আগুন appeared first on চট্টগ্রাম নিউজ .",
       "link": "https://chattogramnews.com/archives/163265",
       "publisherUrl": "https://chattogramnews.com/archives/163265",
       "publishedAt": "2026-12-29T10:48:31+00:00",
@@ -1245,13 +1256,13 @@
       "sourceStories": [
         {
           "name": "Chattogram News",
-          "title": "বোয়ালখালীতে পেট্রোল ঢেলে যুবদল নেতার গাড়িতে আগুন - Chattogram News",
-          "summary": "বোয়ালখালীতে পেট্রোল ঢেলে যুবদল নেতার গাড়িতে আগুন Chattogram News",
+          "title": "বোয়ালখালীতে পেট্রোল ঢেলে যুবদল নেতার গাড়িতে আগুন",
+          "summary": "চট্টগ্রামের বোয়ালখালীতে দুর্বৃত্তের দেওয়া আগুনে পুড়ে গেছে উপজেলা যুবদলের আহ্বায়ক এস এম রবিউল হাসান ইকবালের পাজারো গাড়ি। পরে ফায়ার সার্ভিসের দুটি ইউনিট ঘটনাস্থলে গিয়ে আগুন নিয়ন্ত্রণে আনে। সোমবার (২৮ ডিসেম্বর) দিবাগত রাত আড়াইটার দিকে উপজেলার শাকপুরা নুরুল হক ডিগ্রি কলেজের সামনে তার বাসার পাশে সড়কে রাখা গাড়িতে আগুন দেয়ার ঘটনা ঘটে। এতে গাড়িটি পুড়ে ব্যাপক […] The post বোয়ালখালীতে পেট্রোল ঢেলে যুবদল নেতার গাড়িতে আগুন appeared first on চট্টগ্রাম নিউজ .",
           "url": "https://chattogramnews.com/archives/163265"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "0cccef45c1767798b7403947b1e06508"
+      "alertEventId": "38e7f9b98a5923319286cfd15fa92824"
     },
     {
       "title": "দুই দিন ধরে বন্ধ চবির শাটল ট্রেন, ভোগান্তি",
@@ -1513,17 +1524,22 @@
       "alertEventId": "500fa6ab6c16c8a72a4bf7448ff65746"
     },
     {
-      "title": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের উদ্বেগ, সামরিক পদক্ষেপ বন্ধের আহ্বান - Bonik Barta",
-      "summary": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের উদ্বেগ, সামরিক পদক্ষেপ বন্ধের আহ্বান Bonik Barta",
-      "link": "https://bonikbarta.com/bangladesh/omyxzn6YtomLoaYA",
-      "publisherUrl": "https://bonikbarta.com/bangladesh/omyxzn6YtomLoaYA",
-      "publishedAt": "2026-12-28T23:18:00+00:00",
-      "source": "Bonik Barta",
-      "publisherName": "Bonik Barta",
+      "title": "কিউবার বিরুদ্ধে যুক্তরাষ্ট্রের হামলার নিন্দা জানাল বাংলাদেশ - The Financial Express",
+      "summary": "কিউবার বিরুদ্ধে যুক্তরাষ্ট্রের হামলার নিন্দা জানাল বাংলাদেশ The Financial Express",
+      "link": "https://bangla.thefinancialexpress.com.bd/national/kiubar-biruddhe-zuktrashtrer-hamlar-ninda-janal-banglades",
+      "publisherUrl": "https://bangla.thefinancialexpress.com.bd/national/kiubar-biruddhe-zuktrashtrer-hamlar-ninda-janal-banglades",
+      "publishedAt": "2026-12-28T23:20:00+00:00",
+      "source": "The Financial Express",
+      "publisherName": "The Financial Express",
       "sourceEvidence": [
+        "The Financial Express",
         "Bonik Barta"
       ],
       "sourceLinks": [
+        {
+          "name": "The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/national/kiubar-biruddhe-zuktrashtrer-hamlar-ninda-janal-banglades"
+        },
         {
           "name": "Bonik Barta",
           "url": "https://bonikbarta.com/bangladesh/omyxzn6YtomLoaYA"
@@ -1534,13 +1550,19 @@
       "isBreaking": true,
       "sourceStories": [
         {
+          "name": "The Financial Express",
+          "title": "কিউবার বিরুদ্ধে যুক্তরাষ্ট্রের হামলার নিন্দা জানাল বাংলাদেশ - The Financial Express",
+          "summary": "কিউবার বিরুদ্ধে যুক্তরাষ্ট্রের হামলার নিন্দা জানাল বাংলাদেশ The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/national/kiubar-biruddhe-zuktrashtrer-hamlar-ninda-janal-banglades"
+        },
+        {
           "name": "Bonik Barta",
           "title": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের উদ্বেগ, সামরিক পদক্ষেপ বন্ধের আহ্বান - Bonik Barta",
           "summary": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের উদ্বেগ, সামরিক পদক্ষেপ বন্ধের আহ্বান Bonik Barta",
           "url": "https://bonikbarta.com/bangladesh/omyxzn6YtomLoaYA"
         }
       ],
-      "corroborationCount": 1,
+      "corroborationCount": 2,
       "alertEventId": "9fe2fac06be33701aef4e964e33f1929"
     },
     {
@@ -1604,37 +1626,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "d260bf7e06baf6403c8da73e9cadfd4a"
-    },
-    {
-      "title": "রংপুরে জাতীয় পার্টির অফিসে অগ্নিসংযোগ - Jamuna Television",
-      "summary": "রংপুরে জাতীয় পার্টির অফিসে অগ্নিসংযোগ Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670530",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670530",
-      "publishedAt": "2026-12-28T17:56:16+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670530"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "রংপুরে জাতীয় পার্টির অফিসে অগ্নিসংযোগ - Jamuna Television",
-          "summary": "রংপুরে জাতীয় পার্টির অফিসে অগ্নিসংযোগ Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670530"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "9da1597cb177738f9d8b4f52a1b21c89"
     }
   ]
 }
