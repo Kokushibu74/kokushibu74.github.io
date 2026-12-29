@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-29T22:05:58.074580+00:00",
-  "updatedAt": "2026-12-29T22:05:58.074580+00:00",
+  "generatedAt": "2026-12-29T22:15:58.724916+00:00",
+  "updatedAt": "2026-12-29T22:15:58.724916+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
+  "healthySourceCount": 50,
+  "failedSourceCount": 5,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 33,
+  "fallbackHealthySourceCount": 30,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 33,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 6,
+  "fallbackOnlySourceCount": 30,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 5,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -122,21 +122,6 @@
     {
       "name": "Bangla Tribune",
       "domain": "banglatribune.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Dhaka Tribune",
-      "domain": "dhakatribune.com",
       "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
@@ -148,6 +133,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Dhaka Tribune",
+      "domain": "dhakatribune.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "The Business Standard",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 12,
+      "fallbackItems": 11,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -317,17 +317,17 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24",
@@ -377,17 +377,17 @@
     {
       "name": "Daily Inqilab",
       "domain": "dailyinqilab.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Barta24",
@@ -512,17 +512,17 @@
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Janakantha",
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dhaka Courier",
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "BD24Live",
@@ -840,31 +840,28 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 23,
+  "candidateCount": 22,
   "alertItems": [
     {
-      "title": "কিউবার ওপর মার্কিন হামলায় বাংলাদেশের গভীর উদ্বেগ - দৈনিক ইনকিলাব",
-      "summary": "কিউবার ওপর মার্কিন হামলায় বাংলাদেশের গভীর উদ্বেগ দৈনিক ইনকিলাব",
-      "link": "https://dailyinqilab.com/bangladesh/article/980668",
-      "publisherUrl": "https://dailyinqilab.com/bangladesh/article/980668",
-      "publishedAt": "2026-12-29T18:15:31+00:00",
-      "source": "দৈনিক ইনকিলাব",
-      "publisherName": "দৈনিক ইনকিলাব",
+      "title": "কিউবায় মার্কিন হামলায় বাংলাদেশের উদ্বেগ প্রকাশ - Dhaka Tribune Bangla",
+      "summary": "কিউবায় মার্কিন হামলায় বাংলাদেশের উদ্বেগ প্রকাশ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115851/%E0%A6%95%E0%A6%BF%E0%A6%89%E0%A6%AC%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%87%E0%A6%97-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115851/%E0%A6%95%E0%A6%BF%E0%A6%89%E0%A6%AC%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%87%E0%A6%97-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6",
+      "publishedAt": "2026-12-29T16:36:17+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
       "sourceEvidence": [
-        "দৈনিক ইনকিলাব",
+        "Dhaka Tribune Bangla",
         "dhakapost.com",
         "bdnews24.com",
-        "Daily Naya Diganta",
         "Jago News 24",
         "Manab Zamin",
-        "BSS",
-        "The Daily Ittefaq",
         "Daily Observer"
       ],
       "sourceLinks": [
         {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/article/980668"
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115851/%E0%A6%95%E0%A6%BF%E0%A6%89%E0%A6%AC%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%87%E0%A6%97-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6"
         },
         {
           "name": "dhakapost.com",
@@ -875,24 +872,12 @@
           "url": "https://bangla.bdnews24.com/bangladesh/5x9sjux7q8"
         },
         {
-          "name": "Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/national/1083073"
-        },
-        {
           "name": "Jago News 24",
           "url": "https://www.jagonews24.com/national/news/1195352"
         },
         {
           "name": "Manab Zamin",
           "url": "https://www.mzamin.com/article/75073"
-        },
-        {
-          "name": "BSS",
-          "url": "https://www.bssnews.net/bangla/national/374499"
-        },
-        {
-          "name": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828845/%E0%A6%95%E0%A6%BF%E0%A6%89%E0%A6%AC%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE-%E0%A6%93-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%87%E0%A6%97"
         },
         {
           "name": "Daily Observer",
@@ -904,10 +889,10 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "কিউবার ওপর মার্কিন হামলায় বাংলাদেশের গভীর উদ্বেগ - দৈনিক ইনকিলাব",
-          "summary": "কিউবার ওপর মার্কিন হামলায় বাংলাদেশের গভীর উদ্বেগ দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/article/980668"
+          "name": "Dhaka Tribune Bangla",
+          "title": "কিউবায় মার্কিন হামলায় বাংলাদেশের উদ্বেগ প্রকাশ - Dhaka Tribune Bangla",
+          "summary": "কিউবায় মার্কিন হামলায় বাংলাদেশের উদ্বেগ প্রকাশ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115851/%E0%A6%95%E0%A6%BF%E0%A6%89%E0%A6%AC%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%87%E0%A6%97-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6"
         },
         {
           "name": "dhakapost.com",
@@ -923,22 +908,10 @@
           "url": "https://bangla.bdnews24.com/bangladesh/5x9sjux7q8"
         },
         {
-          "name": "Daily Naya Diganta",
-          "title": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের গভীর উদ্বেগ - Daily Naya Diganta",
-          "summary": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের গভীর উদ্বেগ Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/national/1083073"
-        },
-        {
           "name": "Jago News 24",
           "title": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের উদ্বেগ",
           "summary": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের উদ্বেগ",
           "url": "https://www.jagonews24.com/national/news/1195352"
-        },
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "কিউবায় মার্কিন হামলায় বাংলাদেশের উদ্বেগ, সংলাপের আহ্বান - দৈনিক ইনকিলাব",
-          "summary": "কিউবায় মার্কিন হামলায় বাংলাদেশের উদ্বেগ, সংলাপের আহ্বান দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/national/news/980518"
         },
         {
           "name": "Manab Zamin",
@@ -946,18 +919,6 @@
           "summary": "কিউবায় মার্কিন হামলায় বাংলাদেশের উদ্বেগ, সংলাপের আহ্বান Manab Zamin",
           "url": "https://www.mzamin.com/article/75073",
           "incidentDateText": "২৯ ডিসেম্বর"
-        },
-        {
-          "name": "BSS",
-          "title": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের গভীর উদ্বেগ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
-          "summary": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের গভীর উদ্বেগ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
-          "url": "https://www.bssnews.net/bangla/national/374499"
-        },
-        {
-          "name": "The Daily Ittefaq",
-          "title": "কিউবায় যুক্তরাষ্ট্রের হামলার নিন্দা ও উদ্বেগ বাংলাদেশের - The Daily Ittefaq",
-          "summary": "কিউবায় যুক্তরাষ্ট্রের হামলার নিন্দা ও উদ্বেগ বাংলাদেশের The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828845/%E0%A6%95%E0%A6%BF%E0%A6%89%E0%A6%AC%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE-%E0%A6%93-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%87%E0%A6%97"
         },
         {
           "name": "Daily Observer",
@@ -969,10 +930,11 @@
           "name": "dhakapost.com",
           "title": "কিউবায় যুক্তরাষ্ট্রের হামলার নিন্দা জানাল বাংলাদেশ - dhakapost.com",
           "summary": "কিউবায় যুক্তরাষ্ট্রের হামলার নিন্দা জানাল বাংলাদেশ dhakapost.com",
-          "url": "https://www.dhakapost.com/national/508988"
+          "url": "https://www.dhakapost.com/national/508988",
+          "incidentDateText": "২৯ ডিসেম্বর ২০২৬"
         }
       ],
-      "corroborationCount": 9,
+      "corroborationCount": 6,
       "alertEventId": "d76bf45ef3eb68af64601f785f83522b"
     },
     {
@@ -1007,6 +969,37 @@
       "alertEventId": "480a1389fe7a699a88c424ef057fe879"
     },
     {
+      "title": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের গভীর উদ্বেগ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+      "summary": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের গভীর উদ্বেগ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
+      "link": "https://www.bssnews.net/bangla/national/374499",
+      "publisherUrl": "https://www.bssnews.net/bangla/national/374499",
+      "publishedAt": "2026-12-29T13:41:00+00:00",
+      "source": "BSS",
+      "publisherName": "BSS",
+      "sourceEvidence": [
+        "BSS"
+      ],
+      "sourceLinks": [
+        {
+          "name": "BSS",
+          "url": "https://www.bssnews.net/bangla/national/374499"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "BSS",
+          "title": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের গভীর উদ্বেগ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+          "summary": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের গভীর উদ্বেগ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
+          "url": "https://www.bssnews.net/bangla/national/374499"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "c22314ecb30fa6d1f9a2ca941f4d063b"
+    },
+    {
       "title": "রাজশাহীতে বিচারকের গ্রামের বাড়িতে হামলা, কবর ভাঙচুর ও ফাঁকা গুলি - Jamuna Television",
       "summary": "রাজশাহীতে বিচারকের গ্রামের বাড়িতে হামলা, কবর ভাঙচুর ও ফাঁকা গুলি Jamuna Television",
       "link": "https://www.jamuna.tv/all-bangladesh/670578",
@@ -1031,7 +1024,11 @@
           "name": "Jamuna Television",
           "title": "রাজশাহীতে বিচারকের গ্রামের বাড়িতে হামলা, কবর ভাঙচুর ও ফাঁকা গুলি - Jamuna Television",
           "summary": "রাজশাহীতে বিচারকের গ্রামের বাড়িতে হামলা, কবর ভাঙচুর ও ফাঁকা গুলি Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670578"
+          "url": "https://www.jamuna.tv/all-bangladesh/670578",
+          "incidentDateText": "সোমবার (২৮ ডিসেম্বর)",
+          "incidentTimeText": "রাত আনুমানিক ১০টা",
+          "incidentTimeSource": "Jamuna Television",
+          "locationText": "হুমায়ুন কবীরের গ্রামে, খবর পেয়ে গ্রাম, রাতেই বাগমারা থানা, বিচারকের গ্রামে, রাজশাহী, খবর পেয়ে বাগমারা থানার"
         }
       ],
       "corroborationCount": 1,
@@ -1098,6 +1095,68 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "38e7f9b98a5923319286cfd15fa92824"
+    },
+    {
+      "title": "হাছান মাহমুদের মালিকানাধীন ভবনে হামলা-ভাঙচুর - Dhaka Tribune Bangla",
+      "summary": "হাছান মাহমুদের মালিকানাধীন ভবনে হামলা-ভাঙচুর Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115807/%E0%A6%B9%E0%A6%BE%E0%A6%9B%E0%A6%BE%E0%A6%A8-%E0%A6%AE%E0%A6%BE%E0%A6%B9%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8-%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A6%9A%E0%A7%81%E0%A6%B0",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115807/%E0%A6%B9%E0%A6%BE%E0%A6%9B%E0%A6%BE%E0%A6%A8-%E0%A6%AE%E0%A6%BE%E0%A6%B9%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8-%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A6%9A%E0%A7%81%E0%A6%B0",
+      "publishedAt": "2026-12-29T07:45:15+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115807/%E0%A6%B9%E0%A6%BE%E0%A6%9B%E0%A6%BE%E0%A6%A8-%E0%A6%AE%E0%A6%BE%E0%A6%B9%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8-%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A6%9A%E0%A7%81%E0%A6%B0"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "হাছান মাহমুদের মালিকানাধীন ভবনে হামলা-ভাঙচুর - Dhaka Tribune Bangla",
+          "summary": "হাছান মাহমুদের মালিকানাধীন ভবনে হামলা-ভাঙচুর Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115807/%E0%A6%B9%E0%A6%BE%E0%A6%9B%E0%A6%BE%E0%A6%A8-%E0%A6%AE%E0%A6%BE%E0%A6%B9%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8-%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A6%9A%E0%A7%81%E0%A6%B0"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "73b7bb61e70adc234b7cf673525b556e"
+    },
+    {
+      "title": "পুলিশ একাডেমির ফায়ারিং রেঞ্জের গুলিতে নারী আহতের অভিযোগ - Dhaka Tribune Bangla",
+      "summary": "পুলিশ একাডেমির ফায়ারিং রেঞ্জের গুলিতে নারী আহতের অভিযোগ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115797/%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%B0-%E0%A6%AB%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%82-%E0%A6%B0%E0%A7%87%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%86%E0%A6%B9%E0%A6%A4%E0%A7%87%E0%A6%B0",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115797/%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%B0-%E0%A6%AB%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%82-%E0%A6%B0%E0%A7%87%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%86%E0%A6%B9%E0%A6%A4%E0%A7%87%E0%A6%B0",
+      "publishedAt": "2026-12-29T06:44:01+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115797/%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%B0-%E0%A6%AB%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%82-%E0%A6%B0%E0%A7%87%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%86%E0%A6%B9%E0%A6%A4%E0%A7%87%E0%A6%B0"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "পুলিশ একাডেমির ফায়ারিং রেঞ্জের গুলিতে নারী আহতের অভিযোগ - Dhaka Tribune Bangla",
+          "summary": "পুলিশ একাডেমির ফায়ারিং রেঞ্জের গুলিতে নারী আহতের অভিযোগ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115797/%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%B0-%E0%A6%AB%E0%A6%BE%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%82-%E0%A6%B0%E0%A7%87%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%86%E0%A6%B9%E0%A6%A4%E0%A7%87%E0%A6%B0"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "5e22a18ea5e71128635abac06cb8bf3f"
     },
     {
       "title": "কিউবায় মার্কিন বিমান হামলার নিন্দা জানালেন জাতিসংঘ মহাসচিব | António Guterres | UNB - United News of Bangladesh",
