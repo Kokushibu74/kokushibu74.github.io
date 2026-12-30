@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-30T00:05:46.890295+00:00",
-  "updatedAt": "2026-12-30T00:05:46.890295+00:00",
+  "generatedAt": "2026-12-30T00:20:50.450803+00:00",
+  "updatedAt": "2026-12-30T00:20:50.450803+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 53,
@@ -11,8 +11,8 @@
   "fallbackHealthySourceCount": 34,
   "directFailedSourceCount": 36,
   "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 28,
-  "fallbackZeroItemsSourceCount": 6,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -332,17 +332,17 @@
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jamuna TV",
@@ -392,17 +392,17 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Bhorer Kagoj",
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -514,7 +514,7 @@
       "domain": "dailynayadiganta.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "<urlopen error timed out>",
+      "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -529,7 +529,7 @@
       "domain": "dailyjanakantha.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 1,
@@ -543,16 +543,16 @@
       "name": "Dainik Azadi",
       "domain": "dainikazadi.net",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Sangbad",
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "BD24Live",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 23,
+  "candidateCount": 22,
   "alertItems": [
     {
       "title": "কিউবার ওপর মার্কিন হামলায় বাংলাদেশের গভীর উদ্বেগ - দৈনিক ইনকিলাব",
@@ -857,7 +857,6 @@
         "bdnews24.com",
         "Daily Naya Diganta",
         "Jago News 24",
-        "Manab Zamin",
         "BSS",
         "The Daily Ittefaq",
         "Daily Observer"
@@ -886,10 +885,6 @@
         {
           "name": "Jago News 24",
           "url": "https://www.jagonews24.com/national/news/1195352"
-        },
-        {
-          "name": "Manab Zamin",
-          "url": "https://www.mzamin.com/article/75073"
         },
         {
           "name": "BSS",
@@ -952,13 +947,6 @@
           "url": "https://dailyinqilab.com/national/news/980518"
         },
         {
-          "name": "Manab Zamin",
-          "title": "কিউবায় মার্কিন হামলায় বাংলাদেশের উদ্বেগ, সংলাপের আহ্বান - Manab Zamin",
-          "summary": "কিউবায় মার্কিন হামলায় বাংলাদেশের উদ্বেগ, সংলাপের আহ্বান Manab Zamin",
-          "url": "https://www.mzamin.com/article/75073",
-          "incidentDateText": "২৯ ডিসেম্বর"
-        },
-        {
           "name": "BSS",
           "title": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের গভীর উদ্বেগ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
           "summary": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের গভীর উদ্বেগ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
@@ -983,7 +971,7 @@
           "url": "https://www.dhakapost.com/national/508988"
         }
       ],
-      "corroborationCount": 10,
+      "corroborationCount": 9,
       "alertEventId": "d76bf45ef3eb68af64601f785f83522b"
     },
     {
@@ -1210,20 +1198,20 @@
       "alertEventId": "0c19c8eb8743b840c4fb2aab8d16c3f4"
     },
     {
-      "title": "বাংলাদেশের দিক থেকে হামলা হয়েছে: শুভেন্দু - Channel 24",
-      "summary": "বাংলাদেশের দিক থেকে হামলা হয়েছে: শুভেন্দু Channel 24",
-      "link": "https://www.channel24bd.tv/national/article/367758/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BF%E0%A6%95-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87:-%E0%A6%B6%E0%A7%81%E0%A6%AD%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81",
-      "publisherUrl": "https://www.channel24bd.tv/national/article/367758/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BF%E0%A6%95-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87:-%E0%A6%B6%E0%A7%81%E0%A6%AD%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81",
-      "publishedAt": "2026-12-29T05:52:00+00:00",
-      "source": "Channel 24",
-      "publisherName": "Channel 24",
+      "title": "সিলেটে সাবেক মেয়র আনোয়ারুজ্জামানের বাসায় আগুন - Jamuna Television",
+      "summary": "সিলেটে সাবেক মেয়র আনোয়ারুজ্জামানের বাসায় আগুন Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670534",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670534",
+      "publishedAt": "2026-12-29T03:02:41+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
       "sourceEvidence": [
-        "Channel 24"
+        "Jamuna Television"
       ],
       "sourceLinks": [
         {
-          "name": "Channel 24",
-          "url": "https://www.channel24bd.tv/national/article/367758/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BF%E0%A6%95-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87:-%E0%A6%B6%E0%A7%81%E0%A6%AD%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81"
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670534"
         }
       ],
       "category": "Bangladesh",
@@ -1231,14 +1219,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Channel 24",
-          "title": "বাংলাদেশের দিক থেকে হামলা হয়েছে: শুভেন্দু - Channel 24",
-          "summary": "বাংলাদেশের দিক থেকে হামলা হয়েছে: শুভেন্দু Channel 24",
-          "url": "https://www.channel24bd.tv/national/article/367758/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BF%E0%A6%95-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87:-%E0%A6%B6%E0%A7%81%E0%A6%AD%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81"
+          "name": "Jamuna Television",
+          "title": "সিলেটে সাবেক মেয়র আনোয়ারুজ্জামানের বাসায় আগুন - Jamuna Television",
+          "summary": "সিলেটে সাবেক মেয়র আনোয়ারুজ্জামানের বাসায় আগুন Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670534"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "47fb79f7a82924add7da3cb1d40c4367"
+      "alertEventId": "f53f568a71d10be07113223aa059cd34"
     },
     {
       "title": "জম্মু-কাশ্মিরে তুষারধসে চার ভারতীয় সেনা নিহত - dhakapost.com",
