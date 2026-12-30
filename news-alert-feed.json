@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-29T23:55:49.511836+00:00",
-  "updatedAt": "2026-12-29T23:55:49.511836+00:00",
+  "generatedAt": "2026-12-30T00:05:46.890295+00:00",
+  "updatedAt": "2026-12-30T00:05:46.890295+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 34,
   "fallbackWithItemsSourceCount": 28,
-  "fallbackZeroItemsSourceCount": 7,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -392,17 +392,17 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bhorer Kagoj",
@@ -514,7 +514,7 @@
       "domain": "dailynayadiganta.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
+      "directError": "<urlopen error timed out>",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -543,16 +543,16 @@
       "name": "Dainik Azadi",
       "domain": "dainikazadi.net",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Sangbad",
@@ -587,17 +587,17 @@
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "BD24Live",
@@ -857,6 +857,7 @@
         "bdnews24.com",
         "Daily Naya Diganta",
         "Jago News 24",
+        "Manab Zamin",
         "BSS",
         "The Daily Ittefaq",
         "Daily Observer"
@@ -885,6 +886,10 @@
         {
           "name": "Jago News 24",
           "url": "https://www.jagonews24.com/national/news/1195352"
+        },
+        {
+          "name": "Manab Zamin",
+          "url": "https://www.mzamin.com/article/75073"
         },
         {
           "name": "BSS",
@@ -947,6 +952,13 @@
           "url": "https://dailyinqilab.com/national/news/980518"
         },
         {
+          "name": "Manab Zamin",
+          "title": "কিউবায় মার্কিন হামলায় বাংলাদেশের উদ্বেগ, সংলাপের আহ্বান - Manab Zamin",
+          "summary": "কিউবায় মার্কিন হামলায় বাংলাদেশের উদ্বেগ, সংলাপের আহ্বান Manab Zamin",
+          "url": "https://www.mzamin.com/article/75073",
+          "incidentDateText": "২৯ ডিসেম্বর"
+        },
+        {
           "name": "BSS",
           "title": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের গভীর উদ্বেগ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
           "summary": "কিউবায় যুক্তরাষ্ট্রের হামলায় বাংলাদেশের গভীর উদ্বেগ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
@@ -971,7 +983,7 @@
           "url": "https://www.dhakapost.com/national/508988"
         }
       ],
-      "corroborationCount": 9,
+      "corroborationCount": 10,
       "alertEventId": "d76bf45ef3eb68af64601f785f83522b"
     },
     {
@@ -1227,37 +1239,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "47fb79f7a82924add7da3cb1d40c4367"
-    },
-    {
-      "title": "সিলেটে সাবেক মেয়র আনোয়ারুজ্জামানের বাসায় আগুন - Jamuna Television",
-      "summary": "সিলেটে সাবেক মেয়র আনোয়ারুজ্জামানের বাসায় আগুন Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670534",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670534",
-      "publishedAt": "2026-12-29T03:02:41+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670534"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "সিলেটে সাবেক মেয়র আনোয়ারুজ্জামানের বাসায় আগুন - Jamuna Television",
-          "summary": "সিলেটে সাবেক মেয়র আনোয়ারুজ্জামানের বাসায় আগুন Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670534"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f53f568a71d10be07113223aa059cd34"
     },
     {
       "title": "জম্মু-কাশ্মিরে তুষারধসে চার ভারতীয় সেনা নিহত - dhakapost.com",
