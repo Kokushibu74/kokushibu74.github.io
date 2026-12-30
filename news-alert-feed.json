@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-30T18:00:55.851887+00:00",
-  "updatedAt": "2026-12-30T18:00:55.851887+00:00",
+  "generatedAt": "2026-12-30T18:16:00.457774+00:00",
+  "updatedAt": "2026-12-30T18:16:00.457774+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
-  "directHealthySourceCount": 18,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 37,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
+  "healthySourceCount": 50,
+  "failedSourceCount": 5,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 30,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 30,
+  "fallbackWithItemsSourceCount": 22,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jugantor",
@@ -212,17 +212,17 @@
     {
       "name": "BSS",
       "domain": "bssnews.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "UNB",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 25,
+      "fallbackItems": 26,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -362,21 +362,6 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
-      "name": "Daily Inqilab",
-      "domain": "dailyinqilab.com",
       "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
@@ -388,6 +373,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Daily Inqilab",
+      "domain": "dailyinqilab.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Barta24",
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Ajker Patrika",
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -633,16 +633,16 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 12,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "GDACS",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 2,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
@@ -843,6 +843,75 @@
   "candidateCount": 40,
   "alertItems": [
     {
+      "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - দৈনিক ইনকিলাব",
+      "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত দৈনিক ইনকিলাব",
+      "link": "https://dailyinqilab.com/national/article/981071",
+      "publisherUrl": "https://dailyinqilab.com/national/article/981071",
+      "publishedAt": "2026-12-30T18:01:44+00:00",
+      "source": "দৈনিক ইনকিলাব",
+      "publisherName": "দৈনিক ইনকিলাব",
+      "sourceEvidence": [
+        "দৈনিক ইনকিলাব",
+        "bdnews24.com",
+        "Dainik Azadi",
+        "SAMAKAL"
+      ],
+      "sourceLinks": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/article/981071"
+        },
+        {
+          "name": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/samagrabangladesh/u1ptbclfi6"
+        },
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/bangladeshi-killed-bsf-firing-burimari-border/"
+        },
+        {
+          "name": "SAMAKAL",
+          "url": "https://samakal.com/whole-country/article/391043/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - দৈনিক ইনকিলাব",
+          "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/article/981071"
+        },
+        {
+          "name": "bdnews24.com",
+          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - bdnews24.com",
+          "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত bdnews24.com",
+          "url": "https://bangla.bdnews24.com/samagrabangladesh/u1ptbclfi6",
+          "incidentTimeText": "রাত ৩টার দিকে",
+          "incidentTimeSource": "bdnews24.com",
+          "locationText": "বিএসএফের সহায়তায় মেখলিগঞ্জ থানা, বাংলাদেশ, উফারমারা মুদিপাড়া সীমান্ত এলাকায়, ঘটনা ঘটে ইউনিয়ন, বামনদল গ্রামে, বুড়িমারী ইউনিয়ন"
+        },
+        {
+          "name": "Dainik Azadi",
+          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত",
+          "summary": "লালমনিরহাটের পাটগ্রাম উপজেলার বুড়িমারী সীমান্তে ভারতীয় সীমান্তরক্ষী বাহিনীর (বিএসএফ) গুলিতে এক বাংলাদেশি নিহত হয়েছেন। তাঁর মরদেহ বিএসএফের হেফাজতে রয়েছে। নিহত আব্দুল মোমিন বুড়িমারী ইউনিয়নের বামনদল গ্রামের বাসিন্দা। আজ বুধবার (৩০ ডিসেম্বর) ভোরে মুদিরবাড়ি-ষোলঘরিয়া উফারমারা সীমান্তের ওপারে ভারতের অভ্যন্তরে এ ঘটনা ঘটে। বিজিবি ও স্থানীয় সূত্র জানায়, ৮৩৪ নম্বর প্রধান সীমান্ত পিলার এলাকা দিয়ে মোমিনসহ কয়েকজন […] The post বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/bangladeshi-killed-bsf-firing-burimari-border/",
+          "incidentDateText": "বুধবার (৩০ ডিসেম্বর)",
+          "locationText": "বুড়িমারী ইউনিয়নের বামনদল গ্রামে, পাটগ্রাম থানার, ভারতীয় এলাকা"
+        },
+        {
+          "name": "SAMAKAL",
+          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - SAMAKAL",
+          "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত SAMAKAL",
+          "url": "https://samakal.com/whole-country/article/391043/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "corroborationCount": 4,
+      "alertEventId": "3b141095d7225c65e69b6c4c1ae9cd80"
+    },
+    {
       "title": "বিএসএফের গুলিতে পাটগ্রাম সীমান্তে এক বাংলাদেশি নিহত ও অন্যান্য খবর",
       "summary": "",
       "link": "https://www.prothomalo.com/video/bangladesh/pdht3teysl",
@@ -915,41 +984,6 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "b8ec9d6c36907d8fdf7291368b289df2"
-    },
-    {
-      "title": "সীমান্তে গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত দিল বিএসএফ - Ajker Patrika",
-      "summary": "সীমান্তে গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত দিল বিএসএফ Ajker Patrika",
-      "link": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajpnjt5xj3jps",
-      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajpnjt5xj3jps",
-      "publishedAt": "2026-12-30T16:56:12+00:00",
-      "source": "Ajker Patrika",
-      "publisherName": "Ajker Patrika",
-      "sourceEvidence": [
-        "Ajker Patrika"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajpnjt5xj3jps"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ajker Patrika",
-          "title": "সীমান্তে গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত দিল বিএসএফ - Ajker Patrika",
-          "summary": "সীমান্তে গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত দিল বিএসএফ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajpnjt5xj3jps",
-          "incidentDateText": "৩০ ডিসেম্বর ২০২৬",
-          "incidentTimeText": "রাত ১০টার দিকে",
-          "incidentTimeSource": "Ajker Patrika",
-          "locationText": "মমিন পাটগ্রামের বুড়িমারী ইউনিয়নে, বামনদল গ্রামে, কোচবিহার জেলার মেখলিগঞ্জ থানার, বাংলাদেশ, লালমনিরহাট, খড়খড়িয়াবাড়ী সীমান্ত এলাকা"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "eb3a4df539659639f3e9f85aad4dcfb8"
     },
     {
       "title": "যশোরে গুলিবিদ্ধ পুলিশ সদস্য ও গাড়িচালক শঙ্কামুক্ত: স্বাস্থ্যমন্ত্রী",
@@ -1072,9 +1106,7 @@
           "name": "Dainik Azadi",
           "title": "উখিয়ায় মহিষের তাণ্ডব, আহত ১৯; এমএসএফ হাসপাতালেও হামলা",
           "summary": "কক্সবাজারের উখিয়ায় রোহিঙ্গা আশ্রয়শিবিরে একটি মহিষের আক্রমণে অন্তত ১৯ জন আহত হয়েছেন। আহত ব্যক্তিদের মধ্যে রোহিঙ্গাদের পাশাপাশি স্থানীয় বাসিন্দা ও আন্তর্জাতিক চিকিৎসা সংস্থা মেডিসিনস স্যান্স ফ্রন্টিয়ার্সের (এমএসএফ) কর্মীরাও রয়েছেন। আহত ব্যক্তিদের মধ্যে তিনজনের অবস্থা গুরুতর। অস্ত্রোপচারের জন্য তাঁদের চট্টগ্রাম মেডিকেল কলেজ হাসপাতালে পাঠানো হয়েছে। আজ বুধবার (৩০ ডিসেম্বর) সকালে উখিয়ার ৭ নম্বর রোহিঙ্গা ক্যাম্প এলাকায় […] The post উখিয়ায় মহিষের তাণ্ডব, আহত ১৯; এমএসএফ হাসপাতালেও হামলা appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/buffalo-attack-ukhiya-rohingya-camp-19-injured/",
-          "incidentDateText": "বুধবার (৩০ ডিসেম্বর)",
-          "locationText": "নম্বর রোহিঙ্গা ক্যাম্প এলাকায়"
+          "url": "https://dainikazadi.net/buffalo-attack-ukhiya-rohingya-camp-19-injured/"
         }
       ],
       "corroborationCount": 1,
@@ -1105,8 +1137,7 @@
           "name": "Prothom Alo",
           "title": "চব্বিশে পরিবর্তন এসেছিল, সরকার–প্রশাসনের গতিপথ বদলাল না: জামায়াত আমির",
           "summary": "যশোরে গুলিতে নিহত পুলিশের এসআই বাবলা দাসের পরিবারকে বাগেরহাটে সমবেদনা জানাতে গিয়ে এ কথা বলেন জামায়াত আমির।",
-          "url": "https://www.prothomalo.com/bangladesh/district/lfgt6hem94",
-          "incidentDateText": "৩০ ডিসেম্বর ২০২৬"
+          "url": "https://www.prothomalo.com/bangladesh/district/lfgt6hem94"
         }
       ],
       "corroborationCount": 1,
@@ -1137,9 +1168,7 @@
           "name": "Dainik Azadi",
           "title": "থানায় হামলার পর ফটিকছড়ি ও ভূজপুর থানার ওসি পদে রদবদল",
           "summary": "থানায় হামলার ঘটনার পর চট্টগ্রামের ফটিকছড়ি ও ভূজপুর থানার ভারপ্রাপ্ত কর্মকর্তা (ওসি) পদে রদবদল করা হয়েছে। বুধবার (৩০ ডিসেম্বর) চট্টগ্রাম জেলা পুলিশ সুপার মো. মাসুদ আলম স্বাক্ষরিত এক বিজ্ঞপ্তিতে এ বদলি ও পদায়নের তথ্য জানানো হয়। বিজ্ঞপ্তি অনুযায়ী, ফটিকছড়ি থানার ওসি রবিউল আলম খানকে প্রত্যাহার করে চট্টগ্রাম পুলিশ লাইন্সে সংযুক্ত করা হয়েছে। তাঁর স্থলে ফটিকছড়ি […] The post থানায় হামলার পর ফটিকছড়ি ও ভূজপুর থানার ওসি পদে রদবদল appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/fatikchhari-bhujpur-police-station-oc-transfer/",
-          "incidentDateText": "বুধবার (৩০ ডিসেম্বর)",
-          "locationText": "ভূজপুর থানার, চট্টগ্রাম, ভূজপুর থানায়"
+          "url": "https://dainikazadi.net/fatikchhari-bhujpur-police-station-oc-transfer/"
         }
       ],
       "corroborationCount": 1,
@@ -1219,6 +1248,103 @@
       "alertEventId": "62fd3050f3fcb3478b44bc7407002091"
     },
     {
+      "title": "রিয়াদে ক্ষেপণাস্ত্র হামলায় বাংলাদেশের নিন্দা - The Daily Ittefaq",
+      "summary": "রিয়াদে ক্ষেপণাস্ত্র হামলায় বাংলাদেশের নিন্দা The Daily Ittefaq",
+      "link": "https://www.ittefaq.com.bd/828979/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE",
+      "publisherUrl": "https://www.ittefaq.com.bd/828979/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE",
+      "publishedAt": "2026-12-30T12:14:40+00:00",
+      "source": "The Daily Ittefaq",
+      "publisherName": "The Daily Ittefaq",
+      "sourceEvidence": [
+        "The Daily Ittefaq",
+        "Jamuna Television",
+        "bdnews24.com",
+        "Jugantor",
+        "দেশ রূপান্তর",
+        "Daily Observer",
+        "দৈনিক ইনকিলাব"
+      ],
+      "sourceLinks": [
+        {
+          "name": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/828979/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE"
+        },
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/national/670627"
+        },
+        {
+          "name": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/bangladesh/67j3xjwbx1"
+        },
+        {
+          "name": "Jugantor",
+          "url": "https://www.jugantor.com/national/1206382"
+        },
+        {
+          "name": "দেশ রূপান্তর",
+          "url": "https://www.deshrupantor.com/746506/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A5%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE"
+        },
+        {
+          "name": "Daily Observer",
+          "url": "https://bn.observerbd.com/news/155506"
+        },
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/news/980725"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "The Daily Ittefaq",
+          "title": "রিয়াদে ক্ষেপণাস্ত্র হামলায় বাংলাদেশের নিন্দা - The Daily Ittefaq",
+          "summary": "রিয়াদে ক্ষেপণাস্ত্র হামলায় বাংলাদেশের নিন্দা The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/828979/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE"
+        },
+        {
+          "name": "Jamuna Television",
+          "title": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলায় ঢাকার নিন্দা - Jamuna Television",
+          "summary": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলায় ঢাকার নিন্দা Jamuna Television",
+          "url": "https://www.jamuna.tv/national/670627"
+        },
+        {
+          "name": "bdnews24.com",
+          "title": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলায় ঢাকার নিন্দা, মতপার্থক্য মেটানোর তাগিদ - bdnews24.com",
+          "summary": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলায় ঢাকার নিন্দা, মতপার্থক্য মেটানোর তাগিদ bdnews24.com",
+          "url": "https://bangla.bdnews24.com/bangladesh/67j3xjwbx1"
+        },
+        {
+          "name": "Jugantor",
+          "title": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশি আহতের ঘটনায় নিন্দা - Jugantor",
+          "summary": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশি আহতের ঘটনায় নিন্দা Jugantor",
+          "url": "https://www.jugantor.com/national/1206382"
+        },
+        {
+          "name": "দেশ রূপান্তর",
+          "title": "রিয়াদে হুথিদের ক্ষেপণাস্ত্র হামলার নিন্দা বাংলাদেশের - দেশ রূপান্তর",
+          "summary": "রিয়াদে হুথিদের ক্ষেপণাস্ত্র হামলার নিন্দা বাংলাদেশের দেশ রূপান্তর",
+          "url": "https://www.deshrupantor.com/746506/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A5%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE"
+        },
+        {
+          "name": "Daily Observer",
+          "title": "রিয়াদে হুথিদের হামলায় বাংলাদেশের নিন্দা - Daily Observer",
+          "summary": "রিয়াদে হুথিদের হামলায় বাংলাদেশের নিন্দা Daily Observer",
+          "url": "https://bn.observerbd.com/news/155506"
+        },
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "রিয়াদে হুথিদের ক্ষেপণাস্ত্র হামলার নিন্দা জানাল বাংলাদেশ - দৈনিক ইনকিলাব",
+          "summary": "রিয়াদে হুথিদের ক্ষেপণাস্ত্র হামলার নিন্দা জানাল বাংলাদেশ দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/news/980725"
+        }
+      ],
+      "corroborationCount": 7,
+      "alertEventId": "4789fce3786274a34b330274aa1d3cd0"
+    },
+    {
       "title": "কুষ্টিয়ায় ট্রাক-সিএনজির মুখোমুখি সংঘর্ষে নারী নিহত, আহত ৩ - Dhaka Tribune Bangla",
       "summary": "কুষ্টিয়ায় ট্রাক-সিএনজির মুখোমুখি সংঘর্ষে নারী নিহত, আহত ৩ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115897/%E0%A6%95%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%B8%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%9C%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%80",
@@ -1250,20 +1376,20 @@
       "alertEventId": "fc32f0065a03182b960ca930bad43e91"
     },
     {
-      "title": "সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত, জামায়াতের নিন্দা ও প্রতিবাদ - Risingbd.com",
-      "summary": "সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত, জামায়াতের নিন্দা ও প্রতিবাদ Risingbd.com",
-      "link": "https://www.risingbd.com/politics/news/678274",
-      "publisherUrl": "https://www.risingbd.com/politics/news/678274",
-      "publishedAt": "2026-12-30T10:45:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
+      "title": "রিয়াদে হুতি হামলার নিন্দা জানাল বাংলাদেশ - Channel 24",
+      "summary": "রিয়াদে হুতি হামলার নিন্দা জানাল বাংলাদেশ Channel 24",
+      "link": "https://www.channel24bd.tv/national/article/367957/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE-%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B2-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6",
+      "publisherUrl": "https://www.channel24bd.tv/national/article/367957/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE-%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B2-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6",
+      "publishedAt": "2026-12-30T09:41:00+00:00",
+      "source": "Channel 24",
+      "publisherName": "Channel 24",
       "sourceEvidence": [
-        "Risingbd.com"
+        "Channel 24"
       ],
       "sourceLinks": [
         {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/politics/news/678274"
+          "name": "Channel 24",
+          "url": "https://www.channel24bd.tv/national/article/367957/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE-%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B2-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6"
         }
       ],
       "category": "Bangladesh",
@@ -1271,131 +1397,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Risingbd.com",
-          "title": "সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত, জামায়াতের নিন্দা ও প্রতিবাদ - Risingbd.com",
-          "summary": "সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত, জামায়াতের নিন্দা ও প্রতিবাদ Risingbd.com",
-          "url": "https://www.risingbd.com/politics/news/678274"
+          "name": "Channel 24",
+          "title": "রিয়াদে হুতি হামলার নিন্দা জানাল বাংলাদেশ - Channel 24",
+          "summary": "রিয়াদে হুতি হামলার নিন্দা জানাল বাংলাদেশ Channel 24",
+          "url": "https://www.channel24bd.tv/national/article/367957/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A4%E0%A6%BF-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE-%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B2-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "59e272b6ed214303b74ba0e2398e5622"
-    },
-    {
-      "title": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলায় ঢাকার নিন্দা - Jamuna Television",
-      "summary": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলায় ঢাকার নিন্দা Jamuna Television",
-      "link": "https://www.jamuna.tv/national/670627",
-      "publisherUrl": "https://www.jamuna.tv/national/670627",
-      "publishedAt": "2026-12-30T10:31:05+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
-      "sourceEvidence": [
-        "Jamuna Television",
-        "bdnews24.com",
-        "Jugantor",
-        "দেশ রূপান্তর"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/national/670627"
-        },
-        {
-          "name": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/67j3xjwbx1"
-        },
-        {
-          "name": "Jugantor",
-          "url": "https://www.jugantor.com/national/1206382"
-        },
-        {
-          "name": "দেশ রূপান্তর",
-          "url": "https://www.deshrupantor.com/746506/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A5%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna Television",
-          "title": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলায় ঢাকার নিন্দা - Jamuna Television",
-          "summary": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলায় ঢাকার নিন্দা Jamuna Television",
-          "url": "https://www.jamuna.tv/national/670627"
-        },
-        {
-          "name": "bdnews24.com",
-          "title": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলায় ঢাকার নিন্দা, মতপার্থক্য মেটানোর তাগিদ - bdnews24.com",
-          "summary": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলায় ঢাকার নিন্দা, মতপার্থক্য মেটানোর তাগিদ bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/67j3xjwbx1"
-        },
-        {
-          "name": "Jugantor",
-          "title": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশি আহতের ঘটনায় নিন্দা - Jugantor",
-          "summary": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশি আহতের ঘটনায় নিন্দা Jugantor",
-          "url": "https://www.jugantor.com/national/1206382"
-        },
-        {
-          "name": "দেশ রূপান্তর",
-          "title": "রিয়াদে হুথিদের ক্ষেপণাস্ত্র হামলার নিন্দা বাংলাদেশের - দেশ রূপান্তর",
-          "summary": "রিয়াদে হুথিদের ক্ষেপণাস্ত্র হামলার নিন্দা বাংলাদেশের দেশ রূপান্তর",
-          "url": "https://www.deshrupantor.com/746506/%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%A5%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA%E0%A6%A3%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE"
-        }
-      ],
-      "corroborationCount": 4,
-      "alertEventId": "917aa7bcf4336a66f4bf77cf1d376861"
-    },
-    {
-      "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - bdnews24.com",
-      "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত bdnews24.com",
-      "link": "https://bangla.bdnews24.com/samagrabangladesh/u1ptbclfi6",
-      "publisherUrl": "https://bangla.bdnews24.com/samagrabangladesh/u1ptbclfi6",
-      "publishedAt": "2026-12-30T09:30:00+00:00",
-      "source": "bdnews24.com",
-      "publisherName": "bdnews24.com",
-      "sourceEvidence": [
-        "bdnews24.com",
-        "Dainik Azadi",
-        "SAMAKAL"
-      ],
-      "sourceLinks": [
-        {
-          "name": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/samagrabangladesh/u1ptbclfi6"
-        },
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/bangladeshi-killed-bsf-firing-burimari-border/"
-        },
-        {
-          "name": "SAMAKAL",
-          "url": "https://samakal.com/whole-country/article/391043/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "bdnews24.com",
-          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - bdnews24.com",
-          "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত bdnews24.com",
-          "url": "https://bangla.bdnews24.com/samagrabangladesh/u1ptbclfi6"
-        },
-        {
-          "name": "Dainik Azadi",
-          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত",
-          "summary": "লালমনিরহাটের পাটগ্রাম উপজেলার বুড়িমারী সীমান্তে ভারতীয় সীমান্তরক্ষী বাহিনীর (বিএসএফ) গুলিতে এক বাংলাদেশি নিহত হয়েছেন। তাঁর মরদেহ বিএসএফের হেফাজতে রয়েছে। নিহত আব্দুল মোমিন বুড়িমারী ইউনিয়নের বামনদল গ্রামের বাসিন্দা। আজ বুধবার (৩০ ডিসেম্বর) ভোরে মুদিরবাড়ি-ষোলঘরিয়া উফারমারা সীমান্তের ওপারে ভারতের অভ্যন্তরে এ ঘটনা ঘটে। বিজিবি ও স্থানীয় সূত্র জানায়, ৮৩৪ নম্বর প্রধান সীমান্ত পিলার এলাকা দিয়ে মোমিনসহ কয়েকজন […] The post বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/bangladeshi-killed-bsf-firing-burimari-border/"
-        },
-        {
-          "name": "SAMAKAL",
-          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - SAMAKAL",
-          "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত SAMAKAL",
-          "url": "https://samakal.com/whole-country/article/391043/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "corroborationCount": 3,
-      "alertEventId": "3b141095d7225c65e69b6c4c1ae9cd80"
+      "alertEventId": "251dccd9d00ecf01b2906e9ba567297d"
     },
     {
       "title": "গাজীপুরে পুলিশের জব্দ করা ট্রাকে অগ্নিসংযোগ - Risingbd.com",
@@ -1522,6 +1531,59 @@
       "alertEventId": "fb08d90ad53a32868d090f3148931e8c"
     },
     {
+      "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - দেশ রূপান্তর",
+      "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত দেশ রূপান্তর",
+      "link": "https://www.deshrupantor.com/746511/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4%C2%A0",
+      "publisherUrl": "https://www.deshrupantor.com/746511/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4%C2%A0",
+      "publishedAt": "2026-12-30T07:57:47+00:00",
+      "source": "দেশ রূপান্তর",
+      "publisherName": "দেশ রূপান্তর",
+      "sourceEvidence": [
+        "দেশ রূপান্তর",
+        "Dhaka Tribune Bangla",
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "দেশ রূপান্তর",
+          "url": "https://www.deshrupantor.com/746511/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4%C2%A0"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115870/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        },
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajp0s17fx5756"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "দেশ রূপান্তর",
+          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - দেশ রূপান্তর",
+          "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত দেশ রূপান্তর",
+          "url": "https://www.deshrupantor.com/746511/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4%C2%A0"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - Dhaka Tribune Bangla",
+          "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115870/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        },
+        {
+          "name": "Ajker Patrika",
+          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - Ajker Patrika",
+          "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajp0s17fx5756"
+        }
+      ],
+      "corroborationCount": 3,
+      "alertEventId": "ea826fb6cad60c521c20cdf8a7769b1f"
+    },
+    {
       "title": "লালমনিরহাটের পাটগ্রাম সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - Jamuna Television",
       "summary": "লালমনিরহাটের পাটগ্রাম সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত Jamuna Television",
       "link": "https://www.jamuna.tv/all-bangladesh/670617",
@@ -1553,25 +1615,20 @@
       "alertEventId": "d2b07b5baa6ba7e08d021af4cdca20c6"
     },
     {
-      "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - Dhaka Tribune Bangla",
-      "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/115870/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115870/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publishedAt": "2026-12-30T07:31:46+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
+      "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত, লাশ নিয়ে গেছে বিএসএফ - দৈনিক ইনকিলাব",
+      "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত, লাশ নিয়ে গেছে বিএসএফ দৈনিক ইনকিলাব",
+      "link": "https://dailyinqilab.com/bangladesh/news/980742",
+      "publisherUrl": "https://dailyinqilab.com/bangladesh/news/980742",
+      "publishedAt": "2026-12-30T07:16:22+00:00",
+      "source": "দৈনিক ইনকিলাব",
+      "publisherName": "দৈনিক ইনকিলাব",
       "sourceEvidence": [
-        "Dhaka Tribune Bangla",
-        "Ajker Patrika"
+        "দৈনিক ইনকিলাব"
       ],
       "sourceLinks": [
         {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115870/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        },
-        {
-          "name": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajp0s17fx5756"
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/980742"
         }
       ],
       "category": "Bangladesh",
@@ -1579,124 +1636,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Dhaka Tribune Bangla",
-          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - Dhaka Tribune Bangla",
-          "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/115870/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        },
-        {
-          "name": "Ajker Patrika",
-          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - Ajker Patrika",
-          "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajp0s17fx5756"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "ea826fb6cad60c521c20cdf8a7769b1f"
-    },
-    {
-      "title": "লালমনিরহাট সীমান্তে বিএসএফ-এর গুলিতে বাংলাদেশি নিহত, নিয়ে গেছে মরদেহ - Manab Zamin",
-      "summary": "লালমনিরহাট সীমান্তে বিএসএফ-এর গুলিতে বাংলাদেশি নিহত, নিয়ে গেছে মরদেহ Manab Zamin",
-      "link": "https://www.mzamin.com/article/75407",
-      "publisherUrl": "https://www.mzamin.com/article/75407",
-      "publishedAt": "2026-12-30T07:10:52+00:00",
-      "source": "Manab Zamin",
-      "publisherName": "Manab Zamin",
-      "sourceEvidence": [
-        "Manab Zamin"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Manab Zamin",
-          "url": "https://www.mzamin.com/article/75407"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Manab Zamin",
-          "title": "লালমনিরহাট সীমান্তে বিএসএফ-এর গুলিতে বাংলাদেশি নিহত, নিয়ে গেছে মরদেহ - Manab Zamin",
-          "summary": "লালমনিরহাট সীমান্তে বিএসএফ-এর গুলিতে বাংলাদেশি নিহত, নিয়ে গেছে মরদেহ Manab Zamin",
-          "url": "https://www.mzamin.com/article/75407"
+          "name": "দৈনিক ইনকিলাব",
+          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত, লাশ নিয়ে গেছে বিএসএফ - দৈনিক ইনকিলাব",
+          "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত, লাশ নিয়ে গেছে বিএসএফ দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/980742"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "175f55eb002ee18a7fd98796279086c7"
-    },
-    {
-      "title": "রিয়াদে হুতিদের হামলার নিন্দা জানাল বাংলাদেশ - কালের কণ্ঠ",
-      "summary": "রিয়াদে হুতিদের হামলার নিন্দা জানাল বাংলাদেশ কালের কণ্ঠ",
-      "link": "https://www.kalerkantho.com/online/national/2026/12/30/1786507",
-      "publisherUrl": "https://www.kalerkantho.com/online/national/2026/12/30/1786507",
-      "publishedAt": "2026-12-30T06:42:32+00:00",
-      "source": "কালের কণ্ঠ",
-      "publisherName": "কালের কণ্ঠ",
-      "sourceEvidence": [
-        "কালের কণ্ঠ"
-      ],
-      "sourceLinks": [
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/30/1786507"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "রিয়াদে হুতিদের হামলার নিন্দা জানাল বাংলাদেশ - কালের কণ্ঠ",
-          "summary": "রিয়াদে হুতিদের হামলার নিন্দা জানাল বাংলাদেশ কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/30/1786507"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "75fb9d3329a0e4a5ef9ce08ba4bcf8c6"
-    },
-    {
-      "title": "রিয়াদে হুথিদের হামলায় বাংলাদেশের নিন্দা - Daily Observer",
-      "summary": "রিয়াদে হুথিদের হামলায় বাংলাদেশের নিন্দা Daily Observer",
-      "link": "https://bn.observerbd.com/news/155506",
-      "publisherUrl": "https://bn.observerbd.com/news/155506",
-      "publishedAt": "2026-12-30T06:39:00+00:00",
-      "source": "Daily Observer",
-      "publisherName": "Daily Observer",
-      "sourceEvidence": [
-        "Daily Observer",
-        "Banglanews24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Daily Observer",
-          "url": "https://bn.observerbd.com/news/155506"
-        },
-        {
-          "name": "Banglanews24",
-          "url": "https://www.banglanews24.com/national/news/bd/1702986.details"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Daily Observer",
-          "title": "রিয়াদে হুথিদের হামলায় বাংলাদেশের নিন্দা - Daily Observer",
-          "summary": "রিয়াদে হুথিদের হামলায় বাংলাদেশের নিন্দা Daily Observer",
-          "url": "https://bn.observerbd.com/news/155506"
-        },
-        {
-          "name": "Banglanews24",
-          "title": "রিয়াদে হুথিদের হামলায় বাংলাদেশের নিন্দা - Banglanews24",
-          "summary": "রিয়াদে হুথিদের হামলায় বাংলাদেশের নিন্দা Banglanews24",
-          "url": "https://www.banglanews24.com/national/news/bd/1702986.details"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "e8a104363545b1316d78ad284b7c82e9"
+      "alertEventId": "dc16d8f1991dcccb5c9f29c2259be3c1"
     },
     {
       "title": "সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত - Barta 24",
@@ -1707,17 +1654,12 @@
       "source": "Barta 24",
       "publisherName": "Barta 24",
       "sourceEvidence": [
-        "Barta 24",
-        "Ekattor Television"
+        "Barta 24"
       ],
       "sourceLinks": [
         {
           "name": "Barta 24",
           "url": "https://barta24.com/details/national/354622"
-        },
-        {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/news/354075"
         }
       ],
       "category": "Bangladesh",
@@ -1729,15 +1671,9 @@
           "title": "সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত - Barta 24",
           "summary": "সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত Barta 24",
           "url": "https://barta24.com/details/national/354622"
-        },
-        {
-          "name": "Ekattor Television",
-          "title": "সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত - Ekattor Television",
-          "summary": "সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত Ekattor Television",
-          "url": "https://ekattor.tv/news/354075"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "alertEventId": "1fcdf4d4ee118ca843ea62a2b835103d"
     },
     {
@@ -1772,20 +1708,20 @@
       "alertEventId": "bb48870fefed9eda7107e2bb651b83f4"
     },
     {
-      "title": "রিয়াদে হুথিদের হামলায় ঢাকার নিন্দা - Manab Zamin",
-      "summary": "রিয়াদে হুথিদের হামলায় ঢাকার নিন্দা Manab Zamin",
-      "link": "https://www.mzamin.com/article/75404",
-      "publisherUrl": "https://www.mzamin.com/article/75404",
-      "publishedAt": "2026-12-30T06:24:39+00:00",
-      "source": "Manab Zamin",
-      "publisherName": "Manab Zamin",
+      "title": "পাটগ্রাম সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - The Daily Ittefaq",
+      "summary": "পাটগ্রাম সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত The Daily Ittefaq",
+      "link": "https://www.ittefaq.com.bd/828925/%E0%A6%AA%E0%A6%BE%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
+      "publisherUrl": "https://www.ittefaq.com.bd/828925/%E0%A6%AA%E0%A6%BE%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
+      "publishedAt": "2026-12-30T06:17:24+00:00",
+      "source": "The Daily Ittefaq",
+      "publisherName": "The Daily Ittefaq",
       "sourceEvidence": [
-        "Manab Zamin"
+        "The Daily Ittefaq"
       ],
       "sourceLinks": [
         {
-          "name": "Manab Zamin",
-          "url": "https://www.mzamin.com/article/75404"
+          "name": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/828925/%E0%A6%AA%E0%A6%BE%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
         }
       ],
       "category": "Bangladesh",
@@ -1793,14 +1729,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Manab Zamin",
-          "title": "রিয়াদে হুথিদের হামলায় ঢাকার নিন্দা - Manab Zamin",
-          "summary": "রিয়াদে হুথিদের হামলায় ঢাকার নিন্দা Manab Zamin",
-          "url": "https://www.mzamin.com/article/75404"
+          "name": "The Daily Ittefaq",
+          "title": "পাটগ্রাম সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - The Daily Ittefaq",
+          "summary": "পাটগ্রাম সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/828925/%E0%A6%AA%E0%A6%BE%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "5506bbc575ce86873f613a3eaccb6182"
+      "alertEventId": "a68e0847bd1b832d5551c962fbc70f52"
     },
     {
       "title": "নারায়ণগঞ্জে ডাইংয়ের বয়লার বিস্ফোরণে কিশোরসহ দগ্ধ ৩ - Jamuna Television",
