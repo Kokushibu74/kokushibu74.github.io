@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-31T16:31:03.889680+00:00",
-  "updatedAt": "2026-12-31T16:31:03.889680+00:00",
+  "generatedAt": "2026-12-31T16:45:57.436208+00:00",
+  "updatedAt": "2026-12-31T16:45:57.436208+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 33,
-  "fallbackWithItemsSourceCount": 25,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 46,
+  "failedSourceCount": 9,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 26,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 26,
+  "fallbackWithItemsSourceCount": 19,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -62,17 +62,17 @@
     {
       "name": "bdnews24.com",
       "domain": "bdnews24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "not well-formed (invalid token): line 8, column 46",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Banglanews24",
@@ -92,6 +92,21 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Kaler Kantho",
+      "domain": "kalerkantho.com",
       "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
@@ -105,34 +120,19 @@
       "healthClass": "failed"
     },
     {
-      "name": "Kaler Kantho",
-      "domain": "kalerkantho.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
-    },
-    {
       "name": "Bangla Tribune",
       "domain": "banglatribune.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Tribune",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 20,
+      "fallbackItems": 19,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -182,6 +182,21 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "HTTP 403",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
+    },
+    {
+      "name": "Daily Observer",
+      "domain": "observerbd.com",
       "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
@@ -195,8 +210,8 @@
       "healthClass": "failed"
     },
     {
-      "name": "Daily Observer",
-      "domain": "observerbd.com",
+      "name": "BSS",
+      "domain": "bssnews.net",
       "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
@@ -210,21 +225,6 @@
       "healthClass": "fallback_with_items"
     },
     {
-      "name": "BSS",
-      "domain": "bssnews.net",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
       "name": "UNB",
       "domain": "unb.com.bd",
       "status": "healthy",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 29,
+      "fallbackItems": 30,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -287,32 +287,32 @@
     {
       "name": "Bangladesh Pratidin",
       "domain": "bd-pratidin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Sun",
       "domain": "daily-sun.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Somoy News",
@@ -362,17 +362,17 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Inqilab",
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ajker Patrika",
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Post",
@@ -633,16 +633,16 @@
       "name": "Chandpur Times",
       "domain": "chandpurtimes.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 9,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "GDACS",
@@ -898,6 +898,37 @@
       ],
       "corroborationCount": 3,
       "alertEventId": "c6ea2aa33bf15f30bc99c0d5e75a45fe"
+    },
+    {
+      "title": "সাতক্ষীরার কলারোয়ায় পাট-ধানের গুদামে আগুন - Dhaka Tribune Bangla",
+      "summary": "সাতক্ষীরার কলারোয়ায় পাট-ধানের গুদামে আগুন Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/115978/%E0%A6%B8%E0%A6%BE%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%80%E0%A6%B0%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%BE%E0%A6%9F-%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/115978/%E0%A6%B8%E0%A6%BE%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%80%E0%A6%B0%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%BE%E0%A6%9F-%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8",
+      "publishedAt": "2026-12-31T15:44:08+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115978/%E0%A6%B8%E0%A6%BE%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%80%E0%A6%B0%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%BE%E0%A6%9F-%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "সাতক্ষীরার কলারোয়ায় পাট-ধানের গুদামে আগুন - Dhaka Tribune Bangla",
+          "summary": "সাতক্ষীরার কলারোয়ায় পাট-ধানের গুদামে আগুন Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115978/%E0%A6%B8%E0%A6%BE%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%80%E0%A6%B0%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%BE%E0%A6%9F-%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1681b907788d1e4cf8a8498741d7d35f"
     },
     {
       "title": "রাউজানে মোটরসাইকেল দুর্ঘটনায় তরুণের মৃত্যু",
@@ -1234,37 +1265,6 @@
       "alertEventId": "ea826fb6cad60c521c20cdf8a7769b1f"
     },
     {
-      "title": "বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফিরলো ১০ ঘণ্টা পর - Bangla Tribune",
-      "summary": "বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফিরলো ১০ ঘণ্টা পর Bangla Tribune",
-      "link": "https://www.banglatribune.com/country/rangpur/990951/%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A6%B0%E0%A6%A6%E0%A7%87%E0%A6%B9-%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%A6",
-      "publisherUrl": "https://www.banglatribune.com/country/rangpur/990951/%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A6%B0%E0%A6%A6%E0%A7%87%E0%A6%B9-%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%A6",
-      "publishedAt": "2026-12-30T22:30:14+00:00",
-      "source": "Bangla Tribune",
-      "publisherName": "Bangla Tribune",
-      "sourceEvidence": [
-        "Bangla Tribune"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/country/rangpur/990951/%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A6%B0%E0%A6%A6%E0%A7%87%E0%A6%B9-%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%A6"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Bangla Tribune",
-          "title": "বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফিরলো ১০ ঘণ্টা পর - Bangla Tribune",
-          "summary": "বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফিরলো ১০ ঘণ্টা পর Bangla Tribune",
-          "url": "https://www.banglatribune.com/country/rangpur/990951/%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A6%B0%E0%A6%A6%E0%A7%87%E0%A6%B9-%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%A6"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ef25099e9d8ae64e5e113e3a8ea7739d"
-    },
-    {
       "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - SAMAKAL",
       "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত SAMAKAL",
       "link": "https://samakal.com/whole-country/article/391043/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
@@ -1338,20 +1338,20 @@
       "alertEventId": "e7bef56ba5aa23c4745c4b02bd7ff805"
     },
     {
-      "title": "রিয়াদে হুতি হামলায় বাংলাদেশি আহত ঢাকার নিন্দা - কালের কণ্ঠ",
-      "summary": "রিয়াদে হুতি হামলায় বাংলাদেশি আহত ঢাকার নিন্দা কালের কণ্ঠ",
-      "link": "https://www.kalerkantho.com/print-edition/news/2026/12/31/1786873",
-      "publisherUrl": "https://www.kalerkantho.com/print-edition/news/2026/12/31/1786873",
-      "publishedAt": "2026-12-30T18:00:00+00:00",
-      "source": "কালের কণ্ঠ",
-      "publisherName": "কালের কণ্ঠ",
+      "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ হস্তান্তর - Risingbd.com",
+      "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ হস্তান্তর Risingbd.com",
+      "link": "https://www.risingbd.com/bangladesh/news/678331",
+      "publisherUrl": "https://www.risingbd.com/bangladesh/news/678331",
+      "publishedAt": "2026-12-30T18:53:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
       "sourceEvidence": [
-        "কালের কণ্ঠ"
+        "Risingbd.com"
       ],
       "sourceLinks": [
         {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/print-edition/news/2026/12/31/1786873"
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/678331"
         }
       ],
       "category": "Bangladesh",
@@ -1359,14 +1359,45 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "কালের কণ্ঠ",
-          "title": "রিয়াদে হুতি হামলায় বাংলাদেশি আহত ঢাকার নিন্দা - কালের কণ্ঠ",
-          "summary": "রিয়াদে হুতি হামলায় বাংলাদেশি আহত ঢাকার নিন্দা কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/print-edition/news/2026/12/31/1786873"
+          "name": "Risingbd.com",
+          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ হস্তান্তর - Risingbd.com",
+          "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ হস্তান্তর Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/678331"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "63688a3bb9735465eb7a9555535876e3"
+      "alertEventId": "7f8f61e6994b37b77b050540550f10c5"
+    },
+    {
+      "title": "পতাকা বৈঠকের পর ফিরল বিএসএফের গুলিতে নিহত মমিনের মরদেহ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+      "summary": "পতাকা বৈঠকের পর ফিরল বিএসএফের গুলিতে নিহত মমিনের মরদেহ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
+      "link": "https://www.bssnews.net/bangla/national/374985",
+      "publisherUrl": "https://www.bssnews.net/bangla/national/374985",
+      "publishedAt": "2026-12-30T18:52:00+00:00",
+      "source": "BSS",
+      "publisherName": "BSS",
+      "sourceEvidence": [
+        "BSS"
+      ],
+      "sourceLinks": [
+        {
+          "name": "BSS",
+          "url": "https://www.bssnews.net/bangla/national/374985"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "BSS",
+          "title": "পতাকা বৈঠকের পর ফিরল বিএসএফের গুলিতে নিহত মমিনের মরদেহ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) - Bangladesh Sangbad Sangstha (BSS)",
+          "summary": "পতাকা বৈঠকের পর ফিরল বিএসএফের গুলিতে নিহত মমিনের মরদেহ | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস) Bangladesh Sangbad Sangstha (BSS)",
+          "url": "https://www.bssnews.net/bangla/national/374985"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "e01d526a4a9df85bc4798185aaf3595d"
     },
     {
       "title": "রিয়াদে হুথিদের ক্ষেপণাস্ত্র হামলার নিন্দা জানাল বাংলাদেশ - দৈনিক ইনকিলাব",
@@ -1431,20 +1462,20 @@
       "alertEventId": "2d04cc95480686105bed7c5d3348ae2c"
     },
     {
-      "title": "ঢাবিতে ছাত্রশক্তি-বামপন্থিদের সংঘর্ষ, আহত অন্তত ৭ - dhakapost.com",
-      "summary": "ঢাবিতে ছাত্রশক্তি-বামপন্থিদের সংঘর্ষ, আহত অন্তত ৭ dhakapost.com",
-      "link": "https://www.dhakapost.com/campus/509288",
-      "publisherUrl": "https://www.dhakapost.com/campus/509288",
-      "publishedAt": "2026-12-30T16:33:06+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
+      "title": "সীমান্তে গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত দিল বিএসএফ - Ajker Patrika",
+      "summary": "সীমান্তে গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত দিল বিএসএফ Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajpnjt5xj3jps",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajpnjt5xj3jps",
+      "publishedAt": "2026-12-30T16:56:12+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
       "sourceEvidence": [
-        "dhakapost.com"
+        "Ajker Patrika"
       ],
       "sourceLinks": [
         {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/campus/509288"
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajpnjt5xj3jps"
         }
       ],
       "category": "Bangladesh",
@@ -1452,45 +1483,14 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "dhakapost.com",
-          "title": "ঢাবিতে ছাত্রশক্তি-বামপন্থিদের সংঘর্ষ, আহত অন্তত ৭ - dhakapost.com",
-          "summary": "ঢাবিতে ছাত্রশক্তি-বামপন্থিদের সংঘর্ষ, আহত অন্তত ৭ dhakapost.com",
-          "url": "https://www.dhakapost.com/campus/509288"
+          "name": "Ajker Patrika",
+          "title": "সীমান্তে গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত দিল বিএসএফ - Ajker Patrika",
+          "summary": "সীমান্তে গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত দিল বিএসএফ Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajpnjt5xj3jps"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "85e1cbbee657d84c09aadd8d75b69889"
-    },
-    {
-      "title": "কুড়িগ্রামে বিড়ির কারখানায় আগুন, অর্ধ‌কো‌টি টাকার ক্ষ‌তি - The Financial Express",
-      "summary": "কুড়িগ্রামে বিড়ির কারখানায় আগুন, অর্ধ‌কো‌টি টাকার ক্ষ‌তি The Financial Express",
-      "link": "https://bangla.thefinancialexpress.com.bd/national/kurigrame-birir-karkhanay-agun-ordhkeati-takar-kshti",
-      "publisherUrl": "https://bangla.thefinancialexpress.com.bd/national/kurigrame-birir-karkhanay-agun-ordhkeati-takar-kshti",
-      "publishedAt": "2026-12-30T16:33:00+00:00",
-      "source": "The Financial Express",
-      "publisherName": "The Financial Express",
-      "sourceEvidence": [
-        "The Financial Express"
-      ],
-      "sourceLinks": [
-        {
-          "name": "The Financial Express",
-          "url": "https://bangla.thefinancialexpress.com.bd/national/kurigrame-birir-karkhanay-agun-ordhkeati-takar-kshti"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "The Financial Express",
-          "title": "কুড়িগ্রামে বিড়ির কারখানায় আগুন, অর্ধ‌কো‌টি টাকার ক্ষ‌তি - The Financial Express",
-          "summary": "কুড়িগ্রামে বিড়ির কারখানায় আগুন, অর্ধ‌কো‌টি টাকার ক্ষ‌তি The Financial Express",
-          "url": "https://bangla.thefinancialexpress.com.bd/national/kurigrame-birir-karkhanay-agun-ordhkeati-takar-kshti"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "111395a97faeb62f5c1ab51482f850d9"
+      "alertEventId": "eb3a4df539659639f3e9f85aad4dcfb8"
     }
   ]
 }
