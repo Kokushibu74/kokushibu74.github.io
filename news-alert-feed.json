@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-31T22:40:59.856999+00:00",
-  "updatedAt": "2026-12-31T22:40:59.856999+00:00",
+  "generatedAt": "2026-12-31T22:50:52.198061+00:00",
+  "updatedAt": "2026-12-31T22:50:52.198061+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 19,
-  "fallbackHealthySourceCount": 36,
-  "directFailedSourceCount": 36,
-  "fallbackOnlySourceCount": 36,
-  "fallbackWithItemsSourceCount": 27,
+  "healthySourceCount": 51,
+  "failedSourceCount": 4,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 31,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 31,
+  "fallbackWithItemsSourceCount": 22,
   "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -122,17 +122,17 @@
     {
       "name": "Bangla Tribune",
       "domain": "banglatribune.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Tribune",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 23,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -242,32 +242,32 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Samakal",
       "domain": "samakal.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Post",
@@ -392,17 +392,17 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bhorer Kagoj",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 2,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 18,
+  "candidateCount": 15,
   "alertItems": [
     {
       "title": "ফটিকছড়ির উত্তেজনা নিরসনে সমঝোতা, ক্ষমা চাইলেন এমপি",
@@ -1059,68 +1059,6 @@
       "alertEventId": "128d55589613e697176f63f5b33ca364"
     },
     {
-      "title": "মাদারীপুরের শিবচরে দুই মোটরসাইকেলের মুখোমুখি সংঘর্ষে ২ যুবক নিহত - দৈনিক ইনকিলাব",
-      "summary": "মাদারীপুরের শিবচরে দুই মোটরসাইকেলের মুখোমুখি সংঘর্ষে ২ যুবক নিহত দৈনিক ইনকিলাব",
-      "link": "https://dailyinqilab.com/bangladesh/news/981266",
-      "publisherUrl": "https://dailyinqilab.com/bangladesh/news/981266",
-      "publishedAt": "2026-12-31T11:05:46+00:00",
-      "source": "দৈনিক ইনকিলাব",
-      "publisherName": "দৈনিক ইনকিলাব",
-      "sourceEvidence": [
-        "দৈনিক ইনকিলাব"
-      ],
-      "sourceLinks": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/news/981266"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "মাদারীপুরের শিবচরে দুই মোটরসাইকেলের মুখোমুখি সংঘর্ষে ২ যুবক নিহত - দৈনিক ইনকিলাব",
-          "summary": "মাদারীপুরের শিবচরে দুই মোটরসাইকেলের মুখোমুখি সংঘর্ষে ২ যুবক নিহত দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/news/981266"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "3a1f6942345fa8e1117d741b35259c8f"
-    },
-    {
-      "title": "কিশোরগঞ্জে জমি নিয়ে বিরোধে সং/ঘ/র্ষ, টেঁটাবিদ্ধ হয়ে যুবক নি/হ/ত | Kishoreganj | Clash | UNB - United News of Bangladesh",
-      "summary": "কিশোরগঞ্জে জমি নিয়ে বিরোধে সং/ঘ/র্ষ, টেঁটাবিদ্ধ হয়ে যুবক নি/হ/ত | Kishoreganj | Clash | UNB United News of Bangladesh",
-      "link": "https://unb.com.bd/video/10492/%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9C%E0%A6%AE%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A7%87-%E0%A6%B8%E0%A6%82-%E0%A6%98-%E0%A6%B0%E0%A7%8D%E0%A6%B7,-%E0%A6%9F%E0%A7%87%E0%A6%81%E0%A6%9F%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4---Kishoreganj---Clash---UNB",
-      "publisherUrl": "https://unb.com.bd/video/10492/%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9C%E0%A6%AE%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A7%87-%E0%A6%B8%E0%A6%82-%E0%A6%98-%E0%A6%B0%E0%A7%8D%E0%A6%B7,-%E0%A6%9F%E0%A7%87%E0%A6%81%E0%A6%9F%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4---Kishoreganj---Clash---UNB",
-      "publishedAt": "2026-12-31T10:12:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/video/10492/%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9C%E0%A6%AE%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A7%87-%E0%A6%B8%E0%A6%82-%E0%A6%98-%E0%A6%B0%E0%A7%8D%E0%A6%B7,-%E0%A6%9F%E0%A7%87%E0%A6%81%E0%A6%9F%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4---Kishoreganj---Clash---UNB"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "কিশোরগঞ্জে জমি নিয়ে বিরোধে সং/ঘ/র্ষ, টেঁটাবিদ্ধ হয়ে যুবক নি/হ/ত | Kishoreganj | Clash | UNB - United News of Bangladesh",
-          "summary": "কিশোরগঞ্জে জমি নিয়ে বিরোধে সং/ঘ/র্ষ, টেঁটাবিদ্ধ হয়ে যুবক নি/হ/ত | Kishoreganj | Clash | UNB United News of Bangladesh",
-          "url": "https://unb.com.bd/video/10492/%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9C%E0%A6%AE%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A7%87-%E0%A6%B8%E0%A6%82-%E0%A6%98-%E0%A6%B0%E0%A7%8D%E0%A6%B7,-%E0%A6%9F%E0%A7%87%E0%A6%81%E0%A6%9F%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4---Kishoreganj---Clash---UNB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "8c5bc1778080042ecbf52c15e9625542"
-    },
-    {
       "title": "ভারতের কাশ্মিরে তুষার ধসে চাপা পড়ল পুরো এক গ্রাম, ৬০ জন নিহতের শঙ্কা - dhakapost.com",
       "summary": "ভারতের কাশ্মিরে তুষার ধসে চাপা পড়ল পুরো এক গ্রাম, ৬০ জন নিহতের শঙ্কা dhakapost.com",
       "link": "https://www.dhakapost.com/international/509419",
@@ -1177,7 +1115,11 @@
           "name": "dhakapost.com",
           "title": "স্বেচ্ছাসেবক শক্তির নেতা রনির বাড়িতে মুখোশধারীদের হামলা - dhakapost.com",
           "summary": "স্বেচ্ছাসেবক শক্তির নেতা রনির বাড়িতে মুখোশধারীদের হামলা dhakapost.com",
-          "url": "https://www.dhakapost.com/country/509418"
+          "url": "https://www.dhakapost.com/country/509418",
+          "incidentDateText": "বৃহস্পতিবার (৩১ ডিসেম্বর)",
+          "incidentTimeText": "রাত ৩টার দিকে",
+          "incidentTimeSource": "dhakapost.com",
+          "locationText": "সংগঠক মহিউদ্দিন রনির গ্রামে, বরিশাল, টুঙ্গিবাড়িয়া ইউনিয়নের সোমরাজি গ্রামে"
         }
       ],
       "corroborationCount": 1,
@@ -1244,37 +1186,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "6fb2376f2e2e7c689739a9b7f868f467"
-    },
-    {
-      "title": "পাটগ্রাম সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - Amader Shomoy",
-      "summary": "পাটগ্রাম সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত Amader Shomoy",
-      "link": "https://www.dainikamadershomoy.com/details/01a2ca4e11ef",
-      "publisherUrl": "https://www.dainikamadershomoy.com/details/01a2ca4e11ef",
-      "publishedAt": "2026-12-31T04:14:00+00:00",
-      "source": "Amader Shomoy",
-      "publisherName": "Amader Shomoy",
-      "sourceEvidence": [
-        "Amader Shomoy"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Amader Shomoy",
-          "url": "https://www.dainikamadershomoy.com/details/01a2ca4e11ef"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Amader Shomoy",
-          "title": "পাটগ্রাম সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - Amader Shomoy",
-          "summary": "পাটগ্রাম সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত Amader Shomoy",
-          "url": "https://www.dainikamadershomoy.com/details/01a2ca4e11ef"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "a68e0847bd1b832d5551c962fbc70f52"
     },
     {
       "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত, পতাকা বৈঠক|1345644 - bd-pratidin.com",
