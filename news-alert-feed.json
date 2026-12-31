@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-31T21:25:54.170500+00:00",
-  "updatedAt": "2026-12-31T21:25:54.170500+00:00",
+  "generatedAt": "2026-12-31T21:40:57.284620+00:00",
+  "updatedAt": "2026-12-31T21:40:57.284620+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 33,
-  "fallbackWithItemsSourceCount": 25,
+  "healthySourceCount": 48,
+  "failedSourceCount": 7,
+  "directHealthySourceCount": 18,
+  "fallbackHealthySourceCount": 30,
+  "directFailedSourceCount": 37,
+  "fallbackOnlySourceCount": 30,
+  "fallbackWithItemsSourceCount": 22,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 11,
+      "fallbackItems": 10,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -272,17 +272,17 @@
     {
       "name": "Dhaka Post",
       "domain": "dhakapost.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bangladesh Pratidin",
@@ -317,9 +317,24 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
+    },
+    {
+      "name": "Channel 24",
+      "domain": "channel24bd.tv",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -328,21 +343,6 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
-    },
-    {
-      "name": "Channel 24",
-      "domain": "channel24bd.tv",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
-      "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV",
@@ -377,17 +377,17 @@
     {
       "name": "Daily Inqilab",
       "domain": "dailyinqilab.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Barta24",
@@ -422,17 +422,17 @@
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Desh Rupantor",
@@ -482,17 +482,17 @@
     {
       "name": "Manab Zamin",
       "domain": "mzamin.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Amader Shomoy",
@@ -543,16 +543,16 @@
       "name": "Dainik Azadi",
       "domain": "dainikazadi.net",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Sangbad",
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Chandpur Times",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 3,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 18,
+  "candidateCount": 10,
   "alertItems": [
     {
       "title": "চট্টগ্রামে থানায় হামলা-ভাঙচুরের দুই দিন পর দুই ওসিকে প্রত্যাহার",
@@ -874,38 +874,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "ba24b37d60e6c165a840f2e8dc433709"
-    },
-    {
-      "title": "ফটিকছড়ির উত্তেজনা নিরসনে সমঝোতা, ক্ষমা চাইলেন এমপি",
-      "summary": "চট্টগ্রামের ফটিকছড়িতে মসজিদে নামাজ আদায়কে কেন্দ্র করে হামলা, ভাঙচুর ও অগ্নিসংযোগের ঘটনায় সৃষ্ট উত্তেজনা নিরসনে সমঝোতা হয়েছে। নানুপুর মাদ্রাসা নিয়ে দেওয়া বক্তব্য প্রত্যাহার করে দুঃখ প্রকাশ ও ক্ষমা চেয়েছেন স্থানীয় সংসদ সদস্য সরোয়ার আলমগীর। অন্যদিকে ক্ষতিগ্রস্ত মসজিদ ও মাদ্রাসা সংস্কারে সরকারি সহযোগিতার আশ্বাস দিয়েছেন ধর্মমন্ত্রী কাজী শাহ মোফাজ্জল হোসাইন কায়কোবাদ। বৃহস্পতিবার (৩১ ডিসেম্বর) ফটিকছড়ির জামিয়া […] The post ফটিকছড়ির উত্তেজনা নিরসনে সমঝোতা, ক্ষমা চাইলেন এমপি appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/%e0%a6%ab%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%9b%e0%a7%9c%e0%a6%bf%e0%a6%b0-%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a7%87%e0%a6%9c%e0%a6%a8%e0%a6%be-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%b8%e0%a6%a8%e0%a7%87/",
-      "publisherUrl": "https://dainikazadi.net/%e0%a6%ab%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%9b%e0%a7%9c%e0%a6%bf%e0%a6%b0-%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a7%87%e0%a6%9c%e0%a6%a8%e0%a6%be-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%b8%e0%a6%a8%e0%a7%87/",
-      "publishedAt": "2026-12-31T17:12:01+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/%e0%a6%ab%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%9b%e0%a7%9c%e0%a6%bf%e0%a6%b0-%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a7%87%e0%a6%9c%e0%a6%a8%e0%a6%be-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%b8%e0%a6%a8%e0%a7%87/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "ফটিকছড়ির উত্তেজনা নিরসনে সমঝোতা, ক্ষমা চাইলেন এমপি",
-          "summary": "চট্টগ্রামের ফটিকছড়িতে মসজিদে নামাজ আদায়কে কেন্দ্র করে হামলা, ভাঙচুর ও অগ্নিসংযোগের ঘটনায় সৃষ্ট উত্তেজনা নিরসনে সমঝোতা হয়েছে। নানুপুর মাদ্রাসা নিয়ে দেওয়া বক্তব্য প্রত্যাহার করে দুঃখ প্রকাশ ও ক্ষমা চেয়েছেন স্থানীয় সংসদ সদস্য সরোয়ার আলমগীর। অন্যদিকে ক্ষতিগ্রস্ত মসজিদ ও মাদ্রাসা সংস্কারে সরকারি সহযোগিতার আশ্বাস দিয়েছেন ধর্মমন্ত্রী কাজী শাহ মোফাজ্জল হোসাইন কায়কোবাদ। বৃহস্পতিবার (৩১ ডিসেম্বর) ফটিকছড়ির জামিয়া […] The post ফটিকছড়ির উত্তেজনা নিরসনে সমঝোতা, ক্ষমা চাইলেন এমপি appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/%e0%a6%ab%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%9b%e0%a7%9c%e0%a6%bf%e0%a6%b0-%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a7%87%e0%a6%9c%e0%a6%a8%e0%a6%be-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%b8%e0%a6%a8%e0%a7%87/",
-          "incidentDateText": "২৫ ডিসেম্বর"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "1c5439ca40b15840a464d2675971f98e"
     },
     {
       "title": "সিলেটে জাতীয় ছাত্রশক্তি ও বামপন্থি ছাত্রসংগঠনের নেতাকর্মীদের মধ্যে সংঘর্ষ | DBC NEWS",
@@ -989,17 +957,12 @@
       "source": "Chattogram News",
       "publisherName": "Chattogram News",
       "sourceEvidence": [
-        "Chattogram News",
-        "Dainik Azadi"
+        "Chattogram News"
       ],
       "sourceLinks": [
         {
           "name": "Chattogram News",
           "url": "https://chattogramnews.com/archives/163377"
-        },
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/raozan-bike-accident-young-man-killed/"
         }
       ],
       "category": "Bangladesh",
@@ -1011,179 +974,10 @@
           "title": "রাউজানে মোটরসাইকেল দুর্ঘটনায় তরুণের মৃত্যু",
           "summary": "চট্টগ্রামের রাউজানে মোটরসাইকেল দুর্ঘটনায় গুরুতর আহত মোহাম্মদ সিহান (২২) নামের এক তরুণ মারা গেছেন। বৃহস্পতিবার (৩১ ডিসেম্বর) বিকেল ৩টার দিকে চট্টগ্রাম মেডিকেল কলেজ (চমেক) হাসপাতালের নিবিড় পরিচর্যা কেন্দ্রে (আইসিইউ) চিকিৎসাধীন অবস্থায় তার মৃত্যু হয়। নিহত সিহান রাউজান উপজেলার নোয়াপাড়া ইউনিয়নের ৫ নম্বর ওয়ার্ডের শেখপাড়া এলাকার মোহাম্মদ নুরুল আমিনের ছেলে। তিনি একটি বেসরকারি প্রতিষ্ঠানে বিক্রয় প্রতিনিধি […] The post রাউজানে মোটরসাইকেল দুর্ঘটনায় তরুণের মৃত্যু appeared first on চট্টগ্রাম নিউজ .",
           "url": "https://chattogramnews.com/archives/163377"
-        },
-        {
-          "name": "Dainik Azadi",
-          "title": "রাউজানে বাইকের নিয়ন্ত্রণ হারিয়ে দেয়ালে ধাক্কা, প্রাণ গেল তরুণের",
-          "summary": "রাউজানে বাইকের নিয়ন্ত্রণ হারিয়ে দেয়ালে ধাক্কা লেগে মোহাম্মদ সিহান (২২) নামের এক তরুণ নিহত হয়েছেন। আজ বৃহস্পতিবার বিকাল ৩টায় চট্টগ্রাম মেডিক্যাল কলেজ (চমেক) হাসপাতালের নিবিড় পরিচর্যা কেন্দ্রে (আইসিইউ) চিকিৎসাধীন অবস্থায় তিনি মারা যান। এর আগে একই দিন সকাল ১০টার দিকে উপজেলার নোয়াপাড়া তাহেরিয়া মাদরাসার পূর্ব পাশে বেবি রানী ঘাটা এলাকায় এ দুর্ঘটনা ঘটে। নিহত সিহান […] The post রাউজানে বাইকের নিয়ন্ত্রণ হারিয়ে দেয়ালে ধাক্কা, প্রাণ গেল তরুণের appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/raozan-bike-accident-young-man-killed/",
-          "incidentTimeText": "সকাল ১০টার দিকে",
-          "incidentTimeSource": "Dainik Azadi",
-          "locationText": "বেবি রানী ঘাটা এলাকায়, নিহত সিহান রাউজান উপজেলার, নোয়াপাড়া ইউনিয়নে"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "160d9d425bae6fba19210fdc73ffc9ce"
-    },
-    {
-      "title": "হাটহাজারীতে অগ্নিকাণ্ডে ক্ষতিগ্রস্তদের মাঝে ত্রাণ ও পুনর্বাসন সামগ্রী বিতরণ",
-      "summary": "চট্টগ্রামের হাটহাজারী উপজেলার ১৪ নম্বর শিকারপুর ইউনিয়নের পশ্চিম কোয়াইশ শহীদুল্লাহ পাড়ায় সাম্প্রতিক অগ্নিকাণ্ডে ক্ষতিগ্রস্ত পাঁচটি পরিবারের মাঝে জরুরি ত্রাণ ও পুনর্বাসন সামগ্রী বিতরণ করেছে বাংলাদেশ রেড ক্রিসেন্ট সোসাইটি, চট্টগ্রাম জেলা ইউনিট। আয়োজিত ত্রাণ বিতরণ কার্যক্রমে প্রধান অতিথি ছিলেন চট্টগ্রাম জেলা রেড ক্রিসেন্ট ইউনিটের ভাইস চেয়ারম্যান ও চট্টগ্রাম মোহামেডান স্পোর্টিং ক্লাবের সহ-সভাপতি মো. আছিফ চৌধুরী। ত্রাণ […] The post হাটহাজারীতে অগ্নিকাণ্ডে ক্ষতিগ্রস্তদের মাঝে ত্রাণ ও পুনর্বাসন সামগ্রী বিতরণ appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/%e0%a6%b9%e0%a6%be%e0%a6%9f%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0%e0%a7%80%e0%a6%a4%e0%a7%87-%e0%a6%85%e0%a6%97%e0%a7%8d%e0%a6%a8%e0%a6%bf%e0%a6%95%e0%a6%be%e0%a6%a3%e0%a7%8d%e0%a6%a1-9/",
-      "publisherUrl": "https://dainikazadi.net/%e0%a6%b9%e0%a6%be%e0%a6%9f%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0%e0%a7%80%e0%a6%a4%e0%a7%87-%e0%a6%85%e0%a6%97%e0%a7%8d%e0%a6%a8%e0%a6%bf%e0%a6%95%e0%a6%be%e0%a6%a3%e0%a7%8d%e0%a6%a1-9/",
-      "publishedAt": "2026-12-31T14:18:34+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/%e0%a6%b9%e0%a6%be%e0%a6%9f%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0%e0%a7%80%e0%a6%a4%e0%a7%87-%e0%a6%85%e0%a6%97%e0%a7%8d%e0%a6%a8%e0%a6%bf%e0%a6%95%e0%a6%be%e0%a6%a3%e0%a7%8d%e0%a6%a1-9/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "হাটহাজারীতে অগ্নিকাণ্ডে ক্ষতিগ্রস্তদের মাঝে ত্রাণ ও পুনর্বাসন সামগ্রী বিতরণ",
-          "summary": "চট্টগ্রামের হাটহাজারী উপজেলার ১৪ নম্বর শিকারপুর ইউনিয়নের পশ্চিম কোয়াইশ শহীদুল্লাহ পাড়ায় সাম্প্রতিক অগ্নিকাণ্ডে ক্ষতিগ্রস্ত পাঁচটি পরিবারের মাঝে জরুরি ত্রাণ ও পুনর্বাসন সামগ্রী বিতরণ করেছে বাংলাদেশ রেড ক্রিসেন্ট সোসাইটি, চট্টগ্রাম জেলা ইউনিট। আয়োজিত ত্রাণ বিতরণ কার্যক্রমে প্রধান অতিথি ছিলেন চট্টগ্রাম জেলা রেড ক্রিসেন্ট ইউনিটের ভাইস চেয়ারম্যান ও চট্টগ্রাম মোহামেডান স্পোর্টিং ক্লাবের সহ-সভাপতি মো. আছিফ চৌধুরী। ত্রাণ […] The post হাটহাজারীতে অগ্নিকাণ্ডে ক্ষতিগ্রস্তদের মাঝে ত্রাণ ও পুনর্বাসন সামগ্রী বিতরণ appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/%e0%a6%b9%e0%a6%be%e0%a6%9f%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0%e0%a7%80%e0%a6%a4%e0%a7%87-%e0%a6%85%e0%a6%97%e0%a7%8d%e0%a6%a8%e0%a6%bf%e0%a6%95%e0%a6%be%e0%a6%a3%e0%a7%8d%e0%a6%a1-9/"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "2e9b3a0706a497854f7ddead69b52fb1"
-    },
-    {
-      "title": "এনসিপি নেতা রনির বাড়িতে হামলা, মা-নানিকে মারধরের অভিযোগ - United News of Bangladesh",
-      "summary": "এনসিপি নেতা রনির বাড়িতে হামলা, মা-নানিকে মারধরের অভিযোগ United News of Bangladesh",
-      "link": "https://unb.com.bd/bangla/category/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF/%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%AA%E0%A6%BF-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%B0%E0%A6%A8%E0%A6%BF%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE,-%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A6%A7%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97/117069",
-      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF/%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%AA%E0%A6%BF-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%B0%E0%A6%A8%E0%A6%BF%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE,-%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A6%A7%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97/117069",
-      "publishedAt": "2026-12-31T11:32:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF/%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%AA%E0%A6%BF-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%B0%E0%A6%A8%E0%A6%BF%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE,-%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A6%A7%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97/117069"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "এনসিপি নেতা রনির বাড়িতে হামলা, মা-নানিকে মারধরের অভিযোগ - United News of Bangladesh",
-          "summary": "এনসিপি নেতা রনির বাড়িতে হামলা, মা-নানিকে মারধরের অভিযোগ United News of Bangladesh",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF/%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%AA%E0%A6%BF-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%B0%E0%A6%A8%E0%A6%BF%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE,-%E0%A6%AE%E0%A6%BE-%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A6%A7%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97/117069",
-          "incidentDateText": "বৃহস্পতিবার (৩১ ডিসেম্বর)",
-          "incidentTimeText": "রাত ৩টার দিকে",
-          "incidentTimeSource": "UNB",
-          "locationText": "টুঙ্গিবাড়িয়া ইউনিয়নের সোমরাজি গ্রামে, বরিশাল"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "128d55589613e697176f63f5b33ca364"
-    },
-    {
-      "title": "কিশোরগঞ্জে জমি নিয়ে বিরোধে সং/ঘ/র্ষ, টেঁটাবিদ্ধ হয়ে যুবক নি/হ/ত | Kishoreganj | Clash | UNB - United News of Bangladesh",
-      "summary": "কিশোরগঞ্জে জমি নিয়ে বিরোধে সং/ঘ/র্ষ, টেঁটাবিদ্ধ হয়ে যুবক নি/হ/ত | Kishoreganj | Clash | UNB United News of Bangladesh",
-      "link": "https://unb.com.bd/video/10492/%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9C%E0%A6%AE%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A7%87-%E0%A6%B8%E0%A6%82-%E0%A6%98-%E0%A6%B0%E0%A7%8D%E0%A6%B7,-%E0%A6%9F%E0%A7%87%E0%A6%81%E0%A6%9F%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4---Kishoreganj---Clash---UNB",
-      "publisherUrl": "https://unb.com.bd/video/10492/%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9C%E0%A6%AE%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A7%87-%E0%A6%B8%E0%A6%82-%E0%A6%98-%E0%A6%B0%E0%A7%8D%E0%A6%B7,-%E0%A6%9F%E0%A7%87%E0%A6%81%E0%A6%9F%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4---Kishoreganj---Clash---UNB",
-      "publishedAt": "2026-12-31T10:12:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/video/10492/%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9C%E0%A6%AE%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A7%87-%E0%A6%B8%E0%A6%82-%E0%A6%98-%E0%A6%B0%E0%A7%8D%E0%A6%B7,-%E0%A6%9F%E0%A7%87%E0%A6%81%E0%A6%9F%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4---Kishoreganj---Clash---UNB"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "কিশোরগঞ্জে জমি নিয়ে বিরোধে সং/ঘ/র্ষ, টেঁটাবিদ্ধ হয়ে যুবক নি/হ/ত | Kishoreganj | Clash | UNB - United News of Bangladesh",
-          "summary": "কিশোরগঞ্জে জমি নিয়ে বিরোধে সং/ঘ/র্ষ, টেঁটাবিদ্ধ হয়ে যুবক নি/হ/ত | Kishoreganj | Clash | UNB United News of Bangladesh",
-          "url": "https://unb.com.bd/video/10492/%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9C%E0%A6%AE%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A7%87-%E0%A6%B8%E0%A6%82-%E0%A6%98-%E0%A6%B0%E0%A7%8D%E0%A6%B7,-%E0%A6%9F%E0%A7%87%E0%A6%81%E0%A6%9F%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4---Kishoreganj---Clash---UNB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "8c5bc1778080042ecbf52c15e9625542"
-    },
-    {
-      "title": "ভারতের কাশ্মিরে তুষার ধসে চাপা পড়ল পুরো এক গ্রাম, ৬০ জন নিহতের শঙ্কা - dhakapost.com",
-      "summary": "ভারতের কাশ্মিরে তুষার ধসে চাপা পড়ল পুরো এক গ্রাম, ৬০ জন নিহতের শঙ্কা dhakapost.com",
-      "link": "https://www.dhakapost.com/international/509419",
-      "publisherUrl": "https://www.dhakapost.com/international/509419",
-      "publishedAt": "2026-12-31T09:37:15+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/international/509419"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "ভারতের কাশ্মিরে তুষার ধসে চাপা পড়ল পুরো এক গ্রাম, ৬০ জন নিহতের শঙ্কা - dhakapost.com",
-          "summary": "ভারতের কাশ্মিরে তুষার ধসে চাপা পড়ল পুরো এক গ্রাম, ৬০ জন নিহতের শঙ্কা dhakapost.com",
-          "url": "https://www.dhakapost.com/international/509419",
-          "incidentDateText": "৩১ ডিসেম্বর ২০২৬"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "9e41eb71afcef0940440f77091b6e1bb"
-    },
-    {
-      "title": "স্বেচ্ছাসেবক শক্তির নেতা রনির বাড়িতে মুখোশধারীদের হামলা - dhakapost.com",
-      "summary": "স্বেচ্ছাসেবক শক্তির নেতা রনির বাড়িতে মুখোশধারীদের হামলা dhakapost.com",
-      "link": "https://www.dhakapost.com/country/509418",
-      "publisherUrl": "https://www.dhakapost.com/country/509418",
-      "publishedAt": "2026-12-31T09:34:56+00:00",
-      "source": "dhakapost.com",
-      "publisherName": "dhakapost.com",
-      "sourceEvidence": [
-        "dhakapost.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "dhakapost.com",
-          "url": "https://www.dhakapost.com/country/509418"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "dhakapost.com",
-          "title": "স্বেচ্ছাসেবক শক্তির নেতা রনির বাড়িতে মুখোশধারীদের হামলা - dhakapost.com",
-          "summary": "স্বেচ্ছাসেবক শক্তির নেতা রনির বাড়িতে মুখোশধারীদের হামলা dhakapost.com",
-          "url": "https://www.dhakapost.com/country/509418"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f3a2928b3cea6aadee42ab83d970975b"
+      "alertEventId": "dd8853669ca3cc8d32115d27fa62c4b7"
     },
     {
       "title": "কুড়িগ্রামে সাবেক এমপির কারখানার গুদামে আগুন - Dhaka Tribune Bangla",
@@ -1246,37 +1040,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "6fb2376f2e2e7c689739a9b7f868f467"
-    },
-    {
-      "title": "পাটগ্রাম সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - Amader Shomoy",
-      "summary": "পাটগ্রাম সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত Amader Shomoy",
-      "link": "https://www.dainikamadershomoy.com/details/01a2ca4e11ef",
-      "publisherUrl": "https://www.dainikamadershomoy.com/details/01a2ca4e11ef",
-      "publishedAt": "2026-12-31T04:14:00+00:00",
-      "source": "Amader Shomoy",
-      "publisherName": "Amader Shomoy",
-      "sourceEvidence": [
-        "Amader Shomoy"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Amader Shomoy",
-          "url": "https://www.dainikamadershomoy.com/details/01a2ca4e11ef"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Amader Shomoy",
-          "title": "পাটগ্রাম সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - Amader Shomoy",
-          "summary": "পাটগ্রাম সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত Amader Shomoy",
-          "url": "https://www.dainikamadershomoy.com/details/01a2ca4e11ef"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "a68e0847bd1b832d5551c962fbc70f52"
     },
     {
       "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফেরত, পতাকা বৈঠক|1345644 - bd-pratidin.com",
