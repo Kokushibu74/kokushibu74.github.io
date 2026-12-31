@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-31T03:41:05.363066+00:00",
-  "updatedAt": "2026-12-31T03:41:05.363066+00:00",
+  "generatedAt": "2026-12-31T03:56:08.202413+00:00",
+  "updatedAt": "2026-12-31T03:56:08.202413+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 45,
-  "failedSourceCount": 10,
-  "directHealthySourceCount": 13,
-  "fallbackHealthySourceCount": 32,
-  "directFailedSourceCount": 42,
-  "fallbackOnlySourceCount": 32,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 6,
+  "healthySourceCount": 49,
+  "failedSourceCount": 6,
+  "directHealthySourceCount": 14,
+  "fallbackHealthySourceCount": 35,
+  "directFailedSourceCount": 41,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 27,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 2,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "New Age",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 23,
+      "fallbackItems": 24,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -317,24 +317,24 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
+      "directError": "The read operation timed out",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Chandpur Times",
@@ -752,32 +752,32 @@
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 503",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "DBC News YouTube",
@@ -812,17 +812,17 @@
     {
       "name": "News24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "RTV News YouTube",
@@ -840,8 +840,39 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 36,
+  "candidateCount": 37,
   "alertItems": [
+    {
+      "title": "মাদারীপুরে ভয়াবহ সড়ক দুর্ঘটনায় ২ তরুণ নি/হ/ত | Channel 24",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=8Ig5yAiMi_4",
+      "publisherUrl": "https://www.youtube.com/watch?v=8Ig5yAiMi_4",
+      "publishedAt": "2026-12-31T03:00:38+00:00",
+      "source": "Channel 24",
+      "publisherName": "Channel 24",
+      "sourceEvidence": [
+        "Channel 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Channel 24 · YouTube",
+          "url": "https://www.youtube.com/watch?v=8Ig5yAiMi_4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Channel 24",
+          "title": "মাদারীপুরে ভয়াবহ সড়ক দুর্ঘটনায় ২ তরুণ নি/হ/ত | Channel 24",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=8Ig5yAiMi_4"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "8d57eceb7bd2dad3490ea0abe16b9776"
+    },
     {
       "title": "সুনামগঞ্জে দুই নির্বাচন কর্মকর্তার ওপর হামলা-মারধর",
       "summary": "সুনামগঞ্জে দুই নির্বাচন কর্মকর্তার ওপর হামলা-মারধর",
@@ -1107,10 +1138,7 @@
           "name": "Chattogram News",
           "title": "পটিয়ায় কাভার্ডভ্যান চাপায় একজন নিহত",
           "summary": "চট্টগ্রামের পটিয়ায় কাভার্ডভ্যানের চাপায় এক ভ্যানচালক নিহত হয়েছেন। আজ বুধবার সন্ধ্যা ৭টার দিকে চট্টগ্রাম-কক্সবাজার আরকান সড়কের মিলিটারিপুল এলাকায় এ দুর্ঘটনা ঘটে। নিহত ব্যক্তির নাম-পরিচয় এখনো শনাক্ত করতে পারেনি পুলিশ। প্রত্যক্ষদর্শীর বক্তব্যে জানা যায়, কাভার্ডভ্যানটি ভ্যানগাড়িকে চাপা দেওয়ার পর ভ্যানচালক ঘটনাস্থলেই মারা যান। কালারপোল পুলিশ ফাঁড়ির ইনচার্জ নাহিদ হাসান মৃধা বললেন, ‘কাভার্ডভ্যানটি বোয়ালখালীর দিকে যাওয়ার পথে […] The post পটিয়ায় কাভার্ডভ্যান চাপায় একজন নিহত appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/163328",
-          "incidentTimeText": "সন্ধ্যা ৭টার দিকে",
-          "incidentTimeSource": "Chattogram News",
-          "locationText": "আরকান সড়কের মিলিটারিপুল এলাকায়, চট্টগ্রাম, কক্সবাজার"
+          "url": "https://chattogramnews.com/archives/163328"
         }
       ],
       "corroborationCount": 1,
@@ -1241,37 +1269,6 @@
       "alertEventId": "8054165f09c554f3dabf8be656628b69"
     },
     {
-      "title": "গোপালগঞ্জে সেনাবাহিনীর পিকআপ দুর্ঘটনায় পাঁচ সেনাসদস্য আহত - Ekattor Television",
-      "summary": "গোপালগঞ্জে সেনাবাহিনীর পিকআপ দুর্ঘটনায় পাঁচ সেনাসদস্য আহত Ekattor Television",
-      "link": "https://ekattor.tv/news/354104",
-      "publisherUrl": "https://ekattor.tv/news/354104",
-      "publishedAt": "2026-12-30T12:49:37+00:00",
-      "source": "Ekattor Television",
-      "publisherName": "Ekattor Television",
-      "sourceEvidence": [
-        "Ekattor Television"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/news/354104"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ekattor Television",
-          "title": "গোপালগঞ্জে সেনাবাহিনীর পিকআপ দুর্ঘটনায় পাঁচ সেনাসদস্য আহত - Ekattor Television",
-          "summary": "গোপালগঞ্জে সেনাবাহিনীর পিকআপ দুর্ঘটনায় পাঁচ সেনাসদস্য আহত Ekattor Television",
-          "url": "https://ekattor.tv/news/354104"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "c43bc03fdbbb4d96cbf46b9e350b8f03"
-    },
-    {
       "title": "কুষ্টিয়ায় ট্রাক-সিএনজির মুখোমুখি সংঘর্ষে নারী নিহত, আহত ৩ - Dhaka Tribune Bangla",
       "summary": "কুষ্টিয়ায় ট্রাক-সিএনজির মুখোমুখি সংঘর্ষে নারী নিহত, আহত ৩ Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/115897/%E0%A6%95%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95-%E0%A6%B8%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%9C%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%80",
@@ -1344,7 +1341,8 @@
       "sourceEvidence": [
         "Jamuna Television",
         "bdnews24.com",
-        "Jugantor"
+        "Jugantor",
+        "দৈনিক ইনকিলাব"
       ],
       "sourceLinks": [
         {
@@ -1358,6 +1356,10 @@
         {
           "name": "Jugantor",
           "url": "https://www.jugantor.com/national/1206382"
+        },
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/news/980725"
         }
       ],
       "category": "Bangladesh",
@@ -1381,10 +1383,16 @@
           "title": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশি আহতের ঘটনায় নিন্দা - Jugantor",
           "summary": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশি আহতের ঘটনায় নিন্দা Jugantor",
           "url": "https://www.jugantor.com/national/1206382"
+        },
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "রিয়াদে হুথিদের ক্ষেপণাস্ত্র হামলার নিন্দা জানাল বাংলাদেশ - দৈনিক ইনকিলাব",
+          "summary": "রিয়াদে হুথিদের ক্ষেপণাস্ত্র হামলার নিন্দা জানাল বাংলাদেশ দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/news/980725"
         }
       ],
-      "corroborationCount": 3,
-      "alertEventId": "b1c17fa05d566ab728de4ef8d4c1d389"
+      "corroborationCount": 4,
+      "alertEventId": "4789fce3786274a34b330274aa1d3cd0"
     },
     {
       "title": "রিয়াদে হুতি হামলার নিন্দা জানাল বাংলাদেশ - Channel 24",
