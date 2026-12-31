@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-31T19:55:45.845486+00:00",
-  "updatedAt": "2026-12-31T19:55:45.845486+00:00",
+  "generatedAt": "2026-12-31T20:10:50.853572+00:00",
+  "updatedAt": "2026-12-31T20:10:50.853572+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 26,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 24,
+      "fallbackItems": 26,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -362,17 +362,17 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Inqilab",
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Azadi",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
+      "directHealthy": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 18,
+  "candidateCount": 19,
   "alertItems": [
     {
       "title": "চট্টগ্রামে থানায় হামলা-ভাঙচুরের দুই দিন পর দুই ওসিকে প্রত্যাহার",
@@ -908,25 +908,20 @@
       "alertEventId": "1c5439ca40b15840a464d2675971f98e"
     },
     {
-      "title": "সিলেটে ছাত্রশক্তি ও বামপন্থী ছাত্র সংগঠনের নেতাকর্মীদের সংঘর্ষ | Sylhet | Clash | News | Jamuna TV",
+      "title": "সিলেটে জাতীয় ছাত্রশক্তি ও বামপন্থি ছাত্রসংগঠনের নেতাকর্মীদের মধ্যে সংঘর্ষ | DBC NEWS",
       "summary": "সিলেটে ছাত্রশক্তি-বাম সংগঠনের নেতাকর্মীদের সংঘর্ষ, আহত ৮",
-      "link": "https://www.youtube.com/watch?v=Ff7mU5gDgwA",
-      "publisherUrl": "https://www.youtube.com/watch?v=Ff7mU5gDgwA",
-      "publishedAt": "2026-12-31T16:48:21+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
+      "link": "https://www.youtube.com/watch?v=LDmwfJWN9OY",
+      "publisherUrl": "https://www.youtube.com/watch?v=LDmwfJWN9OY",
+      "publishedAt": "2026-12-31T16:16:30+00:00",
+      "source": "DBC News",
+      "publisherName": "DBC News",
       "sourceEvidence": [
-        "Jamuna TV",
         "DBC News",
         "Jago News 24"
       ],
       "sourceLinks": [
         {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=Ff7mU5gDgwA"
-        },
-        {
-          "name": "DBC News ·",
+          "name": "DBC News · YouTube",
           "url": "https://www.youtube.com/watch?v=LDmwfJWN9OY"
         },
         {
@@ -938,12 +933,6 @@
       "alertScope": "bangladesh",
       "isBreaking": true,
       "sourceStories": [
-        {
-          "name": "Jamuna TV",
-          "title": "সিলেটে ছাত্রশক্তি ও বামপন্থী ছাত্র সংগঠনের নেতাকর্মীদের সংঘর্ষ | Sylhet | Clash | News | Jamuna TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=Ff7mU5gDgwA"
-        },
         {
           "name": "DBC News",
           "title": "সিলেটে জাতীয় ছাত্রশক্তি ও বামপন্থি ছাত্রসংগঠনের নেতাকর্মীদের মধ্যে সংঘর্ষ | DBC NEWS",
@@ -957,7 +946,7 @@
           "url": "https://www.jagonews24.com/country/news/1196131"
         }
       ],
-      "corroborationCount": 3,
+      "corroborationCount": 2,
       "alertEventId": "0890e33f56c90bda5fb3c7c673d257ff"
     },
     {
@@ -1101,6 +1090,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "128d55589613e697176f63f5b33ca364"
+    },
+    {
+      "title": "মাদারীপুরের শিবচরে দুই মোটরসাইকেলের মুখোমুখি সংঘর্ষে ২ যুবক নিহত - দৈনিক ইনকিলাব",
+      "summary": "মাদারীপুরের শিবচরে দুই মোটরসাইকেলের মুখোমুখি সংঘর্ষে ২ যুবক নিহত দৈনিক ইনকিলাব",
+      "link": "https://dailyinqilab.com/bangladesh/news/981266",
+      "publisherUrl": "https://dailyinqilab.com/bangladesh/news/981266",
+      "publishedAt": "2026-12-31T11:05:46+00:00",
+      "source": "দৈনিক ইনকিলাব",
+      "publisherName": "দৈনিক ইনকিলাব",
+      "sourceEvidence": [
+        "দৈনিক ইনকিলাব"
+      ],
+      "sourceLinks": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/981266"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "দৈনিক ইনকিলাব",
+          "title": "মাদারীপুরের শিবচরে দুই মোটরসাইকেলের মুখোমুখি সংঘর্ষে ২ যুবক নিহত - দৈনিক ইনকিলাব",
+          "summary": "মাদারীপুরের শিবচরে দুই মোটরসাইকেলের মুখোমুখি সংঘর্ষে ২ যুবক নিহত দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/981266"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "3a1f6942345fa8e1117d741b35259c8f"
     },
     {
       "title": "কিশোরগঞ্জে জমি নিয়ে বিরোধে সং/ঘ/র্ষ, টেঁটাবিদ্ধ হয়ে যুবক নি/হ/ত | Kishoreganj | Clash | UNB - United News of Bangladesh",
@@ -1318,6 +1338,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "ea826fb6cad60c521c20cdf8a7769b1f"
+    },
+    {
+      "title": "নেত্রকোণায় দুই কিশোর দলের সংঘর্ষে নিহত ১, আহত আরও ৪ - Jamuna Television",
+      "summary": "নেত্রকোণায় দুই কিশোর দলের সংঘর্ষে নিহত ১, আহত আরও ৪ Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/320037",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/320037",
+      "publishedAt": "2026-12-31T00:44:33+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/320037"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "নেত্রকোণায় দুই কিশোর দলের সংঘর্ষে নিহত ১, আহত আরও ৪ - Jamuna Television",
+          "summary": "নেত্রকোণায় দুই কিশোর দলের সংঘর্ষে নিহত ১, আহত আরও ৪ Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/320037"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "e7bd80b25aa11c463b8179ffc554a101"
     },
     {
       "title": "বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ ফিরলো ১০ ঘণ্টা পর - Bangla Tribune",
