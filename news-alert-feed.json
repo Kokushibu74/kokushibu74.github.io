@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2026-12-31T03:25:53.588244+00:00",
-  "updatedAt": "2026-12-31T03:25:53.588244+00:00",
+  "generatedAt": "2026-12-31T03:41:05.363066+00:00",
+  "updatedAt": "2026-12-31T03:41:05.363066+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 48,
-  "failedSourceCount": 7,
-  "directHealthySourceCount": 14,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 41,
-  "fallbackOnlySourceCount": 34,
+  "healthySourceCount": 45,
+  "failedSourceCount": 10,
+  "directHealthySourceCount": 13,
+  "fallbackHealthySourceCount": 32,
+  "directFailedSourceCount": 42,
+  "fallbackOnlySourceCount": 32,
   "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -167,17 +167,17 @@
     {
       "name": "The Financial Express",
       "domain": "thefinancialexpress.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 2,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "New Age",
@@ -242,17 +242,17 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Samakal",
@@ -317,17 +317,17 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24",
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Chandpur Times",
@@ -692,17 +692,17 @@
     {
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "status": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
+      "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": false,
+      "directHealthy": true,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
@@ -722,17 +722,17 @@
     {
       "name": "Jamuna TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Somoy TV YouTube",
@@ -752,17 +752,17 @@
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV YouTube",
@@ -840,42 +840,11 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 37,
+  "candidateCount": 36,
   "alertItems": [
     {
-      "title": "মাদারীপুরে ভয়াবহ সড়ক দুর্ঘটনায় ২ তরুণ নি/হ/ত | Channel 24",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=8Ig5yAiMi_4",
-      "publisherUrl": "https://www.youtube.com/watch?v=8Ig5yAiMi_4",
-      "publishedAt": "2026-12-31T03:00:38+00:00",
-      "source": "Channel 24",
-      "publisherName": "Channel 24",
-      "sourceEvidence": [
-        "Channel 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Channel 24 · YouTube",
-          "url": "https://www.youtube.com/watch?v=8Ig5yAiMi_4"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Channel 24",
-          "title": "মাদারীপুরে ভয়াবহ সড়ক দুর্ঘটনায় ২ তরুণ নি/হ/ত | Channel 24",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=8Ig5yAiMi_4"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "8d57eceb7bd2dad3490ea0abe16b9776"
-    },
-    {
       "title": "সুনামগঞ্জে দুই নির্বাচন কর্মকর্তার ওপর হামলা-মারধর",
-      "summary": "সুনামগঞ্জ শহরে পৃথক ঘটনায় দুই নির্বাচন কর্মকর্তার ওপর হামলা ও মারধরের ঘটনা ঘটেছে। বুধবার (৩০ ডিসেম্বর) রাতে শহরের পুরাতন বাসস্ট্যান্ড ও মাছবাজার এলাকায় এসব ঘটনা ঘটে...",
+      "summary": "সুনামগঞ্জে দুই নির্বাচন কর্মকর্তার ওপর হামলা-মারধর",
       "link": "https://www.jagonews24.com/country/news/1195799",
       "publisherUrl": "https://www.jagonews24.com/country/news/1195799",
       "publishedAt": "2026-12-31T02:25:53+00:00",
@@ -897,7 +866,7 @@
         {
           "name": "Jago News 24",
           "title": "সুনামগঞ্জে দুই নির্বাচন কর্মকর্তার ওপর হামলা-মারধর",
-          "summary": "সুনামগঞ্জ শহরে পৃথক ঘটনায় দুই নির্বাচন কর্মকর্তার ওপর হামলা ও মারধরের ঘটনা ঘটেছে। বুধবার (৩০ ডিসেম্বর) রাতে শহরের পুরাতন বাসস্ট্যান্ড ও মাছবাজার এলাকায় এসব ঘটনা ঘটে...",
+          "summary": "সুনামগঞ্জে দুই নির্বাচন কর্মকর্তার ওপর হামলা-মারধর",
           "url": "https://www.jagonews24.com/country/news/1195799"
         }
       ],
@@ -976,17 +945,12 @@
       "publisherName": "SAMAKAL",
       "sourceEvidence": [
         "SAMAKAL",
-        "দৈনিক ইনকিলাব",
         "bdnews24.com"
       ],
       "sourceLinks": [
         {
           "name": "SAMAKAL",
           "url": "https://samakal.com/whole-country/article/391043/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        },
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/national/article/981071"
         },
         {
           "name": "bdnews24.com",
@@ -1004,12 +968,6 @@
           "url": "https://samakal.com/whole-country/article/391043/%E0%A6%AC%E0%A7%81%E0%A7%9C%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
         },
         {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - দৈনিক ইনকিলাব",
-          "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/national/article/981071"
-        },
-        {
           "name": "bdnews24.com",
           "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত - bdnews24.com",
           "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি নিহত bdnews24.com",
@@ -1019,8 +977,39 @@
           "locationText": "বিএসএফের সহায়তায় মেখলিগঞ্জ থানা, বাংলাদেশ, উফারমারা মুদিপাড়া সীমান্ত এলাকায়, ঘটনা ঘটে ইউনিয়ন, বামনদল গ্রামে, বুড়িমারী ইউনিয়ন"
         }
       ],
-      "corroborationCount": 3,
+      "corroborationCount": 2,
       "alertEventId": "3b141095d7225c65e69b6c4c1ae9cd80"
+    },
+    {
+      "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ হস্তান্তর - Risingbd.com",
+      "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ হস্তান্তর Risingbd.com",
+      "link": "https://www.risingbd.com/bangladesh/news/678331",
+      "publisherUrl": "https://www.risingbd.com/bangladesh/news/678331",
+      "publishedAt": "2026-12-30T18:53:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
+      "sourceEvidence": [
+        "Risingbd.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/678331"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Risingbd.com",
+          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ হস্তান্তর - Risingbd.com",
+          "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে নিহত বাংলাদেশির মরদেহ হস্তান্তর Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/678331"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "7f8f61e6994b37b77b050540550f10c5"
     },
     {
       "title": "রিয়াদে হুতিদের হামলার নিন্দা জানাল বাংলাদেশ - কালের কণ্ঠ",
@@ -1118,7 +1107,10 @@
           "name": "Chattogram News",
           "title": "পটিয়ায় কাভার্ডভ্যান চাপায় একজন নিহত",
           "summary": "চট্টগ্রামের পটিয়ায় কাভার্ডভ্যানের চাপায় এক ভ্যানচালক নিহত হয়েছেন। আজ বুধবার সন্ধ্যা ৭টার দিকে চট্টগ্রাম-কক্সবাজার আরকান সড়কের মিলিটারিপুল এলাকায় এ দুর্ঘটনা ঘটে। নিহত ব্যক্তির নাম-পরিচয় এখনো শনাক্ত করতে পারেনি পুলিশ। প্রত্যক্ষদর্শীর বক্তব্যে জানা যায়, কাভার্ডভ্যানটি ভ্যানগাড়িকে চাপা দেওয়ার পর ভ্যানচালক ঘটনাস্থলেই মারা যান। কালারপোল পুলিশ ফাঁড়ির ইনচার্জ নাহিদ হাসান মৃধা বললেন, ‘কাভার্ডভ্যানটি বোয়ালখালীর দিকে যাওয়ার পথে […] The post পটিয়ায় কাভার্ডভ্যান চাপায় একজন নিহত appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/163328"
+          "url": "https://chattogramnews.com/archives/163328",
+          "incidentTimeText": "সন্ধ্যা ৭টার দিকে",
+          "incidentTimeSource": "Chattogram News",
+          "locationText": "আরকান সড়কের মিলিটারিপুল এলাকায়, চট্টগ্রাম, কক্সবাজার"
         }
       ],
       "corroborationCount": 1,
@@ -1311,23 +1303,53 @@
       "alertEventId": "fc32f0065a03182b960ca930bad43e91"
     },
     {
+      "title": "সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত, জামায়াতের নিন্দা ও প্রতিবাদ - Risingbd.com",
+      "summary": "সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত, জামায়াতের নিন্দা ও প্রতিবাদ Risingbd.com",
+      "link": "https://www.risingbd.com/politics/news/678274",
+      "publisherUrl": "https://www.risingbd.com/politics/news/678274",
+      "publishedAt": "2026-12-30T10:45:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
+      "sourceEvidence": [
+        "Risingbd.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/politics/news/678274"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Risingbd.com",
+          "title": "সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত, জামায়াতের নিন্দা ও প্রতিবাদ - Risingbd.com",
+          "summary": "সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত, জামায়াতের নিন্দা ও প্রতিবাদ Risingbd.com",
+          "url": "https://www.risingbd.com/politics/news/678274"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "59e272b6ed214303b74ba0e2398e5622"
+    },
+    {
       "title": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলায় ঢাকার নিন্দা - Jamuna Television",
       "summary": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলায় ঢাকার নিন্দা Jamuna Television",
-      "link": "https://www.jamuna.tv/bangladesh/670627",
-      "publisherUrl": "https://www.jamuna.tv/bangladesh/670627",
+      "link": "https://www.jamuna.tv/national/670627",
+      "publisherUrl": "https://www.jamuna.tv/national/670627",
       "publishedAt": "2026-12-30T10:31:05+00:00",
       "source": "Jamuna Television",
       "publisherName": "Jamuna Television",
       "sourceEvidence": [
         "Jamuna Television",
         "bdnews24.com",
-        "Jugantor",
-        "দৈনিক ইনকিলাব"
+        "Jugantor"
       ],
       "sourceLinks": [
         {
           "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/bangladesh/670627"
+          "url": "https://www.jamuna.tv/national/670627"
         },
         {
           "name": "bdnews24.com",
@@ -1336,10 +1358,6 @@
         {
           "name": "Jugantor",
           "url": "https://www.jugantor.com/national/1206382"
-        },
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/national/news/980725"
         }
       ],
       "category": "Bangladesh",
@@ -1350,7 +1368,7 @@
           "name": "Jamuna Television",
           "title": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলায় ঢাকার নিন্দা - Jamuna Television",
           "summary": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলায় ঢাকার নিন্দা Jamuna Television",
-          "url": "https://www.jamuna.tv/bangladesh/670627"
+          "url": "https://www.jamuna.tv/national/670627"
         },
         {
           "name": "bdnews24.com",
@@ -1363,16 +1381,10 @@
           "title": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশি আহতের ঘটনায় নিন্দা - Jugantor",
           "summary": "রিয়াদে হুতিদের ক্ষেপণাস্ত্র হামলা: বাংলাদেশি আহতের ঘটনায় নিন্দা Jugantor",
           "url": "https://www.jugantor.com/national/1206382"
-        },
-        {
-          "name": "দৈনিক ইনকিলাব",
-          "title": "রিয়াদে হুথিদের ক্ষেপণাস্ত্র হামলার নিন্দা জানাল বাংলাদেশ - দৈনিক ইনকিলাব",
-          "summary": "রিয়াদে হুথিদের ক্ষেপণাস্ত্র হামলার নিন্দা জানাল বাংলাদেশ দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/national/news/980725"
         }
       ],
-      "corroborationCount": 4,
-      "alertEventId": "4789fce3786274a34b330274aa1d3cd0"
+      "corroborationCount": 3,
+      "alertEventId": "b1c17fa05d566ab728de4ef8d4c1d389"
     },
     {
       "title": "রিয়াদে হুতি হামলার নিন্দা জানাল বাংলাদেশ - Channel 24",
