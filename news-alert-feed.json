@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2027-01-01T10:40:45.686639+00:00",
-  "updatedAt": "2027-01-01T10:40:45.686639+00:00",
+  "generatedAt": "2027-01-01T10:50:55.833313+00:00",
+  "updatedAt": "2027-01-01T10:50:55.833313+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
+  "healthySourceCount": 51,
+  "failedSourceCount": 4,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 34,
+  "fallbackHealthySourceCount": 31,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 24,
-  "fallbackZeroItemsSourceCount": 10,
+  "fallbackOnlySourceCount": 31,
+  "fallbackWithItemsSourceCount": 23,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jugantor",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 25,
+      "fallbackItems": 24,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -332,17 +332,17 @@
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jamuna TV",
@@ -362,17 +362,17 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Inqilab",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 18,
+      "fallbackItems": 20,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Courier",
@@ -617,17 +617,17 @@
     {
       "name": "BBC News বাংলা",
       "domain": "bbc.co.uk",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Chandpur Times",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 15,
+  "candidateCount": 14,
   "alertItems": [
     {
       "title": "হালিশহরে আগুনে পুড়ে গেছে ১২ বসতঘর",
@@ -897,37 +897,6 @@
       ],
       "corroborationCount": 3,
       "alertEventId": "e70980280612278d7e6263aaf985e1b7"
-    },
-    {
-      "title": "থার্টি ফার্স্টে ফানুস থেকে আগুন-শব্দদূষণে অতিষ্ঠ নাগরিকরা, ৬৮৯ অভিযোগ",
-      "summary": "খ্রিস্টীয় নববর্ষ ২০২৭-এর প্রাক্কালে শব্দদূষণ, আতশবাজি ও ফানুস থেকে অগ্নিকাণ্ডের ঘটনায় জাতীয় জরুরি সেবা ৯৯৯-এ ৬৮৯টি কল এসেছে, যার মধ্যে ঢাকায় ২৬৭টি।",
-      "link": "https://www.jagonews24.com/national/news/1196278",
-      "publisherUrl": "https://www.jagonews24.com/national/news/1196278",
-      "publishedAt": "2027-01-01T09:49:32+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1196278"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "থার্টি ফার্স্টে ফানুস থেকে আগুন-শব্দদূষণে অতিষ্ঠ নাগরিকরা, ৬৮৯ অভিযোগ",
-          "summary": "খ্রিস্টীয় নববর্ষ ২০২৭-এর প্রাক্কালে শব্দদূষণ, আতশবাজি ও ফানুস থেকে অগ্নিকাণ্ডের ঘটনায় জাতীয় জরুরি সেবা ৯৯৯-এ ৬৮৯টি কল এসেছে, যার মধ্যে ঢাকায় ২৬৭টি।",
-          "url": "https://www.jagonews24.com/national/news/1196278"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "3c8a7c21e82d833898d1b3dfb74d4698"
     },
     {
       "title": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের - Daily Naya Diganta",
@@ -1145,7 +1114,10 @@
           "name": "dhakapost.com",
           "title": "থার্টিফার্স্টের রাতে মিরপুরে বাসার ছাদে আগুন, ফানুসের সন্দেহ - dhakapost.com",
           "summary": "থার্টিফার্স্টের রাতে মিরপুরে বাসার ছাদে আগুন, ফানুসের সন্দেহ dhakapost.com",
-          "url": "https://www.dhakapost.com/national/509556"
+          "url": "https://www.dhakapost.com/national/509556",
+          "incidentDateText": "বৃহস্পতিবার (১ জানুয়ারি)",
+          "incidentTimeText": "রাত ১২টা ১১ মিনিটে",
+          "incidentTimeSource": "dhakapost.com"
         }
       ],
       "corroborationCount": 1,
