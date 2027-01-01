@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2027-01-01T16:35:50.723357+00:00",
-  "updatedAt": "2027-01-01T16:35:50.723357+00:00",
+  "generatedAt": "2027-01-01T16:50:49.948537+00:00",
+  "updatedAt": "2027-01-01T16:50:49.948537+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 51,
-  "failedSourceCount": 4,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 31,
+  "fallbackHealthySourceCount": 34,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 31,
-  "fallbackWithItemsSourceCount": 23,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -137,17 +137,17 @@
     {
       "name": "Dhaka Tribune",
       "domain": "dhakatribune.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "The Business Standard",
@@ -197,17 +197,17 @@
     {
       "name": "Daily Observer",
       "domain": "observerbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "BSS",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 17,
+      "fallbackItems": 16,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -257,17 +257,17 @@
     {
       "name": "Samakal",
       "domain": "samakal.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Dhaka Post",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 18,
+      "fallbackItems": 22,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -437,17 +437,17 @@
     {
       "name": "Desh Rupantor",
       "domain": "deshrupantor.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "The Daily Ittefaq",
@@ -572,17 +572,17 @@
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "The Business Post",
@@ -840,23 +840,33 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 16,
+  "candidateCount": 20,
   "alertItems": [
     {
-      "title": "গোপালগঞ্জে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষে নিহত ১, গুলিবিদ্ধ ৫",
-      "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে আলিম শেখ নামের একজন নিহত হয়েছেন...",
-      "link": "https://www.jagonews24.com/country/news/1196380",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1196380",
-      "publishedAt": "2027-01-01T16:04:27+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
+      "title": "টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত",
+      "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল ঘিরে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে দলটির নেতা-কর্মীদের সংঘর্ষে আলিম শেখ (৩০) নামের এক যুবক নিহত হয়েছেন। গুলিবিদ্ধ আরও ছয়জনকে হাসপাতালে ভর্তি করা হয়েছে। আজ শুক্রবার সন্ধ্যার পর উপজেলার পাটগাতী বাসস্ট্যান্ড এলাকায় সংঘর্ষ শুরু হয়। স্থানীয় সূত্রগুলো জানায়, আওয়ামী লীগের নেতা-কর্মীরা মিছিল বের করলে যৌথ বাহিনীর সদস্যরা বাধা দেন। […] The post টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/tungipara-procession-clash-youth-shot-dead/",
+      "publisherUrl": "https://dainikazadi.net/tungipara-procession-clash-youth-shot-dead/",
+      "publishedAt": "2027-01-01T16:45:56+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
       "sourceEvidence": [
-        "Jago News 24"
+        "Dainik Azadi",
+        "Jago News 24",
+        "Barta 24"
       ],
       "sourceLinks": [
         {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/tungipara-procession-clash-youth-shot-dead/"
+        },
+        {
           "name": "Jago News 24",
           "url": "https://www.jagonews24.com/country/news/1196380"
+        },
+        {
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/national/354939"
         }
       ],
       "category": "Bangladesh",
@@ -864,10 +874,23 @@
       "isBreaking": true,
       "sourceStories": [
         {
+          "name": "Dainik Azadi",
+          "title": "টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত",
+          "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল ঘিরে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে দলটির নেতা-কর্মীদের সংঘর্ষে আলিম শেখ (৩০) নামের এক যুবক নিহত হয়েছেন। গুলিবিদ্ধ আরও ছয়জনকে হাসপাতালে ভর্তি করা হয়েছে। আজ শুক্রবার সন্ধ্যার পর উপজেলার পাটগাতী বাসস্ট্যান্ড এলাকায় সংঘর্ষ শুরু হয়। স্থানীয় সূত্রগুলো জানায়, আওয়ামী লীগের নেতা-কর্মীরা মিছিল বের করলে যৌথ বাহিনীর সদস্যরা বাধা দেন। […] The post টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/tungipara-procession-clash-youth-shot-dead/",
+          "locationText": "পাটগাতী বাসস্ট্যান্ড এলাকা, পাটগাতী ইউনিয়নের পাটগাতী গ্রামে"
+        },
+        {
           "name": "Jago News 24",
           "title": "গোপালগঞ্জে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষে নিহত ১, গুলিবিদ্ধ ৫",
           "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষে আলিম শেখ নামের একজন নিহত হয়েছেন...",
           "url": "https://www.jagonews24.com/country/news/1196380"
+        },
+        {
+          "name": "Barta 24",
+          "title": "গোপালগঞ্জে যৌথবাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আ.লীগ নেতাকর্মীদের সংঘর্ষ - Barta 24",
+          "summary": "গোপালগঞ্জে যৌথবাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আ.লীগ নেতাকর্মীদের সংঘর্ষ Barta 24",
+          "url": "https://barta24.com/details/national/354939"
         },
         {
           "name": "Jago News 24",
@@ -876,7 +899,7 @@
           "url": "https://www.jagonews24.com/country/news/1196372"
         }
       ],
-      "corroborationCount": 1,
+      "corroborationCount": 3,
       "alertEventId": "d255a6e8076ec279835aa9701f46fb47"
     },
     {
@@ -911,37 +934,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "6916b68f4587278727551769b814114f"
-    },
-    {
-      "title": "গোপালগঞ্জে যৌথবাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আ.লীগ নেতাকর্মীদের সংঘর্ষ - Barta 24",
-      "summary": "গোপালগঞ্জে যৌথবাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আ.লীগ নেতাকর্মীদের সংঘর্ষ Barta 24",
-      "link": "https://barta24.com/details/national/354939",
-      "publisherUrl": "https://barta24.com/details/national/354939",
-      "publishedAt": "2027-01-01T15:32:56+00:00",
-      "source": "Barta 24",
-      "publisherName": "Barta 24",
-      "sourceEvidence": [
-        "Barta 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Barta 24",
-          "url": "https://barta24.com/details/national/354939"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Barta 24",
-          "title": "গোপালগঞ্জে যৌথবাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আ.লীগ নেতাকর্মীদের সংঘর্ষ - Barta 24",
-          "summary": "গোপালগঞ্জে যৌথবাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আ.লীগ নেতাকর্মীদের সংঘর্ষ Barta 24",
-          "url": "https://barta24.com/details/national/354939"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "588abdf772127320f3d2f53096f265d1"
     },
     {
       "title": "চট্টগ্রামে ডিসি পার্কে নাগরদোলা ভেঙে ৮ নারীসহ আহত ১২",
@@ -988,12 +980,17 @@
       "publisherName": "Jamuna Television",
       "sourceEvidence": [
         "Jamuna Television",
+        "Risingbd.com",
         "Jago News 24"
       ],
       "sourceLinks": [
         {
           "name": "Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/670747"
+        },
+        {
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/678607"
         },
         {
           "name": "Jago News 24",
@@ -1015,13 +1012,19 @@
           "locationText": "চাঁদপুর ইউনিয়নের নিয়ামতবাড়িয়া গ্রামে, চাঁদপুর, সংঘর্ষে এলাকায়"
         },
         {
+          "name": "Risingbd.com",
+          "title": "কুষ্টিয়ায় ঢাল-সরকি নিয়ে দু’পক্ষের সংঘর্ষ, আহত ২০ - Risingbd.com",
+          "summary": "কুষ্টিয়ায় ঢাল-সরকি নিয়ে দু’পক্ষের সংঘর্ষ, আহত ২০ Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/678607"
+        },
+        {
           "name": "Jago News 24",
           "title": "কুষ্টিয়ায় জমি নিয়ে দুই পক্ষের সংঘর্ষে আহত ২০",
           "summary": "কুষ্টিয়ায় জমি নিয়ে দুই পক্ষের সংঘর্ষে আহত ২০",
           "url": "https://www.jagonews24.com/country/news/1196357"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 3,
       "alertEventId": "55e96918690e339363e11eab513c019d"
     },
     {
@@ -1080,11 +1083,7 @@
           "name": "Prothom Alo",
           "title": "কুমারখালীতে জমি নিয়ে দুই পক্ষের সংঘর্ষে আহত ৩০, ভিডিও ভাইরাল",
           "summary": "আজ শুক্রবার বেলা ১১টার দিকে কুষ্টিয়ার কুমারখালীর নিয়ামতবাড়িয়া গ্রামে এ ঘটনা ঘটে। সংঘর্ষের কয়েকটি ভিডিও ছড়িয়ে পড়েছে সামাজিক যোগাযোগমাধ্যম ফেসবুকে।",
-          "url": "https://www.prothomalo.com/bangladesh/district/dmmngeocc3",
-          "incidentDateText": "০১ জানুয়ারি ২০২৭",
-          "incidentTimeText": "আজ সকালে",
-          "incidentTimeSource": "Prothom Alo",
-          "locationText": "কুষ্টিয়ার কুমারখালীর নিয়ামতবাড়িয়া গ্রামে, কুষ্টিয়া"
+          "url": "https://www.prothomalo.com/bangladesh/district/dmmngeocc3"
         }
       ],
       "corroborationCount": 1,
@@ -1115,11 +1114,7 @@
           "name": "Prothom Alo",
           "title": "খ্রিষ্টীয় নববর্ষ উদ্‌যাপনকে কেন্দ্র করে শব্দদূষণ, ৯৯৯–এ ৬৮৯ কল",
           "summary": "ঢাকাবাসী নিষেধাজ্ঞা উপেক্ষা করে নববর্ষ উদ্‌যাপনে ফানুস ও আতশবাজি ব্যবহার করে। শব্দদূষণ ও অগ্নিকাণ্ডের কারণে জরুরি নম্বরে ৬৮৯টি কল আসে।",
-          "url": "https://www.prothomalo.com/bangladesh/eh1f88dqhp",
-          "incidentDateText": "১ জানুয়ারি ২০২৭",
-          "incidentTimeText": "রাত ১২টার",
-          "incidentTimeSource": "Prothom Alo",
-          "locationText": "ঘটে খিলগাঁও রেলগেট এলাকায়"
+          "url": "https://www.prothomalo.com/bangladesh/eh1f88dqhp"
         }
       ],
       "corroborationCount": 1,
@@ -1217,6 +1212,68 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "5773f4743698df5266ee4d65597b016f"
+    },
+    {
+      "title": "কুমিল্লায় ওরসে নাচ-গানকে কেন্দ্র করে সংঘর্ষে যুবক নিহত - Dhaka Tribune Bangla",
+      "summary": "কুমিল্লায় ওরসে নাচ-গানকে কেন্দ্র করে সংঘর্ষে যুবক নিহত Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/116006/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%93%E0%A6%B0%E0%A6%B8%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%9A-%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/116006/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%93%E0%A6%B0%E0%A6%B8%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%9A-%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95",
+      "publishedAt": "2027-01-01T08:36:35+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116006/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%93%E0%A6%B0%E0%A6%B8%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%9A-%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "কুমিল্লায় ওরসে নাচ-গানকে কেন্দ্র করে সংঘর্ষে যুবক নিহত - Dhaka Tribune Bangla",
+          "summary": "কুমিল্লায় ওরসে নাচ-গানকে কেন্দ্র করে সংঘর্ষে যুবক নিহত Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116006/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%93%E0%A6%B0%E0%A6%B8%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%9A-%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "f72447746ea71715c9a454c393ebd37f"
+    },
+    {
+      "title": "মেহেরপুরে ভয়াবহ অগ্নিকাণ্ডে পুড়লো ১৪ দোকান - Dhaka Tribune Bangla",
+      "summary": "মেহেরপুরে ভয়াবহ অগ্নিকাণ্ডে পুড়লো ১৪ দোকান Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/116003/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%AA-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/116003/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%AA-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8",
+      "publishedAt": "2027-01-01T07:13:37+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116003/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%AA-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "মেহেরপুরে ভয়াবহ অগ্নিকাণ্ডে পুড়লো ১৪ দোকান - Dhaka Tribune Bangla",
+          "summary": "মেহেরপুরে ভয়াবহ অগ্নিকাণ্ডে পুড়লো ১৪ দোকান Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116003/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%AA-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "7d85bd22e429b1c79667b14366aaaff6"
     },
     {
       "title": "বাংলাদেশে রপ্তানি বন্ধে ভারতে পেঁয়াজের দামে ধস, কৃষকদের তীব্র আন্দোলন - Risingbd.com",
