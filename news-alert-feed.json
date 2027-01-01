@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2027-01-01T17:05:55.557857+00:00",
-  "updatedAt": "2027-01-01T17:05:55.557857+00:00",
+  "generatedAt": "2027-01-01T17:21:04.841078+00:00",
+  "updatedAt": "2027-01-01T17:21:04.841078+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
   "healthySourceCount": 50,
@@ -11,8 +11,8 @@
   "fallbackHealthySourceCount": 30,
   "directFailedSourceCount": 35,
   "fallbackOnlySourceCount": 30,
-  "fallbackWithItemsSourceCount": 22,
-  "fallbackZeroItemsSourceCount": 8,
+  "fallbackWithItemsSourceCount": 24,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -212,17 +212,17 @@
     {
       "name": "BSS",
       "domain": "bssnews.net",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "UNB",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 16,
+      "fallbackItems": 15,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -242,17 +242,17 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Samakal",
@@ -302,32 +302,32 @@
     {
       "name": "Daily Sun",
       "domain": "daily-sun.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24",
@@ -362,17 +362,17 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Inqilab",
@@ -392,9 +392,24 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Bhorer Kagoj",
+      "domain": "bhorerkagoj.com",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -405,21 +420,6 @@
       "healthClass": "failed"
     },
     {
-      "name": "Bhorer Kagoj",
-      "domain": "bhorerkagoj.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
-    },
-    {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
       "status": "healthy",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 17,
+      "fallbackItems": 20,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Ajker Patrika",
@@ -512,17 +512,17 @@
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Janakantha",
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dhaka Courier",
@@ -840,8 +840,54 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 17,
+  "candidateCount": 18,
   "alertItems": [
+    {
+      "title": "চট্টগ্রাম ডিসি পার্কে নাগরদোলা ভেঙে পড়ে আহত ১২ | Chattogram DC Park Accident | Jamuna TV",
+      "summary": "চট্টগ্রামের সীতাকুণ্ড উপজেলার ফৌজদারহাটে ডিসি পার্কে একটি নাগরদোলা ভেঙে পড়ে ৮ নারীসহ অন্তত ১২ জন আহত হয়েছেন। শুক্রবার (১ জানুয়ারি) বিকেল ৩টা থেকে সাড়ে ৩টার দিকে এ দুর্ঘটনা ঘটে। আহত ব্যক্তিদের চট্টগ্রাম মেডিকেল কলেজ (চমেক) হাসপাতালে ভর্তি করা হয়েছে। তবে তাৎক্ষণিকভাবে তাদের পরিচয় জানা যায়নি। ফৌজদারহাট পুলিশ ফাঁড়ির এএসআই মো. রেজাউল জানান, শুক্রবার বিকাল সাড়ে […] The post চট্টগ্রামে ডিসি পার্কে নাগরদোলা ভেঙে ৮ নারীসহ আহত ১২ appeared first on চট্টগ্রাম নিউজ .",
+      "link": "https://www.youtube.com/watch?v=uGPXHwqL3No",
+      "publisherUrl": "https://www.youtube.com/watch?v=uGPXHwqL3No",
+      "publishedAt": "2027-01-01T17:09:11+00:00",
+      "source": "Jamuna TV",
+      "publisherName": "Jamuna TV",
+      "sourceEvidence": [
+        "Jamuna TV",
+        "Chattogram News"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=uGPXHwqL3No"
+        },
+        {
+          "name": "Chattogram News",
+          "url": "https://chattogramnews.com/archives/163424"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna TV",
+          "title": "চট্টগ্রাম ডিসি পার্কে নাগরদোলা ভেঙে পড়ে আহত ১২ | Chattogram DC Park Accident | Jamuna TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=uGPXHwqL3No"
+        },
+        {
+          "name": "Chattogram News",
+          "title": "চট্টগ্রামে ডিসি পার্কে নাগরদোলা ভেঙে ৮ নারীসহ আহত ১২",
+          "summary": "চট্টগ্রামের সীতাকুণ্ড উপজেলার ফৌজদারহাটে ডিসি পার্কে একটি নাগরদোলা ভেঙে পড়ে ৮ নারীসহ অন্তত ১২ জন আহত হয়েছেন। শুক্রবার (১ জানুয়ারি) বিকেল ৩টা থেকে সাড়ে ৩টার দিকে এ দুর্ঘটনা ঘটে। আহত ব্যক্তিদের চট্টগ্রাম মেডিকেল কলেজ (চমেক) হাসপাতালে ভর্তি করা হয়েছে। তবে তাৎক্ষণিকভাবে তাদের পরিচয় জানা যায়নি। ফৌজদারহাট পুলিশ ফাঁড়ির এএসআই মো. রেজাউল জানান, শুক্রবার বিকাল সাড়ে […] The post চট্টগ্রামে ডিসি পার্কে নাগরদোলা ভেঙে ৮ নারীসহ আহত ১২ appeared first on চট্টগ্রাম নিউজ .",
+          "url": "https://chattogramnews.com/archives/163424",
+          "incidentDateText": "শুক্রবার (১ জানুয়ারি)",
+          "incidentTimeText": "বিকেল ৩টা",
+          "incidentTimeSource": "Chattogram News",
+          "locationText": "চট্টগ্রামের সীতাকুণ্ড উপজেলার, চট্টগ্রাম, খবর পেয়ে সীতাকুণ্ডের উপজেলা"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "3389a5bd387bd92435fb6a4968864864"
+    },
     {
       "title": "টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত",
       "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল ঘিরে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে দলটির নেতা-কর্মীদের সংঘর্ষে আলিম শেখ (৩০) নামের এক যুবক নিহত হয়েছেন। গুলিবিদ্ধ আরও ছয়জনকে হাসপাতালে ভর্তি করা হয়েছে। আজ শুক্রবার সন্ধ্যার পর উপজেলার পাটগাতী বাসস্ট্যান্ড এলাকায় সংঘর্ষ শুরু হয়। স্থানীয় সূত্রগুলো জানায়, আওয়ামী লীগের নেতা-কর্মীরা মিছিল বের করলে যৌথ বাহিনীর সদস্যরা বাধা দেন। […] The post টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত appeared first on দৈনিক আজাদী .",
@@ -925,41 +971,6 @@
       "alertEventId": "6916b68f4587278727551769b814114f"
     },
     {
-      "title": "চট্টগ্রামে ডিসি পার্কে নাগরদোলা ভেঙে ৮ নারীসহ আহত ১২",
-      "summary": "চট্টগ্রামের সীতাকুণ্ড উপজেলার ফৌজদারহাটে ডিসি পার্কে একটি নাগরদোলা ভেঙে পড়ে ৮ নারীসহ অন্তত ১২ জন আহত হয়েছেন। শুক্রবার (১ জানুয়ারি) বিকেল ৩টা থেকে সাড়ে ৩টার দিকে এ দুর্ঘটনা ঘটে। আহত ব্যক্তিদের চট্টগ্রাম মেডিকেল কলেজ (চমেক) হাসপাতালে ভর্তি করা হয়েছে। তবে তাৎক্ষণিকভাবে তাদের পরিচয় জানা যায়নি। ফৌজদারহাট পুলিশ ফাঁড়ির এএসআই মো. রেজাউল জানান, শুক্রবার বিকাল সাড়ে […] The post চট্টগ্রামে ডিসি পার্কে নাগরদোলা ভেঙে ৮ নারীসহ আহত ১২ appeared first on চট্টগ্রাম নিউজ .",
-      "link": "https://chattogramnews.com/archives/163424",
-      "publisherUrl": "https://chattogramnews.com/archives/163424",
-      "publishedAt": "2027-01-01T15:19:31+00:00",
-      "source": "Chattogram News",
-      "publisherName": "Chattogram News",
-      "sourceEvidence": [
-        "Chattogram News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chattogram News",
-          "url": "https://chattogramnews.com/archives/163424"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chattogram News",
-          "title": "চট্টগ্রামে ডিসি পার্কে নাগরদোলা ভেঙে ৮ নারীসহ আহত ১২",
-          "summary": "চট্টগ্রামের সীতাকুণ্ড উপজেলার ফৌজদারহাটে ডিসি পার্কে একটি নাগরদোলা ভেঙে পড়ে ৮ নারীসহ অন্তত ১২ জন আহত হয়েছেন। শুক্রবার (১ জানুয়ারি) বিকেল ৩টা থেকে সাড়ে ৩টার দিকে এ দুর্ঘটনা ঘটে। আহত ব্যক্তিদের চট্টগ্রাম মেডিকেল কলেজ (চমেক) হাসপাতালে ভর্তি করা হয়েছে। তবে তাৎক্ষণিকভাবে তাদের পরিচয় জানা যায়নি। ফৌজদারহাট পুলিশ ফাঁড়ির এএসআই মো. রেজাউল জানান, শুক্রবার বিকাল সাড়ে […] The post চট্টগ্রামে ডিসি পার্কে নাগরদোলা ভেঙে ৮ নারীসহ আহত ১২ appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/163424",
-          "incidentDateText": "শুক্রবার (১ জানুয়ারি)",
-          "incidentTimeText": "বিকেল ৩টা",
-          "incidentTimeSource": "Chattogram News",
-          "locationText": "চট্টগ্রামের সীতাকুণ্ড উপজেলার, চট্টগ্রাম, খবর পেয়ে সীতাকুণ্ডের উপজেলা"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "3389a5bd387bd92435fb6a4968864864"
-    },
-    {
       "title": "কুষ্টিয়ায় জমি দখল নিয়ে বিরোধের জেরে দুপক্ষের সংঘর্ষে আহত ২০ - Jamuna Television",
       "summary": "কুষ্টিয়ায় জমি দখল নিয়ে বিরোধের জেরে দুপক্ষের সংঘর্ষে আহত ২০ Jamuna Television",
       "link": "https://www.jamuna.tv/all-bangladesh/670747",
@@ -969,12 +980,17 @@
       "publisherName": "Jamuna Television",
       "sourceEvidence": [
         "Jamuna Television",
+        "Risingbd.com",
         "Jago News 24"
       ],
       "sourceLinks": [
         {
           "name": "Jamuna Television",
           "url": "https://www.jamuna.tv/all-bangladesh/670747"
+        },
+        {
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/678607"
         },
         {
           "name": "Jago News 24",
@@ -996,13 +1012,19 @@
           "locationText": "চাঁদপুর ইউনিয়নের নিয়ামতবাড়িয়া গ্রামে, চাঁদপুর, সংঘর্ষে এলাকায়"
         },
         {
+          "name": "Risingbd.com",
+          "title": "কুষ্টিয়ায় ঢাল-সরকি নিয়ে দু’পক্ষের সংঘর্ষ, আহত ২০ - Risingbd.com",
+          "summary": "কুষ্টিয়ায় ঢাল-সরকি নিয়ে দু’পক্ষের সংঘর্ষ, আহত ২০ Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/678607"
+        },
+        {
           "name": "Jago News 24",
           "title": "কুষ্টিয়ায় জমি নিয়ে দুই পক্ষের সংঘর্ষে আহত ২০",
           "summary": "কুষ্টিয়ায় জমি নিয়ে দুই পক্ষের সংঘর্ষে আহত ২০",
           "url": "https://www.jagonews24.com/country/news/1196357"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 3,
       "alertEventId": "55e96918690e339363e11eab513c019d"
     },
     {
@@ -1061,11 +1083,7 @@
           "name": "Prothom Alo",
           "title": "কুমারখালীতে জমি নিয়ে দুই পক্ষের সংঘর্ষে আহত ৩০, ভিডিও ভাইরাল",
           "summary": "আজ শুক্রবার বেলা ১১টার দিকে কুষ্টিয়ার কুমারখালীর নিয়ামতবাড়িয়া গ্রামে এ ঘটনা ঘটে। সংঘর্ষের কয়েকটি ভিডিও ছড়িয়ে পড়েছে সামাজিক যোগাযোগমাধ্যম ফেসবুকে।",
-          "url": "https://www.prothomalo.com/bangladesh/district/dmmngeocc3",
-          "incidentDateText": "০১ জানুয়ারি ২০২৭",
-          "incidentTimeText": "আজ সকালে",
-          "incidentTimeSource": "Prothom Alo",
-          "locationText": "কুষ্টিয়ার কুমারখালীর নিয়ামতবাড়িয়া গ্রামে, কুষ্টিয়া"
+          "url": "https://www.prothomalo.com/bangladesh/district/dmmngeocc3"
         }
       ],
       "corroborationCount": 1,
@@ -1096,11 +1114,7 @@
           "name": "Prothom Alo",
           "title": "খ্রিষ্টীয় নববর্ষ উদ্‌যাপনকে কেন্দ্র করে শব্দদূষণ, ৯৯৯–এ ৬৮৯ কল",
           "summary": "ঢাকাবাসী নিষেধাজ্ঞা উপেক্ষা করে নববর্ষ উদ্‌যাপনে ফানুস ও আতশবাজি ব্যবহার করে। শব্দদূষণ ও অগ্নিকাণ্ডের কারণে জরুরি নম্বরে ৬৮৯টি কল আসে।",
-          "url": "https://www.prothomalo.com/bangladesh/eh1f88dqhp",
-          "incidentDateText": "১ জানুয়ারি ২০২৭",
-          "incidentTimeText": "রাত ১২টার",
-          "incidentTimeSource": "Prothom Alo",
-          "locationText": "ঘটে খিলগাঁও রেলগেট এলাকায়"
+          "url": "https://www.prothomalo.com/bangladesh/eh1f88dqhp"
         }
       ],
       "corroborationCount": 1,
@@ -1169,37 +1183,6 @@
       "alertEventId": "92cadc6abc03e50f5feb1693d95a5dd9"
     },
     {
-      "title": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের - Daily Naya Diganta",
-      "summary": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের Daily Naya Diganta",
-      "link": "https://dailynayadiganta.com/post/national/1083787",
-      "publisherUrl": "https://dailynayadiganta.com/post/national/1083787",
-      "publishedAt": "2027-01-01T09:41:40+00:00",
-      "source": "Daily Naya Diganta",
-      "publisherName": "Daily Naya Diganta",
-      "sourceEvidence": [
-        "Daily Naya Diganta"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/national/1083787"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Daily Naya Diganta",
-          "title": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের - Daily Naya Diganta",
-          "summary": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/national/1083787"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "5773f4743698df5266ee4d65597b016f"
-    },
-    {
       "title": "কুমিল্লায় ওরসে নাচ-গানকে কেন্দ্র করে সংঘর্ষে যুবক নিহত - Dhaka Tribune Bangla",
       "summary": "কুমিল্লায় ওরসে নাচ-গানকে কেন্দ্র করে সংঘর্ষে যুবক নিহত Dhaka Tribune Bangla",
       "link": "https://bangla.dhakatribune.com/bangladesh/116006/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%93%E0%A6%B0%E0%A6%B8%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%9A-%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95",
@@ -1262,6 +1245,37 @@
       "alertEventId": "7d85bd22e429b1c79667b14366aaaff6"
     },
     {
+      "title": "বাংলাদেশে রপ্তানি বন্ধে ভারতে পেঁয়াজের দামে ধস, কৃষকদের তীব্র আন্দোলন - Risingbd.com",
+      "summary": "বাংলাদেশে রপ্তানি বন্ধে ভারতে পেঁয়াজের দামে ধস, কৃষকদের তীব্র আন্দোলন Risingbd.com",
+      "link": "https://www.risingbd.com/international/news/678501",
+      "publisherUrl": "https://www.risingbd.com/international/news/678501",
+      "publishedAt": "2026-12-31T19:45:00+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
+      "sourceEvidence": [
+        "Risingbd.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/international/news/678501"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Risingbd.com",
+          "title": "বাংলাদেশে রপ্তানি বন্ধে ভারতে পেঁয়াজের দামে ধস, কৃষকদের তীব্র আন্দোলন - Risingbd.com",
+          "summary": "বাংলাদেশে রপ্তানি বন্ধে ভারতে পেঁয়াজের দামে ধস, কৃষকদের তীব্র আন্দোলন Risingbd.com",
+          "url": "https://www.risingbd.com/international/news/678501"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "f41d82dae4080bb33509840462065aa3"
+    },
+    {
       "title": "থার্টিফার্স্টের রাতে মিরপুরে বাসার ছাদে আগুন, ফানুসের সন্দেহ - dhakapost.com",
       "summary": "থার্টিফার্স্টের রাতে মিরপুরে বাসার ছাদে আগুন, ফানুসের সন্দেহ dhakapost.com",
       "link": "https://www.dhakapost.com/national/509556",
@@ -1291,37 +1305,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "65c882ad2ca53f4425fa8941060fcb89"
-    },
-    {
-      "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত - কালের কণ্ঠ",
-      "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত কালের কণ্ঠ",
-      "link": "https://www.kalerkantho.com/online/country-news/2026/12/30/1786488",
-      "publisherUrl": "https://www.kalerkantho.com/online/country-news/2026/12/30/1786488",
-      "publishedAt": "2026-12-31T17:53:00+00:00",
-      "source": "কালের কণ্ঠ",
-      "publisherName": "কালের কণ্ঠ",
-      "sourceEvidence": [
-        "কালের কণ্ঠ"
-      ],
-      "sourceLinks": [
-        {
-          "name": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/30/1786488"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "কালের কণ্ঠ",
-          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত - কালের কণ্ঠ",
-          "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/30/1786488"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "0904f5ded26817e6719e16f3e2e73354"
     }
   ]
 }
