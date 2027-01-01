@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2027-01-01T17:35:48.837604+00:00",
-  "updatedAt": "2027-01-01T17:35:48.837604+00:00",
+  "generatedAt": "2027-01-01T17:44:08.006454+00:00",
+  "updatedAt": "2027-01-01T17:44:08.006454+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 54,
-  "failedSourceCount": 1,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 34,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 34,
-  "fallbackWithItemsSourceCount": 26,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
+  "directHealthySourceCount": 18,
+  "fallbackHealthySourceCount": 37,
+  "directFailedSourceCount": 37,
+  "fallbackOnlySourceCount": 37,
+  "fallbackWithItemsSourceCount": 28,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 14,
+      "fallbackItems": 15,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -317,17 +317,17 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Channel 24",
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 29,
+      "fallbackItems": 30,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 19,
+      "fallbackItems": 20,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -693,31 +693,31 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 4,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 4,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 21,
+  "candidateCount": 22,
   "alertItems": [
     {
       "title": "কুষ্টিয়ায় জমি নিয়ে বিরোধের জেরে দু'পক্ষের মধ্যে সংঘর্ষ: আহত ৩০ | Kushtia Clash | News | Jamuna TV",
@@ -1175,12 +1175,17 @@
       "source": "Chattogram News",
       "publisherName": "Chattogram News",
       "sourceEvidence": [
-        "Chattogram News"
+        "Chattogram News",
+        "Risingbd.com"
       ],
       "sourceLinks": [
         {
           "name": "Chattogram News",
           "url": "https://chattogramnews.com/archives/163409"
+        },
+        {
+          "name": "Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/678576"
         }
       ],
       "category": "Bangladesh",
@@ -1192,10 +1197,16 @@
           "title": "হালিশহরে আগুনে পুড়ে গেছে ১২ বসতঘর",
           "summary": "চট্টগ্রাম নগরীর হালিশহরের আই ব্লকের ৪ নম্বর লেইনের একটি বস্তিতে অগ্নিকাণ্ডে ১২টি টিনশেড বসতঘর সম্পূর্ণ পুড়ে গেছে। শুক্রবার (১ জানুয়ারি) দুপুরের দিকে এ অগ্নিকাণ্ড ঘটে। খবর পেয়ে ফায়ার সার্ভিসের তিনটি ইউনিট ঘটনাস্থলে গিয়ে আগুন নিয়ন্ত্রণে আনে। এদিকে ক্ষতিগ্রস্ত পরিবারগুলোর পাশে দাঁড়িয়ে খাবার ও আর্থিক সহায়তার আশ্বাস দিয়েছেন চট্টগ্রাম সিটি করপোরেশনের (চসিক) প্রশাসক ডা. শাহাদাত হোসেন। […] The post হালিশহরে আগুনে পুড়ে গেছে ১২ বসতঘর appeared first on চট্টগ্রাম নিউজ .",
           "url": "https://chattogramnews.com/archives/163409"
+        },
+        {
+          "name": "Risingbd.com",
+          "title": "চট্টগ্রামে আগুনে ছাই ১২ বসতঘর, ফায়ার সার্ভিসে ফোন প্রশাসকের - Risingbd.com",
+          "summary": "চট্টগ্রামে আগুনে ছাই ১২ বসতঘর, ফায়ার সার্ভিসে ফোন প্রশাসকের Risingbd.com",
+          "url": "https://www.risingbd.com/bangladesh/news/678576"
         }
       ],
-      "corroborationCount": 1,
-      "alertEventId": "92cadc6abc03e50f5feb1693d95a5dd9"
+      "corroborationCount": 2,
+      "alertEventId": "b31326bceb8bb2b0d1b5417c0ab0bc85"
     },
     {
       "title": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের - Daily Naya Diganta",
