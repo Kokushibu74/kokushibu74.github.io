@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2027-01-01T17:56:00.766010+00:00",
-  "updatedAt": "2027-01-01T17:56:00.766010+00:00",
+  "generatedAt": "2027-01-01T18:10:50.332377+00:00",
+  "updatedAt": "2027-01-01T18:10:50.332377+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
-  "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 32,
-  "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 32,
+  "healthySourceCount": 49,
+  "failedSourceCount": 6,
+  "directHealthySourceCount": 19,
+  "fallbackHealthySourceCount": 30,
+  "directFailedSourceCount": 36,
+  "fallbackOnlySourceCount": 30,
   "fallbackWithItemsSourceCount": 23,
-  "fallbackZeroItemsSourceCount": 9,
+  "fallbackZeroItemsSourceCount": 7,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -92,17 +92,17 @@
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Kaler Kantho",
@@ -182,17 +182,17 @@
     {
       "name": "New Age",
       "domain": "newagebd.net",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Observer",
@@ -407,62 +407,62 @@
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 20,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Desh Rupantor",
       "domain": "deshrupantor.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Ajker Patrika",
@@ -512,17 +512,17 @@
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Janakantha",
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 4,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -840,7 +840,7 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 20,
+  "candidateCount": 18,
   "alertItems": [
     {
       "title": "কুষ্টিয়ায় জমি নিয়ে বিরোধের জেরে দু'পক্ষের মধ্যে সংঘর্ষ: আহত ৩০ | Kushtia Clash | News | Jamuna TV",
@@ -935,8 +935,8 @@
       "alertEventId": "3389a5bd387bd92435fb6a4968864864"
     },
     {
-      "title": "টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত",
-      "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল ঘিরে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে দলটির নেতা-কর্মীদের সংঘর্ষে আলিম শেখ (৩০) নামের এক যুবক নিহত হয়েছেন। গুলিবিদ্ধ আরও ছয়জনকে হাসপাতালে ভর্তি করা হয়েছে। আজ শুক্রবার সন্ধ্যার পর উপজেলার পাটগাতী বাসস্ট্যান্ড এলাকায় সংঘর্ষ শুরু হয়। স্থানীয় সূত্রগুলো জানায়, আওয়ামী লীগের নেতা-কর্মীরা মিছিল বের করলে যৌথ বাহিনীর সদস্যরা বাধা দেন। […] The post টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত appeared first on দৈনিক আজাদী .",
+      "title": "টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ, গুলিতে নিহত ১",
+      "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল ঘিরে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে দলটির নেতা-কর্মীদের সংঘর্ষে আলিম শেখ (৩০) নামের এক যুবক নিহত হয়েছেন। গুলিবিদ্ধ আরও ছয়জনকে হাসপাতালে ভর্তি করা হয়েছে। আজ শুক্রবার সন্ধ্যার পর উপজেলার পাটগাতী বাসস্ট্যান্ড এলাকায় সংঘর্ষ শুরু হয়। স্থানীয় সূত্রগুলো জানায়, আওয়ামী লীগের নেতা-কর্মীরা মিছিল বের করলে যৌথ বাহিনীর সদস্যরা বাধা দেন। […] The post টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ, গুলিতে নিহত ১ appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/tungipara-procession-clash-youth-shot-dead/",
       "publisherUrl": "https://dainikazadi.net/tungipara-procession-clash-youth-shot-dead/",
       "publishedAt": "2027-01-01T16:45:56+00:00",
@@ -962,8 +962,8 @@
       "sourceStories": [
         {
           "name": "Dainik Azadi",
-          "title": "টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত",
-          "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল ঘিরে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে দলটির নেতা-কর্মীদের সংঘর্ষে আলিম শেখ (৩০) নামের এক যুবক নিহত হয়েছেন। গুলিবিদ্ধ আরও ছয়জনকে হাসপাতালে ভর্তি করা হয়েছে। আজ শুক্রবার সন্ধ্যার পর উপজেলার পাটগাতী বাসস্ট্যান্ড এলাকায় সংঘর্ষ শুরু হয়। স্থানীয় সূত্রগুলো জানায়, আওয়ামী লীগের নেতা-কর্মীরা মিছিল বের করলে যৌথ বাহিনীর সদস্যরা বাধা দেন। […] The post টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত appeared first on দৈনিক আজাদী .",
+          "title": "টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ, গুলিতে নিহত ১",
+          "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল ঘিরে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে দলটির নেতা-কর্মীদের সংঘর্ষে আলিম শেখ (৩০) নামের এক যুবক নিহত হয়েছেন। গুলিবিদ্ধ আরও ছয়জনকে হাসপাতালে ভর্তি করা হয়েছে। আজ শুক্রবার সন্ধ্যার পর উপজেলার পাটগাতী বাসস্ট্যান্ড এলাকায় সংঘর্ষ শুরু হয়। স্থানীয় সূত্রগুলো জানায়, আওয়ামী লীগের নেতা-কর্মীরা মিছিল বের করলে যৌথ বাহিনীর সদস্যরা বাধা দেন। […] The post টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ, গুলিতে নিহত ১ appeared first on দৈনিক আজাদী .",
           "url": "https://dainikazadi.net/tungipara-procession-clash-youth-shot-dead/",
           "locationText": "পাটগাতী বাসস্ট্যান্ড এলাকা, পাটগাতী ইউনিয়নের পাটগাতী গ্রামে"
         },
@@ -1175,17 +1175,12 @@
       "source": "Chattogram News",
       "publisherName": "Chattogram News",
       "sourceEvidence": [
-        "Chattogram News",
-        "Risingbd.com"
+        "Chattogram News"
       ],
       "sourceLinks": [
         {
           "name": "Chattogram News",
           "url": "https://chattogramnews.com/archives/163409"
-        },
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/678576"
         }
       ],
       "category": "Bangladesh",
@@ -1197,16 +1192,41 @@
           "title": "হালিশহরে আগুনে পুড়ে গেছে ১২ বসতঘর",
           "summary": "চট্টগ্রাম নগরীর হালিশহরের আই ব্লকের ৪ নম্বর লেইনের একটি বস্তিতে অগ্নিকাণ্ডে ১২টি টিনশেড বসতঘর সম্পূর্ণ পুড়ে গেছে। শুক্রবার (১ জানুয়ারি) দুপুরের দিকে এ অগ্নিকাণ্ড ঘটে। খবর পেয়ে ফায়ার সার্ভিসের তিনটি ইউনিট ঘটনাস্থলে গিয়ে আগুন নিয়ন্ত্রণে আনে। এদিকে ক্ষতিগ্রস্ত পরিবারগুলোর পাশে দাঁড়িয়ে খাবার ও আর্থিক সহায়তার আশ্বাস দিয়েছেন চট্টগ্রাম সিটি করপোরেশনের (চসিক) প্রশাসক ডা. শাহাদাত হোসেন। […] The post হালিশহরে আগুনে পুড়ে গেছে ১২ বসতঘর appeared first on চট্টগ্রাম নিউজ .",
           "url": "https://chattogramnews.com/archives/163409"
-        },
-        {
-          "name": "Risingbd.com",
-          "title": "চট্টগ্রামে আগুনে ছাই ১২ বসতঘর, ফায়ার সার্ভিসে ফোন প্রশাসকের - Risingbd.com",
-          "summary": "চট্টগ্রামে আগুনে ছাই ১২ বসতঘর, ফায়ার সার্ভিসে ফোন প্রশাসকের Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/678576"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "b31326bceb8bb2b0d1b5417c0ab0bc85"
+      "corroborationCount": 1,
+      "alertEventId": "92cadc6abc03e50f5feb1693d95a5dd9"
+    },
+    {
+      "title": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের - Daily Naya Diganta",
+      "summary": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের Daily Naya Diganta",
+      "link": "https://dailynayadiganta.com/post/national/1083787",
+      "publisherUrl": "https://dailynayadiganta.com/post/national/1083787",
+      "publishedAt": "2027-01-01T09:41:40+00:00",
+      "source": "Daily Naya Diganta",
+      "publisherName": "Daily Naya Diganta",
+      "sourceEvidence": [
+        "Daily Naya Diganta"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/national/1083787"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Daily Naya Diganta",
+          "title": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের - Daily Naya Diganta",
+          "summary": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/national/1083787"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "5773f4743698df5266ee4d65597b016f"
     },
     {
       "title": "কুমিল্লায় ওরসে নাচ-গানকে কেন্দ্র করে সংঘর্ষে যুবক নিহত - Dhaka Tribune Bangla",
@@ -1238,68 +1258,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "f72447746ea71715c9a454c393ebd37f"
-    },
-    {
-      "title": "মেহেরপুরে ভয়াবহ অগ্নিকাণ্ডে পুড়লো ১৪ দোকান - Dhaka Tribune Bangla",
-      "summary": "মেহেরপুরে ভয়াবহ অগ্নিকাণ্ডে পুড়লো ১৪ দোকান Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/116003/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%AA-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/116003/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%AA-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8",
-      "publishedAt": "2027-01-01T07:13:37+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/116003/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%AA-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "মেহেরপুরে ভয়াবহ অগ্নিকাণ্ডে পুড়লো ১৪ দোকান - Dhaka Tribune Bangla",
-          "summary": "মেহেরপুরে ভয়াবহ অগ্নিকাণ্ডে পুড়লো ১৪ দোকান Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/116003/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%AA-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "7d85bd22e429b1c79667b14366aaaff6"
-    },
-    {
-      "title": "বাংলাদেশে রপ্তানি বন্ধে ভারতে পেঁয়াজের দামে ধস, কৃষকদের তীব্র আন্দোলন - Risingbd.com",
-      "summary": "বাংলাদেশে রপ্তানি বন্ধে ভারতে পেঁয়াজের দামে ধস, কৃষকদের তীব্র আন্দোলন Risingbd.com",
-      "link": "https://www.risingbd.com/international/news/678501",
-      "publisherUrl": "https://www.risingbd.com/international/news/678501",
-      "publishedAt": "2026-12-31T19:45:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
-      "sourceEvidence": [
-        "Risingbd.com"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/international/news/678501"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Risingbd.com",
-          "title": "বাংলাদেশে রপ্তানি বন্ধে ভারতে পেঁয়াজের দামে ধস, কৃষকদের তীব্র আন্দোলন - Risingbd.com",
-          "summary": "বাংলাদেশে রপ্তানি বন্ধে ভারতে পেঁয়াজের দামে ধস, কৃষকদের তীব্র আন্দোলন Risingbd.com",
-          "url": "https://www.risingbd.com/international/news/678501"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "f41d82dae4080bb33509840462065aa3"
     },
     {
       "title": "থার্টিফার্স্টের রাতে মিরপুরে বাসার ছাদে আগুন, ফানুসের সন্দেহ - dhakapost.com",
