@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2027-01-01T17:21:04.841078+00:00",
-  "updatedAt": "2027-01-01T17:21:04.841078+00:00",
+  "generatedAt": "2027-01-01T17:35:48.837604+00:00",
+  "updatedAt": "2027-01-01T17:35:48.837604+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 50,
-  "failedSourceCount": 5,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 30,
+  "fallbackHealthySourceCount": 34,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 30,
-  "fallbackWithItemsSourceCount": 24,
-  "fallbackZeroItemsSourceCount": 6,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 15,
+      "fallbackItems": 14,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -302,17 +302,17 @@
     {
       "name": "Daily Sun",
       "domain": "daily-sun.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Somoy News",
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 29,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -362,17 +362,17 @@
     {
       "name": "Ekattor TV",
       "domain": "ekattor.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Inqilab",
@@ -407,17 +407,17 @@
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Bonik Barta",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 20,
+      "fallbackItems": 19,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -512,17 +512,17 @@
     {
       "name": "Daily Naya Diganta",
       "domain": "dailynayadiganta.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Janakantha",
@@ -840,8 +840,54 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 18,
+  "candidateCount": 21,
   "alertItems": [
+    {
+      "title": "কুষ্টিয়ায় জমি নিয়ে বিরোধের জেরে দু'পক্ষের মধ্যে সংঘর্ষ: আহত ৩০ | Kushtia Clash | News | Jamuna TV",
+      "summary": "আজ শুক্রবার বেলা ১১টার দিকে কুষ্টিয়ার কুমারখালীর নিয়ামতবাড়িয়া গ্রামে এ ঘটনা ঘটে। সংঘর্ষের কয়েকটি ভিডিও ছড়িয়ে পড়েছে সামাজিক যোগাযোগমাধ্যম ফেসবুকে।",
+      "link": "https://www.youtube.com/watch?v=LcW8Wc61CCw",
+      "publisherUrl": "https://www.youtube.com/watch?v=LcW8Wc61CCw",
+      "publishedAt": "2027-01-01T17:15:30+00:00",
+      "source": "Jamuna TV",
+      "publisherName": "Jamuna TV",
+      "sourceEvidence": [
+        "Jamuna TV",
+        "Prothom Alo"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=LcW8Wc61CCw"
+        },
+        {
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/dmmngeocc3"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna TV",
+          "title": "কুষ্টিয়ায় জমি নিয়ে বিরোধের জেরে দু'পক্ষের মধ্যে সংঘর্ষ: আহত ৩০ | Kushtia Clash | News | Jamuna TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=LcW8Wc61CCw"
+        },
+        {
+          "name": "Prothom Alo",
+          "title": "কুমারখালীতে জমি নিয়ে দুই পক্ষের সংঘর্ষে আহত ৩০, ভিডিও ভাইরাল",
+          "summary": "আজ শুক্রবার বেলা ১১টার দিকে কুষ্টিয়ার কুমারখালীর নিয়ামতবাড়িয়া গ্রামে এ ঘটনা ঘটে। সংঘর্ষের কয়েকটি ভিডিও ছড়িয়ে পড়েছে সামাজিক যোগাযোগমাধ্যম ফেসবুকে।",
+          "url": "https://www.prothomalo.com/bangladesh/district/dmmngeocc3",
+          "incidentDateText": "০১ জানুয়ারি ২০২৭",
+          "incidentTimeText": "আজ সকালে",
+          "incidentTimeSource": "Prothom Alo",
+          "locationText": "কুষ্টিয়ার কুমারখালীর নিয়ামতবাড়িয়া গ্রামে, কুষ্টিয়া"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "ca95e18b604720c07990ea52ac7c415b"
+    },
     {
       "title": "চট্টগ্রাম ডিসি পার্কে নাগরদোলা ভেঙে পড়ে আহত ১২ | Chattogram DC Park Accident | Jamuna TV",
       "summary": "চট্টগ্রামের সীতাকুণ্ড উপজেলার ফৌজদারহাটে ডিসি পার্কে একটি নাগরদোলা ভেঙে পড়ে ৮ নারীসহ অন্তত ১২ জন আহত হয়েছেন। শুক্রবার (১ জানুয়ারি) বিকেল ৩টা থেকে সাড়ে ৩টার দিকে এ দুর্ঘটনা ঘটে। আহত ব্যক্তিদের চট্টগ্রাম মেডিকেল কলেজ (চমেক) হাসপাতালে ভর্তি করা হয়েছে। তবে তাৎক্ষণিকভাবে তাদের পরিচয় জানা যায়নি। ফৌজদারহাট পুলিশ ফাঁড়ির এএসআই মো. রেজাউল জানান, শুক্রবার বিকাল সাড়ে […] The post চট্টগ্রামে ডিসি পার্কে নাগরদোলা ভেঙে ৮ নারীসহ আহত ১২ appeared first on চট্টগ্রাম নিউজ .",
@@ -889,8 +935,8 @@
       "alertEventId": "3389a5bd387bd92435fb6a4968864864"
     },
     {
-      "title": "টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত",
-      "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল ঘিরে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে দলটির নেতা-কর্মীদের সংঘর্ষে আলিম শেখ (৩০) নামের এক যুবক নিহত হয়েছেন। গুলিবিদ্ধ আরও ছয়জনকে হাসপাতালে ভর্তি করা হয়েছে। আজ শুক্রবার সন্ধ্যার পর উপজেলার পাটগাতী বাসস্ট্যান্ড এলাকায় সংঘর্ষ শুরু হয়। স্থানীয় সূত্রগুলো জানায়, আওয়ামী লীগের নেতা-কর্মীরা মিছিল বের করলে যৌথ বাহিনীর সদস্যরা বাধা দেন। […] The post টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত appeared first on দৈনিক আজাদী .",
+      "title": "টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত",
+      "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল ঘিরে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে দলটির নেতা-কর্মীদের সংঘর্ষে আলিম শেখ (৩০) নামের এক যুবক নিহত হয়েছেন। গুলিবিদ্ধ আরও ছয়জনকে হাসপাতালে ভর্তি করা হয়েছে। আজ শুক্রবার সন্ধ্যার পর উপজেলার পাটগাতী বাসস্ট্যান্ড এলাকায় সংঘর্ষ শুরু হয়। স্থানীয় সূত্রগুলো জানায়, আওয়ামী লীগের নেতা-কর্মীরা মিছিল বের করলে যৌথ বাহিনীর সদস্যরা বাধা দেন। […] The post টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/tungipara-procession-clash-youth-shot-dead/",
       "publisherUrl": "https://dainikazadi.net/tungipara-procession-clash-youth-shot-dead/",
       "publishedAt": "2027-01-01T16:45:56+00:00",
@@ -916,8 +962,8 @@
       "sourceStories": [
         {
           "name": "Dainik Azadi",
-          "title": "টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত",
-          "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল ঘিরে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে দলটির নেতা-কর্মীদের সংঘর্ষে আলিম শেখ (৩০) নামের এক যুবক নিহত হয়েছেন। গুলিবিদ্ধ আরও ছয়জনকে হাসপাতালে ভর্তি করা হয়েছে। আজ শুক্রবার সন্ধ্যার পর উপজেলার পাটগাতী বাসস্ট্যান্ড এলাকায় সংঘর্ষ শুরু হয়। স্থানীয় সূত্রগুলো জানায়, আওয়ামী লীগের নেতা-কর্মীরা মিছিল বের করলে যৌথ বাহিনীর সদস্যরা বাধা দেন। […] The post টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত appeared first on দৈনিক আজাদী .",
+          "title": "টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত",
+          "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল ঘিরে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে দলটির নেতা-কর্মীদের সংঘর্ষে আলিম শেখ (৩০) নামের এক যুবক নিহত হয়েছেন। গুলিবিদ্ধ আরও ছয়জনকে হাসপাতালে ভর্তি করা হয়েছে। আজ শুক্রবার সন্ধ্যার পর উপজেলার পাটগাতী বাসস্ট্যান্ড এলাকায় সংঘর্ষ শুরু হয়। স্থানীয় সূত্রগুলো জানায়, আওয়ামী লীগের নেতা-কর্মীরা মিছিল বের করলে যৌথ বাহিনীর সদস্যরা বাধা দেন। […] The post টুঙ্গিপাড়ায় আইনশৃংখলা বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ, গুলিতে যুবক নিহত appeared first on দৈনিক আজাদী .",
           "url": "https://dainikazadi.net/tungipara-procession-clash-youth-shot-dead/",
           "locationText": "পাটগাতী বাসস্ট্যান্ড এলাকা, পাটগাতী ইউনিয়নের পাটগাতী গ্রামে"
         },
@@ -1059,37 +1105,6 @@
       "alertEventId": "66f29bf1c65daf6a84eba1b70bcadc95"
     },
     {
-      "title": "কুমারখালীতে জমি নিয়ে দুই পক্ষের সংঘর্ষে আহত ৩০, ভিডিও ভাইরাল",
-      "summary": "আজ শুক্রবার বেলা ১১টার দিকে কুষ্টিয়ার কুমারখালীর নিয়ামতবাড়িয়া গ্রামে এ ঘটনা ঘটে। সংঘর্ষের কয়েকটি ভিডিও ছড়িয়ে পড়েছে সামাজিক যোগাযোগমাধ্যম ফেসবুকে।",
-      "link": "https://www.prothomalo.com/bangladesh/district/dmmngeocc3",
-      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/dmmngeocc3",
-      "publishedAt": "2027-01-01T14:40:08+00:00",
-      "source": "Prothom Alo",
-      "publisherName": "Prothom Alo",
-      "sourceEvidence": [
-        "Prothom Alo"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Prothom Alo",
-          "url": "https://www.prothomalo.com/bangladesh/district/dmmngeocc3"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Prothom Alo",
-          "title": "কুমারখালীতে জমি নিয়ে দুই পক্ষের সংঘর্ষে আহত ৩০, ভিডিও ভাইরাল",
-          "summary": "আজ শুক্রবার বেলা ১১টার দিকে কুষ্টিয়ার কুমারখালীর নিয়ামতবাড়িয়া গ্রামে এ ঘটনা ঘটে। সংঘর্ষের কয়েকটি ভিডিও ছড়িয়ে পড়েছে সামাজিক যোগাযোগমাধ্যম ফেসবুকে।",
-          "url": "https://www.prothomalo.com/bangladesh/district/dmmngeocc3"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ca95e18b604720c07990ea52ac7c415b"
-    },
-    {
       "title": "খ্রিষ্টীয় নববর্ষ উদ্‌যাপনকে কেন্দ্র করে শব্দদূষণ, ৯৯৯–এ ৬৮৯ কল",
       "summary": "ঢাকাবাসী নিষেধাজ্ঞা উপেক্ষা করে নববর্ষ উদ্‌যাপনে ফানুস ও আতশবাজি ব্যবহার করে। শব্দদূষণ ও অগ্নিকাণ্ডের কারণে জরুরি নম্বরে ৬৮৯টি কল আসে।",
       "link": "https://www.prothomalo.com/bangladesh/eh1f88dqhp",
@@ -1181,6 +1196,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "92cadc6abc03e50f5feb1693d95a5dd9"
+    },
+    {
+      "title": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের - Daily Naya Diganta",
+      "summary": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের Daily Naya Diganta",
+      "link": "https://dailynayadiganta.com/post/national/1083787",
+      "publisherUrl": "https://dailynayadiganta.com/post/national/1083787",
+      "publishedAt": "2027-01-01T09:41:40+00:00",
+      "source": "Daily Naya Diganta",
+      "publisherName": "Daily Naya Diganta",
+      "sourceEvidence": [
+        "Daily Naya Diganta"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/national/1083787"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Daily Naya Diganta",
+          "title": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের - Daily Naya Diganta",
+          "summary": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/national/1083787"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "5773f4743698df5266ee4d65597b016f"
     },
     {
       "title": "কুমিল্লায় ওরসে নাচ-গানকে কেন্দ্র করে সংঘর্ষে যুবক নিহত - Dhaka Tribune Bangla",
@@ -1305,6 +1351,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "65c882ad2ca53f4425fa8941060fcb89"
+    },
+    {
+      "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত - কালের কণ্ঠ",
+      "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত কালের কণ্ঠ",
+      "link": "https://www.kalerkantho.com/online/country-news/2026/12/30/1786488",
+      "publisherUrl": "https://www.kalerkantho.com/online/country-news/2026/12/30/1786488",
+      "publishedAt": "2026-12-31T17:53:00+00:00",
+      "source": "কালের কণ্ঠ",
+      "publisherName": "কালের কণ্ঠ",
+      "sourceEvidence": [
+        "কালের কণ্ঠ"
+      ],
+      "sourceLinks": [
+        {
+          "name": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/country-news/2026/12/30/1786488"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "কালের কণ্ঠ",
+          "title": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত - কালের কণ্ঠ",
+          "summary": "বুড়িমারী সীমান্তে বিএসএফের গুলিতে বাংলাদেশি যুবক নিহত কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/country-news/2026/12/30/1786488"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "0904f5ded26817e6719e16f3e2e73354"
     }
   ]
 }
