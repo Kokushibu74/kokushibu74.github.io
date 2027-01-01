@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2027-01-01T00:11:00.532162+00:00",
-  "updatedAt": "2027-01-01T00:11:00.532162+00:00",
+  "generatedAt": "2027-01-01T00:25:51.107850+00:00",
+  "updatedAt": "2027-01-01T00:25:51.107850+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
-  "directHealthySourceCount": 18,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 37,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 27,
-  "fallbackZeroItemsSourceCount": 8,
+  "healthySourceCount": 54,
+  "failedSourceCount": 1,
+  "directHealthySourceCount": 20,
+  "fallbackHealthySourceCount": 34,
+  "directFailedSourceCount": 35,
+  "fallbackOnlySourceCount": 34,
+  "fallbackWithItemsSourceCount": 25,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 22,
+      "fallbackItems": 21,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -242,17 +242,17 @@
     {
       "name": "Risingbd",
       "domain": "risingbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Samakal",
@@ -347,17 +347,17 @@
     {
       "name": "Jamuna TV",
       "domain": "jamuna.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Ekattor TV",
@@ -557,17 +557,17 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dhaka Courier",
@@ -693,31 +693,31 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "The read operation timed out",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 3,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "failed",
-      "directError": "<urlopen error [Errno 101] Network is unreachable>",
-      "fallbackStatus": "healthy",
+      "directStatus": "healthy",
+      "directError": null,
+      "fallbackStatus": "not_needed",
       "fallbackError": null,
-      "fallbackItems": 2,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackItems": 0,
+      "directHealthy": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "direct_healthy"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -840,23 +840,23 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 18,
+  "candidateCount": 15,
   "alertItems": [
     {
-      "title": "বাংলাদেশে রপ্তানি বন্ধে ভারতে পেঁয়াজের দামে ধস, কৃষকদের তীব্র আন্দোলন - Risingbd.com",
-      "summary": "বাংলাদেশে রপ্তানি বন্ধে ভারতে পেঁয়াজের দামে ধস, কৃষকদের তীব্র আন্দোলন Risingbd.com",
-      "link": "https://www.risingbd.com/international/news/678501",
-      "publisherUrl": "https://www.risingbd.com/international/news/678501",
-      "publishedAt": "2026-12-31T19:45:00+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
+      "title": "ধর্মমন্ত্রীর সাড়ে তিন ঘণ্টার বৈঠক, ক্ষতিগ্রস্ত মসজিদ-মাদ্রাসা সংস্কারের আশ্বাস",
+      "summary": "ফটিকছড়িতে মসজিদে নামাজ আদায়কে কেন্দ্র করে সৃষ্ট হামলা, ভাঙচুর ও অগ্নিসংযোগের ঘটনায় চলমান উত্তেজনা নিরসনে অবশেষে সমঝোতা হয়েছে। বৃহস্পতিবার ফটিকছড়ির জামিয়া ইসলামিয়া আজিজুল উলুম বাবুনগর মাদ্রাসায় হেফাজতে ইসলাম বাংলাদেশের আমির আল্লামা শাহ মুহিব্বুল্লাহ বাবুনগরী ও স্থানীয় আলেম–ওলামাদের সঙ্গে সাড়ে তিন ঘণ্টার রুদ্ধদ্বার বৈঠক শেষে এ সমঝোতার কথা জানান ধর্মমন্ত্রী কাজী শাহ মোফাজ্জল হোসাইন কায়কোবাদ। বৈঠকে […] The post ধর্মমন্ত্রীর সাড়ে তিন ঘণ্টার বৈঠক, ক্ষতিগ্রস্ত মসজিদ-মাদ্রাসা সংস্কারের আশ্বাস appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/%e0%a6%a7%e0%a6%b0%e0%a7%8d%e0%a6%ae%e0%a6%ae%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a7%80%e0%a6%b0-%e0%a6%b8%e0%a6%be%e0%a7%9c%e0%a7%87-%e0%a6%a4%e0%a6%bf%e0%a6%a8-%e0%a6%98%e0%a6%a3/",
+      "publisherUrl": "https://dainikazadi.net/%e0%a6%a7%e0%a6%b0%e0%a7%8d%e0%a6%ae%e0%a6%ae%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a7%80%e0%a6%b0-%e0%a6%b8%e0%a6%be%e0%a7%9c%e0%a7%87-%e0%a6%a4%e0%a6%bf%e0%a6%a8-%e0%a6%98%e0%a6%a3/",
+      "publishedAt": "2027-01-01T00:24:55+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
       "sourceEvidence": [
-        "Risingbd.com"
+        "Dainik Azadi"
       ],
       "sourceLinks": [
         {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/international/news/678501"
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/%e0%a6%a7%e0%a6%b0%e0%a7%8d%e0%a6%ae%e0%a6%ae%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a7%80%e0%a6%b0-%e0%a6%b8%e0%a6%be%e0%a7%9c%e0%a7%87-%e0%a6%a4%e0%a6%bf%e0%a6%a8-%e0%a6%98%e0%a6%a3/"
         }
       ],
       "category": "Bangladesh",
@@ -864,14 +864,18 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Risingbd.com",
-          "title": "বাংলাদেশে রপ্তানি বন্ধে ভারতে পেঁয়াজের দামে ধস, কৃষকদের তীব্র আন্দোলন - Risingbd.com",
-          "summary": "বাংলাদেশে রপ্তানি বন্ধে ভারতে পেঁয়াজের দামে ধস, কৃষকদের তীব্র আন্দোলন Risingbd.com",
-          "url": "https://www.risingbd.com/international/news/678501"
+          "name": "Dainik Azadi",
+          "title": "ধর্মমন্ত্রীর সাড়ে তিন ঘণ্টার বৈঠক, ক্ষতিগ্রস্ত মসজিদ-মাদ্রাসা সংস্কারের আশ্বাস",
+          "summary": "ফটিকছড়িতে মসজিদে নামাজ আদায়কে কেন্দ্র করে সৃষ্ট হামলা, ভাঙচুর ও অগ্নিসংযোগের ঘটনায় চলমান উত্তেজনা নিরসনে অবশেষে সমঝোতা হয়েছে। বৃহস্পতিবার ফটিকছড়ির জামিয়া ইসলামিয়া আজিজুল উলুম বাবুনগর মাদ্রাসায় হেফাজতে ইসলাম বাংলাদেশের আমির আল্লামা শাহ মুহিব্বুল্লাহ বাবুনগরী ও স্থানীয় আলেম–ওলামাদের সঙ্গে সাড়ে তিন ঘণ্টার রুদ্ধদ্বার বৈঠক শেষে এ সমঝোতার কথা জানান ধর্মমন্ত্রী কাজী শাহ মোফাজ্জল হোসাইন কায়কোবাদ। বৈঠকে […] The post ধর্মমন্ত্রীর সাড়ে তিন ঘণ্টার বৈঠক, ক্ষতিগ্রস্ত মসজিদ-মাদ্রাসা সংস্কারের আশ্বাস appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/%e0%a6%a7%e0%a6%b0%e0%a7%8d%e0%a6%ae%e0%a6%ae%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a7%80%e0%a6%b0-%e0%a6%b8%e0%a6%be%e0%a7%9c%e0%a7%87-%e0%a6%a4%e0%a6%bf%e0%a6%a8-%e0%a6%98%e0%a6%a3/",
+          "incidentDateText": "২৫ ডিসেম্বর",
+          "incidentTimeText": "গতকাল রাতে",
+          "incidentTimeSource": "Dainik Azadi",
+          "locationText": "বৈঠককে ঘিরে পুরো এলাকায়, এর জেরে এলাকায়"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "f41d82dae4080bb33509840462065aa3"
+      "alertEventId": "8492e084a55d6135f4a94d1ad4d2e575"
     },
     {
       "title": "থার্টিফার্স্টের রাতে মিরপুরে বাসার ছাদে আগুন, ফানুসের সন্দেহ - dhakapost.com",
@@ -906,38 +910,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "65c882ad2ca53f4425fa8941060fcb89"
-    },
-    {
-      "title": "ফটিকছড়ির উত্তেজনা নিরসনে সমঝোতা, ক্ষমা চাইলেন এমপি",
-      "summary": "চট্টগ্রামের ফটিকছড়িতে মসজিদে নামাজ আদায়কে কেন্দ্র করে হামলা, ভাঙচুর ও অগ্নিসংযোগের ঘটনায় সৃষ্ট উত্তেজনা নিরসনে সমঝোতা হয়েছে। নানুপুর মাদ্রাসা নিয়ে দেওয়া বক্তব্য প্রত্যাহার করে দুঃখ প্রকাশ ও ক্ষমা চেয়েছেন স্থানীয় সংসদ সদস্য সরোয়ার আলমগীর। অন্যদিকে ক্ষতিগ্রস্ত মসজিদ ও মাদ্রাসা সংস্কারে সরকারি সহযোগিতার আশ্বাস দিয়েছেন ধর্মমন্ত্রী কাজী শাহ মোফাজ্জল হোসাইন কায়কোবাদ। বৃহস্পতিবার (৩১ ডিসেম্বর) ফটিকছড়ির জামিয়া […] The post ফটিকছড়ির উত্তেজনা নিরসনে সমঝোতা, ক্ষমা চাইলেন এমপি appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/%e0%a6%ab%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%9b%e0%a7%9c%e0%a6%bf%e0%a6%b0-%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a7%87%e0%a6%9c%e0%a6%a8%e0%a6%be-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%b8%e0%a6%a8%e0%a7%87/",
-      "publisherUrl": "https://dainikazadi.net/%e0%a6%ab%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%9b%e0%a7%9c%e0%a6%bf%e0%a6%b0-%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a7%87%e0%a6%9c%e0%a6%a8%e0%a6%be-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%b8%e0%a6%a8%e0%a7%87/",
-      "publishedAt": "2026-12-31T17:12:01+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/%e0%a6%ab%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%9b%e0%a7%9c%e0%a6%bf%e0%a6%b0-%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a7%87%e0%a6%9c%e0%a6%a8%e0%a6%be-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%b8%e0%a6%a8%e0%a7%87/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "ফটিকছড়ির উত্তেজনা নিরসনে সমঝোতা, ক্ষমা চাইলেন এমপি",
-          "summary": "চট্টগ্রামের ফটিকছড়িতে মসজিদে নামাজ আদায়কে কেন্দ্র করে হামলা, ভাঙচুর ও অগ্নিসংযোগের ঘটনায় সৃষ্ট উত্তেজনা নিরসনে সমঝোতা হয়েছে। নানুপুর মাদ্রাসা নিয়ে দেওয়া বক্তব্য প্রত্যাহার করে দুঃখ প্রকাশ ও ক্ষমা চেয়েছেন স্থানীয় সংসদ সদস্য সরোয়ার আলমগীর। অন্যদিকে ক্ষতিগ্রস্ত মসজিদ ও মাদ্রাসা সংস্কারে সরকারি সহযোগিতার আশ্বাস দিয়েছেন ধর্মমন্ত্রী কাজী শাহ মোফাজ্জল হোসাইন কায়কোবাদ। বৃহস্পতিবার (৩১ ডিসেম্বর) ফটিকছড়ির জামিয়া […] The post ফটিকছড়ির উত্তেজনা নিরসনে সমঝোতা, ক্ষমা চাইলেন এমপি appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/%e0%a6%ab%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%9b%e0%a7%9c%e0%a6%bf%e0%a6%b0-%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a7%87%e0%a6%9c%e0%a6%a8%e0%a6%be-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a6%b8%e0%a6%a8%e0%a7%87/",
-          "incidentDateText": "২৫ ডিসেম্বর"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "1c5439ca40b15840a464d2675971f98e"
     },
     {
       "title": "সিলেটে জাতীয় ছাত্রশক্তি ও বামপন্থি ছাত্রসংগঠনের নেতাকর্মীদের মধ্যে সংঘর্ষ | DBC NEWS",
@@ -1021,17 +993,12 @@
       "source": "Chattogram News",
       "publisherName": "Chattogram News",
       "sourceEvidence": [
-        "Chattogram News",
-        "Dainik Azadi"
+        "Chattogram News"
       ],
       "sourceLinks": [
         {
           "name": "Chattogram News",
           "url": "https://chattogramnews.com/archives/163377"
-        },
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/raozan-bike-accident-young-man-killed/"
         }
       ],
       "category": "Bangladesh",
@@ -1043,50 +1010,10 @@
           "title": "রাউজানে মোটরসাইকেল দুর্ঘটনায় তরুণের মৃত্যু",
           "summary": "চট্টগ্রামের রাউজানে মোটরসাইকেল দুর্ঘটনায় গুরুতর আহত মোহাম্মদ সিহান (২২) নামের এক তরুণ মারা গেছেন। বৃহস্পতিবার (৩১ ডিসেম্বর) বিকেল ৩টার দিকে চট্টগ্রাম মেডিকেল কলেজ (চমেক) হাসপাতালের নিবিড় পরিচর্যা কেন্দ্রে (আইসিইউ) চিকিৎসাধীন অবস্থায় তার মৃত্যু হয়। নিহত সিহান রাউজান উপজেলার নোয়াপাড়া ইউনিয়নের ৫ নম্বর ওয়ার্ডের শেখপাড়া এলাকার মোহাম্মদ নুরুল আমিনের ছেলে। তিনি একটি বেসরকারি প্রতিষ্ঠানে বিক্রয় প্রতিনিধি […] The post রাউজানে মোটরসাইকেল দুর্ঘটনায় তরুণের মৃত্যু appeared first on চট্টগ্রাম নিউজ .",
           "url": "https://chattogramnews.com/archives/163377"
-        },
-        {
-          "name": "Dainik Azadi",
-          "title": "রাউজানে বাইকের নিয়ন্ত্রণ হারিয়ে দেয়ালে ধাক্কা, প্রাণ গেল তরুণের",
-          "summary": "রাউজানে বাইকের নিয়ন্ত্রণ হারিয়ে দেয়ালে ধাক্কা লেগে মোহাম্মদ সিহান (২২) নামের এক তরুণ নিহত হয়েছেন। আজ বৃহস্পতিবার বিকাল ৩টায় চট্টগ্রাম মেডিক্যাল কলেজ (চমেক) হাসপাতালের নিবিড় পরিচর্যা কেন্দ্রে (আইসিইউ) চিকিৎসাধীন অবস্থায় তিনি মারা যান। এর আগে একই দিন সকাল ১০টার দিকে উপজেলার নোয়াপাড়া তাহেরিয়া মাদরাসার পূর্ব পাশে বেবি রানী ঘাটা এলাকায় এ দুর্ঘটনা ঘটে। নিহত সিহান […] The post রাউজানে বাইকের নিয়ন্ত্রণ হারিয়ে দেয়ালে ধাক্কা, প্রাণ গেল তরুণের appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/raozan-bike-accident-young-man-killed/",
-          "incidentTimeText": "সকাল ১০টার দিকে",
-          "incidentTimeSource": "Dainik Azadi",
-          "locationText": "বেবি রানী ঘাটা এলাকায়, নিহত সিহান রাউজান উপজেলার, নোয়াপাড়া ইউনিয়নে"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "160d9d425bae6fba19210fdc73ffc9ce"
-    },
-    {
-      "title": "হাটহাজারীতে অগ্নিকাণ্ডে ক্ষতিগ্রস্তদের মাঝে ত্রাণ ও পুনর্বাসন সামগ্রী বিতরণ",
-      "summary": "চট্টগ্রামের হাটহাজারী উপজেলার ১৪ নম্বর শিকারপুর ইউনিয়নের পশ্চিম কোয়াইশ শহীদুল্লাহ পাড়ায় সাম্প্রতিক অগ্নিকাণ্ডে ক্ষতিগ্রস্ত পাঁচটি পরিবারের মাঝে জরুরি ত্রাণ ও পুনর্বাসন সামগ্রী বিতরণ করেছে বাংলাদেশ রেড ক্রিসেন্ট সোসাইটি, চট্টগ্রাম জেলা ইউনিট। আয়োজিত ত্রাণ বিতরণ কার্যক্রমে প্রধান অতিথি ছিলেন চট্টগ্রাম জেলা রেড ক্রিসেন্ট ইউনিটের ভাইস চেয়ারম্যান ও চট্টগ্রাম মোহামেডান স্পোর্টিং ক্লাবের সহ-সভাপতি মো. আছিফ চৌধুরী। ত্রাণ […] The post হাটহাজারীতে অগ্নিকাণ্ডে ক্ষতিগ্রস্তদের মাঝে ত্রাণ ও পুনর্বাসন সামগ্রী বিতরণ appeared first on দৈনিক আজাদী .",
-      "link": "https://dainikazadi.net/%e0%a6%b9%e0%a6%be%e0%a6%9f%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0%e0%a7%80%e0%a6%a4%e0%a7%87-%e0%a6%85%e0%a6%97%e0%a7%8d%e0%a6%a8%e0%a6%bf%e0%a6%95%e0%a6%be%e0%a6%a3%e0%a7%8d%e0%a6%a1-9/",
-      "publisherUrl": "https://dainikazadi.net/%e0%a6%b9%e0%a6%be%e0%a6%9f%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0%e0%a7%80%e0%a6%a4%e0%a7%87-%e0%a6%85%e0%a6%97%e0%a7%8d%e0%a6%a8%e0%a6%bf%e0%a6%95%e0%a6%be%e0%a6%a3%e0%a7%8d%e0%a6%a1-9/",
-      "publishedAt": "2026-12-31T14:18:34+00:00",
-      "source": "Dainik Azadi",
-      "publisherName": "Dainik Azadi",
-      "sourceEvidence": [
-        "Dainik Azadi"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dainik Azadi",
-          "url": "https://dainikazadi.net/%e0%a6%b9%e0%a6%be%e0%a6%9f%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0%e0%a7%80%e0%a6%a4%e0%a7%87-%e0%a6%85%e0%a6%97%e0%a7%8d%e0%a6%a8%e0%a6%bf%e0%a6%95%e0%a6%be%e0%a6%a3%e0%a7%8d%e0%a6%a1-9/"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dainik Azadi",
-          "title": "হাটহাজারীতে অগ্নিকাণ্ডে ক্ষতিগ্রস্তদের মাঝে ত্রাণ ও পুনর্বাসন সামগ্রী বিতরণ",
-          "summary": "চট্টগ্রামের হাটহাজারী উপজেলার ১৪ নম্বর শিকারপুর ইউনিয়নের পশ্চিম কোয়াইশ শহীদুল্লাহ পাড়ায় সাম্প্রতিক অগ্নিকাণ্ডে ক্ষতিগ্রস্ত পাঁচটি পরিবারের মাঝে জরুরি ত্রাণ ও পুনর্বাসন সামগ্রী বিতরণ করেছে বাংলাদেশ রেড ক্রিসেন্ট সোসাইটি, চট্টগ্রাম জেলা ইউনিট। আয়োজিত ত্রাণ বিতরণ কার্যক্রমে প্রধান অতিথি ছিলেন চট্টগ্রাম জেলা রেড ক্রিসেন্ট ইউনিটের ভাইস চেয়ারম্যান ও চট্টগ্রাম মোহামেডান স্পোর্টিং ক্লাবের সহ-সভাপতি মো. আছিফ চৌধুরী। ত্রাণ […] The post হাটহাজারীতে অগ্নিকাণ্ডে ক্ষতিগ্রস্তদের মাঝে ত্রাণ ও পুনর্বাসন সামগ্রী বিতরণ appeared first on দৈনিক আজাদী .",
-          "url": "https://dainikazadi.net/%e0%a6%b9%e0%a6%be%e0%a6%9f%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0%e0%a7%80%e0%a6%a4%e0%a7%87-%e0%a6%85%e0%a6%97%e0%a7%8d%e0%a6%a8%e0%a6%bf%e0%a6%95%e0%a6%be%e0%a6%a3%e0%a7%8d%e0%a6%a1-9/"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "2e9b3a0706a497854f7ddead69b52fb1"
+      "alertEventId": "dd8853669ca3cc8d32115d27fa62c4b7"
     },
     {
       "title": "এনসিপি নেতা রনির বাড়িতে হামলা, মা-নানিকে মারধরের অভিযোগ - United News of Bangladesh",
@@ -1124,37 +1051,6 @@
       "alertEventId": "128d55589613e697176f63f5b33ca364"
     },
     {
-      "title": "কিশোরগঞ্জে জমি নিয়ে বিরোধে সং/ঘ/র্ষ, টেঁটাবিদ্ধ হয়ে যুবক নি/হ/ত | Kishoreganj | Clash | UNB - United News of Bangladesh",
-      "summary": "কিশোরগঞ্জে জমি নিয়ে বিরোধে সং/ঘ/র্ষ, টেঁটাবিদ্ধ হয়ে যুবক নি/হ/ত | Kishoreganj | Clash | UNB United News of Bangladesh",
-      "link": "https://unb.com.bd/video/10492/%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9C%E0%A6%AE%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A7%87-%E0%A6%B8%E0%A6%82-%E0%A6%98-%E0%A6%B0%E0%A7%8D%E0%A6%B7,-%E0%A6%9F%E0%A7%87%E0%A6%81%E0%A6%9F%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4---Kishoreganj---Clash---UNB",
-      "publisherUrl": "https://unb.com.bd/video/10492/%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9C%E0%A6%AE%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A7%87-%E0%A6%B8%E0%A6%82-%E0%A6%98-%E0%A6%B0%E0%A7%8D%E0%A6%B7,-%E0%A6%9F%E0%A7%87%E0%A6%81%E0%A6%9F%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4---Kishoreganj---Clash---UNB",
-      "publishedAt": "2026-12-31T10:12:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/video/10492/%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9C%E0%A6%AE%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A7%87-%E0%A6%B8%E0%A6%82-%E0%A6%98-%E0%A6%B0%E0%A7%8D%E0%A6%B7,-%E0%A6%9F%E0%A7%87%E0%A6%81%E0%A6%9F%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4---Kishoreganj---Clash---UNB"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "কিশোরগঞ্জে জমি নিয়ে বিরোধে সং/ঘ/র্ষ, টেঁটাবিদ্ধ হয়ে যুবক নি/হ/ত | Kishoreganj | Clash | UNB - United News of Bangladesh",
-          "summary": "কিশোরগঞ্জে জমি নিয়ে বিরোধে সং/ঘ/র্ষ, টেঁটাবিদ্ধ হয়ে যুবক নি/হ/ত | Kishoreganj | Clash | UNB United News of Bangladesh",
-          "url": "https://unb.com.bd/video/10492/%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9C%E0%A6%AE%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%8B%E0%A6%A7%E0%A7%87-%E0%A6%B8%E0%A6%82-%E0%A6%98-%E0%A6%B0%E0%A7%8D%E0%A6%B7,-%E0%A6%9F%E0%A7%87%E0%A6%81%E0%A6%9F%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95-%E0%A6%A8%E0%A6%BF-%E0%A6%B9-%E0%A6%A4---Kishoreganj---Clash---UNB"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "8c5bc1778080042ecbf52c15e9625542"
-    },
-    {
       "title": "ভারতের কাশ্মিরে তুষার ধসে চাপা পড়ল পুরো এক গ্রাম, ৬০ জন নিহতের শঙ্কা - dhakapost.com",
       "summary": "ভারতের কাশ্মিরে তুষার ধসে চাপা পড়ল পুরো এক গ্রাম, ৬০ জন নিহতের শঙ্কা dhakapost.com",
       "link": "https://www.dhakapost.com/international/509419",
@@ -1179,7 +1075,8 @@
           "name": "dhakapost.com",
           "title": "ভারতের কাশ্মিরে তুষার ধসে চাপা পড়ল পুরো এক গ্রাম, ৬০ জন নিহতের শঙ্কা - dhakapost.com",
           "summary": "ভারতের কাশ্মিরে তুষার ধসে চাপা পড়ল পুরো এক গ্রাম, ৬০ জন নিহতের শঙ্কা dhakapost.com",
-          "url": "https://www.dhakapost.com/international/509419"
+          "url": "https://www.dhakapost.com/international/509419",
+          "incidentDateText": "৩১ ডিসেম্বর ২০২৬"
         }
       ],
       "corroborationCount": 1,
@@ -1210,7 +1107,11 @@
           "name": "dhakapost.com",
           "title": "স্বেচ্ছাসেবক শক্তির নেতা রনির বাড়িতে মুখোশধারীদের হামলা - dhakapost.com",
           "summary": "স্বেচ্ছাসেবক শক্তির নেতা রনির বাড়িতে মুখোশধারীদের হামলা dhakapost.com",
-          "url": "https://www.dhakapost.com/country/509418"
+          "url": "https://www.dhakapost.com/country/509418",
+          "incidentDateText": "বৃহস্পতিবার (৩১ ডিসেম্বর)",
+          "incidentTimeText": "রাত ৩টার দিকে",
+          "incidentTimeSource": "dhakapost.com",
+          "locationText": "সংগঠক মহিউদ্দিন রনির গ্রামে, বরিশাল, টুঙ্গিবাড়িয়া ইউনিয়নের সোমরাজি গ্রামে"
         }
       ],
       "corroborationCount": 1,
@@ -1370,6 +1271,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "ea826fb6cad60c521c20cdf8a7769b1f"
+    },
+    {
+      "title": "নেত্রকোণায় দুই কিশোর দলের সংঘর্ষে নিহত ১, আহত আরও ৪ - Jamuna Television",
+      "summary": "নেত্রকোণায় দুই কিশোর দলের সংঘর্ষে নিহত ১, আহত আরও ৪ Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/320037",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/320037",
+      "publishedAt": "2026-12-31T00:44:33+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
+      "sourceEvidence": [
+        "Jamuna Television"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/320037"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna Television",
+          "title": "নেত্রকোণায় দুই কিশোর দলের সংঘর্ষে নিহত ১, আহত আরও ৪ - Jamuna Television",
+          "summary": "নেত্রকোণায় দুই কিশোর দলের সংঘর্ষে নিহত ১, আহত আরও ৪ Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/320037"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "e7bd80b25aa11c463b8179ffc554a101"
     }
   ]
 }
