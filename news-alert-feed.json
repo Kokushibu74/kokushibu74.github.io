@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2027-01-02T09:50:59.579017+00:00",
-  "updatedAt": "2027-01-02T09:50:59.579017+00:00",
+  "generatedAt": "2027-01-02T10:05:54.147050+00:00",
+  "updatedAt": "2027-01-02T10:05:54.147050+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 53,
-  "failedSourceCount": 2,
+  "healthySourceCount": 48,
+  "failedSourceCount": 7,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 33,
+  "fallbackHealthySourceCount": 28,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 33,
+  "fallbackOnlySourceCount": 28,
   "fallbackWithItemsSourceCount": 24,
-  "fallbackZeroItemsSourceCount": 9,
+  "fallbackZeroItemsSourceCount": 4,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 8,
+      "fallbackItems": 9,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -302,17 +302,17 @@
     {
       "name": "Daily Sun",
       "domain": "daily-sun.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Somoy News",
@@ -332,17 +332,17 @@
     {
       "name": "Channel 24",
       "domain": "channel24bd.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jamuna TV",
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 28,
+      "fallbackItems": 27,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -377,24 +377,39 @@
     {
       "name": "Daily Inqilab",
       "domain": "dailyinqilab.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Bhorer Kagoj",
+      "domain": "bhorerkagoj.com",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 404",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -403,21 +418,6 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
-    },
-    {
-      "name": "Bhorer Kagoj",
-      "domain": "bhorerkagoj.com",
-      "status": "healthy",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Bonik Barta",
@@ -497,17 +497,17 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Daily Naya Diganta",
@@ -557,47 +557,47 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "BD24Live",
@@ -840,8 +840,76 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 29,
+  "candidateCount": 30,
   "alertItems": [
+    {
+      "title": "রাঙামাটিতে আগুনে পুড়ল মাদ্রাসা, ডায়াগনস্টিক সেন্টার ও রেস্তোরাঁ",
+      "summary": "রাঙামাটি শহরের তবলছড়ি বাজারে অগ্নিকাণ্ডে একটি মাদ্রাসা, ডায়াগনস্টিক সেন্টার ও রেস্তোরাঁ ক্ষতিগ্রস্ত হয়েছে। শনিবার (২ জানুয়ারি) সকাল ১০টা থেকে সাড়ে ১০টার মধ্যে তাকওয়া হিফজুল কোরআন মাদ্রাসায় এ আগুনের সূত্রপাত হয়। প্রাথমিকভাবে বৈদ্যুতিক শর্টসার্কিট থেকে আগুনের সূত্রপাত হয়েছে বলে ধারণা করছে ফায়ার সার্ভিস। স্থানীয় ব্যবসায়ীদের ধারণা, এ ঘটনায় প্রায় ২০ থেকে ২৫ লাখ টাকার ক্ষয়ক্ষতি হয়েছে। […] The post রাঙামাটিতে আগুনে পুড়ল মাদ্রাসা, ডায়াগনস্টিক সেন্টার ও রেস্তোরাঁ appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/rangamati-fire/",
+      "publisherUrl": "https://dainikazadi.net/rangamati-fire/",
+      "publishedAt": "2027-01-02T10:03:20+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/rangamati-fire/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "রাঙামাটিতে আগুনে পুড়ল মাদ্রাসা, ডায়াগনস্টিক সেন্টার ও রেস্তোরাঁ",
+          "summary": "রাঙামাটি শহরের তবলছড়ি বাজারে অগ্নিকাণ্ডে একটি মাদ্রাসা, ডায়াগনস্টিক সেন্টার ও রেস্তোরাঁ ক্ষতিগ্রস্ত হয়েছে। শনিবার (২ জানুয়ারি) সকাল ১০টা থেকে সাড়ে ১০টার মধ্যে তাকওয়া হিফজুল কোরআন মাদ্রাসায় এ আগুনের সূত্রপাত হয়। প্রাথমিকভাবে বৈদ্যুতিক শর্টসার্কিট থেকে আগুনের সূত্রপাত হয়েছে বলে ধারণা করছে ফায়ার সার্ভিস। স্থানীয় ব্যবসায়ীদের ধারণা, এ ঘটনায় প্রায় ২০ থেকে ২৫ লাখ টাকার ক্ষয়ক্ষতি হয়েছে। […] The post রাঙামাটিতে আগুনে পুড়ল মাদ্রাসা, ডায়াগনস্টিক সেন্টার ও রেস্তোরাঁ appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/rangamati-fire/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "6be169aa1ca71c7a12a466c9335d82a4"
+    },
+    {
+      "title": "গোপালগঞ্জে যৌথবাহিনীকে ঘিরে গুলি-বোমা হামলা করে সন্ত্রাসীরা: আইজিপি",
+      "summary": "আইনশৃঙ্খলা রক্ষাকারী বাহিনী গোপালগঞ্জে সন্ত্রাসীদের দমন, অবৈধ অস্ত্র উদ্ধার এবং জনজীবনে স্বাভাবিকতা ফিরিয়ে আনতে আইন অনুযায়ী প্রয়োজনীয় পদক্ষেপ নিচ্ছে বলে জানিয়েছেন পুলিশ মহাপরিদর্শক (আইজিপি) মো. আলী হোসেন ফকির...",
+      "link": "https://www.jagonews24.com/national/news/1196579",
+      "publisherUrl": "https://www.jagonews24.com/national/news/1196579",
+      "publishedAt": "2027-01-02T09:51:16+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1196579"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "গোপালগঞ্জে যৌথবাহিনীকে ঘিরে গুলি-বোমা হামলা করে সন্ত্রাসীরা: আইজিপি",
+          "summary": "আইনশৃঙ্খলা রক্ষাকারী বাহিনী গোপালগঞ্জে সন্ত্রাসীদের দমন, অবৈধ অস্ত্র উদ্ধার এবং জনজীবনে স্বাভাবিকতা ফিরিয়ে আনতে আইন অনুযায়ী প্রয়োজনীয় পদক্ষেপ নিচ্ছে বলে জানিয়েছেন পুলিশ মহাপরিদর্শক (আইজিপি) মো. আলী হোসেন ফকির...",
+          "url": "https://www.jagonews24.com/national/news/1196579"
+        },
+        {
+          "name": "Jago News 24",
+          "title": "গোপালগঞ্জে হামলাকারীদের কেউ কেউ নিজেদের গুলিতে নিহত হয়ে থাকতে পারেন",
+          "summary": "গোপালগঞ্জে হামলাকারীদের কেউ কেউ নিজেদের গুলিতে নিহত হয়ে থাকতে পারেন",
+          "url": "https://www.jagonews24.com/national/news/1196513"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "5e40520bfc42acf0917bc4bb9dc1b9b5"
+    },
     {
       "title": "গোপালগঞ্জে সন্ত্রাসীরা নিজেদের মধ্যে গোলাগুলিতে আহত-নিহত হতে পারে - SAMAKAL",
       "summary": "গোপালগঞ্জে সন্ত্রাসীরা নিজেদের মধ্যে গোলাগুলিতে আহত-নিহত হতে পারে SAMAKAL",
@@ -875,7 +943,7 @@
     },
     {
       "title": "গোপালগঞ্জে যৌথ বাহিনীর গুলিবর্ষণের ভিডিও এআই দিয়ে তৈরি: আইজিপি",
-      "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় সংঘর্ষের ঘটনায় সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়া বেশির ভাগ ভিডিওতে কৃত্রিম বুদ্ধিমত্তা (এআই) ব্যবহার করে নতুন করে গুলির শব্দ, কণ্ঠস্বর, ধোঁয়া ও গুলির আগুন সংযোজন করা হয়েছে বলে দাবি করেছেন পুলিশ মহাপরিদর্শক...",
+      "summary": "গোপালগঞ্জে যৌথ বাহিনীর গুলিবর্ষণের ভিডিও এআই দিয়ে তৈরি: আইজিপি",
       "link": "https://www.jagonews24.com/national/news/1196569",
       "publisherUrl": "https://www.jagonews24.com/national/news/1196569",
       "publishedAt": "2027-01-02T09:42:19+00:00",
@@ -897,18 +965,12 @@
         {
           "name": "Jago News 24",
           "title": "গোপালগঞ্জে যৌথ বাহিনীর গুলিবর্ষণের ভিডিও এআই দিয়ে তৈরি: আইজিপি",
-          "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় সংঘর্ষের ঘটনায় সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়া বেশির ভাগ ভিডিওতে কৃত্রিম বুদ্ধিমত্তা (এআই) ব্যবহার করে নতুন করে গুলির শব্দ, কণ্ঠস্বর, ধোঁয়া ও গুলির আগুন সংযোজন করা হয়েছে বলে দাবি করেছেন পুলিশ মহাপরিদর্শক...",
+          "summary": "গোপালগঞ্জে যৌথ বাহিনীর গুলিবর্ষণের ভিডিও এআই দিয়ে তৈরি: আইজিপি",
           "url": "https://www.jagonews24.com/national/news/1196569"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "গোপালগঞ্জে হামলাকারীদের কেউ কেউ নিজেদের গুলিতে নিহত হয়ে থাকতে পারেন",
-          "summary": "গোপালগঞ্জে হামলাকারীদের কেউ কেউ নিজেদের গুলিতে নিহত হয়ে থাকতে পারেন",
-          "url": "https://www.jagonews24.com/national/news/1196513"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "5e40520bfc42acf0917bc4bb9dc1b9b5"
+      "alertEventId": "ac4665e628d0c36bb80765daaa1efa42"
     },
     {
       "title": "লালমনিরহাটে দুই অটোরিকশার মুখোমুখি সংঘর্ষে বৃদ্ধা নিহত, আহত ১১ - Ajker Patrika",
@@ -977,6 +1039,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "9a1693617894a5bfd88bc2f4e14cf1b7"
+    },
+    {
+      "title": "ভারতের বাজারে ধসের শঙ্কা, বিপাকে পড়বে বাংলাদেশ ক্রিকেটও! - Barta 24",
+      "summary": "ভারতের বাজারে ধসের শঙ্কা, বিপাকে পড়বে বাংলাদেশ ক্রিকেটও! Barta 24",
+      "link": "https://barta24.com/details/sports/355000",
+      "publisherUrl": "https://barta24.com/details/sports/355000",
+      "publishedAt": "2027-01-02T09:03:08+00:00",
+      "source": "Barta 24",
+      "publisherName": "Barta 24",
+      "sourceEvidence": [
+        "Barta 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Barta 24",
+          "url": "https://barta24.com/details/sports/355000"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Barta 24",
+          "title": "ভারতের বাজারে ধসের শঙ্কা, বিপাকে পড়বে বাংলাদেশ ক্রিকেটও! - Barta 24",
+          "summary": "ভারতের বাজারে ধসের শঙ্কা, বিপাকে পড়বে বাংলাদেশ ক্রিকেটও! Barta 24",
+          "url": "https://barta24.com/details/sports/355000"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "3dcc81ee46761ea0217c8aafe30be6d3"
     },
     {
       "title": "সিলেটে ভারতীয় খাসিয়াদের গুলিতে বাংলাদেশি আহত",
@@ -1072,10 +1165,7 @@
           "name": "Prothom Alo",
           "title": "১৪৪ ধারা জারির পর গোপালগঞ্জের পরিস্থিতি থমথমে, সড়কে গাড়ি নেই, দোকানপাট বন্ধ",
           "summary": "সংঘর্ষে ছয়জন নিহতের পর গোপালগঞ্জে ১৪৪ ধারা জারি করা হয়েছে। শহরের সড়ক প্রায় জনশূন্য, বন্ধ রয়েছে বাস চলাচল ও অধিকাংশ দোকানপাট।",
-          "url": "https://www.prothomalo.com/bangladesh/district/xvgnf6pe9o",
-          "incidentTimeText": "রাত ১১টা",
-          "incidentTimeSource": "Prothom Alo",
-          "locationText": "বেদেপট্টিসহ বিভিন্ন এলাকায়"
+          "url": "https://www.prothomalo.com/bangladesh/district/xvgnf6pe9o"
         }
       ],
       "corroborationCount": 1,
@@ -1106,8 +1196,7 @@
           "name": "Chandpur Times",
           "title": "২০২৬ সালে সড়ক-রেল-নৌ-পথে প্রাণহানি ১০ হাজার : ৮৬ হাজার কোটি টাকার ক্ষতি",
           "summary": "২০২৬ সালে দেশে সড়ক, রেল ও নৌপথে মোট ৭ হাজার ৫৩৯টি দুর্ঘটনায় প্রাণ হারিয়েছেন ৯ হাজার ৮১২ জন এবং আহত হয়েছেন আরও ১৫ হাজার ৪৮৭ জন। ভয়াবহ এসব দুর্ঘটনায় দেশের আর্থিক ক্ষতির পরিমাণ দাঁড়িয়েছে ৮৬ হাজার কোটি টাকারও বেশি। শনিবার ২ জানুয়ারি রাজধানীর সেগুনবাগিচায় ঢাকা রিপোর্টার্স ইউনিটিতে বাংলাদেশ যাত্রী কল্যাণ সমিতির বার্ষিক সড়ক দুর্ঘটনা প্রতিবেদন-২০২৬ ...",
-          "url": "https://chandpurtimes.com/%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%a3%e0%a6%b9%e0%a6%be%e0%a6%a8%e0%a6%bf-6/",
-          "incidentDateText": "২ জানুয়ারি"
+          "url": "https://chandpurtimes.com/%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%a3%e0%a6%b9%e0%a6%be%e0%a6%a8%e0%a6%bf-6/"
         }
       ],
       "corroborationCount": 1,
@@ -1205,37 +1294,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "5ac08037b212bd562f431ca8de669bf7"
-    },
-    {
-      "title": "ব্রাহ্মণবাড়িয়ায় মেলায় দোকান দেওয়া নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১০ - Dhaka Tribune Bangla",
-      "summary": "ব্রাহ্মণবাড়িয়ায় মেলায় দোকান দেওয়া নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১০ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/116043/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/116043/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2027-01-02T03:51:00+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/116043/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "ব্রাহ্মণবাড়িয়ায় মেলায় দোকান দেওয়া নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১০ - Dhaka Tribune Bangla",
-          "summary": "ব্রাহ্মণবাড়িয়ায় মেলায় দোকান দেওয়া নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১০ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/116043/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "8cad41545aa5e1c2c9d772240635b03e"
     },
     {
       "title": "গোপালগঞ্জে আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৬ - Dhaka Tribune Bangla",
@@ -1501,8 +1559,7 @@
       "publisherName": "Jamuna Television",
       "sourceEvidence": [
         "Jamuna Television",
-        "Risingbd.com",
-        "bd-pratidin.com"
+        "Risingbd.com"
       ],
       "sourceLinks": [
         {
@@ -1512,10 +1569,6 @@
         {
           "name": "Risingbd.com",
           "url": "https://www.risingbd.com/bangladesh/news/678607"
-        },
-        {
-          "name": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/country/2027/01/01/1346107"
         }
       ],
       "category": "Bangladesh",
@@ -1533,16 +1586,10 @@
           "title": "কুষ্টিয়ায় ঢাল-সরকি নিয়ে দু’পক্ষের সংঘর্ষ, আহত ২০ - Risingbd.com",
           "summary": "কুষ্টিয়ায় ঢাল-সরকি নিয়ে দু’পক্ষের সংঘর্ষ, আহত ২০ Risingbd.com",
           "url": "https://www.risingbd.com/bangladesh/news/678607"
-        },
-        {
-          "name": "bd-pratidin.com",
-          "title": "কুষ্টিয়ায় দুই পক্ষের সংঘর্ষ, নারী-পুরুষসহ আহত ২০ - bd-pratidin.com",
-          "summary": "কুষ্টিয়ায় দুই পক্ষের সংঘর্ষ, নারী-পুরুষসহ আহত ২০ bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/country/2027/01/01/1346107"
         }
       ],
-      "corroborationCount": 3,
-      "alertEventId": "9da266981c9522180e386da8c8491aba"
+      "corroborationCount": 2,
+      "alertEventId": "4e503c172ec1721f2e62e872de4b1cc0"
     },
     {
       "title": "‘খলনায়ক’ নিশোর চোখে প্রতিশোধের আগুন - dhakapost.com",
