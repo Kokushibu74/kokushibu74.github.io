@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2027-01-02T05:30:48.054857+00:00",
-  "updatedAt": "2027-01-02T05:30:48.054857+00:00",
+  "generatedAt": "2027-01-02T05:56:05.119212+00:00",
+  "updatedAt": "2027-01-02T05:56:05.119212+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
-  "directHealthySourceCount": 17,
-  "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 38,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 26,
+  "healthySourceCount": 47,
+  "failedSourceCount": 8,
+  "directHealthySourceCount": 11,
+  "fallbackHealthySourceCount": 36,
+  "directFailedSourceCount": 44,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 27,
   "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 2,
+      "fallbackItems": 5,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 17,
+      "fallbackItems": 13,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 3,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -722,62 +722,62 @@
     {
       "name": "Jamuna TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Somoy TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "DBC News YouTube",
@@ -797,17 +797,17 @@
     {
       "name": "Independent Television YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "News24 YouTube",
@@ -840,8 +840,39 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 22,
+  "candidateCount": 24,
   "alertItems": [
+    {
+      "title": "দাঁড়িয়ে থাকা বাসে আগুন, জানালার গ্লাস ভেঙে প্রাণে বাঁচলেন হেলপার",
+      "summary": "মৌলভীবাজারের শ্রীমঙ্গলে দাঁড়িয়ে থাকা একটি বাসে অগ্নিকাণ্ডের ঘটনা ঘটেছে। এ সময় জানালার গ্লাস ভেঙে বাইরে বেরিয়ে প্রাণে বাঁচেন বাসের আহত হেলপার জামিল।",
+      "link": "https://www.jagonews24.com/country/news/1196478",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1196478",
+      "publishedAt": "2027-01-02T05:32:04+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1196478"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "দাঁড়িয়ে থাকা বাসে আগুন, জানালার গ্লাস ভেঙে প্রাণে বাঁচলেন হেলপার",
+          "summary": "মৌলভীবাজারের শ্রীমঙ্গলে দাঁড়িয়ে থাকা একটি বাসে অগ্নিকাণ্ডের ঘটনা ঘটেছে। এ সময় জানালার গ্লাস ভেঙে বাইরে বেরিয়ে প্রাণে বাঁচেন বাসের আহত হেলপার জামিল।",
+          "url": "https://www.jagonews24.com/country/news/1196478"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "6b32caa9b38b7db9612cd16ef1f48ae8"
+    },
     {
       "title": "ঢাকায় সড়ক দুর্ঘটনায় মোটরসাইকেলের ২ আরোহী নিহত, আহত ১",
       "summary": "ঢাকায় সড়ক দুর্ঘটনায় মোটরসাইকেলের ২ আরোহী নিহত, আহত ১",
@@ -1055,16 +1086,10 @@
           "title": "গোপালগঞ্জে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষে নিহত বেড়ে ৬, হাসপাতালে ২০",
           "summary": "গোপালগঞ্জে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষে নিহত বেড়ে ৬, হাসপাতালে ২০",
           "url": "https://www.jagonews24.com/country/news/1196399"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "গোপালগঞ্জে যৌথবাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ",
-          "summary": "গোপালগঞ্জে যৌথবাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ",
-          "url": "https://www.jagonews24.com/country/news/1196372"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "d255a6e8076ec279835aa9701f46fb47"
+      "alertEventId": "d2269d4d78d7cb5c5e72c55a5acb8d64"
     },
     {
       "title": "টুঙ্গিপাড়ায় আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষ - Dhaka Tribune Bangla",
@@ -1231,7 +1256,8 @@
       "publisherName": "Jamuna Television",
       "sourceEvidence": [
         "Jamuna Television",
-        "Risingbd.com"
+        "Risingbd.com",
+        "bd-pratidin.com"
       ],
       "sourceLinks": [
         {
@@ -1241,6 +1267,10 @@
         {
           "name": "Risingbd.com",
           "url": "https://www.risingbd.com/bangladesh/news/678607"
+        },
+        {
+          "name": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/country/2027/01/01/1346107"
         }
       ],
       "category": "Bangladesh",
@@ -1258,10 +1288,47 @@
           "title": "কুষ্টিয়ায় ঢাল-সরকি নিয়ে দু’পক্ষের সংঘর্ষ, আহত ২০ - Risingbd.com",
           "summary": "কুষ্টিয়ায় ঢাল-সরকি নিয়ে দু’পক্ষের সংঘর্ষ, আহত ২০ Risingbd.com",
           "url": "https://www.risingbd.com/bangladesh/news/678607"
+        },
+        {
+          "name": "bd-pratidin.com",
+          "title": "কুষ্টিয়ায় দুই পক্ষের সংঘর্ষ, নারী-পুরুষসহ আহত ২০ - bd-pratidin.com",
+          "summary": "কুষ্টিয়ায় দুই পক্ষের সংঘর্ষ, নারী-পুরুষসহ আহত ২০ bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/country/2027/01/01/1346107"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "4e503c172ec1721f2e62e872de4b1cc0"
+      "corroborationCount": 3,
+      "alertEventId": "9da266981c9522180e386da8c8491aba"
+    },
+    {
+      "title": "ছাতকে সংবাদকর্মীর উপর হামলা টাকা ছিনতাইয়ের অভিযোগ - dailysylhetnews24.com",
+      "summary": "ছাতকে সংবাদকর্মীর উপর হামলা টাকা ছিনতাইয়ের অভিযোগ dailysylhetnews24.com",
+      "link": "https://dailysylhetnews24.com/2027/01/01/65019/",
+      "publisherUrl": "https://dailysylhetnews24.com/2027/01/01/65019/",
+      "publishedAt": "2027-01-01T12:03:04+00:00",
+      "source": "dailysylhetnews24.com",
+      "publisherName": "dailysylhetnews24.com",
+      "sourceEvidence": [
+        "dailysylhetnews24.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dailysylhetnews24.com",
+          "url": "https://dailysylhetnews24.com/2027/01/01/65019/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dailysylhetnews24.com",
+          "title": "ছাতকে সংবাদকর্মীর উপর হামলা টাকা ছিনতাইয়ের অভিযোগ - dailysylhetnews24.com",
+          "summary": "ছাতকে সংবাদকর্মীর উপর হামলা টাকা ছিনতাইয়ের অভিযোগ dailysylhetnews24.com",
+          "url": "https://dailysylhetnews24.com/2027/01/01/65019/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "c8865b54bdd5d6fb06feb1e19b9b868b"
     },
     {
       "title": "‘খলনায়ক’ নিশোর চোখে প্রতিশোধের আগুন - dhakapost.com",
