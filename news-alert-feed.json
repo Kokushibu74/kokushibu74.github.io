@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2027-01-02T10:20:52.992948+00:00",
-  "updatedAt": "2027-01-02T10:20:52.992948+00:00",
+  "generatedAt": "2027-01-02T10:35:53.363954+00:00",
+  "updatedAt": "2027-01-02T10:35:53.363954+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 50,
-  "failedSourceCount": 5,
+  "healthySourceCount": 55,
+  "failedSourceCount": 0,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 30,
+  "fallbackHealthySourceCount": 35,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 30,
-  "fallbackWithItemsSourceCount": 24,
-  "fallbackZeroItemsSourceCount": 6,
+  "fallbackOnlySourceCount": 35,
+  "fallbackWithItemsSourceCount": 26,
+  "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jugantor",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 10,
+      "fallbackItems": 11,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -317,17 +317,17 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Channel 24",
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 27,
+      "fallbackItems": 30,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -407,17 +407,17 @@
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Bonik Barta",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 15,
+      "fallbackItems": 16,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -497,17 +497,17 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Naya Diganta",
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dainik Azadi",
@@ -840,8 +840,127 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 30,
+  "candidateCount": 34,
   "alertItems": [
+    {
+      "title": "কেন্দুয়ায় সংঘর্ষে আহত ব্যক্তির মৃত্যু, বাড়িঘর-দোকানপাটে অগ্নিসংযোগ",
+      "summary": "নেত্রকোনার কেন্দুয়ায় জমিজমা নিয়ে বিরোধের জেরে দুই পক্ষের সংঘর্ষে আহত রতন মিয়া (৪০) নামে এক ব্যক্তি মারা গেছেন। শুক্রবার (১ জানুয়ারি)...",
+      "link": "https://www.jagonews24.com/country/news/1196599",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1196599",
+      "publishedAt": "2027-01-02T10:30:07+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1196599"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "কেন্দুয়ায় সংঘর্ষে আহত ব্যক্তির মৃত্যু, বাড়িঘর-দোকানপাটে অগ্নিসংযোগ",
+          "summary": "নেত্রকোনার কেন্দুয়ায় জমিজমা নিয়ে বিরোধের জেরে দুই পক্ষের সংঘর্ষে আহত রতন মিয়া (৪০) নামে এক ব্যক্তি মারা গেছেন। শুক্রবার (১ জানুয়ারি)...",
+          "url": "https://www.jagonews24.com/country/news/1196599"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "e9533d161e87cb7fabd08359462d079f"
+    },
+    {
+      "title": "যৌথবাহিনীর সঙ্গে সংঘর্ষে গোপালগঞ্জে নিহত ৯, আহত ২৫: আইজিপি - bdnews24.com",
+      "summary": "যৌথবাহিনীর সঙ্গে সংঘর্ষে গোপালগঞ্জে নিহত ৯, আহত ২৫: আইজিপি bdnews24.com",
+      "link": "https://bangla.bdnews24.com/bangladesh/gy87ze9ehy",
+      "publisherUrl": "https://bangla.bdnews24.com/bangladesh/gy87ze9ehy",
+      "publishedAt": "2027-01-02T10:14:00+00:00",
+      "source": "bdnews24.com",
+      "publisherName": "bdnews24.com",
+      "sourceEvidence": [
+        "bdnews24.com",
+        "SAMAKAL",
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/bangladesh/gy87ze9ehy"
+        },
+        {
+          "name": "SAMAKAL",
+          "url": "https://samakal.com/bangladesh/article/391590/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A7%AF-%E0%A6%9C%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%AB:-%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A6%BF"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1196569"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "bdnews24.com",
+          "title": "যৌথবাহিনীর সঙ্গে সংঘর্ষে গোপালগঞ্জে নিহত ৯, আহত ২৫: আইজিপি - bdnews24.com",
+          "summary": "যৌথবাহিনীর সঙ্গে সংঘর্ষে গোপালগঞ্জে নিহত ৯, আহত ২৫: আইজিপি bdnews24.com",
+          "url": "https://bangla.bdnews24.com/bangladesh/gy87ze9ehy",
+          "incidentTimeText": "সন্ধ্যা ৭টা",
+          "incidentTimeSource": "bdnews24.com",
+          "locationText": "মুকসুদপুর থানায়, যশোর, টুঙ্গিপাড়া উপজেলায়, গোপালগঞ্জ, ৭টা থেকে টুঙ্গিপাড়া উপজেলার, খালেক বাজার এলাকায়"
+        },
+        {
+          "name": "SAMAKAL",
+          "title": "গোপালগঞ্জে সংঘর্ষে ৯ জন নিহত, আহত ২৫: আইজিপি - SAMAKAL",
+          "summary": "গোপালগঞ্জে সংঘর্ষে ৯ জন নিহত, আহত ২৫: আইজিপি SAMAKAL",
+          "url": "https://samakal.com/bangladesh/article/391590/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A7%AF-%E0%A6%9C%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%A8%E0%A7%AB:-%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A6%BF"
+        },
+        {
+          "name": "Jago News 24",
+          "title": "গোপালগঞ্জে যৌথ বাহিনীর গুলিবর্ষণের ভিডিও এআই দিয়ে তৈরি: আইজিপি",
+          "summary": "গোপালগঞ্জে যৌথ বাহিনীর গুলিবর্ষণের ভিডিও এআই দিয়ে তৈরি: আইজিপি",
+          "url": "https://www.jagonews24.com/national/news/1196569"
+        }
+      ],
+      "corroborationCount": 3,
+      "alertEventId": "ac4665e628d0c36bb80765daaa1efa42"
+    },
+    {
+      "title": "ভাঙ্গায় সংঘর্ষের পাঁচ দিন পর ওসি প্রত্যাহার - United News of Bangladesh",
+      "summary": "ভাঙ্গায় সংঘর্ষের পাঁচ দিন পর ওসি প্রত্যাহার United News of Bangladesh",
+      "link": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A-%E0%A6%A6%E0%A6%BF%E0%A6%A8-%E0%A6%AA%E0%A6%B0-%E0%A6%93%E0%A6%B8%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%B0/117081",
+      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A-%E0%A6%A6%E0%A6%BF%E0%A6%A8-%E0%A6%AA%E0%A6%B0-%E0%A6%93%E0%A6%B8%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%B0/117081",
+      "publishedAt": "2027-01-02T10:12:00+00:00",
+      "source": "UNB",
+      "publisherName": "UNB",
+      "sourceEvidence": [
+        "UNB"
+      ],
+      "sourceLinks": [
+        {
+          "name": "UNB",
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A-%E0%A6%A6%E0%A6%BF%E0%A6%A8-%E0%A6%AA%E0%A6%B0-%E0%A6%93%E0%A6%B8%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%B0/117081"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "UNB",
+          "title": "ভাঙ্গায় সংঘর্ষের পাঁচ দিন পর ওসি প্রত্যাহার - United News of Bangladesh",
+          "summary": "ভাঙ্গায় সংঘর্ষের পাঁচ দিন পর ওসি প্রত্যাহার United News of Bangladesh",
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A-%E0%A6%A6%E0%A6%BF%E0%A6%A8-%E0%A6%AA%E0%A6%B0-%E0%A6%93%E0%A6%B8%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%B0/117081",
+          "incidentDateText": "২৭ ডিসেম্বর"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "cd1fe664aee19c0b5e3767db8ab80816"
+    },
     {
       "title": "রাঙামাটিতে আগুনে পুড়ল মাদ্রাসা, ডায়াগনস্টিক সেন্টার ও রেস্তোরাঁ",
       "summary": "রাঙামাটি শহরের তবলছড়ি বাজারে অগ্নিকাণ্ডে একটি মাদ্রাসা, ডায়াগনস্টিক সেন্টার ও রেস্তোরাঁ ক্ষতিগ্রস্ত হয়েছে। শনিবার (২ জানুয়ারি) সকাল ১০টা থেকে সাড়ে ১০টার মধ্যে তাকওয়া হিফজুল কোরআন মাদ্রাসায় এ আগুনের সূত্রপাত হয়। প্রাথমিকভাবে বৈদ্যুতিক শর্টসার্কিট থেকে আগুনের সূত্রপাত হয়েছে বলে ধারণা করছে ফায়ার সার্ভিস। স্থানীয় ব্যবসায়ীদের ধারণা, এ ঘটনায় প্রায় ২০ থেকে ২৫ লাখ টাকার ক্ষয়ক্ষতি হয়েছে। […] The post রাঙামাটিতে আগুনে পুড়ল মাদ্রাসা, ডায়াগনস্টিক সেন্টার ও রেস্তোরাঁ appeared first on দৈনিক আজাদী .",
@@ -903,6 +1022,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "045654e0a57afb399d1ce96769b2d0ec"
+    },
+    {
+      "title": "আইজিপি: গোপালগঞ্জে শুক্রবার রাতের সংঘর্ষে নিহত ৯, আহত ২৫ - Dhaka Tribune Bangla",
+      "summary": "আইজিপি: গোপালগঞ্জে শুক্রবার রাতের সংঘর্ষে নিহত ৯, আহত ২৫ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/116066/%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A6%BF-%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%B6%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%AF",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/116066/%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A6%BF-%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%B6%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%AF",
+      "publishedAt": "2027-01-02T09:57:24+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116066/%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A6%BF-%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%B6%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%AF"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "আইজিপি: গোপালগঞ্জে শুক্রবার রাতের সংঘর্ষে নিহত ৯, আহত ২৫ - Dhaka Tribune Bangla",
+          "summary": "আইজিপি: গোপালগঞ্জে শুক্রবার রাতের সংঘর্ষে নিহত ৯, আহত ২৫ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116066/%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A6%BF-%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%B6%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%AF"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "f87a4bd04e659ef4cc13d1f55100dfcb"
     },
     {
       "title": "গোপালগঞ্জে যৌথবাহিনীকে ঘিরে গুলি-বোমা হামলা করে সন্ত্রাসীরা: আইজিপি",
@@ -973,37 +1123,6 @@
       "alertEventId": "4d53233f9f151db57bb0926608a0fa84"
     },
     {
-      "title": "গোপালগঞ্জে যৌথ বাহিনীর গুলিবর্ষণের ভিডিও এআই দিয়ে তৈরি: আইজিপি",
-      "summary": "গোপালগঞ্জে যৌথ বাহিনীর গুলিবর্ষণের ভিডিও এআই দিয়ে তৈরি: আইজিপি",
-      "link": "https://www.jagonews24.com/national/news/1196569",
-      "publisherUrl": "https://www.jagonews24.com/national/news/1196569",
-      "publishedAt": "2027-01-02T09:42:19+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1196569"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "গোপালগঞ্জে যৌথ বাহিনীর গুলিবর্ষণের ভিডিও এআই দিয়ে তৈরি: আইজিপি",
-          "summary": "গোপালগঞ্জে যৌথ বাহিনীর গুলিবর্ষণের ভিডিও এআই দিয়ে তৈরি: আইজিপি",
-          "url": "https://www.jagonews24.com/national/news/1196569"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "ac4665e628d0c36bb80765daaa1efa42"
-    },
-    {
       "title": "লালমনিরহাটে দুই অটোরিকশার মুখোমুখি সংঘর্ষে বৃদ্ধা নিহত, আহত ১১ - Ajker Patrika",
       "summary": "লালমনিরহাটে দুই অটোরিকশার মুখোমুখি সংঘর্ষে বৃদ্ধা নিহত, আহত ১১ Ajker Patrika",
       "link": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajplr7vqw6ot7",
@@ -1028,9 +1147,7 @@
           "name": "Ajker Patrika",
           "title": "লালমনিরহাটে দুই অটোরিকশার মুখোমুখি সংঘর্ষে বৃদ্ধা নিহত, আহত ১১ - Ajker Patrika",
           "summary": "লালমনিরহাটে দুই অটোরিকশার মুখোমুখি সংঘর্ষে বৃদ্ধা নিহত, আহত ১১ Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajplr7vqw6ot7",
-          "incidentDateText": "০২ জানুয়ারি ২০২৭",
-          "locationText": "কাকিনা সড়কের কালীগঞ্জ উপজেলার, রংপুর, কাকিনা ইউনিয়নের মিলন বাজার, রুদ্রেশ্বর গ্রামে, উদ্ধার করে কালীগঞ্জ উপজেলা, কালীগঞ্জ থানার"
+          "url": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajplr7vqw6ot7"
         }
       ],
       "corroborationCount": 1,
@@ -1061,11 +1178,7 @@
           "name": "Prothom Alo",
           "title": "ব্রাহ্মণবাড়িয়ায় দোকান বসানো নিয়ে দুই গ্রামের বাসিন্দাদের টর্চ জ্বালিয়ে সংঘর্ষ, আহত ২০",
           "summary": "ব্রাহ্মণবাড়িয়ার সরাইলে মেলার বাইরে দোকান বসানোকে কেন্দ্র করে দুই গ্রামের বাসিন্দাদের মধ্যে সংঘর্ষে অন্তত ২০ জন আহত হয়েছেন। গতকাল শুক্রবার সন্ধ্যায় উপজেলার কুট্টাপাড়া গ্রামের পূর্বপাড়া ও পশ্চিমপাড়ার লোকজনের মধ্যে প্রায় এক ঘণ্টা এই সংঘর্ষ চলেছে।",
-          "url": "https://www.prothomalo.com/bangladesh/district/o3j9ct98mk",
-          "incidentDateText": "০২ জানুয়ারি ২০২৭",
-          "incidentTimeText": "আজ সকালে",
-          "incidentTimeSource": "Prothom Alo",
-          "locationText": "কুট্টাপাড়া গ্রামে, সাতটা পর্যন্ত সরাইল উপজেলার"
+          "url": "https://www.prothomalo.com/bangladesh/district/o3j9ct98mk"
         }
       ],
       "corroborationCount": 1,
@@ -1357,37 +1470,6 @@
       "alertEventId": "8cad41545aa5e1c2c9d772240635b03e"
     },
     {
-      "title": "গোপালগঞ্জে আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৬ - Dhaka Tribune Bangla",
-      "summary": "গোপালগঞ্জে আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৬ Dhaka Tribune Bangla",
-      "link": "https://bangla.dhakatribune.com/bangladesh/116037/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/116037/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
-      "publishedAt": "2027-01-02T00:26:55+00:00",
-      "source": "Dhaka Tribune Bangla",
-      "publisherName": "Dhaka Tribune Bangla",
-      "sourceEvidence": [
-        "Dhaka Tribune Bangla"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/116037/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Dhaka Tribune Bangla",
-          "title": "গোপালগঞ্জে আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৬ - Dhaka Tribune Bangla",
-          "summary": "গোপালগঞ্জে আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৬ Dhaka Tribune Bangla",
-          "url": "https://bangla.dhakatribune.com/bangladesh/116037/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "439a83ec1345eaac028d0c758b2ad8b8"
-    },
-    {
       "title": "Death toll rises to 6 in Gopalganj clashes, Section 144 imposed across district",
       "summary": "The death toll from the clashes between joint forces and leaders and activists of the banned Awami League and its affiliated organizations in Tungipara, Gopalganj, has risen to six. At… The post Death toll rises to 6 in Gopalganj clashes, Section 144 imposed across district appeared first on Bangla Online News Portal .",
       "link": "https://www.bd24live.com/death-toll-rises-to-6-in-gopalganj-clashes-section-144-imposed-across-district/",
@@ -1611,17 +1693,22 @@
       "alertEventId": "3389a5bd387bd92435fb6a4968864864"
     },
     {
-      "title": "কুষ্টিয়ায় ঢাল-সরকি নিয়ে দু’পক্ষের সংঘর্ষ, আহত ২০ - Risingbd.com",
-      "summary": "কুষ্টিয়ায় ঢাল-সরকি নিয়ে দু’পক্ষের সংঘর্ষ, আহত ২০ Risingbd.com",
-      "link": "https://www.risingbd.com/bangladesh/news/678607",
-      "publisherUrl": "https://www.risingbd.com/bangladesh/news/678607",
-      "publishedAt": "2027-01-01T14:17:42+00:00",
-      "source": "Risingbd.com",
-      "publisherName": "Risingbd.com",
+      "title": "কুষ্টিয়ায় জমি দখল নিয়ে বিরোধের জেরে দুপক্ষের সংঘর্ষে আহত ২০ - Jamuna Television",
+      "summary": "কুষ্টিয়ায় জমি দখল নিয়ে বিরোধের জেরে দুপক্ষের সংঘর্ষে আহত ২০ Jamuna Television",
+      "link": "https://www.jamuna.tv/all-bangladesh/670747",
+      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670747",
+      "publishedAt": "2027-01-01T15:11:30+00:00",
+      "source": "Jamuna Television",
+      "publisherName": "Jamuna Television",
       "sourceEvidence": [
+        "Jamuna Television",
         "Risingbd.com"
       ],
       "sourceLinks": [
+        {
+          "name": "Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670747"
+        },
         {
           "name": "Risingbd.com",
           "url": "https://www.risingbd.com/bangladesh/news/678607"
@@ -1632,13 +1719,19 @@
       "isBreaking": true,
       "sourceStories": [
         {
+          "name": "Jamuna Television",
+          "title": "কুষ্টিয়ায় জমি দখল নিয়ে বিরোধের জেরে দুপক্ষের সংঘর্ষে আহত ২০ - Jamuna Television",
+          "summary": "কুষ্টিয়ায় জমি দখল নিয়ে বিরোধের জেরে দুপক্ষের সংঘর্ষে আহত ২০ Jamuna Television",
+          "url": "https://www.jamuna.tv/all-bangladesh/670747"
+        },
+        {
           "name": "Risingbd.com",
           "title": "কুষ্টিয়ায় ঢাল-সরকি নিয়ে দু’পক্ষের সংঘর্ষ, আহত ২০ - Risingbd.com",
           "summary": "কুষ্টিয়ায় ঢাল-সরকি নিয়ে দু’পক্ষের সংঘর্ষ, আহত ২০ Risingbd.com",
           "url": "https://www.risingbd.com/bangladesh/news/678607"
         }
       ],
-      "corroborationCount": 1,
+      "corroborationCount": 2,
       "alertEventId": "4e503c172ec1721f2e62e872de4b1cc0"
     },
     {
@@ -1671,37 +1764,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "02c3d9035cb2b969371eed99ec002add"
-    },
-    {
-      "title": "হালিশহরে আগুনে পুড়ে গেছে ১২ বসতঘর",
-      "summary": "চট্টগ্রাম নগরীর হালিশহরের আই ব্লকের ৪ নম্বর লেইনের একটি বস্তিতে অগ্নিকাণ্ডে ১২টি টিনশেড বসতঘর সম্পূর্ণ পুড়ে গেছে। শুক্রবার (১ জানুয়ারি) দুপুরের দিকে এ অগ্নিকাণ্ড ঘটে। খবর পেয়ে ফায়ার সার্ভিসের তিনটি ইউনিট ঘটনাস্থলে গিয়ে আগুন নিয়ন্ত্রণে আনে। এদিকে ক্ষতিগ্রস্ত পরিবারগুলোর পাশে দাঁড়িয়ে খাবার ও আর্থিক সহায়তার আশ্বাস দিয়েছেন চট্টগ্রাম সিটি করপোরেশনের (চসিক) প্রশাসক ডা. শাহাদাত হোসেন। […] The post হালিশহরে আগুনে পুড়ে গেছে ১২ বসতঘর appeared first on চট্টগ্রাম নিউজ .",
-      "link": "https://chattogramnews.com/archives/163409",
-      "publisherUrl": "https://chattogramnews.com/archives/163409",
-      "publishedAt": "2027-01-01T10:34:38+00:00",
-      "source": "Chattogram News",
-      "publisherName": "Chattogram News",
-      "sourceEvidence": [
-        "Chattogram News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Chattogram News",
-          "url": "https://chattogramnews.com/archives/163409"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Chattogram News",
-          "title": "হালিশহরে আগুনে পুড়ে গেছে ১২ বসতঘর",
-          "summary": "চট্টগ্রাম নগরীর হালিশহরের আই ব্লকের ৪ নম্বর লেইনের একটি বস্তিতে অগ্নিকাণ্ডে ১২টি টিনশেড বসতঘর সম্পূর্ণ পুড়ে গেছে। শুক্রবার (১ জানুয়ারি) দুপুরের দিকে এ অগ্নিকাণ্ড ঘটে। খবর পেয়ে ফায়ার সার্ভিসের তিনটি ইউনিট ঘটনাস্থলে গিয়ে আগুন নিয়ন্ত্রণে আনে। এদিকে ক্ষতিগ্রস্ত পরিবারগুলোর পাশে দাঁড়িয়ে খাবার ও আর্থিক সহায়তার আশ্বাস দিয়েছেন চট্টগ্রাম সিটি করপোরেশনের (চসিক) প্রশাসক ডা. শাহাদাত হোসেন। […] The post হালিশহরে আগুনে পুড়ে গেছে ১২ বসতঘর appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/163409"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "92cadc6abc03e50f5feb1693d95a5dd9"
     }
   ]
 }
