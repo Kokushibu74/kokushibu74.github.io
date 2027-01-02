@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2027-01-02T12:45:50.575545+00:00",
-  "updatedAt": "2027-01-02T12:45:50.575545+00:00",
+  "generatedAt": "2027-01-02T13:16:03.619903+00:00",
+  "updatedAt": "2027-01-02T13:16:03.619903+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 32,
+  "fallbackHealthySourceCount": 33,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 32,
-  "fallbackWithItemsSourceCount": 24,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 25,
   "fallbackZeroItemsSourceCount": 8,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -197,17 +197,17 @@
     {
       "name": "Daily Observer",
       "domain": "observerbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "BSS",
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 16,
+      "fallbackItems": 18,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -317,17 +317,17 @@
     {
       "name": "Somoy News",
       "domain": "somoynews.tv",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Channel 24",
@@ -407,17 +407,17 @@
     {
       "name": "Bhorer Kagoj",
       "domain": "bhorerkagoj.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Bonik Barta",
@@ -497,24 +497,9 @@
     {
       "name": "Dainik Amader Shomoy",
       "domain": "dainikamadershomoy.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "Daily Naya Diganta",
-      "domain": "dailynayadiganta.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -523,6 +508,21 @@
       "fallbackWithItems": true,
       "fallbackZeroItems": false,
       "healthClass": "fallback_with_items"
+    },
+    {
+      "name": "Daily Naya Diganta",
+      "domain": "dailynayadiganta.com",
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dailynayadiganta.com'. (_ssl.c:1081)>",
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
+      "directHealthy": false,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Daily Janakantha",
@@ -843,6 +843,127 @@
   "candidateCount": 30,
   "alertItems": [
     {
+      "title": "গোপালগঞ্জে ৯ জনের মৃত্যু কার গুলিতে, এখনও স্পষ্ট নয়: আইজিপি - United News of Bangladesh",
+      "summary": "গোপালগঞ্জে ৯ জনের মৃত্যু কার গুলিতে, এখনও স্পষ্ট নয়: আইজিপি United News of Bangladesh",
+      "link": "https://unb.com.bd/bangla/category/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A7%AF-%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87,-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A6%B7%E0%A7%8D%E0%A6%9F-%E0%A6%A8%E0%A7%9F--%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A6%BF/117086",
+      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A7%AF-%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87,-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A6%B7%E0%A7%8D%E0%A6%9F-%E0%A6%A8%E0%A7%9F--%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A6%BF/117086",
+      "publishedAt": "2027-01-02T13:07:00+00:00",
+      "source": "UNB",
+      "publisherName": "UNB",
+      "sourceEvidence": [
+        "UNB"
+      ],
+      "sourceLinks": [
+        {
+          "name": "UNB",
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A7%AF-%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87,-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A6%B7%E0%A7%8D%E0%A6%9F-%E0%A6%A8%E0%A7%9F--%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A6%BF/117086"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "UNB",
+          "title": "গোপালগঞ্জে ৯ জনের মৃত্যু কার গুলিতে, এখনও স্পষ্ট নয়: আইজিপি - United News of Bangladesh",
+          "summary": "গোপালগঞ্জে ৯ জনের মৃত্যু কার গুলিতে, এখনও স্পষ্ট নয়: আইজিপি United News of Bangladesh",
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A7%AF-%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87,-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A6%B7%E0%A7%8D%E0%A6%9F-%E0%A6%A8%E0%A7%9F--%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A6%BF/117086",
+          "incidentDateText": "২ জানুয়ারি ২০২৭",
+          "locationText": "মুকসুদপুর থানায়"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "2638f44df6cd76686d036bd49c368cad"
+    },
+    {
+      "title": "গোপালগঞ্জে সংঘর্ষে নিহত ৯ জনের দাফন সম্পন্ন",
+      "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মী ও যৌথবাহিনীর মধ্যে সংঘর্ষের ঘটনায় নিহত নয়জনের জানাজা শেষে দাফন সম্পন্ন হয়েছে....",
+      "link": "https://www.jagonews24.com/country/news/1196672",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1196672",
+      "publishedAt": "2027-01-02T12:57:35+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24",
+        "Banglanews24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1196672"
+        },
+        {
+          "name": "Banglanews24",
+          "url": "https://banglanews24.com/national/news/bd/1703625.details"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "গোপালগঞ্জে সংঘর্ষে নিহত ৯ জনের দাফন সম্পন্ন",
+          "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মী ও যৌথবাহিনীর মধ্যে সংঘর্ষের ঘটনায় নিহত নয়জনের জানাজা শেষে দাফন সম্পন্ন হয়েছে....",
+          "url": "https://www.jagonews24.com/country/news/1196672"
+        },
+        {
+          "name": "Banglanews24",
+          "title": "গোপালগঞ্জে সংঘর্ষে নিহত ৯: আইজিপি - Banglanews24",
+          "summary": "গোপালগঞ্জে সংঘর্ষে নিহত ৯: আইজিপি Banglanews24",
+          "url": "https://banglanews24.com/national/news/bd/1703625.details",
+          "incidentDateText": "০২ জানুয়ারি"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "eace44e68047d517ff0edc2b2718b11a"
+    },
+    {
+      "title": "রংপুরে আসামি ধরতে গিয়ে হামলায় আহত ৪ পুলিশ সদস্য - United News of Bangladesh",
+      "summary": "রংপুরে আসামি ধরতে গিয়ে হামলায় আহত ৪ পুলিশ সদস্য United News of Bangladesh",
+      "link": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%B0%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%BF-%E0%A6%A7%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AA-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF/117085",
+      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%B0%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%BF-%E0%A6%A7%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AA-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF/117085",
+      "publishedAt": "2027-01-02T12:42:00+00:00",
+      "source": "UNB",
+      "publisherName": "UNB",
+      "sourceEvidence": [
+        "UNB",
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "UNB",
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%B0%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%BF-%E0%A6%A7%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AA-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF/117085"
+        },
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1196591"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "UNB",
+          "title": "রংপুরে আসামি ধরতে গিয়ে হামলায় আহত ৪ পুলিশ সদস্য - United News of Bangladesh",
+          "summary": "রংপুরে আসামি ধরতে গিয়ে হামলায় আহত ৪ পুলিশ সদস্য United News of Bangladesh",
+          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%B0%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%BF-%E0%A6%A7%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AA-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF/117085",
+          "incidentDateText": "শনিবার (২ জানুয়ারি)",
+          "incidentTimeText": "ভোর ৫টার দিকে",
+          "incidentTimeSource": "UNB"
+        },
+        {
+          "name": "Jago News 24",
+          "title": "রংপুরে আসামি ধরতে গিয়ে হামলার শিকার ৪ পুলিশ সদস্য",
+          "summary": "রংপুরে আসামি ধরতে গিয়ে হামলার শিকার ৪ পুলিশ সদস্য",
+          "url": "https://www.jagonews24.com/country/news/1196591"
+        }
+      ],
+      "corroborationCount": 2,
+      "alertEventId": "b55bdd3a66ea2fe7708c578bdfabdb5d"
+    },
+    {
       "title": "চার জেলায় পৃথক সড়ক দুর্ঘটনায় নি/হ/ত ৬, আ/হ/ত অন্তত ২০ #RoadAccident #Tangail #Narsingdi",
       "summary": "",
       "link": "https://www.youtube.com/shorts/9cgLEUnYG4M",
@@ -903,166 +1024,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "5da09c6fa031d8b5a69381d231bfae56"
-    },
-    {
-      "title": "গোপালগঞ্জে যৌথ বাহিনীর অভিযানে সংঘর্ষে হতাহত ৩৪: আইজিপি - Ekattor Television",
-      "summary": "গোপালগঞ্জে যৌথ বাহিনীর অভিযানে সংঘর্ষে হতাহত ৩৪: আইজিপি Ekattor Television",
-      "link": "https://ekattor.tv/news/354298",
-      "publisherUrl": "https://ekattor.tv/news/354298",
-      "publishedAt": "2027-01-02T12:08:33+00:00",
-      "source": "Ekattor Television",
-      "publisherName": "Ekattor Television",
-      "sourceEvidence": [
-        "Ekattor Television",
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ekattor Television",
-          "url": "https://ekattor.tv/news/354298"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1196569"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Ekattor Television",
-          "title": "গোপালগঞ্জে যৌথ বাহিনীর অভিযানে সংঘর্ষে হতাহত ৩৪: আইজিপি - Ekattor Television",
-          "summary": "গোপালগঞ্জে যৌথ বাহিনীর অভিযানে সংঘর্ষে হতাহত ৩৪: আইজিপি Ekattor Television",
-          "url": "https://ekattor.tv/news/354298"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "গোপালগঞ্জে যৌথ বাহিনীর গুলিবর্ষণের ভিডিও এআই দিয়ে তৈরি: আইজিপি",
-          "summary": "গোপালগঞ্জে যৌথ বাহিনীর গুলিবর্ষণের ভিডিও এআই দিয়ে তৈরি: আইজিপি",
-          "url": "https://www.jagonews24.com/national/news/1196569"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "ac4665e628d0c36bb80765daaa1efa42"
-    },
-    {
-      "title": "গোপালগঞ্জে যৌথবাহিনীকে ঘিরে গুলি-বোমা হামলা করে সন্ত্রাসীরা: আইজিপি | DBC NEWS",
-      "summary": "গোপালগঞ্জে যৌথবাহিনীকে ঘিরে গুলি-বোমা হামলা করে সন্ত্রাসীরা: আইজিপি",
-      "link": "https://www.youtube.com/watch?v=NfEvCd7f_Hc",
-      "publisherUrl": "https://www.youtube.com/watch?v=NfEvCd7f_Hc",
-      "publishedAt": "2027-01-02T10:52:53+00:00",
-      "source": "DBC News",
-      "publisherName": "DBC News",
-      "sourceEvidence": [
-        "DBC News",
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "DBC News · YouTube",
-          "url": "https://www.youtube.com/watch?v=NfEvCd7f_Hc"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1196579"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "DBC News",
-          "title": "গোপালগঞ্জে যৌথবাহিনীকে ঘিরে গুলি-বোমা হামলা করে সন্ত্রাসীরা: আইজিপি | DBC NEWS",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=NfEvCd7f_Hc"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "গোপালগঞ্জে যৌথবাহিনীকে ঘিরে গুলি-বোমা হামলা করে সন্ত্রাসীরা: আইজিপি",
-          "summary": "গোপালগঞ্জে যৌথবাহিনীকে ঘিরে গুলি-বোমা হামলা করে সন্ত্রাসীরা: আইজিপি",
-          "url": "https://www.jagonews24.com/national/news/1196579"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "cc3c814a79fbb7df089e5476c33112cf"
-    },
-    {
-      "title": "যৌথবাহিনীর সঙ্গে সংঘর্ষে গোপালগঞ্জে নিহত ৯, আহত ২৫: আইজিপি - bdnews24.com",
-      "summary": "যৌথবাহিনীর সঙ্গে সংঘর্ষে গোপালগঞ্জে নিহত ৯, আহত ২৫: আইজিপি bdnews24.com",
-      "link": "https://bangla.bdnews24.com/bangladesh/gy87ze9ehy",
-      "publisherUrl": "https://bangla.bdnews24.com/bangladesh/gy87ze9ehy",
-      "publishedAt": "2027-01-02T10:14:00+00:00",
-      "source": "bdnews24.com",
-      "publisherName": "bdnews24.com",
-      "sourceEvidence": [
-        "bdnews24.com",
-        "Banglanews24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/gy87ze9ehy"
-        },
-        {
-          "name": "Banglanews24",
-          "url": "https://banglanews24.com/national/news/bd/1703625.details"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "bdnews24.com",
-          "title": "যৌথবাহিনীর সঙ্গে সংঘর্ষে গোপালগঞ্জে নিহত ৯, আহত ২৫: আইজিপি - bdnews24.com",
-          "summary": "যৌথবাহিনীর সঙ্গে সংঘর্ষে গোপালগঞ্জে নিহত ৯, আহত ২৫: আইজিপি bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/gy87ze9ehy",
-          "incidentTimeText": "সন্ধ্যা ৭টা",
-          "incidentTimeSource": "bdnews24.com",
-          "locationText": "মুকসুদপুর থানায়, যশোর, টুঙ্গিপাড়া উপজেলায়, গোপালগঞ্জ, ৭টা থেকে টুঙ্গিপাড়া উপজেলার, খালেক বাজার এলাকায়"
-        },
-        {
-          "name": "Banglanews24",
-          "title": "গোপালগঞ্জে সংঘর্ষে নিহত ৯: আইজিপি - Banglanews24",
-          "summary": "গোপালগঞ্জে সংঘর্ষে নিহত ৯: আইজিপি Banglanews24",
-          "url": "https://banglanews24.com/national/news/bd/1703625.details"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "eace44e68047d517ff0edc2b2718b11a"
-    },
-    {
-      "title": "রংপুরে আসামি ধরতে গিয়ে হামলার শিকার ৪ পুলিশ সদস্য",
-      "summary": "রংপুরে আসামি ধরতে গিয়ে হামলার শিকার ৪ পুলিশ সদস্য",
-      "link": "https://www.jagonews24.com/country/news/1196591",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1196591",
-      "publishedAt": "2027-01-02T10:13:16+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
-      "sourceEvidence": [
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1196591"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jago News 24",
-          "title": "রংপুরে আসামি ধরতে গিয়ে হামলার শিকার ৪ পুলিশ সদস্য",
-          "summary": "রংপুরে আসামি ধরতে গিয়ে হামলার শিকার ৪ পুলিশ সদস্য",
-          "url": "https://www.jagonews24.com/country/news/1196591"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "b55bdd3a66ea2fe7708c578bdfabdb5d"
     },
     {
       "title": "ভাঙ্গায় সংঘর্ষের পাঁচ দিন পর ওসি প্রত্যাহার - United News of Bangladesh",
@@ -1159,6 +1120,37 @@
       "alertEventId": "f87a4bd04e659ef4cc13d1f55100dfcb"
     },
     {
+      "title": "গোপালগঞ্জে যৌথবাহিনীকে ঘিরে গুলি-বোমা হামলা করে সন্ত্রাসীরা: আইজিপি",
+      "summary": "গোপালগঞ্জে যৌথবাহিনীকে ঘিরে গুলি-বোমা হামলা করে সন্ত্রাসীরা: আইজিপি",
+      "link": "https://www.jagonews24.com/national/news/1196579",
+      "publisherUrl": "https://www.jagonews24.com/national/news/1196579",
+      "publishedAt": "2027-01-02T09:51:16+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/national/news/1196579"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "গোপালগঞ্জে যৌথবাহিনীকে ঘিরে গুলি-বোমা হামলা করে সন্ত্রাসীরা: আইজিপি",
+          "summary": "গোপালগঞ্জে যৌথবাহিনীকে ঘিরে গুলি-বোমা হামলা করে সন্ত্রাসীরা: আইজিপি",
+          "url": "https://www.jagonews24.com/national/news/1196579"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "cc3c814a79fbb7df089e5476c33112cf"
+    },
+    {
       "title": "গোপালগঞ্জে সন্ত্রাসীরা নিজেদের মধ্যে গোলাগুলিতে আহত-নিহত হতে পারে - SAMAKAL",
       "summary": "গোপালগঞ্জে সন্ত্রাসীরা নিজেদের মধ্যে গোলাগুলিতে আহত-নিহত হতে পারে SAMAKAL",
       "link": "https://samakal.com/bangladesh/article/391588/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80%E0%A6%B0%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%97%E0%A7%8B%E0%A6%B2%E0%A6%BE%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%B9%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87",
@@ -1188,6 +1180,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "4d53233f9f151db57bb0926608a0fa84"
+    },
+    {
+      "title": "লালমনিরহাটে দুই অটোরিকশার মুখোমুখি সংঘর্ষে বৃদ্ধা নিহত, আহত ১১ - Ajker Patrika",
+      "summary": "লালমনিরহাটে দুই অটোরিকশার মুখোমুখি সংঘর্ষে বৃদ্ধা নিহত, আহত ১১ Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajplr7vqw6ot7",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajplr7vqw6ot7",
+      "publishedAt": "2027-01-02T09:40:26+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajplr7vqw6ot7"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "লালমনিরহাটে দুই অটোরিকশার মুখোমুখি সংঘর্ষে বৃদ্ধা নিহত, আহত ১১ - Ajker Patrika",
+          "summary": "লালমনিরহাটে দুই অটোরিকশার মুখোমুখি সংঘর্ষে বৃদ্ধা নিহত, আহত ১১ Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajplr7vqw6ot7"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "14ebd80e048131cfd418067d526ff3e7"
     },
     {
       "title": "ব্রাহ্মণবাড়িয়ায় দোকান বসানো নিয়ে দুই গ্রামের বাসিন্দাদের টর্চ জ্বালিয়ে সংঘর্ষ, আহত ২০",
