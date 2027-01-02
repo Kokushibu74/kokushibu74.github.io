@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2027-01-02T14:25:49.053617+00:00",
-  "updatedAt": "2027-01-02T14:25:49.053617+00:00",
+  "generatedAt": "2027-01-02T14:41:07.442545+00:00",
+  "updatedAt": "2027-01-02T14:41:07.442545+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 55,
-  "failedSourceCount": 0,
+  "healthySourceCount": 52,
+  "failedSourceCount": 3,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 35,
+  "fallbackHealthySourceCount": 32,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 35,
-  "fallbackWithItemsSourceCount": 26,
+  "fallbackOnlySourceCount": 32,
+  "fallbackWithItemsSourceCount": 23,
   "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -227,17 +227,17 @@
     {
       "name": "UNB",
       "domain": "unb.com.bd",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 20,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Risingbd",
@@ -392,17 +392,17 @@
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bhorer Kagoj",
@@ -422,17 +422,17 @@
     {
       "name": "Bonik Barta",
       "domain": "bonikbarta.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 22,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Desh Rupantor",
@@ -840,8 +840,41 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 30,
+  "candidateCount": 28,
   "alertItems": [
+    {
+      "title": "সীমান্তে ভারতীয় খাসিয়াদের গুলিতে বাংলাদেশী যুবক আহত - Daily Naya Diganta",
+      "summary": "সীমান্তে ভারতীয় খাসিয়াদের গুলিতে বাংলাদেশী যুবক আহত Daily Naya Diganta",
+      "link": "https://dailynayadiganta.com/post/country/1084152",
+      "publisherUrl": "https://dailynayadiganta.com/post/country/1084152",
+      "publishedAt": "2027-01-02T14:35:52+00:00",
+      "source": "Daily Naya Diganta",
+      "publisherName": "Daily Naya Diganta",
+      "sourceEvidence": [
+        "Daily Naya Diganta"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/country/1084152"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Daily Naya Diganta",
+          "title": "সীমান্তে ভারতীয় খাসিয়াদের গুলিতে বাংলাদেশী যুবক আহত - Daily Naya Diganta",
+          "summary": "সীমান্তে ভারতীয় খাসিয়াদের গুলিতে বাংলাদেশী যুবক আহত Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/country/1084152",
+          "incidentDateText": "শনিবার (২ জানুয়ারি)",
+          "locationText": "মোড়া মাঝেরগাঁও কুলিবস্তি গ্রামে, উত্তর রনিখাই ইউনিয়নে, নম্বর পিলারের মধ্যবর্তী এলাকায়, কোম্পানীগঞ্জ থানার"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "5ee6a02e4ced82b155263e23617eacc2"
+    },
     {
       "title": "চাঁদপুরে মোহনায় লঞ্চ দুর্ঘটনা, রক্ষা পেল জামায়াতের দেড় হাজার যাত্রী",
       "summary": "ঢাকায় বাংলাদেশ জামায়াতে ইসলামীর জাতীয় সমাবেশে যোগ দিতে চরফ্যাশন থেকে আসা নেতাকর্মীদের বহনকারী লঞ্চ দুর্ঘটনার কবলে পড়েছে। শনিবার সোহরাওয়ার্দী উদ্যানে দুপুর ২টায় জামায়াতের জাতীয় সমাবেশ শুরু হওয়ার কথা রয়েছে। জানা গেছে, চরফ্যাশন থেকে ঢাকার সদরঘাটের উদ্দেশে রওনা হওয়া ‘জাকির সম্রাট-৪’ লঞ্চটি চাঁদপুর মোহনা এলাকায় পৌঁছালে ঘন কুয়াশার কারণে একটি বাল্কহেডের সঙ্গে ধাক্কা খায়। ধাক্কায় লঞ্চটির ...",
@@ -910,24 +943,19 @@
     },
     {
       "title": "রংপুরে আসামি ধরতে গিয়ে হামলার শিকার ৪ ডিবি সদস্য | Rangpur | News | Jamuna TV",
-      "summary": "রংপুরে আসামি ধরতে গিয়ে হামলায় আহত ৪ পুলিশ সদস্য United News of Bangladesh",
+      "summary": "",
       "link": "https://www.youtube.com/watch?v=gdjiKy5Xqas",
       "publisherUrl": "https://www.youtube.com/watch?v=gdjiKy5Xqas",
       "publishedAt": "2027-01-02T13:30:12+00:00",
       "source": "Jamuna TV",
       "publisherName": "Jamuna TV",
       "sourceEvidence": [
-        "Jamuna TV",
-        "UNB"
+        "Jamuna TV"
       ],
       "sourceLinks": [
         {
           "name": "Jamuna TV · YouTube",
           "url": "https://www.youtube.com/watch?v=gdjiKy5Xqas"
-        },
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%B0%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%BF-%E0%A6%A7%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AA-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF/117085"
         }
       ],
       "category": "Bangladesh",
@@ -939,19 +967,10 @@
           "title": "রংপুরে আসামি ধরতে গিয়ে হামলার শিকার ৪ ডিবি সদস্য | Rangpur | News | Jamuna TV",
           "summary": "",
           "url": "https://www.youtube.com/watch?v=gdjiKy5Xqas"
-        },
-        {
-          "name": "UNB",
-          "title": "রংপুরে আসামি ধরতে গিয়ে হামলায় আহত ৪ পুলিশ সদস্য - United News of Bangladesh",
-          "summary": "রংপুরে আসামি ধরতে গিয়ে হামলায় আহত ৪ পুলিশ সদস্য United News of Bangladesh",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%B0%E0%A6%82%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%BF-%E0%A6%A7%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A7%AA-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF/117085",
-          "incidentDateText": "শনিবার (২ জানুয়ারি)",
-          "incidentTimeText": "ভোর ৫টার দিকে",
-          "incidentTimeSource": "UNB"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "53b8888473816c507c7330c6c870be99"
+      "corroborationCount": 1,
+      "alertEventId": "56586ee84e209efcb71707964de2f1ad"
     },
     {
       "title": "নড়াইলে বিএনপি অফিসে হামলা, টিভিসহ আসবাবপত্র ভাঙচুর",
@@ -1017,39 +1036,6 @@
       "alertEventId": "5dcd606160a65e9629bee12561f54da3"
     },
     {
-      "title": "গোপালগঞ্জে ৯ জনের মৃত্যু কার গুলিতে, এখনও স্পষ্ট নয়: আইজিপি - United News of Bangladesh",
-      "summary": "গোপালগঞ্জে ৯ জনের মৃত্যু কার গুলিতে, এখনও স্পষ্ট নয়: আইজিপি United News of Bangladesh",
-      "link": "https://unb.com.bd/bangla/category/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A7%AF-%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87,-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A6%B7%E0%A7%8D%E0%A6%9F-%E0%A6%A8%E0%A7%9F--%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A6%BF/117086",
-      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A7%AF-%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87,-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A6%B7%E0%A7%8D%E0%A6%9F-%E0%A6%A8%E0%A7%9F--%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A6%BF/117086",
-      "publishedAt": "2027-01-02T13:07:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A7%AF-%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87,-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A6%B7%E0%A7%8D%E0%A6%9F-%E0%A6%A8%E0%A7%9F--%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A6%BF/117086"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "গোপালগঞ্জে ৯ জনের মৃত্যু কার গুলিতে, এখনও স্পষ্ট নয়: আইজিপি - United News of Bangladesh",
-          "summary": "গোপালগঞ্জে ৯ জনের মৃত্যু কার গুলিতে, এখনও স্পষ্ট নয়: আইজিপি United News of Bangladesh",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A7%AF-%E0%A6%9C%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81-%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87,-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%93-%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A6%B7%E0%A7%8D%E0%A6%9F-%E0%A6%A8%E0%A7%9F--%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A6%BF%E0%A6%AA%E0%A6%BF/117086",
-          "incidentDateText": "২ জানুয়ারি ২০২৭",
-          "locationText": "মুকসুদপুর থানায়"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "2638f44df6cd76686d036bd49c368cad"
-    },
-    {
       "title": "গোপালগঞ্জে সংঘর্ষে নিহত ৯ জনের দাফন সম্পন্ন",
       "summary": "গোপালগঞ্জে সংঘর্ষে নিহত ৯ জনের দাফন সম্পন্ন",
       "link": "https://www.jagonews24.com/country/news/1196672",
@@ -1099,7 +1085,9 @@
           "name": "Banglanews24",
           "title": "গোপালগঞ্জে সংঘর্ষে নিহত ৯: আইজিপি - Banglanews24",
           "summary": "গোপালগঞ্জে সংঘর্ষে নিহত ৯: আইজিপি Banglanews24",
-          "url": "https://banglanews24.com/national/news/bd/1703625.details"
+          "url": "https://banglanews24.com/national/news/bd/1703625.details",
+          "incidentDateText": "০২ জানুয়ারি",
+          "locationText": "দাবি ইসরায়েলের ফটিকছড়ি থানায়, কিশোরগঞ্জ"
         }
       ],
       "corroborationCount": 3,
@@ -1168,37 +1156,6 @@
       "alertEventId": "5da09c6fa031d8b5a69381d231bfae56"
     },
     {
-      "title": "ভাঙ্গায় সংঘর্ষের পাঁচ দিন পর ওসি প্রত্যাহার - United News of Bangladesh",
-      "summary": "ভাঙ্গায় সংঘর্ষের পাঁচ দিন পর ওসি প্রত্যাহার United News of Bangladesh",
-      "link": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A-%E0%A6%A6%E0%A6%BF%E0%A6%A8-%E0%A6%AA%E0%A6%B0-%E0%A6%93%E0%A6%B8%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%B0/117081",
-      "publisherUrl": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A-%E0%A6%A6%E0%A6%BF%E0%A6%A8-%E0%A6%AA%E0%A6%B0-%E0%A6%93%E0%A6%B8%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%B0/117081",
-      "publishedAt": "2027-01-02T10:12:00+00:00",
-      "source": "UNB",
-      "publisherName": "UNB",
-      "sourceEvidence": [
-        "UNB"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UNB",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A-%E0%A6%A6%E0%A6%BF%E0%A6%A8-%E0%A6%AA%E0%A6%B0-%E0%A6%93%E0%A6%B8%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%B0/117081"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "UNB",
-          "title": "ভাঙ্গায় সংঘর্ষের পাঁচ দিন পর ওসি প্রত্যাহার - United News of Bangladesh",
-          "summary": "ভাঙ্গায় সংঘর্ষের পাঁচ দিন পর ওসি প্রত্যাহার United News of Bangladesh",
-          "url": "https://unb.com.bd/bangla/category/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6/%E0%A6%AD%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A-%E0%A6%A6%E0%A6%BF%E0%A6%A8-%E0%A6%AA%E0%A6%B0-%E0%A6%93%E0%A6%B8%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%B0/117081"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "cd1fe664aee19c0b5e3767db8ab80816"
-    },
-    {
       "title": "রাঙামাটিতে আগুনে পুড়ল মাদ্রাসা, ডায়াগনস্টিক সেন্টার ও রেস্তোরাঁ",
       "summary": "রাঙামাটি শহরের তবলছড়ি বাজারে অগ্নিকাণ্ডে একটি মাদ্রাসা, ডায়াগনস্টিক সেন্টার ও রেস্তোরাঁ ক্ষতিগ্রস্ত হয়েছে। শনিবার (২ জানুয়ারি) সকাল ১০টা থেকে সাড়ে ১০টার মধ্যে তাকওয়া হিফজুল কোরআন মাদ্রাসায় এ আগুনের সূত্রপাত হয়। প্রাথমিকভাবে বৈদ্যুতিক শর্টসার্কিট থেকে আগুনের সূত্রপাত হয়েছে বলে ধারণা করছে ফায়ার সার্ভিস। স্থানীয় ব্যবসায়ীদের ধারণা, এ ঘটনায় প্রায় ২০ থেকে ২৫ লাখ টাকার ক্ষয়ক্ষতি হয়েছে। […] The post রাঙামাটিতে আগুনে পুড়ল মাদ্রাসা, ডায়াগনস্টিক সেন্টার ও রেস্তোরাঁ appeared first on দৈনিক আজাদী .",
       "link": "https://dainikazadi.net/rangamati-fire/",
@@ -1261,6 +1218,37 @@
       "alertEventId": "f87a4bd04e659ef4cc13d1f55100dfcb"
     },
     {
+      "title": "গোপালগঞ্জে ৯ জন কাদের গুলিতে নিহত তা জানা যায়নি: আইজিপি - Ajker Patrika",
+      "summary": "গোপালগঞ্জে ৯ জন কাদের গুলিতে নিহত তা জানা যায়নি: আইজিপি Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/national/ajpb39ystlwh9",
+      "publisherUrl": "https://www.ajkerpatrika.com/national/ajpb39ystlwh9",
+      "publishedAt": "2027-01-02T09:54:41+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
+      "sourceEvidence": [
+        "Ajker Patrika"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/national/ajpb39ystlwh9"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Ajker Patrika",
+          "title": "গোপালগঞ্জে ৯ জন কাদের গুলিতে নিহত তা জানা যায়নি: আইজিপি - Ajker Patrika",
+          "summary": "গোপালগঞ্জে ৯ জন কাদের গুলিতে নিহত তা জানা যায়নি: আইজিপি Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/national/ajpb39ystlwh9"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "168ef73ec3f4ead7f7faebe80e480ad7"
+    },
+    {
       "title": "গোপালগঞ্জে সন্ত্রাসীরা নিজেদের মধ্যে গোলাগুলিতে আহত-নিহত হতে পারে - SAMAKAL",
       "summary": "গোপালগঞ্জে সন্ত্রাসীরা নিজেদের মধ্যে গোলাগুলিতে আহত-নিহত হতে পারে SAMAKAL",
       "link": "https://samakal.com/bangladesh/article/391588/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80%E0%A6%B0%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%97%E0%A7%8B%E0%A6%B2%E0%A6%BE%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%B9%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87",
@@ -1321,37 +1309,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "14ebd80e048131cfd418067d526ff3e7"
-    },
-    {
-      "title": "ভারতের বাজারে ধসের শঙ্কা, বিপাকে পড়বে বাংলাদেশ ক্রিকেটও! - Barta 24",
-      "summary": "ভারতের বাজারে ধসের শঙ্কা, বিপাকে পড়বে বাংলাদেশ ক্রিকেটও! Barta 24",
-      "link": "https://barta24.com/details/sports/355000",
-      "publisherUrl": "https://barta24.com/details/sports/355000",
-      "publishedAt": "2027-01-02T09:03:08+00:00",
-      "source": "Barta 24",
-      "publisherName": "Barta 24",
-      "sourceEvidence": [
-        "Barta 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Barta 24",
-          "url": "https://barta24.com/details/sports/355000"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Barta 24",
-          "title": "ভারতের বাজারে ধসের শঙ্কা, বিপাকে পড়বে বাংলাদেশ ক্রিকেটও! - Barta 24",
-          "summary": "ভারতের বাজারে ধসের শঙ্কা, বিপাকে পড়বে বাংলাদেশ ক্রিকেটও! Barta 24",
-          "url": "https://barta24.com/details/sports/355000"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "3dcc81ee46761ea0217c8aafe30be6d3"
     },
     {
       "title": "গোপালগঞ্জ থমথমে, যৌথ বাহিনীর টহল",
