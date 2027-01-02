@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2027-01-02T06:35:49.536633+00:00",
-  "updatedAt": "2027-01-02T06:35:49.536633+00:00",
+  "generatedAt": "2027-01-02T06:50:47.298012+00:00",
+  "updatedAt": "2027-01-02T06:50:47.298012+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 48,
-  "failedSourceCount": 7,
-  "directHealthySourceCount": 13,
+  "healthySourceCount": 46,
+  "failedSourceCount": 9,
+  "directHealthySourceCount": 11,
   "fallbackHealthySourceCount": 35,
-  "directFailedSourceCount": 42,
+  "directFailedSourceCount": 44,
   "fallbackOnlySourceCount": 35,
   "fallbackWithItemsSourceCount": 26,
   "fallbackZeroItemsSourceCount": 9,
@@ -257,17 +257,17 @@
     {
       "name": "Samakal",
       "domain": "samakal.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Dhaka Post",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 18,
+      "fallbackItems": 20,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -693,16 +693,16 @@
       "name": "Daily Sylhet News",
       "domain": "dailysylhetnews24.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "The read operation timed out",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 3,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Daily Purbanchal",
@@ -752,17 +752,17 @@
     {
       "name": "Channel 24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Ekattor TV YouTube",
@@ -840,7 +840,7 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 20,
+  "candidateCount": 21,
   "alertItems": [
     {
       "title": "ঢাকায় সড়ক দুর্ঘটনায় মোটরসাইকেলের ২ আরোহী নিহত, আহত ১",
@@ -1211,6 +1211,37 @@
       ],
       "corroborationCount": 3,
       "alertEventId": "9da266981c9522180e386da8c8491aba"
+    },
+    {
+      "title": "ছাতকে সংবাদকর্মীর উপর হামলা টাকা ছিনতাইয়ের অভিযোগ - dailysylhetnews24.com",
+      "summary": "ছাতকে সংবাদকর্মীর উপর হামলা টাকা ছিনতাইয়ের অভিযোগ dailysylhetnews24.com",
+      "link": "https://dailysylhetnews24.com/2027/01/01/65019/",
+      "publisherUrl": "https://dailysylhetnews24.com/2027/01/01/65019/",
+      "publishedAt": "2027-01-01T12:03:04+00:00",
+      "source": "dailysylhetnews24.com",
+      "publisherName": "dailysylhetnews24.com",
+      "sourceEvidence": [
+        "dailysylhetnews24.com"
+      ],
+      "sourceLinks": [
+        {
+          "name": "dailysylhetnews24.com",
+          "url": "https://dailysylhetnews24.com/2027/01/01/65019/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "dailysylhetnews24.com",
+          "title": "ছাতকে সংবাদকর্মীর উপর হামলা টাকা ছিনতাইয়ের অভিযোগ - dailysylhetnews24.com",
+          "summary": "ছাতকে সংবাদকর্মীর উপর হামলা টাকা ছিনতাইয়ের অভিযোগ dailysylhetnews24.com",
+          "url": "https://dailysylhetnews24.com/2027/01/01/65019/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "c8865b54bdd5d6fb06feb1e19b9b868b"
     },
     {
       "title": "‘খলনায়ক’ নিশোর চোখে প্রতিশোধের আগুন - dhakapost.com",
