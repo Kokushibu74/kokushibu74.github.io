@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2027-01-02T02:55:54.550624+00:00",
-  "updatedAt": "2027-01-02T02:55:54.550624+00:00",
+  "generatedAt": "2027-01-02T03:11:09.383931+00:00",
+  "updatedAt": "2027-01-02T03:11:09.383931+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 49,
-  "failedSourceCount": 6,
-  "directHealthySourceCount": 16,
-  "fallbackHealthySourceCount": 33,
-  "directFailedSourceCount": 39,
-  "fallbackOnlySourceCount": 33,
-  "fallbackWithItemsSourceCount": 23,
+  "healthySourceCount": 48,
+  "failedSourceCount": 7,
+  "directHealthySourceCount": 12,
+  "fallbackHealthySourceCount": 36,
+  "directFailedSourceCount": 43,
+  "fallbackOnlySourceCount": 36,
+  "fallbackWithItemsSourceCount": 26,
   "fallbackZeroItemsSourceCount": 10,
   "sourceHealth": [
     {
@@ -79,7 +79,7 @@
       "domain": "banglanews24.com",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 403",
+      "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -137,17 +137,17 @@
     {
       "name": "Dhaka Tribune",
       "domain": "dhakatribune.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "The Business Standard",
@@ -334,7 +334,7 @@
       "domain": "channel24bd.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "The read operation timed out",
+      "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 15,
+      "fallbackItems": 17,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -452,17 +452,17 @@
     {
       "name": "The Daily Ittefaq",
       "domain": "ittefaq.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Ajker Patrika",
@@ -708,16 +708,16 @@
       "name": "Daily Purbanchal",
       "domain": "purbanchal.com",
       "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
-      "fallbackStatus": "not_needed",
+      "directStatus": "failed",
+      "directError": "<urlopen error [Errno 101] Network is unreachable>",
+      "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 0,
-      "directHealthy": true,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackItems": 4,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV YouTube",
@@ -767,32 +767,32 @@
     {
       "name": "Ekattor TV YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "DBC News YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "Independent Television YouTube",
@@ -812,17 +812,17 @@
     {
       "name": "News24 YouTube",
       "domain": "youtube.com",
-      "status": "healthy",
-      "directStatus": "healthy",
-      "directError": null,
+      "status": "failed",
+      "directStatus": "failed",
+      "directError": "HTTP 503",
       "fallbackStatus": "not_needed",
       "fallbackError": null,
       "fallbackItems": 0,
-      "directHealthy": true,
+      "directHealthy": false,
       "fallbackOnly": false,
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "direct_healthy"
+      "healthClass": "failed"
     },
     {
       "name": "RTV News YouTube",
@@ -840,8 +840,133 @@
       "healthClass": "failed"
     }
   ],
-  "candidateCount": 17,
+  "candidateCount": 23,
   "alertItems": [
+    {
+      "title": "কিউবায় মার্কিন হামলার প্রতিবাদ",
+      "summary": "কিউবায় যুক্তরাষ্ট্রের সামরিক হামলা ও আধিপত্য বিস্তারের অপতৎপরতার প্রতিবাদে সমাবেশ ও বিক্ষোভ মিছিল করেছে বাংলাদেশের কমিউনিস্ট পার্টি (সিপিবি), চট্টগ্রাম জেলা। গতকাল শুক্রবার সাম্রাজ্যবাদবিরোধী সংহতি দিবস উপলক্ষে নগরীর সিনেমা প্যালেস চত্বর এ প্রতিবাদ সমাবেশের আয়োজন করা হয়। সিপিবি চট্টগ্রাম জেলার সভাপতি অশোক সাহার সভাপতিত্বে সমাবেশে বক্তব্য দেন সিপিবির সাবেক সভাপতি বীর মুক্তিযোদ্ধা মোহাম্মদ শাহ আলম, কেন্দ্রীয় […] The post কিউবায় মার্কিন হামলার প্রতিবাদ appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/%e0%a6%95%e0%a6%bf%e0%a6%89%e0%a6%ac%e0%a6%be%e0%a7%9f-%e0%a6%ae%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%95%e0%a6%bf%e0%a6%a8-%e0%a6%b9%e0%a6%be%e0%a6%ae%e0%a6%b2%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a7%8d/",
+      "publisherUrl": "https://dainikazadi.net/%e0%a6%95%e0%a6%bf%e0%a6%89%e0%a6%ac%e0%a6%be%e0%a7%9f-%e0%a6%ae%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%95%e0%a6%bf%e0%a6%a8-%e0%a6%b9%e0%a6%be%e0%a6%ae%e0%a6%b2%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a7%8d/",
+      "publishedAt": "2027-01-02T02:55:45+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/%e0%a6%95%e0%a6%bf%e0%a6%89%e0%a6%ac%e0%a6%be%e0%a7%9f-%e0%a6%ae%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%95%e0%a6%bf%e0%a6%a8-%e0%a6%b9%e0%a6%be%e0%a6%ae%e0%a6%b2%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a7%8d/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "কিউবায় মার্কিন হামলার প্রতিবাদ",
+          "summary": "কিউবায় যুক্তরাষ্ট্রের সামরিক হামলা ও আধিপত্য বিস্তারের অপতৎপরতার প্রতিবাদে সমাবেশ ও বিক্ষোভ মিছিল করেছে বাংলাদেশের কমিউনিস্ট পার্টি (সিপিবি), চট্টগ্রাম জেলা। গতকাল শুক্রবার সাম্রাজ্যবাদবিরোধী সংহতি দিবস উপলক্ষে নগরীর সিনেমা প্যালেস চত্বর এ প্রতিবাদ সমাবেশের আয়োজন করা হয়। সিপিবি চট্টগ্রাম জেলার সভাপতি অশোক সাহার সভাপতিত্বে সমাবেশে বক্তব্য দেন সিপিবির সাবেক সভাপতি বীর মুক্তিযোদ্ধা মোহাম্মদ শাহ আলম, কেন্দ্রীয় […] The post কিউবায় মার্কিন হামলার প্রতিবাদ appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/%e0%a6%95%e0%a6%bf%e0%a6%89%e0%a6%ac%e0%a6%be%e0%a7%9f-%e0%a6%ae%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%95%e0%a6%bf%e0%a6%a8-%e0%a6%b9%e0%a6%be%e0%a6%ae%e0%a6%b2%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a7%8d/"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "3629db9d4838f1782e1e5c3ec54b5a97"
+    },
+    {
+      "title": "ফটিকছড়িতে সহিংসতায় জড়িতদের ছাড় নয় : এমপি সরোয়ার",
+      "summary": "ফটিকছড়িতে সড়ক অবরোধ, থানা ভাঙচুর, পুলিশের গাড়িতে অগ্নিসংযোগ এবং বিএনপির কার্যালয়ে আগুন দেওয়ার ঘটনায় জড়িতদের কোনো ছাড় দেওয়া হবে না বলে হুঁশিয়ারি দিয়েছেন চট্টগ্রাম–২ (ফটিকছড়ি) আসনের সংসদ সদস্য সরোয়ার আলমগীর। গতকাল শুক্রবার বিকেলে কার্যক্রম নিষিদ্ধ সংগঠন আওয়ামী লীগের নৈরাজ্য ও আধিপত্যবাদের বিরুদ্ধে ফটিকছড়ি সদরে আয়োজিত এক বিশাল বিক্ষোভ মিছিল শেষে পথসভায় প্রধান অতিথির বক্তব্যে তিনি […] The post ফটিকছড়িতে সহিংসতায় জড়িতদের ছাড় নয় : এমপি সরোয়ার appeared first on দৈনিক আজাদী .",
+      "link": "https://dainikazadi.net/%e0%a6%ab%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%9b%e0%a7%9c%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%b8%e0%a6%b9%e0%a6%bf%e0%a6%82%e0%a6%b8%e0%a6%a4%e0%a6%be%e0%a7%9f-%e0%a6%9c%e0%a7%9c%e0%a6%bf%e0%a6%a4%e0%a6%a6/",
+      "publisherUrl": "https://dainikazadi.net/%e0%a6%ab%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%9b%e0%a7%9c%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%b8%e0%a6%b9%e0%a6%bf%e0%a6%82%e0%a6%b8%e0%a6%a4%e0%a6%be%e0%a7%9f-%e0%a6%9c%e0%a7%9c%e0%a6%bf%e0%a6%a4%e0%a6%a6/",
+      "publishedAt": "2027-01-02T02:53:47+00:00",
+      "source": "Dainik Azadi",
+      "publisherName": "Dainik Azadi",
+      "sourceEvidence": [
+        "Dainik Azadi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dainik Azadi",
+          "url": "https://dainikazadi.net/%e0%a6%ab%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%9b%e0%a7%9c%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%b8%e0%a6%b9%e0%a6%bf%e0%a6%82%e0%a6%b8%e0%a6%a4%e0%a6%be%e0%a7%9f-%e0%a6%9c%e0%a7%9c%e0%a6%bf%e0%a6%a4%e0%a6%a6/"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dainik Azadi",
+          "title": "ফটিকছড়িতে সহিংসতায় জড়িতদের ছাড় নয় : এমপি সরোয়ার",
+          "summary": "ফটিকছড়িতে সড়ক অবরোধ, থানা ভাঙচুর, পুলিশের গাড়িতে অগ্নিসংযোগ এবং বিএনপির কার্যালয়ে আগুন দেওয়ার ঘটনায় জড়িতদের কোনো ছাড় দেওয়া হবে না বলে হুঁশিয়ারি দিয়েছেন চট্টগ্রাম–২ (ফটিকছড়ি) আসনের সংসদ সদস্য সরোয়ার আলমগীর। গতকাল শুক্রবার বিকেলে কার্যক্রম নিষিদ্ধ সংগঠন আওয়ামী লীগের নৈরাজ্য ও আধিপত্যবাদের বিরুদ্ধে ফটিকছড়ি সদরে আয়োজিত এক বিশাল বিক্ষোভ মিছিল শেষে পথসভায় প্রধান অতিথির বক্তব্যে তিনি […] The post ফটিকছড়িতে সহিংসতায় জড়িতদের ছাড় নয় : এমপি সরোয়ার appeared first on দৈনিক আজাদী .",
+          "url": "https://dainikazadi.net/%e0%a6%ab%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%9b%e0%a7%9c%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%b8%e0%a6%b9%e0%a6%bf%e0%a6%82%e0%a6%b8%e0%a6%a4%e0%a6%be%e0%a7%9f-%e0%a6%9c%e0%a7%9c%e0%a6%bf%e0%a6%a4%e0%a6%a6/",
+          "locationText": "ফটিকছড়ি থানায়, সাহস পেয়েছে এবং থানায়, গাড়ি পুড়িয়ে এলাকায়"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "005307d4ce01c26d1987607c38cf268c"
+    },
+    {
+      "title": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ. লীগ-যৌথবাহিনী সংঘর্ষ; ১৪৪ ধারা জারি | Gopalganj | News | Jamuna TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=YZ0FfE6YAM4",
+      "publisherUrl": "https://www.youtube.com/watch?v=YZ0FfE6YAM4",
+      "publishedAt": "2027-01-02T02:51:36+00:00",
+      "source": "Jamuna TV",
+      "publisherName": "Jamuna TV",
+      "sourceEvidence": [
+        "Jamuna TV"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=YZ0FfE6YAM4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna TV",
+          "title": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আ. লীগ-যৌথবাহিনী সংঘর্ষ; ১৪৪ ধারা জারি | Gopalganj | News | Jamuna TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=YZ0FfE6YAM4"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1d35c304f63998fac4598022a3531981"
+    },
+    {
+      "title": "গোপালগঞ্জে আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৬ - Dhaka Tribune Bangla",
+      "summary": "গোপালগঞ্জে আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৬ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/116037/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/116037/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
+      "publishedAt": "2027-01-02T00:26:55+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116037/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "গোপালগঞ্জে আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৬ - Dhaka Tribune Bangla",
+          "summary": "গোপালগঞ্জে আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৬ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116037/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "439a83ec1345eaac028d0c758b2ad8b8"
+    },
     {
       "title": "Death toll rises to 6 in Gopalganj clashes, Section 144 imposed across district",
       "summary": "The death toll from the clashes between joint forces and leaders and activists of the banned Awami League and its affiliated organizations in Tungipara, Gopalganj, has risen to six. At… The post Death toll rises to 6 in Gopalganj clashes, Section 144 imposed across district appeared first on Bangla Online News Portal .",
@@ -872,6 +997,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "c3fe78d633ece331e7a1b7605e2d5e95"
+    },
+    {
+      "title": "‘সেনাবাহিনীর ওপর হামলা মানে বাংলাদেশের স্বাধীনতা ও সার্বভৌমত্বের ওপর হামলা’ - The Daily Ittefaq",
+      "summary": "‘সেনাবাহিনীর ওপর হামলা মানে বাংলাদেশের স্বাধীনতা ও সার্বভৌমত্বের ওপর হামলা’ The Daily Ittefaq",
+      "link": "https://www.ittefaq.com.bd/829368/%E2%80%98%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE-%E0%A6%93",
+      "publisherUrl": "https://www.ittefaq.com.bd/829368/%E2%80%98%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE-%E0%A6%93",
+      "publishedAt": "2027-01-01T22:19:33+00:00",
+      "source": "The Daily Ittefaq",
+      "publisherName": "The Daily Ittefaq",
+      "sourceEvidence": [
+        "The Daily Ittefaq"
+      ],
+      "sourceLinks": [
+        {
+          "name": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/829368/%E2%80%98%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE-%E0%A6%93"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "The Daily Ittefaq",
+          "title": "‘সেনাবাহিনীর ওপর হামলা মানে বাংলাদেশের স্বাধীনতা ও সার্বভৌমত্বের ওপর হামলা’ - The Daily Ittefaq",
+          "summary": "‘সেনাবাহিনীর ওপর হামলা মানে বাংলাদেশের স্বাধীনতা ও সার্বভৌমত্বের ওপর হামলা’ The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/829368/%E2%80%98%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A6%A4%E0%A6%BE-%E0%A6%93"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "374e1c7eb07a6c41cc446d9d6b70b723"
     },
     {
       "title": "গোপালগঞ্জে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষে নিহত বেড়ে ৬, হাসপাতালে ২০",
@@ -911,68 +1067,6 @@
       "alertEventId": "d255a6e8076ec279835aa9701f46fb47"
     },
     {
-      "title": "গোপালগঞ্জের টুঙ্গিপাড়ায় মাইকে ঘোষণা দিয়ে যৌথবাহিনী ওপর হামলা | DBC NEWS",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=Nh-VrQjI1gc",
-      "publisherUrl": "https://www.youtube.com/watch?v=Nh-VrQjI1gc",
-      "publishedAt": "2027-01-01T18:17:28+00:00",
-      "source": "DBC News",
-      "publisherName": "DBC News",
-      "sourceEvidence": [
-        "DBC News"
-      ],
-      "sourceLinks": [
-        {
-          "name": "DBC News · YouTube",
-          "url": "https://www.youtube.com/watch?v=Nh-VrQjI1gc"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "DBC News",
-          "title": "গোপালগঞ্জের টুঙ্গিপাড়ায় মাইকে ঘোষণা দিয়ে যৌথবাহিনী ওপর হামলা | DBC NEWS",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=Nh-VrQjI1gc"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "572c6ff487f95d5011afd1e073aa9178"
-    },
-    {
-      "title": "কুষ্টিয়ায় জমি নিয়ে বিরোধের জেরে দু'পক্ষের মধ্যে সংঘর্ষ: আহত ৩০ | Kushtia Clash | News | Jamuna TV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=LcW8Wc61CCw",
-      "publisherUrl": "https://www.youtube.com/watch?v=LcW8Wc61CCw",
-      "publishedAt": "2027-01-01T17:15:30+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
-      "sourceEvidence": [
-        "Jamuna TV"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=LcW8Wc61CCw"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Jamuna TV",
-          "title": "কুষ্টিয়ায় জমি নিয়ে বিরোধের জেরে দু'পক্ষের মধ্যে সংঘর্ষ: আহত ৩০ | Kushtia Clash | News | Jamuna TV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=LcW8Wc61CCw"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "dde720e39ea34cb519b500e51003c664"
-    },
-    {
       "title": "গরুর মাংসে চর্বি দেওয়া নিয়ে বিরোধের জেরে বিএনপির দু’পক্ষের সংঘর্ষ, আহত ৪ - dhakapost.com",
       "summary": "গরুর মাংসে চর্বি দেওয়া নিয়ে বিরোধের জেরে বিএনপির দু’পক্ষের সংঘর্ষ, আহত ৪ dhakapost.com",
       "link": "https://www.dhakapost.com/country/509731",
@@ -1004,6 +1098,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "eabb0b5232c9f7837bd97c2e6c8c3e29"
+    },
+    {
+      "title": "টুঙ্গিপাড়ায় আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষ - Dhaka Tribune Bangla",
+      "summary": "টুঙ্গিপাড়ায় আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/116035/%E0%A6%9F%E0%A7%81%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/116035/%E0%A6%9F%E0%A7%81%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7",
+      "publishedAt": "2027-01-01T16:20:00+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116035/%E0%A6%9F%E0%A7%81%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "টুঙ্গিপাড়ায় আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষ - Dhaka Tribune Bangla",
+          "summary": "টুঙ্গিপাড়ায় আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116035/%E0%A6%9F%E0%A7%81%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "ff96782340b3acda64b3815ac73a1440"
     },
     {
       "title": "গোপালগঞ্জে যৌথবাহিনীর সঙ্গে আ’লীগের সংঘর্ষে নিহত ১, গুলিবিদ্ধ ৫",
@@ -1061,8 +1186,7 @@
           "name": "dhakapost.com",
           "title": "কাশ্মিরে তুষারধসে যোগাযোগ বিচ্ছিন্ন, চার দিন খবর পায়নি বাইরের বিশ্ব - dhakapost.com",
           "summary": "কাশ্মিরে তুষারধসে যোগাযোগ বিচ্ছিন্ন, চার দিন খবর পায়নি বাইরের বিশ্ব dhakapost.com",
-          "url": "https://www.dhakapost.com/international/509727",
-          "incidentDateText": "২৯ ডিসেম্বর"
+          "url": "https://www.dhakapost.com/international/509727"
         }
       ],
       "corroborationCount": 1,
@@ -1093,9 +1217,7 @@
           "name": "Chattogram News",
           "title": "বছরের প্রথম দিনে জেলেপল্লির ক্ষতিগ্রস্তদের পাশে ডিসি জাহিদ",
           "summary": "নতুন বছরের প্রথম দিনে চট্টগ্রাম নগরের রাসমণি ঘাটে অগ্নিকাণ্ডে ক্ষতিগ্রস্ত ৫০টি পরিবারকে আর্থিক সহায়তা ও ৩০০ জেলেকে কম্বল দিয়েছে জেলা প্রশাসন। এ ছাড়া জেলেপল্লির শিশুদের হাতে নতুন বছরের উপহার হিসেবে চকলেট তুলে দিয়েছেন জেলা প্রশাসক মোহাম্মদ জাহিদুল ইসলাম মিঞা। আজ শুক্রবার নগরের ৩৯ নম্বর দক্ষিণ হালিশহর ওয়ার্ডের রাসমণি ঘাট বেড়িবাঁধ এলাকায় আয়োজিত অনুষ্ঠানে জেলা প্রশাসক […] The post বছরের প্রথম দিনে জেলেপল্লির ক্ষতিগ্রস্তদের পাশে ডিসি জাহিদ appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/163437",
-          "incidentDateText": "১৬ নভেম্বর",
-          "locationText": "চট্টগ্রামের সীতাকুণ্ড উপজেলার, চট্টগ্রাম"
+          "url": "https://chattogramnews.com/archives/163437"
         }
       ],
       "corroborationCount": 1,
@@ -1126,11 +1248,7 @@
           "name": "Chattogram News",
           "title": "চট্টগ্রামে ডিসি পার্কে নাগরদোলা ভেঙে ৮ নারীসহ আহত ১২",
           "summary": "চট্টগ্রামের সীতাকুণ্ড উপজেলার ফৌজদারহাটে ডিসি পার্কে একটি নাগরদোলা ভেঙে পড়ে ৮ নারীসহ অন্তত ১২ জন আহত হয়েছেন। শুক্রবার (১ জানুয়ারি) বিকেল ৩টা থেকে সাড়ে ৩টার দিকে এ দুর্ঘটনা ঘটে। আহত ব্যক্তিদের চট্টগ্রাম মেডিকেল কলেজ (চমেক) হাসপাতালে ভর্তি করা হয়েছে। তবে তাৎক্ষণিকভাবে তাদের পরিচয় জানা যায়নি। ফৌজদারহাট পুলিশ ফাঁড়ির এএসআই মো. রেজাউল জানান, শুক্রবার বিকাল সাড়ে […] The post চট্টগ্রামে ডিসি পার্কে নাগরদোলা ভেঙে ৮ নারীসহ আহত ১২ appeared first on চট্টগ্রাম নিউজ .",
-          "url": "https://chattogramnews.com/archives/163424",
-          "incidentDateText": "শুক্রবার (১ জানুয়ারি)",
-          "incidentTimeText": "বিকেল ৩টা",
-          "incidentTimeSource": "Chattogram News",
-          "locationText": "চট্টগ্রামের সীতাকুণ্ড উপজেলার, চট্টগ্রাম, খবর পেয়ে সীতাকুণ্ডের উপজেলা"
+          "url": "https://chattogramnews.com/archives/163424"
         }
       ],
       "corroborationCount": 1,
@@ -1272,6 +1390,68 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "5773f4743698df5266ee4d65597b016f"
+    },
+    {
+      "title": "কুমিল্লায় ওরসে নাচ-গানকে কেন্দ্র করে সংঘর্ষে যুবক নিহত - Dhaka Tribune Bangla",
+      "summary": "কুমিল্লায় ওরসে নাচ-গানকে কেন্দ্র করে সংঘর্ষে যুবক নিহত Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/116006/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%93%E0%A6%B0%E0%A6%B8%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%9A-%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/116006/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%93%E0%A6%B0%E0%A6%B8%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%9A-%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95",
+      "publishedAt": "2027-01-01T08:36:35+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116006/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%93%E0%A6%B0%E0%A6%B8%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%9A-%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "কুমিল্লায় ওরসে নাচ-গানকে কেন্দ্র করে সংঘর্ষে যুবক নিহত - Dhaka Tribune Bangla",
+          "summary": "কুমিল্লায় ওরসে নাচ-গানকে কেন্দ্র করে সংঘর্ষে যুবক নিহত Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116006/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%93%E0%A6%B0%E0%A6%B8%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%9A-%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "f72447746ea71715c9a454c393ebd37f"
+    },
+    {
+      "title": "মেহেরপুরে ভয়াবহ অগ্নিকাণ্ডে পুড়লো ১৪ দোকান - Dhaka Tribune Bangla",
+      "summary": "মেহেরপুরে ভয়াবহ অগ্নিকাণ্ডে পুড়লো ১৪ দোকান Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/116003/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%AA-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/116003/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%AA-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8",
+      "publishedAt": "2027-01-01T07:13:37+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116003/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%AA-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "মেহেরপুরে ভয়াবহ অগ্নিকাণ্ডে পুড়লো ১৪ দোকান - Dhaka Tribune Bangla",
+          "summary": "মেহেরপুরে ভয়াবহ অগ্নিকাণ্ডে পুড়লো ১৪ দোকান Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116003/%E0%A6%AE%E0%A7%87%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87-%E0%A6%AD%E0%A7%9F%E0%A6%BE%E0%A6%AC%E0%A6%B9-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A7%A7%E0%A7%AA-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "7d85bd22e429b1c79667b14366aaaff6"
     }
   ]
 }
