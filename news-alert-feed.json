@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2027-01-02T09:35:47.109126+00:00",
-  "updatedAt": "2027-01-02T09:35:47.109126+00:00",
+  "generatedAt": "2027-01-02T09:50:59.579017+00:00",
+  "updatedAt": "2027-01-02T09:50:59.579017+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 52,
-  "failedSourceCount": 3,
+  "healthySourceCount": 53,
+  "failedSourceCount": 2,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 32,
+  "fallbackHealthySourceCount": 33,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 32,
-  "fallbackWithItemsSourceCount": 23,
+  "fallbackOnlySourceCount": 33,
+  "fallbackWithItemsSourceCount": 24,
   "fallbackZeroItemsSourceCount": 9,
   "sourceHealth": [
     {
@@ -77,32 +77,32 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jugantor",
       "domain": "jugantor.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Kaler Kantho",
@@ -137,17 +137,17 @@
     {
       "name": "Dhaka Tribune",
       "domain": "dhakatribune.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
       "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
       "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "The Business Standard",
@@ -334,7 +334,7 @@
       "domain": "channel24bd.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "The read operation timed out",
+      "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 30,
@@ -352,7 +352,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackItems": 28,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -377,32 +377,32 @@
     {
       "name": "Daily Inqilab",
       "domain": "dailyinqilab.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Barta24",
       "domain": "barta24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "syntax error: line 1, column 0",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Bhorer Kagoj",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 17,
+      "fallbackItems": 16,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -840,14 +840,45 @@
       "healthClass": "direct_healthy"
     }
   ],
-  "candidateCount": 24,
+  "candidateCount": 29,
   "alertItems": [
     {
-      "title": "সংঘর্ষ ঠেকাতে গিয়ে প্রাণ গেল একজনের",
-      "summary": "মাগুরা সদর উপজেলায় জমির মাটি কাটা নিয়ে বিরোধের জেরে দুই পক্ষের সংঘর্ষে তৈয়ব বিশ্বাস (৫৫) নামে এক ব্যক্তি নিহত হয়েছেন। স্বজনদের দাবি...",
-      "link": "https://www.jagonews24.com/country/news/1196555",
-      "publisherUrl": "https://www.jagonews24.com/country/news/1196555",
-      "publishedAt": "2027-01-02T09:07:24+00:00",
+      "title": "গোপালগঞ্জে সন্ত্রাসীরা নিজেদের মধ্যে গোলাগুলিতে আহত-নিহত হতে পারে - SAMAKAL",
+      "summary": "গোপালগঞ্জে সন্ত্রাসীরা নিজেদের মধ্যে গোলাগুলিতে আহত-নিহত হতে পারে SAMAKAL",
+      "link": "https://samakal.com/bangladesh/article/391588/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80%E0%A6%B0%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%97%E0%A7%8B%E0%A6%B2%E0%A6%BE%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%B9%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87",
+      "publisherUrl": "https://samakal.com/bangladesh/article/391588/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80%E0%A6%B0%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%97%E0%A7%8B%E0%A6%B2%E0%A6%BE%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%B9%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87",
+      "publishedAt": "2027-01-02T09:42:40+00:00",
+      "source": "SAMAKAL",
+      "publisherName": "SAMAKAL",
+      "sourceEvidence": [
+        "SAMAKAL"
+      ],
+      "sourceLinks": [
+        {
+          "name": "SAMAKAL",
+          "url": "https://samakal.com/bangladesh/article/391588/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80%E0%A6%B0%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%97%E0%A7%8B%E0%A6%B2%E0%A6%BE%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%B9%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "SAMAKAL",
+          "title": "গোপালগঞ্জে সন্ত্রাসীরা নিজেদের মধ্যে গোলাগুলিতে আহত-নিহত হতে পারে - SAMAKAL",
+          "summary": "গোপালগঞ্জে সন্ত্রাসীরা নিজেদের মধ্যে গোলাগুলিতে আহত-নিহত হতে পারে SAMAKAL",
+          "url": "https://samakal.com/bangladesh/article/391588/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%80%E0%A6%B0%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%9C%E0%A7%87%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%97%E0%A7%8B%E0%A6%B2%E0%A6%BE%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%B9%E0%A6%A4-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%B9%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "4d53233f9f151db57bb0926608a0fa84"
+    },
+    {
+      "title": "গোপালগঞ্জে যৌথ বাহিনীর গুলিবর্ষণের ভিডিও এআই দিয়ে তৈরি: আইজিপি",
+      "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় সংঘর্ষের ঘটনায় সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়া বেশির ভাগ ভিডিওতে কৃত্রিম বুদ্ধিমত্তা (এআই) ব্যবহার করে নতুন করে গুলির শব্দ, কণ্ঠস্বর, ধোঁয়া ও গুলির আগুন সংযোজন করা হয়েছে বলে দাবি করেছেন পুলিশ মহাপরিদর্শক...",
+      "link": "https://www.jagonews24.com/national/news/1196569",
+      "publisherUrl": "https://www.jagonews24.com/national/news/1196569",
+      "publishedAt": "2027-01-02T09:42:19+00:00",
       "source": "Jago News 24",
       "publisherName": "Jago News 24",
       "sourceEvidence": [
@@ -856,7 +887,7 @@
       "sourceLinks": [
         {
           "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1196555"
+          "url": "https://www.jagonews24.com/national/news/1196569"
         }
       ],
       "category": "Bangladesh",
@@ -865,29 +896,35 @@
       "sourceStories": [
         {
           "name": "Jago News 24",
-          "title": "সংঘর্ষ ঠেকাতে গিয়ে প্রাণ গেল একজনের",
-          "summary": "মাগুরা সদর উপজেলায় জমির মাটি কাটা নিয়ে বিরোধের জেরে দুই পক্ষের সংঘর্ষে তৈয়ব বিশ্বাস (৫৫) নামে এক ব্যক্তি নিহত হয়েছেন। স্বজনদের দাবি...",
-          "url": "https://www.jagonews24.com/country/news/1196555"
+          "title": "গোপালগঞ্জে যৌথ বাহিনীর গুলিবর্ষণের ভিডিও এআই দিয়ে তৈরি: আইজিপি",
+          "summary": "গোপালগঞ্জের টুঙ্গিপাড়ায় সংঘর্ষের ঘটনায় সামাজিক যোগাযোগমাধ্যমে ছড়িয়ে পড়া বেশির ভাগ ভিডিওতে কৃত্রিম বুদ্ধিমত্তা (এআই) ব্যবহার করে নতুন করে গুলির শব্দ, কণ্ঠস্বর, ধোঁয়া ও গুলির আগুন সংযোজন করা হয়েছে বলে দাবি করেছেন পুলিশ মহাপরিদর্শক...",
+          "url": "https://www.jagonews24.com/national/news/1196569"
+        },
+        {
+          "name": "Jago News 24",
+          "title": "গোপালগঞ্জে হামলাকারীদের কেউ কেউ নিজেদের গুলিতে নিহত হয়ে থাকতে পারেন",
+          "summary": "গোপালগঞ্জে হামলাকারীদের কেউ কেউ নিজেদের গুলিতে নিহত হয়ে থাকতে পারেন",
+          "url": "https://www.jagonews24.com/national/news/1196513"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "2d2563dda05da73043f52c99a93c4bea"
+      "alertEventId": "5e40520bfc42acf0917bc4bb9dc1b9b5"
     },
     {
-      "title": "ভারতের বাজারে ধসের শঙ্কা, বিপাকে পড়বে বাংলাদেশ ক্রিকেটও! - Barta 24",
-      "summary": "ভারতের বাজারে ধসের শঙ্কা, বিপাকে পড়বে বাংলাদেশ ক্রিকেটও! Barta 24",
-      "link": "https://barta24.com/details/sports/355000",
-      "publisherUrl": "https://barta24.com/details/sports/355000",
-      "publishedAt": "2027-01-02T09:03:08+00:00",
-      "source": "Barta 24",
-      "publisherName": "Barta 24",
+      "title": "লালমনিরহাটে দুই অটোরিকশার মুখোমুখি সংঘর্ষে বৃদ্ধা নিহত, আহত ১১ - Ajker Patrika",
+      "summary": "লালমনিরহাটে দুই অটোরিকশার মুখোমুখি সংঘর্ষে বৃদ্ধা নিহত, আহত ১১ Ajker Patrika",
+      "link": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajplr7vqw6ot7",
+      "publisherUrl": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajplr7vqw6ot7",
+      "publishedAt": "2027-01-02T09:40:26+00:00",
+      "source": "Ajker Patrika",
+      "publisherName": "Ajker Patrika",
       "sourceEvidence": [
-        "Barta 24"
+        "Ajker Patrika"
       ],
       "sourceLinks": [
         {
-          "name": "Barta 24",
-          "url": "https://barta24.com/details/sports/355000"
+          "name": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajplr7vqw6ot7"
         }
       ],
       "category": "Bangladesh",
@@ -895,30 +932,32 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Barta 24",
-          "title": "ভারতের বাজারে ধসের শঙ্কা, বিপাকে পড়বে বাংলাদেশ ক্রিকেটও! - Barta 24",
-          "summary": "ভারতের বাজারে ধসের শঙ্কা, বিপাকে পড়বে বাংলাদেশ ক্রিকেটও! Barta 24",
-          "url": "https://barta24.com/details/sports/355000"
+          "name": "Ajker Patrika",
+          "title": "লালমনিরহাটে দুই অটোরিকশার মুখোমুখি সংঘর্ষে বৃদ্ধা নিহত, আহত ১১ - Ajker Patrika",
+          "summary": "লালমনিরহাটে দুই অটোরিকশার মুখোমুখি সংঘর্ষে বৃদ্ধা নিহত, আহত ১১ Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/bangladesh/lalmonirhat/ajplr7vqw6ot7",
+          "incidentDateText": "০২ জানুয়ারি ২০২৭",
+          "locationText": "কাকিনা সড়কের কালীগঞ্জ উপজেলার, রংপুর, কাকিনা ইউনিয়নের মিলন বাজার, রুদ্রেশ্বর গ্রামে, উদ্ধার করে কালীগঞ্জ উপজেলা, কালীগঞ্জ থানার"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "3dcc81ee46761ea0217c8aafe30be6d3"
+      "alertEventId": "14ebd80e048131cfd418067d526ff3e7"
     },
     {
-      "title": "মাগুরায় আধিপত্য বিস্তারকে কেন্দ্র করে দু'পক্ষের সংঘর্ষে নিহত ১, আহত ১০ | Magura | Clash | JamunaTV",
-      "summary": "",
-      "link": "https://www.youtube.com/watch?v=ghIwHalECto",
-      "publisherUrl": "https://www.youtube.com/watch?v=ghIwHalECto",
-      "publishedAt": "2027-01-02T08:44:57+00:00",
-      "source": "Jamuna TV",
-      "publisherName": "Jamuna TV",
+      "title": "ব্রাহ্মণবাড়িয়ায় দোকান বসানো নিয়ে দুই গ্রামের বাসিন্দাদের টর্চ জ্বালিয়ে সংঘর্ষ, আহত ২০",
+      "summary": "ব্রাহ্মণবাড়িয়ার সরাইলে মেলার বাইরে দোকান বসানোকে কেন্দ্র করে দুই গ্রামের বাসিন্দাদের মধ্যে সংঘর্ষে অন্তত ২০ জন আহত হয়েছেন। গতকাল শুক্রবার সন্ধ্যায় উপজেলার কুট্টাপাড়া গ্রামের পূর্বপাড়া ও পশ্চিমপাড়ার লোকজনের মধ্যে প্রায় এক ঘণ্টা এই সংঘর্ষ চলেছে।",
+      "link": "https://www.prothomalo.com/bangladesh/district/o3j9ct98mk",
+      "publisherUrl": "https://www.prothomalo.com/bangladesh/district/o3j9ct98mk",
+      "publishedAt": "2027-01-02T09:26:09+00:00",
+      "source": "Prothom Alo",
+      "publisherName": "Prothom Alo",
       "sourceEvidence": [
-        "Jamuna TV"
+        "Prothom Alo"
       ],
       "sourceLinks": [
         {
-          "name": "Jamuna TV · YouTube",
-          "url": "https://www.youtube.com/watch?v=ghIwHalECto"
+          "name": "Prothom Alo",
+          "url": "https://www.prothomalo.com/bangladesh/district/o3j9ct98mk"
         }
       ],
       "category": "Bangladesh",
@@ -926,14 +965,18 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Jamuna TV",
-          "title": "মাগুরায় আধিপত্য বিস্তারকে কেন্দ্র করে দু'পক্ষের সংঘর্ষে নিহত ১, আহত ১০ | Magura | Clash | JamunaTV",
-          "summary": "",
-          "url": "https://www.youtube.com/watch?v=ghIwHalECto"
+          "name": "Prothom Alo",
+          "title": "ব্রাহ্মণবাড়িয়ায় দোকান বসানো নিয়ে দুই গ্রামের বাসিন্দাদের টর্চ জ্বালিয়ে সংঘর্ষ, আহত ২০",
+          "summary": "ব্রাহ্মণবাড়িয়ার সরাইলে মেলার বাইরে দোকান বসানোকে কেন্দ্র করে দুই গ্রামের বাসিন্দাদের মধ্যে সংঘর্ষে অন্তত ২০ জন আহত হয়েছেন। গতকাল শুক্রবার সন্ধ্যায় উপজেলার কুট্টাপাড়া গ্রামের পূর্বপাড়া ও পশ্চিমপাড়ার লোকজনের মধ্যে প্রায় এক ঘণ্টা এই সংঘর্ষ চলেছে।",
+          "url": "https://www.prothomalo.com/bangladesh/district/o3j9ct98mk",
+          "incidentDateText": "০২ জানুয়ারি ২০২৭",
+          "incidentTimeText": "আজ সকালে",
+          "incidentTimeSource": "Prothom Alo",
+          "locationText": "কুট্টাপাড়া গ্রামে, সাতটা পর্যন্ত সরাইল উপজেলার"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "9c935bf4333f513c4ff5df5369ba3bc0"
+      "alertEventId": "9a1693617894a5bfd88bc2f4e14cf1b7"
     },
     {
       "title": "সিলেটে ভারতীয় খাসিয়াদের গুলিতে বাংলাদেশি আহত",
@@ -996,48 +1039,6 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "3e87b736526db11e4297be8f42852edc"
-    },
-    {
-      "title": "ভোলার লালমোহনে দুই গ্রুপের সংঘর্ষে আহত ১০ #Bhola #Lalmohon #ClashNews",
-      "summary": "ভোলায় আধিপত্য নিয়ে বিএনপির দুই গ্রুপের সংঘর্ষ: আহত ১০",
-      "link": "https://www.youtube.com/shorts/kgh2RLr8aCQ",
-      "publisherUrl": "https://www.youtube.com/shorts/kgh2RLr8aCQ",
-      "publishedAt": "2027-01-02T07:56:26+00:00",
-      "source": "RTV News",
-      "publisherName": "RTV News",
-      "sourceEvidence": [
-        "RTV News",
-        "Jago News 24"
-      ],
-      "sourceLinks": [
-        {
-          "name": "RTV News · YouTube",
-          "url": "https://www.youtube.com/shorts/kgh2RLr8aCQ"
-        },
-        {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/country/news/1196523"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "RTV News",
-          "title": "ভোলার লালমোহনে দুই গ্রুপের সংঘর্ষে আহত ১০ #Bhola #Lalmohon #ClashNews",
-          "summary": "",
-          "url": "https://www.youtube.com/shorts/kgh2RLr8aCQ"
-        },
-        {
-          "name": "Jago News 24",
-          "title": "ভোলায় আধিপত্য নিয়ে বিএনপির দুই গ্রুপের সংঘর্ষ: আহত ১০",
-          "summary": "ভোলায় আধিপত্য নিয়ে বিএনপির দুই গ্রুপের সংঘর্ষ: আহত ১০",
-          "url": "https://www.jagonews24.com/country/news/1196523"
-        }
-      ],
-      "corroborationCount": 2,
-      "alertEventId": "107bef29ce160053f02b982003032371"
     },
     {
       "title": "গোপালগঞ্জে সংঘর্ষ-গুলি, নিহত ৬, অনির্দিষ্টকালের জন্য ১৪৪ ধারা জারি",
@@ -1113,6 +1114,37 @@
       "alertEventId": "cda61410e37460d69237fd279e512a4d"
     },
     {
+      "title": "ভোলায় আধিপত্য নিয়ে বিএনপির দুই গ্রুপের সংঘর্ষ: আহত ১০",
+      "summary": "ভোলায় আধিপত্য নিয়ে বিএনপির দুই গ্রুপের সংঘর্ষ: আহত ১০",
+      "link": "https://www.jagonews24.com/country/news/1196523",
+      "publisherUrl": "https://www.jagonews24.com/country/news/1196523",
+      "publishedAt": "2027-01-02T07:44:59+00:00",
+      "source": "Jago News 24",
+      "publisherName": "Jago News 24",
+      "sourceEvidence": [
+        "Jago News 24"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jago News 24",
+          "url": "https://www.jagonews24.com/country/news/1196523"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jago News 24",
+          "title": "ভোলায় আধিপত্য নিয়ে বিএনপির দুই গ্রুপের সংঘর্ষ: আহত ১০",
+          "summary": "ভোলায় আধিপত্য নিয়ে বিএনপির দুই গ্রুপের সংঘর্ষ: আহত ১০",
+          "url": "https://www.jagonews24.com/country/news/1196523"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "107bef29ce160053f02b982003032371"
+    },
+    {
       "title": "গোপালগঞ্জে সন্ত্রাসীরা অতিরিক্ত বলপ্রয়োগ করেছে, আইনশৃঙ্খলা বাহিনীর বলপ্রয়োগ যথাযথ: স্বরাষ্ট্রমন্ত্রী",
       "summary": "স্বরাষ্ট্রমন্ত্রী বলেন, রাতের অন্ধকারে সন্ত্রাসীদের নিজেদের মধ্যে গোলাগুলিতে কেউ কেউ আহত বা নিহত হয়ে থাকতে পারেন। প্রকৃত তথ্য সংগৃহীত হচ্ছে।",
       "link": "https://www.prothomalo.com/bangladesh/zxrj3has93",
@@ -1144,20 +1176,20 @@
       "alertEventId": "ec2105158cd5f06a53c470a07519e8d5"
     },
     {
-      "title": "গোপালগঞ্জে হামলাকারীদের কেউ কেউ নিজেদের গুলিতে নিহত হয়ে থাকতে পারেন",
-      "summary": "গোপালগঞ্জে হামলাকারীদের কেউ কেউ নিজেদের গুলিতে নিহত হয়ে থাকতে পারেন",
-      "link": "https://www.jagonews24.com/national/news/1196513",
-      "publisherUrl": "https://www.jagonews24.com/national/news/1196513",
-      "publishedAt": "2027-01-02T07:20:46+00:00",
-      "source": "Jago News 24",
-      "publisherName": "Jago News 24",
+      "title": "সেনাবাহিনীর ওপর হামলা বাংলাদেশের সার্বভৌমত্বের ওপর আঘাত: মাহদী আমিন - Jugantor",
+      "summary": "সেনাবাহিনীর ওপর হামলা বাংলাদেশের সার্বভৌমত্বের ওপর আঘাত: মাহদী আমিন Jugantor",
+      "link": "https://www.jugantor.com/national/1207765",
+      "publisherUrl": "https://www.jugantor.com/national/1207765",
+      "publishedAt": "2027-01-02T06:53:10+00:00",
+      "source": "Jugantor",
+      "publisherName": "Jugantor",
       "sourceEvidence": [
-        "Jago News 24"
+        "Jugantor"
       ],
       "sourceLinks": [
         {
-          "name": "Jago News 24",
-          "url": "https://www.jagonews24.com/national/news/1196513"
+          "name": "Jugantor",
+          "url": "https://www.jugantor.com/national/1207765"
         }
       ],
       "category": "Bangladesh",
@@ -1165,14 +1197,76 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Jago News 24",
-          "title": "গোপালগঞ্জে হামলাকারীদের কেউ কেউ নিজেদের গুলিতে নিহত হয়ে থাকতে পারেন",
-          "summary": "গোপালগঞ্জে হামলাকারীদের কেউ কেউ নিজেদের গুলিতে নিহত হয়ে থাকতে পারেন",
-          "url": "https://www.jagonews24.com/national/news/1196513"
+          "name": "Jugantor",
+          "title": "সেনাবাহিনীর ওপর হামলা বাংলাদেশের সার্বভৌমত্বের ওপর আঘাত: মাহদী আমিন - Jugantor",
+          "summary": "সেনাবাহিনীর ওপর হামলা বাংলাদেশের সার্বভৌমত্বের ওপর আঘাত: মাহদী আমিন Jugantor",
+          "url": "https://www.jugantor.com/national/1207765"
         }
       ],
       "corroborationCount": 1,
-      "alertEventId": "5e40520bfc42acf0917bc4bb9dc1b9b5"
+      "alertEventId": "5ac08037b212bd562f431ca8de669bf7"
+    },
+    {
+      "title": "ব্রাহ্মণবাড়িয়ায় মেলায় দোকান দেওয়া নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১০ - Dhaka Tribune Bangla",
+      "summary": "ব্রাহ্মণবাড়িয়ায় মেলায় দোকান দেওয়া নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১০ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/116043/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/116043/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0",
+      "publishedAt": "2027-01-02T03:51:00+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116043/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "ব্রাহ্মণবাড়িয়ায় মেলায় দোকান দেওয়া নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১০ - Dhaka Tribune Bangla",
+          "summary": "ব্রাহ্মণবাড়িয়ায় মেলায় দোকান দেওয়া নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১০ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116043/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "8cad41545aa5e1c2c9d772240635b03e"
+    },
+    {
+      "title": "গোপালগঞ্জে আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৬ - Dhaka Tribune Bangla",
+      "summary": "গোপালগঞ্জে আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৬ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/116037/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/116037/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4",
+      "publishedAt": "2027-01-02T00:26:55+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116037/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "গোপালগঞ্জে আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৬ - Dhaka Tribune Bangla",
+          "summary": "গোপালগঞ্জে আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৬ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116037/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "439a83ec1345eaac028d0c758b2ad8b8"
     },
     {
       "title": "Death toll rises to 6 in Gopalganj clashes, Section 144 imposed across district",
@@ -1235,6 +1329,74 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "374e1c7eb07a6c41cc446d9d6b70b723"
+    },
+    {
+      "title": "গোপালগঞ্জে সংঘর্ষ গুলি, নিহত ৬ - কালের কণ্ঠ",
+      "summary": "গোপালগঞ্জে সংঘর্ষ গুলি, নিহত ৬ কালের কণ্ঠ",
+      "link": "https://www.kalerkantho.com/print-edition/first-page/2027/01/02/1787503",
+      "publisherUrl": "https://www.kalerkantho.com/print-edition/first-page/2027/01/02/1787503",
+      "publishedAt": "2027-01-01T18:00:00+00:00",
+      "source": "কালের কণ্ঠ",
+      "publisherName": "কালের কণ্ঠ",
+      "sourceEvidence": [
+        "কালের কণ্ঠ"
+      ],
+      "sourceLinks": [
+        {
+          "name": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/print-edition/first-page/2027/01/02/1787503"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "কালের কণ্ঠ",
+          "title": "গোপালগঞ্জে সংঘর্ষ গুলি, নিহত ৬ - কালের কণ্ঠ",
+          "summary": "গোপালগঞ্জে সংঘর্ষ গুলি, নিহত ৬ কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/print-edition/first-page/2027/01/02/1787503"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "1a52f906b917ef4788b4e21a2a8f8a9e"
+    },
+    {
+      "title": "টুঙ্গিপাড়ায় আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত ১ - Dhaka Tribune Bangla",
+      "summary": "টুঙ্গিপাড়ায় আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত ১ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/116036/%E0%A6%9F%E0%A7%81%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/116036/%E0%A6%9F%E0%A7%81%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7",
+      "publishedAt": "2027-01-01T16:59:50+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116036/%E0%A6%9F%E0%A7%81%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "টুঙ্গিপাড়ায় আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত ১ - Dhaka Tribune Bangla",
+          "summary": "টুঙ্গিপাড়ায় আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত ১ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116036/%E0%A6%9F%E0%A7%81%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%A7"
+        },
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "টুঙ্গিপাড়ায় আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষ - Dhaka Tribune Bangla",
+          "summary": "টুঙ্গিপাড়ায় আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116035/%E0%A6%9F%E0%A7%81%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%93-%E0%A6%AF%E0%A7%8C%E0%A6%A5%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "ff96782340b3acda64b3815ac73a1440"
     },
     {
       "title": "কাশ্মিরে তুষারধসে যোগাযোগ বিচ্ছিন্ন, চার দিন খবর পায়নি বাইরের বিশ্ব - dhakapost.com",
@@ -1454,37 +1616,6 @@
       ],
       "corroborationCount": 2,
       "alertEventId": "b31326bceb8bb2b0d1b5417c0ab0bc85"
-    },
-    {
-      "title": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের - Daily Naya Diganta",
-      "summary": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের Daily Naya Diganta",
-      "link": "https://dailynayadiganta.com/post/national/1083787",
-      "publisherUrl": "https://dailynayadiganta.com/post/national/1083787",
-      "publishedAt": "2027-01-01T09:41:40+00:00",
-      "source": "Daily Naya Diganta",
-      "publisherName": "Daily Naya Diganta",
-      "sourceEvidence": [
-        "Daily Naya Diganta"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/national/1083787"
-        }
-      ],
-      "category": "Bangladesh",
-      "alertScope": "bangladesh",
-      "isBreaking": true,
-      "sourceStories": [
-        {
-          "name": "Daily Naya Diganta",
-          "title": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের - Daily Naya Diganta",
-          "summary": "সৌদিতে হামলার ঘটনা লাইভের পর নিখোঁজ, অবশেষে সন্ধান মিলল সেই বাংলাদেশী আলেমের Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/national/1083787"
-        }
-      ],
-      "corroborationCount": 1,
-      "alertEventId": "5773f4743698df5266ee4d65597b016f"
     }
   ]
 }
