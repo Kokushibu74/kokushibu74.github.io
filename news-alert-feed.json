@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "scope": "bangladesh",
-  "generatedAt": "2027-01-02T10:05:54.147050+00:00",
-  "updatedAt": "2027-01-02T10:05:54.147050+00:00",
+  "generatedAt": "2027-01-02T10:20:52.992948+00:00",
+  "updatedAt": "2027-01-02T10:20:52.992948+00:00",
   "collector": "publisher-rss+google-news-fallback",
   "sourceCount": 55,
-  "healthySourceCount": 48,
-  "failedSourceCount": 7,
+  "healthySourceCount": 50,
+  "failedSourceCount": 5,
   "directHealthySourceCount": 20,
-  "fallbackHealthySourceCount": 28,
+  "fallbackHealthySourceCount": 30,
   "directFailedSourceCount": 35,
-  "fallbackOnlySourceCount": 28,
+  "fallbackOnlySourceCount": 30,
   "fallbackWithItemsSourceCount": 24,
-  "fallbackZeroItemsSourceCount": 4,
+  "fallbackZeroItemsSourceCount": 6,
   "sourceHealth": [
     {
       "name": "The Daily Star",
@@ -77,17 +77,17 @@
     {
       "name": "Banglanews24",
       "domain": "banglanews24.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
-      "fallbackItems": 30,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
+      "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
-      "fallbackWithItems": true,
+      "fallbackOnly": false,
+      "fallbackWithItems": false,
       "fallbackZeroItems": false,
-      "healthClass": "fallback_with_items"
+      "healthClass": "failed"
     },
     {
       "name": "Jugantor",
@@ -172,7 +172,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 13,
+      "fallbackItems": 14,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -232,7 +232,7 @@
       "directError": "HTTP 404",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 9,
+      "fallbackItems": 10,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -302,24 +302,9 @@
     {
       "name": "Daily Sun",
       "domain": "daily-sun.com",
-      "status": "failed",
-      "directStatus": "failed",
-      "directError": "HTTP 403",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
-      "fallbackItems": 0,
-      "directHealthy": false,
-      "fallbackOnly": false,
-      "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
-    },
-    {
-      "name": "Somoy News",
-      "domain": "somoynews.tv",
       "status": "healthy",
       "directStatus": "failed",
-      "directError": "HTTP 404",
+      "directError": "HTTP 403",
       "fallbackStatus": "healthy",
       "fallbackError": null,
       "fallbackItems": 0,
@@ -330,11 +315,11 @@
       "healthClass": "fallback_zero_items"
     },
     {
-      "name": "Channel 24",
-      "domain": "channel24bd.tv",
+      "name": "Somoy News",
+      "domain": "somoynews.tv",
       "status": "failed",
       "directStatus": "failed",
-      "directError": "syntax error: line 1, column 0",
+      "directError": "HTTP 404",
       "fallbackStatus": "failed",
       "fallbackError": "HTTP 429",
       "fallbackItems": 0,
@@ -343,6 +328,21 @@
       "fallbackWithItems": false,
       "fallbackZeroItems": false,
       "healthClass": "failed"
+    },
+    {
+      "name": "Channel 24",
+      "domain": "channel24bd.tv",
+      "status": "healthy",
+      "directStatus": "failed",
+      "directError": "syntax error: line 1, column 0",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
+      "fallbackItems": 30,
+      "directHealthy": false,
+      "fallbackOnly": true,
+      "fallbackWithItems": true,
+      "fallbackZeroItems": false,
+      "healthClass": "fallback_with_items"
     },
     {
       "name": "Jamuna TV",
@@ -427,7 +427,7 @@
       "directError": "syntax error: line 1, column 0",
       "fallbackStatus": "healthy",
       "fallbackError": null,
-      "fallbackItems": 16,
+      "fallbackItems": 15,
       "directHealthy": false,
       "fallbackOnly": true,
       "fallbackWithItems": true,
@@ -527,17 +527,17 @@
     {
       "name": "Daily Janakantha",
       "domain": "dailyjanakantha.com",
-      "status": "healthy",
+      "status": "failed",
       "directStatus": "failed",
       "directError": "HTTP 403",
-      "fallbackStatus": "healthy",
-      "fallbackError": null,
+      "fallbackStatus": "failed",
+      "fallbackError": "HTTP 429",
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": true,
+      "fallbackOnly": false,
       "fallbackWithItems": false,
-      "fallbackZeroItems": true,
-      "healthClass": "fallback_zero_items"
+      "fallbackZeroItems": false,
+      "healthClass": "failed"
     },
     {
       "name": "Dainik Azadi",
@@ -557,47 +557,47 @@
     {
       "name": "Daily Sangbad",
       "domain": "sangbad.net.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "Dhaka Courier",
       "domain": "dhakacourier.com.bd",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "HTTP 404",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "The Business Post",
       "domain": "businesspostbd.com",
-      "status": "failed",
+      "status": "healthy",
       "directStatus": "failed",
       "directError": "feed redirected outside its publisher domain",
-      "fallbackStatus": "failed",
-      "fallbackError": "HTTP 429",
+      "fallbackStatus": "healthy",
+      "fallbackError": null,
       "fallbackItems": 0,
       "directHealthy": false,
-      "fallbackOnly": false,
+      "fallbackOnly": true,
       "fallbackWithItems": false,
-      "fallbackZeroItems": false,
-      "healthClass": "failed"
+      "fallbackZeroItems": true,
+      "healthClass": "fallback_zero_items"
     },
     {
       "name": "BD24Live",
@@ -874,8 +874,39 @@
       "alertEventId": "6be169aa1ca71c7a12a466c9335d82a4"
     },
     {
+      "title": "'গোপালগঞ্জে মাইকে ঘোষণা দিয়ে গুলি-বোমা নিক্ষেপ, আত্মরক্ষায় যৌথ বাহিনীর ফাঁকা গুলি' | IGP|Jamuna TV",
+      "summary": "",
+      "link": "https://www.youtube.com/watch?v=lx4SJOvN05Q",
+      "publisherUrl": "https://www.youtube.com/watch?v=lx4SJOvN05Q",
+      "publishedAt": "2027-01-02T10:03:15+00:00",
+      "source": "Jamuna TV",
+      "publisherName": "Jamuna TV",
+      "sourceEvidence": [
+        "Jamuna TV"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Jamuna TV · YouTube",
+          "url": "https://www.youtube.com/watch?v=lx4SJOvN05Q"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Jamuna TV",
+          "title": "'গোপালগঞ্জে মাইকে ঘোষণা দিয়ে গুলি-বোমা নিক্ষেপ, আত্মরক্ষায় যৌথ বাহিনীর ফাঁকা গুলি' | IGP|Jamuna TV",
+          "summary": "",
+          "url": "https://www.youtube.com/watch?v=lx4SJOvN05Q"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "045654e0a57afb399d1ce96769b2d0ec"
+    },
+    {
       "title": "গোপালগঞ্জে যৌথবাহিনীকে ঘিরে গুলি-বোমা হামলা করে সন্ত্রাসীরা: আইজিপি",
-      "summary": "আইনশৃঙ্খলা রক্ষাকারী বাহিনী গোপালগঞ্জে সন্ত্রাসীদের দমন, অবৈধ অস্ত্র উদ্ধার এবং জনজীবনে স্বাভাবিকতা ফিরিয়ে আনতে আইন অনুযায়ী প্রয়োজনীয় পদক্ষেপ নিচ্ছে বলে জানিয়েছেন পুলিশ মহাপরিদর্শক (আইজিপি) মো. আলী হোসেন ফকির...",
+      "summary": "গোপালগঞ্জে যৌথবাহিনীকে ঘিরে গুলি-বোমা হামলা করে সন্ত্রাসীরা: আইজিপি",
       "link": "https://www.jagonews24.com/national/news/1196579",
       "publisherUrl": "https://www.jagonews24.com/national/news/1196579",
       "publishedAt": "2027-01-02T09:51:16+00:00",
@@ -897,7 +928,7 @@
         {
           "name": "Jago News 24",
           "title": "গোপালগঞ্জে যৌথবাহিনীকে ঘিরে গুলি-বোমা হামলা করে সন্ত্রাসীরা: আইজিপি",
-          "summary": "আইনশৃঙ্খলা রক্ষাকারী বাহিনী গোপালগঞ্জে সন্ত্রাসীদের দমন, অবৈধ অস্ত্র উদ্ধার এবং জনজীবনে স্বাভাবিকতা ফিরিয়ে আনতে আইন অনুযায়ী প্রয়োজনীয় পদক্ষেপ নিচ্ছে বলে জানিয়েছেন পুলিশ মহাপরিদর্শক (আইজিপি) মো. আলী হোসেন ফকির...",
+          "summary": "গোপালগঞ্জে যৌথবাহিনীকে ঘিরে গুলি-বোমা হামলা করে সন্ত্রাসীরা: আইজিপি",
           "url": "https://www.jagonews24.com/national/news/1196579"
         },
         {
@@ -1158,8 +1189,7 @@
           "name": "Prothom Alo",
           "title": "গোপালগঞ্জে সংঘর্ষ-গুলি, নিহত ৬, অনির্দিষ্টকালের জন্য ১৪৪ ধারা জারি",
           "summary": "",
-          "url": "https://www.prothomalo.com/video/bangladesh/gfpi4nx3om",
-          "incidentDateText": "০২ জানুয়ারি ২০২৭"
+          "url": "https://www.prothomalo.com/video/bangladesh/gfpi4nx3om"
         },
         {
           "name": "Prothom Alo",
@@ -1294,6 +1324,37 @@
       ],
       "corroborationCount": 1,
       "alertEventId": "5ac08037b212bd562f431ca8de669bf7"
+    },
+    {
+      "title": "ব্রাহ্মণবাড়িয়ায় মেলায় দোকান দেওয়া নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১০ - Dhaka Tribune Bangla",
+      "summary": "ব্রাহ্মণবাড়িয়ায় মেলায় দোকান দেওয়া নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১০ Dhaka Tribune Bangla",
+      "link": "https://bangla.dhakatribune.com/bangladesh/116043/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0",
+      "publisherUrl": "https://bangla.dhakatribune.com/bangladesh/116043/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0",
+      "publishedAt": "2027-01-02T03:51:00+00:00",
+      "source": "Dhaka Tribune Bangla",
+      "publisherName": "Dhaka Tribune Bangla",
+      "sourceEvidence": [
+        "Dhaka Tribune Bangla"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116043/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0"
+        }
+      ],
+      "category": "Bangladesh",
+      "alertScope": "bangladesh",
+      "isBreaking": true,
+      "sourceStories": [
+        {
+          "name": "Dhaka Tribune Bangla",
+          "title": "ব্রাহ্মণবাড়িয়ায় মেলায় দোকান দেওয়া নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১০ - Dhaka Tribune Bangla",
+          "summary": "ব্রাহ্মণবাড়িয়ায় মেলায় দোকান দেওয়া নিয়ে দুই পক্ষের সংঘর্ষ, আহত ১০ Dhaka Tribune Bangla",
+          "url": "https://bangla.dhakatribune.com/bangladesh/116043/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0"
+        }
+      ],
+      "corroborationCount": 1,
+      "alertEventId": "8cad41545aa5e1c2c9d772240635b03e"
     },
     {
       "title": "গোপালগঞ্জে আওয়ামী লীগ ও যৌথবাহিনীর সংঘর্ষে নিহত বেড়ে ৬ - Dhaka Tribune Bangla",
@@ -1550,22 +1611,17 @@
       "alertEventId": "3389a5bd387bd92435fb6a4968864864"
     },
     {
-      "title": "কুষ্টিয়ায় জমি দখল নিয়ে বিরোধের জেরে দুপক্ষের সংঘর্ষে আহত ২০ - Jamuna Television",
-      "summary": "কুষ্টিয়ায় জমি দখল নিয়ে বিরোধের জেরে দুপক্ষের সংঘর্ষে আহত ২০ Jamuna Television",
-      "link": "https://www.jamuna.tv/all-bangladesh/670747",
-      "publisherUrl": "https://www.jamuna.tv/all-bangladesh/670747",
-      "publishedAt": "2027-01-01T15:11:30+00:00",
-      "source": "Jamuna Television",
-      "publisherName": "Jamuna Television",
+      "title": "কুষ্টিয়ায় ঢাল-সরকি নিয়ে দু’পক্ষের সংঘর্ষ, আহত ২০ - Risingbd.com",
+      "summary": "কুষ্টিয়ায় ঢাল-সরকি নিয়ে দু’পক্ষের সংঘর্ষ, আহত ২০ Risingbd.com",
+      "link": "https://www.risingbd.com/bangladesh/news/678607",
+      "publisherUrl": "https://www.risingbd.com/bangladesh/news/678607",
+      "publishedAt": "2027-01-01T14:17:42+00:00",
+      "source": "Risingbd.com",
+      "publisherName": "Risingbd.com",
       "sourceEvidence": [
-        "Jamuna Television",
         "Risingbd.com"
       ],
       "sourceLinks": [
-        {
-          "name": "Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670747"
-        },
         {
           "name": "Risingbd.com",
           "url": "https://www.risingbd.com/bangladesh/news/678607"
@@ -1576,19 +1632,13 @@
       "isBreaking": true,
       "sourceStories": [
         {
-          "name": "Jamuna Television",
-          "title": "কুষ্টিয়ায় জমি দখল নিয়ে বিরোধের জেরে দুপক্ষের সংঘর্ষে আহত ২০ - Jamuna Television",
-          "summary": "কুষ্টিয়ায় জমি দখল নিয়ে বিরোধের জেরে দুপক্ষের সংঘর্ষে আহত ২০ Jamuna Television",
-          "url": "https://www.jamuna.tv/all-bangladesh/670747"
-        },
-        {
           "name": "Risingbd.com",
           "title": "কুষ্টিয়ায় ঢাল-সরকি নিয়ে দু’পক্ষের সংঘর্ষ, আহত ২০ - Risingbd.com",
           "summary": "কুষ্টিয়ায় ঢাল-সরকি নিয়ে দু’পক্ষের সংঘর্ষ, আহত ২০ Risingbd.com",
           "url": "https://www.risingbd.com/bangladesh/news/678607"
         }
       ],
-      "corroborationCount": 2,
+      "corroborationCount": 1,
       "alertEventId": "4e503c172ec1721f2e62e872de4b1cc0"
     },
     {
@@ -1631,17 +1681,12 @@
       "source": "Chattogram News",
       "publisherName": "Chattogram News",
       "sourceEvidence": [
-        "Chattogram News",
-        "Risingbd.com"
+        "Chattogram News"
       ],
       "sourceLinks": [
         {
           "name": "Chattogram News",
           "url": "https://chattogramnews.com/archives/163409"
-        },
-        {
-          "name": "Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/678576"
         }
       ],
       "category": "Bangladesh",
@@ -1653,16 +1698,10 @@
           "title": "হালিশহরে আগুনে পুড়ে গেছে ১২ বসতঘর",
           "summary": "চট্টগ্রাম নগরীর হালিশহরের আই ব্লকের ৪ নম্বর লেইনের একটি বস্তিতে অগ্নিকাণ্ডে ১২টি টিনশেড বসতঘর সম্পূর্ণ পুড়ে গেছে। শুক্রবার (১ জানুয়ারি) দুপুরের দিকে এ অগ্নিকাণ্ড ঘটে। খবর পেয়ে ফায়ার সার্ভিসের তিনটি ইউনিট ঘটনাস্থলে গিয়ে আগুন নিয়ন্ত্রণে আনে। এদিকে ক্ষতিগ্রস্ত পরিবারগুলোর পাশে দাঁড়িয়ে খাবার ও আর্থিক সহায়তার আশ্বাস দিয়েছেন চট্টগ্রাম সিটি করপোরেশনের (চসিক) প্রশাসক ডা. শাহাদাত হোসেন। […] The post হালিশহরে আগুনে পুড়ে গেছে ১২ বসতঘর appeared first on চট্টগ্রাম নিউজ .",
           "url": "https://chattogramnews.com/archives/163409"
-        },
-        {
-          "name": "Risingbd.com",
-          "title": "চট্টগ্রামে আগুনে ছাই ১২ বসতঘর, ফায়ার সার্ভিসে ফোন প্রশাসকের - Risingbd.com",
-          "summary": "চট্টগ্রামে আগুনে ছাই ১২ বসতঘর, ফায়ার সার্ভিসে ফোন প্রশাসকের Risingbd.com",
-          "url": "https://www.risingbd.com/bangladesh/news/678576"
         }
       ],
-      "corroborationCount": 2,
-      "alertEventId": "b31326bceb8bb2b0d1b5417c0ab0bc85"
+      "corroborationCount": 1,
+      "alertEventId": "92cadc6abc03e50f5feb1693d95a5dd9"
     }
   ]
 }
